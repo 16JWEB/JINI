@@ -1041,6 +1041,7 @@
       playbackState = "playing";
       playCurrentItem();
     }
+    if (currentStudy === "korean") updatePlaybackButton();
   }
 
   function setPlayerMode(mode) {
@@ -2027,7 +2028,19 @@
   updateResumeStudyButtons();
   // Save the latest page/scroll position before a browser refresh. Local
   // learning records are not cleared or sent to Drive by this navigation save.
-  window.addEventListener("pagehide", function () { saveStudyState(); });
+  function suspendKoreanPlayback() {
+    if (currentStudy !== "korean") return;
+    if (playbackState === "playing" || activeButton) {
+      stopPlayback("화면을 벗어나 재생을 멈췄어요. 다시 재생을 눌러 주세요.");
+    }
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) suspendKoreanPlayback();
+  });
+  window.addEventListener("pagehide", function () {
+    suspendKoreanPlayback();
+    saveStudyState();
+  });
   // A normal new visit starts on Home. Reload stays on the current screen;
   // saved list/player positions are restored through existing study-state data.
   setPage(initialPageOnReload());
