@@ -21,7 +21,17 @@
     { id: "g", set: ["가", "까", "카"], note: "ㄱ·ㄲ·ㅋ을 비교해 보세요. ㅋ은 거센 숨소리가 두드러져요.", mouth: "혀 뒤쪽을 입천장 뒤에 닿게 하세요.", airflow: "ㅋ에서 숨을 강하게" },
     { id: "s", set: ["살", "쌀"], note: "ㅅ과 ㅆ의 긴장 차이를 들어 보세요. ㅆ은 혀와 입 주변의 긴장이 더 강해요.", mouth: "혀 앞부분을 윗니 뒤쪽 가까이에 두세요.", airflow: "공기가 좁은 틈으로 지나가게" },
     { id: "p", set: ["불", "뿔", "풀"], note: "ㅂ·ㅃ·ㅍ을 첫소리에서 비교해 보세요. 받침 ㄹ은 세 단어가 같아요.", mouth: "입술을 모아 닫았다 떼세요.", airflow: "ㅍ은 숨을 많이, ㅃ은 단단하게" },
-    { id: "t", set: ["다", "따", "타"], note: "같은 모음 ㅏ 앞에서 ㄷ·ㄸ·ㅌ의 차이를 들어 보세요.", mouth: "혀끝을 윗잇몸에 붙였다 떼세요.", airflow: "ㅌ은 숨을 세게 내보내기" }
+    { id: "t", set: ["다", "따", "타"], note: "같은 모음 ㅏ 앞에서 ㄷ·ㄸ·ㅌ의 차이를 들어 보세요.", mouth: "혀끝을 윗잇몸에 붙였다 떼세요.", airflow: "ㅌ은 숨을 세게 내보내기" },
+    {"id":"sound-b01-01","set":["굴","꿀"],"contrast":"ㄱ·ㄲ","meaningVi":{"굴":"hàu; hang","꿀":"mật ong"},"note":"같은 ㅜ와 받침 ㄹ 앞에서 ㄱ과 ㄲ의 차이를 들어요. ㄲ은 발음할 때 긴장이 더 강하고 모음이 바로 이어지는 느낌이에요.","noteVi":"So sánh ㄱ (âm thường) và ㄲ (âm căng) trước cùng nguyên âm ㅜ và phụ âm cuối ㄹ. Khi phát âm ㄲ, giữ căng hơn và chuyển ngay sang nguyên âm.","mouth":"혀 뒤쪽을 연구개에 붙였다 떼세요.","airflow":"ㄲ을 ㅋ처럼 숨을 많이 내뿜지 마세요."},
+    {"id":"sound-b01-02","set":["공","콩"],"contrast":"ㄱ·ㅋ","meaningVi":{"공":"quả bóng","콩":"hạt đậu"},"note":"ㄱ과 ㅋ은 혀 뒤쪽에서 만들어요. ㅋ은 기식이 강한 거센소리이며 뒤의 ㅗ와 받침 ㅇ은 같아요.","noteVi":"ㄱ và ㅋ đều được tạo bằng phần sau lưỡi. Âm ㅋ bật hơi mạnh; phần ㅗ và phụ âm cuối ㅇ giống nhau.","mouth":"혀 뒤쪽을 연구개에 댔다 떼고 ㅗ에서 입술을 둥글게 하세요.","airflow":"ㅋ에서 공기가 나오는 느낌을 확인하세요."},
+    {"id":"sound-b01-03","set":["개","깨"],"contrast":"ㄱ·ㄲ","meaningVi":{"개":"con chó","깨":"hạt mè"},"note":"첫소리만 ㄱ과 ㄲ으로 달라요. ㄲ은 더 긴장된 소리이며 단순히 목소리를 크게 내는 것이 아니에요.","noteVi":"Chỉ phụ âm đầu thay đổi. ㄲ là âm căng, không phải chỉ nói to hơn ㄱ.","mouth":"혀 뒤쪽을 같은 위치에 두고 긴장 차이를 느껴 보세요.","airflow":"ㄲ에서 과도한 숨을 내뿜지 마세요."},
+    {"id":"sound-b01-04","set":["방","빵"],"contrast":"ㅂ·ㅃ","meaningVi":{"방":"phòng","빵":"bánh mì"},"note":"ㅂ과 ㅃ은 모두 두 입술로 시작해요. ㅃ은 입술과 발성의 긴장이 더 강해요. 뒤의 ㅏ와 받침 ㅇ은 같아요.","noteVi":"Cả ㅂ và ㅃ đều bắt đầu bằng hai môi. Âm ㅃ căng hơn. Nguyên âm ㅏ và phụ âm cuối ㅇ không thay đổi.","mouth":"두 입술을 닫았다 떼고 ㅏ에서 턱을 내리세요.","airflow":"ㅃ에서는 숨을 크게 터뜨리지 않아요."},
+    {"id":"sound-b01-05","set":["바다","파다"],"contrast":"ㅂ·ㅍ","meaningVi":{"바다":"biển","파다":"đào"},"note":"첫 음절의 ㅂ과 ㅍ만 다르고 나머지 소리는 같아요. ㅍ은 입술을 뗄 때 기식이 강한 소리예요.","noteVi":"Chỉ phụ âm đầu ㅂ và ㅍ khác nhau. Khi mở hai môi để phát âm ㅍ, luồng hơi bật ra mạnh hơn.","mouth":"두 입술을 닫았다 떼고 두 음절의 ㅏ를 같은 모양으로 발음하세요.","airflow":"ㅍ의 첫소리에서 나오는 숨을 느껴 보세요."},
+    {"id":"sound-b01-06","set":["자다","짜다","차다"],"contrast":"ㅈ·ㅉ·ㅊ","meaningVi":{"자다":"ngủ","짜다":"mặn; vắt","차다":"đá; lạnh"},"note":"ㅈ은 평음, ㅉ은 된소리, ㅊ은 거센소리예요. ㅉ의 긴장과 ㅊ의 강한 기식을 구별해 들어요.","noteVi":"ㅈ là âm thường, ㅉ là âm căng và ㅊ là âm bật hơi. Chú ý độ căng của ㅉ và luồng hơi mạnh của ㅊ.","mouth":"혀 앞부분을 윗잇몸 뒤쪽에 가까이했다가 떼세요.","airflow":"ㅉ은 긴장되게, ㅊ은 숨을 강하게 내며 발음하세요."},
+    {"id":"sound-b01-07","set":["도끼","토끼"],"contrast":"ㄷ·ㅌ","meaningVi":{"도끼":"cái rìu","토끼":"con thỏ"},"note":"첫소리 ㄷ과 ㅌ을 구별해요. 두 번째 음절 끼는 같아요. ㅌ은 혀끝을 떼면서 기식이 강하게 나와요.","noteVi":"Phân biệt ㄷ và ㅌ ở âm tiết đầu. Âm tiết 끼 giống nhau. Khi phát âm ㅌ, hơi bật mạnh lúc đầu lưỡi rời lợi trên.","mouth":"혀끝을 윗잇몸에 붙였다 떼고, 끼에서는 혀 뒤쪽을 사용하세요.","airflow":"ㅌ에서 숨이 강하게 나오는지 들어 보세요."},
+    {"id":"sound-b01-08","set":["고리","꼬리"],"contrast":"ㄱ·ㄲ","meaningVi":{"고리":"vòng; móc","꼬리":"đuôi"},"note":"첫소리 ㄱ과 ㄲ의 긴장 차이가 뜻을 바꿔요. ㅗ와 리는 같은 소리예요.","noteVi":"Sự khác biệt về độ căng giữa ㄱ và ㄲ làm thay đổi nghĩa. Phần ㅗ và 리 được phát âm giống nhau.","mouth":"혀 뒤쪽을 연구개에 댔다 떼고 ㅗ에서 입술을 둥글게 하세요.","airflow":"ㄲ에서 거센 숨을 내지 말고 모음으로 바로 이어 가세요."},
+    {"id":"sound-b01-09","set":["기","끼","키"],"contrast":"ㄱ·ㄲ·ㅋ","meaningVi":{"기":"khí; năng lượng","끼":"tài năng; năng khiếu","키":"chiều cao"},"note":"같은 ㅣ 앞의 ㄱ·ㄲ·ㅋ을 비교해요. ㄲ은 된소리, ㅋ은 거센소리로 기식이 강해요. 모음의 시작 높이도 함께 단서가 될 수 있어요.","noteVi":"So sánh ㄱ, ㄲ và ㅋ trước cùng nguyên âm ㅣ. ㄲ là âm căng, ㅋ là âm bật hơi. Độ cao lúc bắt đầu nguyên âm cũng có thể giúp nhận biết.","mouth":"혀 뒤쪽을 연구개에 대고 떼며 ㅣ로 이어 주세요.","airflow":"ㄲ과 ㅋ의 긴장·기식 차이를 느껴 보세요."},
+    {"id":"sound-b01-10","set":["사다","싸다"],"contrast":"ㅅ·ㅆ","meaningVi":{"사다":"mua","싸다":"rẻ; gói"},"note":"첫소리 ㅅ과 ㅆ을 비교해요. ㅆ은 더 긴장된 마찰음이며 뒤의 ㅏ다 부분은 같아요.","noteVi":"So sánh ㅅ và ㅆ ở đầu từ. ㅆ là âm xát căng hơn; phần ㅏ다 còn lại giống nhau.","mouth":"혀 앞부분을 윗니 뒤쪽 가까이에 두고 좁은 틈을 유지하세요.","airflow":"공기가 좁은 틈을 지나가는 마찰음의 차이를 들어요."}
   ];
   const dialogues = [
     { id: "takeout", scene: "카페", line: "드시고 가세요, 포장이세요?", prompt: "가져갈 때 가장 자연스러운 대답은?", choices: ["포장해 주세요.", "여기서 먹을게요.", "아까 먹었어요.", "지금 계산했어요."], correct: 0, note: "포장해 주세요 = Cho tôi mang đi." },
@@ -115,7 +125,7 @@
   }
   function soundQuestion(set, selectedTarget) {
     const answer = selectedTarget || set.set[Math.floor(Math.random() * set.set.length)];
-    return { id: "sound:" + set.id + ":" + answer, type: "sound", label: "발음 듣고 맞히기", prompt: "소리를 듣고 들리는 단어를 고르세요.", text: "🔊 소리를 듣고 선택하세요", target: answer, choices: shuffle(set.set), correct: -1, note: set.note, mouth: set.mouth, breath: set.airflow };
+    return { id: "sound:" + set.id + ":" + answer, type: "sound", label: "발음 듣고 맞히기", prompt: "소리를 듣고 들리는 단어를 고르세요.", text: "🔊 소리를 듣고 선택하세요", target: answer, choices: shuffle(set.set), correct: -1, note: set.note, mouth: set.mouth, breath: set.airflow, contrast: set.contrast, meaningVi: set.meaningVi, noteVi: set.noteVi };
   }
   function dialogQuestion(x) { return { id: "dialog:" + x.id, type: "dialog", label: "실전 회화", prompt: x.prompt, text: x.line, scene: x.scene, target: x.line, choices: x.choices, correct: x.correct, note: x.note }; }
   function pronunciationQuestion(x) { return { id: "pron:" + x.id, type: "pron", label: "따라 말하기", prompt: "한국어 음성을 듣고 직접 따라 말하세요.", text: x.word, target: x.word, note: x.clue, mouth: x.mouth, breath: x.breath, topic: x.topic, reading: x.reading, meaningVi: x.meaningVi, clueVi: x.clueVi, example: x.example, exampleVi: x.exampleVi }; }
@@ -297,7 +307,8 @@
           '" data-kg-action="' + (dialog ? 'select' : 'choose') + '" data-index="' + i + '"' +
           (dialog ? ' aria-pressed="' + (chosen === null && pending === i) + '"' : '') +
           (chosen !== null || q._typingPending ? ' disabled' : '') + '><span class="kg-choice-number">' + (i + 1) +
-          '</span><span>' + esc(option) + (chosen !== null && i === q.correct ? ' ✓' : '') + '</span></button>';
+          '</span><span>' + esc(option) + (chosen !== null && i === q.correct ? ' ✓' : '') +
+          (soundComparison && q.meaningVi && q.meaningVi[option] ? '<span class="kg-sound-meaning" lang="vi">' + esc(q.meaningVi[option]) + '</span>' : '') + '</span></button>';
         if (soundComparison) {
           return '<div class="kg-sound-choice-row">' + answerButton +
             '<button type="button" class="kg-sound-listen" data-kg-action="listen-option" data-index="' + i +
@@ -323,7 +334,9 @@
     if (session.answer !== null && q.type !== "pron") {
       const passed = session.answer === q.correct;
       content += '<div class="kg-feedback ' + (passed ? "kg-good" : "kg-bad") + '"><strong>' + (passed ? (q._xpEarned ? '정답이에요! +10 XP' : '정답이에요! 이미 경험치를 받은 문제예요. +0 XP') : '오답이에요. 오답 복습에 추가했어요.') + '</strong><p>' + esc(q.note) + '</p>' +
-        (q.type === "sound" ? '<p>들려준 단어: <b>' + esc(q.target) + '</b></p>' : '') +
+        (q.type === "sound" ? '<p>들려준 단어: <b>' + esc(q.target) + '</b></p>' +
+          (q.noteVi ? '<div class="kg-sound-explanation"><b>' + esc(q.contrast) + ' 발음 비교</b>' +
+            '<p lang="vi">' + esc(q.noteVi) + '</p><p>👄 ' + esc(q.mouth) + '</p><p>💨 ' + esc(q.breath) + '</p></div>' : '') : '') +
         (passed && q.type === "word" && q.example ?
           '<div class="kg-example"><div class="kg-example-label">한국어 예문</div><p class="kg-example-text" lang="ko">' + esc(q.example) + '</p>' +
           button("🔊 예문 2회 듣기", "listen-example", "kg-outline kg-example-listen") +
