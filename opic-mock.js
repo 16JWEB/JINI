@@ -286,9 +286,12 @@
     }
     return question.prompt + " Please include specific details and explain your reasons.";
   }
+  function finishButton() {
+    return '<button type="button" class="om-button om-end-button" data-mock="finish"><span aria-hidden="true">■</span> 여기서 시험 종료하기</button>';
+  }
   function header() {
     return '<div class="om-header"><div><span class="eyebrow section-eyebrow">OPIc STYLE · UNOFFICIAL PRACTICE</span><h2>오픽 실전 연습</h2><p>15문제 · 40분 · 목표 ' + state.level.toUpperCase() + (state.survey && state.questionIds ? " · 난이도 " + effectiveDifficulty(state.index) : "") + '</p></div><div class="om-clock" role="timer" aria-live="off"><span>남은 시간</span><strong id="om-timer">' + timeLabel() + '</strong></div></div>' +
-      '<div class="om-progress-label"><span>문제 ' + (state.index + 1) + ' / 15</span><span>연습 완료 ' + state.answered.filter(Boolean).length + ' / 15</span></div><progress max="15" value="' + (state.index + 1) + '" aria-label="현재 문제"></progress>';
+      '<div class="om-progress-label"><span>문제 ' + (state.index + 1) + ' / 15</span><span>연습 완료 ' + state.answered.filter(Boolean).length + ' / 15</span></div><progress max="15" value="' + (state.index + 1) + '" aria-label="현재 문제"></progress>' + '<div class="om-end-top">' + finishButton() + '</div>';
   }
 
   const surveyGroups = [["여가 활동",2,["영화 보기","공연 보기","콘서트 보기","공원 가기","캠핑","해변 가기","카페 가기","쇼핑","TV 시청","게임","드라이브","박물관"]],["취미·관심사",1,["음악 감상","요리","독서","사진 촬영","악기 연주","글쓰기"]],["운동",1,["걷기","조깅","등산","자전거","수영","헬스","운동하지 않음"]],["휴가·출장",1,["국내 여행","해외 여행","집에서 보내는 휴가","국내 출장","해외 출장"]]];
@@ -349,7 +352,7 @@
       '<label class="om-note" for="om-note">답변 메모 (선택)</label><textarea id="om-note" rows="3" maxlength="2000" placeholder="영어로 말한 내용을 적거나 핵심 표현을 메모해 보세요.">' + escape(state.notes[i]) + '</textarea><p id="om-status" class="om-status" role="status">' + (answered ? "답변 연습 완료! 예시 답변을 비교해 보세요." : "준비가 되면 녹음하거나 직접 영어로 답해 보세요.") + '</p>' +
       '<div class="om-controls"><button type="button" class="om-button om-primary" data-mock="answer">' + (revealed ? "예시 답변 다시 보기" : "답변 완료 · 예시 보기") + '</button><button type="button" class="om-button" data-mock="next">' + (i === 14 ? "모의시험 마치기" : "다음 문제 →") + '</button></div></article>' +
       '<div id="om-example-wrap"' + (!revealed ? " hidden" : "") + '>' + (revealed ? example(q, displayLevel) : "") + '</div>' +
-      '<div class="om-end-link"><button type="button" class="om-link-button" data-mock="finish">여기서 시험 종료하기</button></div>';
+      '<div class="om-end-link">' + finishButton() + '</div>';
   }
   function renderResults() {
     const attempted = state.answered.filter(Boolean).length;
@@ -487,7 +490,7 @@
     }
     if (action === "model-audio") { speak((q[displayLevel || state.level] || q.il).text, false); return; }
     if (action === "next") { await next(); return; }
-    if (action === "finish") { await finish("early"); return; }
+    if (action === "finish") { if (window.confirm("여기서 시험을 종료할까요? 지금까지의 답변과 메모는 결과 화면에서 확인할 수 있어요.")) await finish("early"); return; }
   });
   new MutationObserver(() => {
     if (section.hidden) { stopSpeech(); if (recorder) stopRecording(); }
