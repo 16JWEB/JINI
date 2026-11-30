@@ -420,7 +420,58 @@ QR 코드를 다시 스캔해 주세요.|Vui lòng quét lại mã QR.
     "당신의 선택을 응원할게요.": ["안정적인 직장을 그만두고 새로운 공부를 시작하겠다는 친구에게 \"당신의 선택을 응원할게요.\"라고 말했어요.", "Với người bạn định nghỉ công việc ổn định để bắt đầu học ngành mới, tôi nói: \"Tôi sẽ ủng hộ lựa chọn của bạn.\""],
     "제가 도울 수 있는 부분을 알려 주세요.": ["행사 준비가 벅차 보이는 동료에게 필요한 일을 나눠 맡자며 \"제가 도울 수 있는 부분을 알려 주세요.\"라고 했어요.", "Thấy đồng nghiệp có vẻ quá tải khi chuẩn bị sự kiện, tôi đề nghị chia bớt việc: \"Vui lòng cho tôi biết phần nào tôi có thể giúp.\""],
     "오랜만에 만나서 정말 반가워요.": ["몇 년 만에 동창 모임에서 다시 만난 친구를 보자 웃으며 \"오랜만에 만나서 정말 반가워요.\"라고 인사했어요.", "Gặp lại người bạn ở buổi họp lớp sau vài năm, tôi mỉm cười chào: \"Lâu rồi mới gặp lại, tôi rất vui.\""],
-    "다음에 천천히 다시 이야기해요.": ["막차 시간이 가까워 대화를 마무리하며 못다 한 이야기는 다음에 하자고 \"다음에 천천히 다시 이야기해요.\"라고 했어요.", "Vì sắp đến giờ chuyến xe cuối, tôi kết thúc cuộc trò chuyện và nói sẽ kể tiếp lần sau: \"Lần sau chúng ta thong thả nói chuyện tiếp nhé.\""]
+    "다음에 천천히 다시 이야기해요.": ["막차 시간이 가까워 대화를 마무리하며 못다 한 이야기는 다음에 하자고 \"다음에 천천히 다시 이야기해요.\"라고 했어요.", "Vì sắp đến giờ chuyến xe cuối, tôi kết thúc cuộc trò chuyện và nói sẽ kể tiếp lần sau: \"Lần sau chúng ta thong thả nói chuyện tiếp nhé.\""],
+    // Batch 07: housing and finance. Individual examples and Vietnamese translations.
+    "관리비 고지서를 어디에서 확인할 수 있나요?": ["이번 달 관리비를 납부하려고 하는데요. 관리비 고지서를 어디에서 확인할 수 있나요?","Tôi muốn đóng phí quản lý tháng này. Tôi có thể xem hóa đơn phí quản lý ở đâu?"],
+    "계약 갱신 조건을 미리 알려 주세요.": ["계약이 두 달 뒤에 끝나요. 계약 갱신 조건을 미리 알려 주세요.","Hợp đồng sẽ hết hạn sau hai tháng. Vui lòng báo trước cho tôi các điều kiện gia hạn hợp đồng."],
+    "보증금 반환 일정이 어떻게 되나요?": ["다음 달 15일에 집을 비울 예정인데, 보증금 반환 일정이 어떻게 되나요?","Tôi dự định trả nhà vào ngày 15 tháng sau. Lịch hoàn trả tiền đặt cọc thế nào ạ?"],
+    "수도 요금이 평소보다 많이 나왔어요.": ["이번 달에는 수도 요금이 평소보다 많이 나왔어요. 혹시 물이 새는 곳이 있는지 확인해 주실래요?","Tháng này tiền nước cao hơn bình thường. Anh chị có thể kiểm tra giúp xem có chỗ nào bị rò nước không?"],
+    "난방이 작동하지 않아 점검을 부탁드려요.": ["온도를 높여도 방이 계속 추워요. 난방이 작동하지 않아 점검을 부탁드려요.","Dù tăng nhiệt độ, phòng vẫn lạnh. Hệ thống sưởi không hoạt động nên mong anh chị kiểm tra giúp."],
+    "세탁기에서 이상한 소리가 나요.": ["빨래를 돌리면 세탁기에서 이상한 소리가 나요. 수리 기사님을 부르는 게 좋겠어요.","Khi giặt đồ, máy giặt phát ra tiếng lạ. Có lẽ nên gọi thợ sửa."],
+    "벽에 작은 누수 자국이 보여요.": ["비가 온 뒤부터 벽에 작은 누수 자국이 보여요. 사진을 찍어서 보내 드릴게요.","Từ sau trận mưa, tôi thấy một vết thấm nước nhỏ trên tường. Tôi sẽ chụp ảnh gửi cho anh chị."],
+    "오늘은 집에 사람이 없으니 내일 와 주세요.": ["수리 기사님, 오늘은 집에 사람이 없으니 내일 와 주세요. 오전에는 제가 집에 있을 거예요.","Anh thợ ơi, hôm nay không có ai ở nhà nên vui lòng đến vào ngày mai. Buổi sáng tôi sẽ có mặt ở nhà."],
+    "수리 전에 예상 비용을 알려 주세요.": ["부품도 교체해야 한다면 수리 전에 예상 비용을 알려 주세요.","Nếu phải thay cả linh kiện, vui lòng báo cho tôi chi phí dự kiến trước khi sửa."],
+    "현관 열쇠를 하나 더 만들고 싶어요.": ["가족이 함께 살게 돼서 현관 열쇠를 하나 더 만들고 싶어요.","Vì người nhà sẽ chuyển đến sống cùng nên tôi muốn làm thêm một chìa khóa cửa ra vào."],
+    "관리비에 수도 요금도 포함돼 있나요?": ["전기 요금은 별도로 낸다고 들었는데, 관리비에 수도 요금도 포함돼 있나요?","Tôi nghe nói tiền điện phải trả riêng. Phí quản lý đã bao gồm tiền nước chưa?"],
+    "이사 날짜를 다음 주로 조정할 수 있을까요?": ["새집 청소가 늦어지고 있는데 이사 날짜를 다음 주로 조정할 수 있을까요?","Việc dọn dẹp nhà mới đang bị chậm. Có thể đổi ngày chuyển nhà sang tuần sau không?"],
+    "엘리베이터 사용 시간을 확인하고 싶어요.": ["이삿짐을 옮기기 전에 엘리베이터 사용 시간을 확인하고 싶어요.","Trước khi chuyển đồ đạc, tôi muốn kiểm tra thời gian được sử dụng thang máy."],
+    "재활용품을 버리는 장소를 알려 주세요.": ["얼마 전에 이사 왔어요. 재활용품을 버리는 장소를 알려 주세요.","Tôi mới chuyển đến cách đây không lâu. Vui lòng chỉ cho tôi chỗ bỏ đồ tái chế."],
+    "택배를 경비실에 맡겨 주실 수 있나요?": ["지금 밖에 있는데 택배를 경비실에 맡겨 주실 수 있나요? 저녁에 찾아갈게요.","Hiện tôi đang ở ngoài. Anh chị có thể gửi bưu kiện ở phòng bảo vệ giúp tôi không? Tôi sẽ đến lấy vào buổi tối."],
+    "주차 등록을 갱신해야 해요.": ["차량 번호가 바뀌어서 아파트 주차 등록을 갱신해야 해요.","Vì biển số xe đã thay đổi nên tôi cần cập nhật lại đăng ký đỗ xe tại chung cư."],
+    "이웃에게 소음이 들리는지 확인해 볼게요.": ["환풍기를 켜면 진동이 심해요. 이웃에게 소음이 들리는지 확인해 볼게요.","Khi bật quạt thông gió thì rung rất mạnh. Tôi sẽ hỏi hàng xóm xem họ có nghe thấy tiếng ồn không."],
+    "계약서 사본을 이메일로 보내 주세요.": ["회사에 제출해야 하니 계약서 사본을 이메일로 보내 주세요.","Tôi cần nộp cho công ty nên vui lòng gửi bản sao hợp đồng qua email."],
+    "보일러 온도를 조금 낮춰도 될까요?": ["방이 너무 더운데 보일러 온도를 조금 낮춰도 될까요?","Phòng nóng quá. Tôi giảm nhiệt độ hệ thống sưởi xuống một chút được không?"],
+    "방문 수리 시간을 오후로 바꿀 수 있나요?": ["오전에는 병원 예약이 있어서 그런데 방문 수리 시간을 오후로 바꿀 수 있나요?","Buổi sáng tôi có lịch khám bệnh. Có thể đổi giờ thợ đến sửa sang buổi chiều không?"],
+    "창문 잠금장치가 느슨해졌어요.": ["창문 잠금장치가 느슨해졌어요. 창문을 닫아도 바람이 들어오네요.","Chốt khóa cửa sổ bị lỏng rồi. Dù đóng cửa sổ, gió vẫn lùa vào."],
+    "가스 점검 날짜를 예약하고 싶어요.": ["평일 저녁에 시간이 나는데 가스 점검 날짜를 예약하고 싶어요.","Tôi rảnh vào buổi tối các ngày trong tuần và muốn đặt lịch kiểm tra gas."],
+    "공동 공간에 개인 물건을 두면 안 돼요.": ["복도는 모든 주민이 이용하는 곳이에요. 공동 공간에 개인 물건을 두면 안 돼요.","Hành lang là nơi mọi cư dân cùng sử dụng. Không được để đồ cá nhân ở khu vực chung."],
+    "현관문이 닫혔는지 확인해 주세요.": ["저는 벌써 주차장에 내려왔어요. 현관문이 닫혔는지 확인해 주세요.","Tôi đã xuống bãi đỗ xe rồi. Anh chị kiểm tra giúp xem cửa ra vào đã đóng chưa."],
+    "수도를 잠갔는데도 물이 계속 나와요.": ["수도를 잠갔는데도 물이 계속 나와요. 수도꼭지가 고장 난 것 같아요.","Tôi đã khóa vòi mà nước vẫn chảy. Có lẽ vòi nước bị hỏng."],
+    "이 방은 햇빛이 잘 들어오나요?": ["저는 밝은 집에서 살고 싶어요. 이 방은 햇빛이 잘 들어오나요?","Tôi muốn sống trong một căn nhà sáng sủa. Phòng này có đón nhiều ánh nắng không?"],
+    "장기 주차 요금이 따로 있나요?": ["차를 이곳에 한 달 정도 세워 둘 예정인데, 장기 주차 요금이 따로 있나요?","Tôi dự định để xe ở đây khoảng một tháng. Có mức phí riêng cho việc đỗ xe dài hạn không?"],
+    "보증 기간이 언제까지인지 확인해 주세요.": ["작년에 설치한 에어컨이 고장 났어요. 보증 기간이 언제까지인지 확인해 주세요.","Máy điều hòa lắp năm ngoái đã bị hỏng. Vui lòng kiểm tra thời hạn bảo hành đến ngày nào."],
+    "수리 기사님이 도착하면 전화해 주세요.": ["잠깐 근처 편의점에 다녀올게요. 수리 기사님이 도착하면 전화해 주세요.","Tôi sẽ ghé cửa hàng tiện lợi gần đây một lát. Khi thợ sửa đến, vui lòng gọi cho tôi."],
+    "입주 점검표를 함께 확인하고 싶어요.": ["집을 넘겨받기 전에 입주 점검표를 함께 확인하고 싶어요. 특히 벽과 창문 상태를 보고 싶습니다.","Trước khi nhận bàn giao nhà, tôi muốn cùng kiểm tra danh sách hạng mục cần kiểm tra khi nhận nhà. Tôi đặc biệt muốn xem tình trạng tường và cửa sổ."],
+    "카드 결제 한도를 올리고 싶어요.": ["다음 달에 가전제품을 구입할 예정이라 카드 결제 한도를 올리고 싶어요.","Tháng sau tôi định mua đồ điện gia dụng nên muốn tăng hạn mức thanh toán thẻ."],
+    "이번 달 자동 이체가 정상 처리됐나요?": ["통장에 거래 내역이 아직 안 보여요. 이번 달 자동 이체가 정상 처리됐나요?","Tôi vẫn chưa thấy giao dịch trong tài khoản. Khoản chuyển tiền tự động tháng này đã được xử lý thành công chưa?"],
+    "해외 송금 수수료가 얼마인지 알려 주세요.": ["베트남에 있는 가족에게 생활비를 보내려고 해요. 해외 송금 수수료가 얼마인지 알려 주세요.","Tôi định gửi tiền sinh hoạt cho gia đình ở Việt Nam. Vui lòng cho tôi biết phí chuyển tiền quốc tế là bao nhiêu."],
+    "계좌 거래 내역을 최근 석 달분으로 출력해 주세요.": ["비자 신청에 필요한 서류예요. 계좌 거래 내역을 최근 석 달분으로 출력해 주세요.","Đây là giấy tờ cần thiết để xin thị thực. Vui lòng in sao kê giao dịch tài khoản của ba tháng gần đây."],
+    "체크카드가 승인되지 않았어요.": ["마트에서 결제하려고 했는데 체크카드가 승인되지 않았어요. 잔액은 충분한데 왜 그럴까요?","Tôi định thanh toán ở siêu thị nhưng giao dịch bằng thẻ ghi nợ bị từ chối. Số dư vẫn đủ, không biết vì sao?"],
+    "잔액 증명서를 발급받고 싶어요.": ["학교에 제출할 잔액 증명서를 발급받고 싶어요. 신분증은 여기 있습니다.","Tôi muốn xin cấp giấy xác nhận số dư để nộp cho trường. Đây là giấy tờ tùy thân của tôi."],
+    "대출 금리를 고정형으로 바꿀 수 있나요?": ["매달 이자 부담이 달라져서 걱정돼요. 대출 금리를 고정형으로 바꿀 수 있나요?","Tôi lo vì tiền lãi phải trả thay đổi mỗi tháng. Tôi có thể chuyển lãi suất khoản vay sang loại cố định không?"],
+    "이자 납부일을 다음 주로 미룰 수 있을까요?": ["이번 달 월급이 늦게 들어올 예정이에요. 이자 납부일을 다음 주로 미룰 수 있을까요?","Tháng này lương dự kiến sẽ về muộn. Tôi có thể lùi ngày trả lãi sang tuần sau không?"],
+    "예금 만기일에 자동으로 재예치되나요?": ["다음 달이면 정기예금이 만기인데, 예금 만기일에 자동으로 재예치되나요?","Khoản tiền gửi có kỳ hạn sẽ đáo hạn vào tháng sau. Đến ngày đáo hạn, khoản tiền đó có tự động được tái tục không?"],
+    "이 거래를 취소하고 싶어요.": ["같은 상품을 두 번 결제했어요. 이 거래를 취소하고 싶어요.","Tôi đã thanh toán cùng một sản phẩm hai lần. Tôi muốn hủy giao dịch này."],
+    "비밀번호를 세 번 잘못 입력했어요.": ["비밀번호를 세 번 잘못 입력했어요. 다시 이용하려면 어떻게 해야 하나요?","Tôi đã nhập sai mật khẩu ba lần. Tôi phải làm gì để sử dụng lại?"],
+    "새 계좌에 급여를 입금해 주세요.": ["은행 계좌를 변경했어요. 다음 달부터 새 계좌에 급여를 입금해 주세요.","Tôi đã đổi tài khoản ngân hàng. Từ tháng sau, vui lòng chuyển lương vào tài khoản mới."],
+    "카드 분실 신고를 접수해 주세요.": ["지갑을 잃어버렸어요. 카드 분실 신고를 접수해 주세요. 카드 사용도 정지하고 싶어요.","Tôi bị mất ví. Vui lòng tiếp nhận thông báo mất thẻ. Tôi cũng muốn khóa thẻ."],
+    "해외에서 카드 사용이 가능한지 확인해 주세요.": ["곧 일본으로 여행을 가는데 해외에서 카드 사용이 가능한지 확인해 주세요.","Tôi sắp đi du lịch Nhật Bản. Vui lòng kiểm tra xem tôi có thể dùng thẻ ở nước ngoài không."],
+    "현금 인출 수수료가 붙나요?": ["다른 은행의 현금인출기에서 돈을 뽑으면 현금 인출 수수료가 붙나요?","Nếu rút tiền tại máy ATM của ngân hàng khác thì có mất phí rút tiền mặt không?"],
+    "세금 납부 기한을 연장할 수 있나요?": ["갑자기 소득이 줄어서 이번 달에 납부하기 어려워요. 세금 납부 기한을 연장할 수 있나요?","Thu nhập của tôi đột ngột giảm nên khó nộp thuế trong tháng này. Tôi có thể xin gia hạn thời hạn nộp thuế không?"],
+    "영수증을 전자 문서로 보내 주세요.": ["회사 경비 처리를 해야 해서 영수증을 전자 문서로 보내 주세요.","Tôi cần làm thủ tục thanh toán chi phí công ty nên vui lòng gửi biên lai dưới dạng điện tử."],
+    "환율이 바뀌면 알려 주세요.": ["달러를 환전할 예정이에요. 환율이 바뀌면 알려 주세요.","Tôi định đổi tiền sang đô la Mỹ. Vui lòng báo cho tôi khi tỷ giá thay đổi."],
+    "자동 납부 계좌를 새 계좌로 옮겨야 해요.": ["기존 통장을 해지할 계획이라 자동 납부 계좌를 새 계좌로 옮겨야 해요.","Tôi định đóng tài khoản cũ nên cần chuyển các khoản thanh toán tự động sang tài khoản mới."],
+    "이체가 완료되면 문자로 알려 주세요.": ["송금이 처리됐는지 바로 확인하고 싶어요. 이체가 완료되면 문자로 알려 주세요.","Tôi muốn biết ngay khi giao dịch chuyển tiền được xử lý. Khi chuyển khoản hoàn tất, vui lòng báo cho tôi qua tin nhắn."]
   };
 
   Object.keys(categories).forEach(function (category) {
@@ -452,8 +503,14 @@ QR 코드를 다시 스캔해 주세요.|Vui lòng quét lại mã QR.
   const curatedExampleCount = additions.filter(function (item) {
     return Object.prototype.hasOwnProperty.call(curatedExamples, item.word);
   }).length;
-  if (Object.keys(curatedExamples).length !== 30 || curatedExampleCount !== 30) {
-    throw new Error("Expected curated examples for all 30 communication expressions.");
+  if (curatedExampleCount !== Object.keys(curatedExamples).length ||
+      categories.communication.split("\n").some(function (row) {
+        return !Object.prototype.hasOwnProperty.call(curatedExamples, row.split("|")[0].trim());
+      }) ||
+      Object.values(curatedExamples).some(function (pair) {
+        return !Array.isArray(pair) || pair.length !== 2 || pair.some(function (value) { return typeof value !== "string" || !value.trim(); });
+      })) {
+    throw new Error("Invalid individually reviewed Korean expression examples.");
   }
   if (additions.length !== 300 || new Set(additions.map(function (item) { return item.example; })).size !== 300) {
     throw new Error("Expected 300 unique Korean expression examples.");
