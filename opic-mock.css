@@ -77,3 +77,6 @@
  .om-review>p,.om-review-notes,.om-review-examples,.om-review>.om-audio{margin:13px}
 }
 
+
+/* Background survey: mobile-friendly controls */
+#om-survey fieldset{min-width:0;border:1px solid currentColor;border-radius:12px;padding:12px;margin:16px 0} #om-survey legend{font-weight:700;padding:0 6px} .om-survey-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px} .om-survey-option{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px;border:1px solid #8886;border-radius:9px;cursor:pointer} .om-survey-option input{width:18px;height:18px;flex:none;accent-color:#7865db} #om-survey-count{font-weight:700} #om-difficulty-initial{width:100%;min-height:44px;font:inherit;color:inherit;background:transparent;border:1px solid currentColor;border-radius:8px;padding:8px} #om-difficulty-initial option{color:#202132;background:#fff}
