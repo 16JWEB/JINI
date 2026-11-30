@@ -460,5 +460,469 @@ window.JINI_OPIC_ROLEPLAY_SCENARIOS = [
         "동네 헬스장이 관리 문제로 갑자기 문을 닫은 적이 있어요. 매일 저녁 운동을 의존하고 있어서 처음에는 막막했어요. 운동을 완전히 멈추는 대신 집에서 하는 간단한 루틴을 만들고 야외에서 더 오래 걸었어요. 다시 문을 열었을 때도 운동을 유연하게 할 수 있어 일부 습관을 유지했어요."
       ]
     ]
+  ],
+  [
+    "guesthouse",
+    "호텔·숙박",
+    "숙소 시설 및 객실 문제",
+    [
+      "국내 여행",
+      "해외 여행"
+    ],
+    [
+      [
+        "You are considering staying at a guesthouse near the beach. Call the owner and ask three or four questions about the facilities.",
+        "해변 근처 게스트하우스에 묵으려고 합니다. 주인에게 전화해 시설에 관한 질문을 세네 가지 하세요.",
+        "해변까지 거리·객실 시설·공용 공간을 문의하세요.",
+        "private bathroom: 전용 욕실|shared kitchen: 공용 주방|walking distance: 도보 거리",
+        "Hi. How far is the beach? Does the room have a private bathroom? Can guests use the kitchen?",
+        "안녕하세요. 해변까지 얼마나 먼가요? 객실에 전용 욕실이 있나요? 투숙객이 주방을 사용할 수 있나요?",
+        "Hello, I'm interested in staying at your guesthouse. How long does it take to walk to the beach? Does the room have a private bathroom? Can guests use the shared kitchen, and is Wi-Fi free?",
+        "안녕하세요. 게스트하우스에 묵고 싶어요. 해변까지 걸어서 얼마나 걸리나요? 전용 욕실이 있나요? 공용 주방을 이용할 수 있고 와이파이는 무료인가요?",
+        "Hi, I'm comparing a few places to stay near the beach. Could you tell me whether it's within walking distance of the water? I'd like to know if the rooms have private bathrooms and air conditioning. Also, are there any restrictions on using the shared kitchen?",
+        "안녕하세요. 해변 근처 숙소 몇 곳을 비교 중이에요. 해변까지 걸어갈 거리인지 알려 주실 수 있나요? 객실에 전용 욕실과 에어컨이 있는지 알고 싶어요. 공용 주방 이용에 제한이 있나요?"
+      ],
+      [
+        "You arrive at your guesthouse and find that the air conditioner does not work. Speak to the owner and suggest two ways to resolve the issue.",
+        "게스트하우스에 도착했는데 에어컨이 작동하지 않습니다. 주인에게 문제를 말하고 해결책 두 가지를 제안하세요.",
+        "증상을 말한 뒤 수리나 다른 객실을 요청하세요.",
+        "air conditioner: 에어컨|cool down: 시원해지다|move rooms: 객실을 옮기다",
+        "Hi. The air conditioner in my room doesn't work. Can someone fix it? If not, can I move to another room?",
+        "안녕하세요. 방 에어컨이 작동하지 않아요. 수리해 주실 수 있나요? 안 되면 다른 방으로 옮길 수 있나요?",
+        "Excuse me, my room is very warm because the air conditioner won't turn on. Could someone come and check it? If it cannot be fixed today, could you move me to a different room?",
+        "실례합니다. 에어컨이 켜지지 않아 방이 매우 더워요. 누군가 점검해 주실 수 있나요? 오늘 수리가 안 된다면 다른 방으로 옮겨 주실 수 있나요?",
+        "I'm afraid there's a problem with the air conditioner in my room. I've tried the remote and checked the settings, but the room still won't cool down. Could you arrange for someone to take a look this afternoon? If repairs are going to take longer, I'd appreciate being moved to a room with working air conditioning.",
+        "방 에어컨에 문제가 있는 것 같습니다. 리모컨과 설정을 확인했지만 여전히 시원해지지 않아요. 오늘 오후 점검을 주선해 주실 수 있나요? 수리가 더 오래 걸린다면 에어컨이 정상 작동하는 방으로 옮겨 주시면 감사하겠습니다."
+      ],
+      [
+        "Tell me about a time when your accommodation was different from what you expected. How did you deal with it?",
+        "숙소가 예상과 달랐던 경험을 말하세요. 어떻게 대처했나요?",
+        "예상과 실제 차이, 요청한 조치와 결과를 말하세요.",
+        "look different from: ~와 다르게 보이다|noisy room: 시끄러운 객실|switch rooms: 객실을 바꾸다",
+        "My hotel room was noisy at night. I told the staff. They gave me a quieter room, and I slept well.",
+        "밤에 호텔 방이 시끄러웠어요. 직원에게 말했어요. 더 조용한 방을 줘서 잘 잤어요.",
+        "Last summer, I stayed at a hotel near a busy road. My room was much noisier than I expected. I asked the front desk if I could switch rooms. They moved me to the back of the building, and I slept much better.",
+        "지난여름 큰 도로 근처 호텔에 묵었어요. 방이 예상보다 훨씬 시끄러웠어요. 프런트에 방을 바꿀 수 있는지 물었어요. 건물 뒤쪽 방으로 옮겨 줘서 훨씬 잘 잤어요.",
+        "I once booked a room that looked peaceful in the online photos, but it turned out to face a busy street. After struggling to sleep on the first night, I explained the issue to the front desk. They found a quieter room on a higher floor at no extra cost. I appreciated their response and now pay more attention to the location of a room before booking.",
+        "온라인 사진에서 평화로워 보이는 방을 예약했는데 실제로는 큰 도로를 향하고 있었어요. 첫날 밤 잠을 제대로 못 자고 프런트에 문제를 설명했어요. 추가 비용 없이 높은 층의 조용한 방을 찾아 줬어요. 직원 대응에 감사했고 이제 예약 전에 객실 위치도 확인해요."
+      ]
+    ]
+  ],
+  [
+    "concert",
+    "영화·공연·콘서트",
+    "콘서트 관람",
+    [
+      "공연 보기",
+      "콘서트 보기",
+      "음악 감상"
+    ],
+    [
+      [
+        "Your favorite singer is holding a concert. Call the ticket office and ask three or four questions about attending the concert.",
+        "좋아하는 가수가 콘서트를 엽니다. 매표소에 전화해 공연 관람에 관한 질문을 세네 가지 하세요.",
+        "티켓 가격·좌석 위치·입장 시간·수령 방법을 문의하세요.",
+        "ticket office: 매표소|standing section: 스탠딩 구역|doors open: 입장이 시작되다",
+        "Hi. Are there any tickets left? How much are they? What time do the doors open?",
+        "안녕하세요. 남은 표가 있나요? 얼마인가요? 입장은 몇 시에 시작하나요?",
+        "Hello, I'm interested in Saturday's concert. Are there any seated tickets left? How much do they cost? When do the doors open, and can I collect my tickets at the venue?",
+        "안녕하세요. 토요일 콘서트에 관심이 있어요. 좌석 지정 티켓이 남아 있나요? 얼마인가요? 입장은 언제 시작하고 공연장에서 표를 받을 수 있나요?",
+        "Good afternoon. I'd love to attend Saturday's concert, but I'm not familiar with the venue. Could you tell me whether seated tickets are still available and what the price range is? How early do you recommend arriving? Finally, can I show a digital ticket at the entrance, or do I need to collect a printed one?",
+        "안녕하세요. 토요일 콘서트에 가고 싶은데 공연장을 잘 몰라요. 지정 좌석 표가 남았는지와 가격대를 알려 주실 수 있나요? 얼마나 일찍 도착하는 것을 권하나요? 마지막으로 입구에서 모바일 티켓을 보여 줘도 되나요, 아니면 종이 표를 받아야 하나요?"
+      ],
+      [
+        "The concert you booked has been postponed, and you cannot attend on the new date. Contact the ticket office and propose two solutions.",
+        "예매한 콘서트가 연기되었고 새로운 날짜에 참석할 수 없습니다. 매표소에 연락해 두 가지 해결책을 제안하세요.",
+        "연기된 날짜에 참석할 수 없는 이유와 환불·다른 공연 교환을 요청하세요.",
+        "postponed: 연기된|full refund: 전액 환불|transfer tickets: 티켓을 변경하다",
+        "Hi. The new concert date doesn't work for me. Can I get a refund? Or can I use the ticket for another show?",
+        "안녕하세요. 새로운 공연 날짜에는 갈 수 없어요. 환불받을 수 있나요? 아니면 다른 공연에 표를 쓸 수 있나요?",
+        "Hello, I bought tickets for the original concert date, but I will be traveling on the new date. Could I get a full refund? If there is another performance later in the month, could I transfer my tickets to that show instead?",
+        "안녕하세요. 기존 콘서트 날짜로 표를 샀는데 변경된 날짜에는 여행 중이에요. 전액 환불받을 수 있나요? 이번 달 말에 다른 공연이 있다면 그 공연으로 표를 옮길 수 있나요?",
+        "I'm contacting you about the concert that was postponed until next month. Unfortunately, I'll be out of town on the rescheduled date. Would you be able to issue a full refund, including the booking fee? Alternatively, if the artist adds another performance, I'd be interested in transferring my ticket to that date. Could you let me know which option is available?",
+        "다음 달로 연기된 콘서트 때문에 연락했어요. 안타깝게도 변경된 날짜에는 다른 지역에 있어요. 예매 수수료를 포함해 전액 환불해 주실 수 있나요? 또는 가수가 공연을 추가한다면 해당 날짜로 표를 옮기고 싶어요. 어떤 방법이 가능한지 알려 주세요."
+      ],
+      [
+        "Describe a concert or performance you attended that did not go exactly as planned. What happened, and how did you react?",
+        "계획과 다르게 진행된 콘서트나 공연 경험을 묘사하세요. 무슨 일이 있었고 어떻게 대응했나요?",
+        "예상치 못한 상황과 현장 대응, 공연 소감을 말하세요.",
+        "sound system: 음향 시스템|start late: 늦게 시작하다|worth the wait: 기다릴 가치가 있다",
+        "A concert started late because of a sound problem. I waited with my friend. The singer was great, so I enjoyed it.",
+        "음향 문제로 콘서트가 늦게 시작했어요. 친구와 기다렸어요. 가수가 훌륭해서 즐거웠어요.",
+        "Last year, I went to a small concert with a friend. There was a problem with the sound system, so it started thirty minutes late. We got some drinks and waited. The performance was excellent, and we forgot about the delay.",
+        "작년에 친구와 작은 콘서트에 갔어요. 음향 문제로 30분 늦게 시작했어요. 음료를 사서 기다렸어요. 공연이 훌륭해서 지연을 잊었어요.",
+        "At an outdoor concert last summer, a technical problem delayed the opening act for nearly an hour. At first, people were getting impatient, but the organizers kept us informed. My friends and I found a place to sit and chatted while we waited. Once the show began, the atmosphere was fantastic. The experience reminded me that unexpected delays don't necessarily spoil an event.",
+        "지난여름 야외 콘서트에서 기술 문제로 첫 공연이 거의 한 시간 지연됐어요. 처음엔 사람들이 초조해했지만 주최 측이 상황을 계속 알려 줬어요. 친구들과 앉을 곳을 찾아 기다리며 이야기했어요. 공연이 시작되자 분위기가 환상적이었어요. 예상 못 한 지연이 반드시 행사를 망치는 건 아니라는 걸 느꼈어요."
+      ]
+    ]
+  ],
+  [
+    "tour",
+    "국내·해외여행",
+    "현지 관광 프로그램",
+    [
+      "국내 여행",
+      "해외 여행"
+    ],
+    [
+      [
+        "You want to join a guided tour during your vacation. Call the tour company and ask three or four questions about the program.",
+        "휴가 중 가이드 투어에 참여하려고 합니다. 여행사에 전화해 프로그램에 관해 세네 가지 질문하세요.",
+        "일정·만남 장소·포함 항목·소요 시간을 확인하세요.",
+        "guided tour: 가이드 투어|meeting point: 집결 장소|included in the price: 가격에 포함된",
+        "Hi. What time does the tour start? Where do we meet? How much does it cost?",
+        "안녕하세요. 투어는 몇 시에 시작하나요? 어디서 만나나요? 얼마인가요?",
+        "Hello, I'm interested in your city tour. Where does the group meet, and what time does the tour start? How long does it last? Are entrance fees included in the price?",
+        "안녕하세요. 시내 투어에 관심이 있어요. 어디서 모이고 몇 시에 시작하나요? 얼마나 걸리나요? 입장료가 가격에 포함되나요?",
+        "Good morning. I'm considering booking your guided tour while I'm in town. Could you outline the main places we'll visit? Where is the meeting point, and how much time should I set aside? I'd also like to know whether transportation and admission fees are included or need to be paid separately.",
+        "안녕하세요. 여행 중 가이드 투어 예약을 고려하고 있어요. 주요 방문 장소를 설명해 주실 수 있나요? 집결 장소는 어디이고 시간을 얼마나 비워 두면 되나요? 교통비와 입장료가 포함되는지 별도로 지불해야 하는지도 알고 싶습니다."
+      ],
+      [
+        "Your outdoor tour has been canceled because of heavy rain. Talk to the tour company and suggest two alternative plans.",
+        "폭우로 야외 투어가 취소됐습니다. 여행사와 이야기하며 대안 두 가지를 제안하세요.",
+        "취소 상황을 말하고 실내 투어 또는 다음 날 변경을 요청하세요.",
+        "weather conditions: 기상 상황|indoor tour: 실내 투어|reschedule for tomorrow: 내일로 변경하다",
+        "Hi. Our tour was canceled because of rain. Is there an indoor tour today? If not, can we join tomorrow?",
+        "안녕하세요. 비 때문에 투어가 취소됐어요. 오늘 실내 투어가 있나요? 안 되면 내일 참여할 수 있나요?",
+        "Hello, I heard today's walking tour has been canceled due to the weather. Could we join an indoor museum tour instead? If that's unavailable, would you be able to move our booking to tomorrow morning?",
+        "안녕하세요. 날씨 때문에 오늘 도보 투어가 취소됐다고 들었어요. 대신 실내 박물관 투어에 참여할 수 있나요? 어렵다면 내일 아침으로 예약을 옮겨 주실 수 있나요?",
+        "I'm calling about the walking tour that was canceled this morning. We understand that the weather makes it unsafe to proceed. Since we'd still like to explore the city, could you transfer us to an indoor tour this afternoon? Another possibility would be to reschedule for tomorrow, if the forecast improves. Please let us know the options before changing our booking.",
+        "오늘 아침 취소된 도보 투어 때문에 전화했어요. 날씨 때문에 안전하게 진행하기 어렵다는 건 이해합니다. 그래도 도시를 둘러보고 싶어서 오늘 오후 실내 투어로 옮겨 주실 수 있나요? 날씨가 좋아진다면 내일로 변경하는 것도 가능합니다. 예약 변경 전에 가능한 방법을 알려 주세요."
+      ],
+      [
+        "Tell me about a vacation when the weather forced you to change your plans. How did you spend your time instead?",
+        "날씨 때문에 계획을 바꾼 휴가 경험을 말하세요. 대신 어떻게 시간을 보냈나요?",
+        "원래 계획과 변경 원인, 대체 활동과 소감을 말하세요.",
+        "outdoor activity: 야외 활동|look for alternatives: 대안을 찾다|make the most of: 최대한 활용하다",
+        "It rained during my trip. We couldn't go hiking, so we visited a museum. We had a good time.",
+        "여행 중 비가 왔어요. 등산할 수 없어 박물관에 갔어요. 즐거웠어요.",
+        "On a trip to Jeju, my family planned to spend the day outside. It started raining heavily in the morning, so we changed our plans. We visited an indoor museum and tried local food. It was a relaxing day after all.",
+        "제주 여행에서 가족과 하루를 야외에서 보낼 계획이었어요. 아침에 폭우가 내려 계획을 바꿨어요. 실내 박물관에 가고 지역 음식을 먹었어요. 결국 편안한 하루였어요.",
+        "During a short vacation on Jeju Island, a storm made our planned coastal hike impossible. Rather than staying in the hotel all day, we looked for indoor attractions and found a small art museum. Afterward, we spent the afternoon exploring cafes and local shops. It wasn't the adventurous day we had imagined, but we discovered parts of the island we might otherwise have missed.",
+        "제주도 짧은 휴가 중 폭풍으로 예정된 해안 등산이 불가능했어요. 하루 종일 호텔에 있기보다 실내 명소를 찾아 작은 미술관을 발견했어요. 이후 카페와 지역 상점을 둘러보며 오후를 보냈어요. 상상했던 모험적인 하루는 아니었지만 그렇지 않았다면 놓쳤을 섬의 다른 모습을 발견했어요."
+      ]
+    ]
+  ],
+  [
+    "online",
+    "쇼핑·교환·환불",
+    "온라인 주문 및 배송",
+    [
+      "쇼핑"
+    ],
+    [
+      [
+        "You want to order a backpack from an online store. Contact customer service and ask three or four questions about the product and delivery.",
+        "온라인 쇼핑몰에서 배낭을 주문하려 합니다. 고객센터에 제품과 배송 관련 질문을 세네 가지 하세요.",
+        "크기·재고·배송 기간·반품 규정을 확인하세요.",
+        "in stock: 재고가 있는|delivery fee: 배송비|return window: 반품 가능 기간",
+        "Hi. Is the black backpack in stock? How long does delivery take? Is shipping free?",
+        "안녕하세요. 검은색 배낭 재고가 있나요? 배송은 얼마나 걸리나요? 배송비는 무료인가요?",
+        "Hello, I'm interested in the black backpack on your website. Will it fit a fifteen-inch laptop? Is it in stock right now? How long does delivery take, and can I return it if it's too small?",
+        "안녕하세요. 웹사이트의 검은색 배낭에 관심이 있어요. 15인치 노트북이 들어가나요? 현재 재고가 있나요? 배송은 얼마나 걸리고 너무 작으면 반품할 수 있나요?",
+        "Hi, I'd like to check a few details before placing an order for the black backpack. Could you confirm the dimensions of the laptop compartment? Is the item currently in stock and ready to ship? I'd also like to know the estimated delivery date and whether customers pay return shipping if the size is unsuitable.",
+        "안녕하세요. 검은색 배낭을 주문하기 전에 몇 가지 확인하고 싶어요. 노트북 수납칸의 크기를 확인해 주실 수 있나요? 현재 재고가 있어 바로 발송할 수 있나요? 예상 배송 날짜와 크기가 맞지 않을 때 반품 배송비를 고객이 부담하는지도 알고 싶습니다."
+      ],
+      [
+        "Your online order arrived, but the store sent the wrong color. Contact customer service and suggest two ways to fix the mistake.",
+        "온라인 주문품이 도착했지만 잘못된 색상이 배송됐습니다. 고객센터에 연락해 해결책 두 가지를 제안하세요.",
+        "주문 정보와 실제 색상을 설명하고 교환 또는 환불을 요청하세요.",
+        "order number: 주문 번호|wrong color: 잘못된 색상|prepaid return label: 선불 반송 라벨",
+        "Hello. I ordered a black bag, but I received a blue one. Can you send the black one? If not, can I get a refund?",
+        "안녕하세요. 검은색 가방을 주문했는데 파란색을 받았어요. 검은색을 보내 주실 수 있나요? 안 되면 환불받을 수 있나요?",
+        "Hi, my order arrived today, but the backpack is blue instead of black. I can send a photo of the item and the order confirmation. Could you arrange a free exchange? If the black one is sold out, I'd prefer a refund.",
+        "안녕하세요. 오늘 주문이 도착했는데 배낭이 검은색 대신 파란색이에요. 물건과 주문 확인서 사진을 보낼 수 있어요. 무료 교환을 진행해 주실 수 있나요? 검은색이 품절이라면 환불받고 싶어요.",
+        "I'm getting in touch about a backpack that was delivered today. Although my order confirmation clearly lists black, the item I received is blue. Would you be able to send the correct item and provide a prepaid return label for this one? If a replacement isn't available promptly, I'd rather return it for a full refund. Please let me know how to proceed.",
+        "오늘 배송된 배낭 때문에 연락했어요. 주문 확인서에 분명히 검은색으로 되어 있는데 받은 것은 파란색이에요. 올바른 제품과 선불 반송 라벨을 보내 주실 수 있나요? 교환품을 곧 받을 수 없다면 전액 환불을 위해 반품하고 싶어요. 진행 방법을 알려 주세요."
+      ],
+      [
+        "Have you ever received an incorrect or damaged item from an online store? Describe the experience and explain how it ended.",
+        "온라인 쇼핑몰에서 잘못되거나 손상된 제품을 받은 적이 있나요? 경험과 결과를 설명하세요.",
+        "주문품의 상태와 증빙·고객센터 대응을 설명하세요.",
+        "arrive damaged: 손상된 채 도착하다|take photos: 사진을 찍다|replacement item: 교환품",
+        "I ordered a mug online, but it arrived broken. I took a photo and sent it to the store. They sent me a new mug.",
+        "온라인으로 머그컵을 주문했는데 깨져서 왔어요. 사진을 찍어 매장에 보냈어요. 새 머그컵을 보내 줬어요.",
+        "A few months ago, I ordered two mugs online. One was cracked when I opened the box. I sent photos to customer service and explained the problem. They apologized and shipped a replacement without asking me to return the broken one.",
+        "몇 달 전 머그컵 두 개를 온라인 주문했어요. 상자를 열었을 때 하나가 깨져 있었어요. 고객센터에 사진을 보내 문제를 설명했어요. 사과하고 깨진 컵을 반송하라고 하지 않고 교환품을 보내 줬어요.",
+        "I once ordered a set of ceramic dishes for a gift, but several pieces arrived chipped. I was worried because I needed the gift that weekend. I documented the damage with photos and contacted the seller right away. They arranged express shipping for a replacement set, which arrived the day before the celebration. The quick response made me willing to order from them again.",
+        "선물용 도자기 접시 세트를 주문했는데 몇 개가 이가 빠진 채 도착했어요. 그 주말 선물이 필요해서 걱정됐어요. 사진으로 파손을 기록하고 바로 판매자에게 연락했어요. 교환품을 빠른 배송으로 보내 줘 행사 전날 도착했어요. 빠른 대응 덕분에 다시 주문하고 싶어졌어요."
+      ]
+    ]
+  ],
+  [
+    "cafe",
+    "식당·카페",
+    "카페 주문 및 단체 이용",
+    [
+      "카페 가기"
+    ],
+    [
+      [
+        "You want to meet three friends at a cafe to study together. Call the cafe and ask three or four questions before visiting.",
+        "친구 세 명과 카페에서 함께 공부하려고 합니다. 방문 전 카페에 전화하여 세네 가지 질문하세요.",
+        "좌석·콘센트·이용 제한·운영시간을 확인하세요.",
+        "power outlet: 콘센트|time limit: 이용 시간 제한|group table: 단체 테이블",
+        "Hi. Do you have a table for four? Is there Wi-Fi? What time do you close?",
+        "안녕하세요. 네 명 자리가 있나요? 와이파이가 있나요? 몇 시에 문을 닫나요?",
+        "Hello, four of us would like to study at your cafe on Sunday. Do you have a large table available? Is there a power outlet nearby? Is there a time limit, and what time do you close?",
+        "안녕하세요. 일요일에 네 명이 카페에서 공부하려고 해요. 큰 테이블이 있나요? 근처에 콘센트가 있나요? 이용 시간 제한이 있고 몇 시에 닫나요?",
+        "Hi, I'm looking for a place where a small study group can meet this Sunday. Would you have a table suitable for four people with laptops? Are there accessible power outlets and reliable Wi-Fi? Also, do you have any restrictions on how long groups can stay during busy hours?",
+        "안녕하세요. 이번 일요일 소규모 스터디 모임 장소를 찾고 있어요. 노트북을 사용하는 네 명에게 적합한 테이블이 있나요? 콘센트를 이용할 수 있고 와이파이가 안정적인가요? 바쁜 시간에는 단체 이용 시간 제한이 있나요?"
+      ],
+      [
+        "You ordered a decaffeinated drink, but you received a regular coffee. Talk to the barista and suggest two solutions.",
+        "디카페인 음료를 주문했지만 일반 커피를 받았습니다. 바리스타에게 설명하고 대안 두 가지를 제안하세요.",
+        "정확한 주문을 설명하고 다시 만들거나 다른 음료로 변경을 요청하세요.",
+        "decaffeinated: 디카페인|remake the drink: 음료를 다시 만들다|caffeine-free: 카페인이 없는",
+        "Excuse me. I ordered decaf coffee. This is regular coffee. Can you make it again? If not, can I have tea instead?",
+        "실례합니다. 디카페인 커피를 주문했어요. 이건 일반 커피예요. 다시 만들어 주실 수 있나요? 안 되면 차를 받을 수 있나요?",
+        "Sorry, I asked for a decaf latte, but I think this one is regular. Could you check my order and remake it with decaf beans? If you're out of decaf, could I switch to a caffeine-free tea instead?",
+        "죄송하지만 디카페인 라테를 주문했는데 일반인 것 같아요. 주문을 확인하고 디카페인 원두로 다시 만들어 주실 수 있나요? 디카페인이 떨어졌다면 카페인 없는 차로 바꿀 수 있나요?",
+        "Excuse me, I just wanted to double-check my order. I specifically requested a decaffeinated latte, but the label on this cup says regular. Would you mind remaking it with decaf beans? If those aren't available today, I'd be happy to choose a caffeine-free alternative at a similar price.",
+        "실례합니다. 주문을 다시 확인하고 싶어요. 분명히 디카페인 라테를 요청했는데 컵 라벨에는 일반이라고 되어 있어요. 디카페인 원두로 다시 만들어 주시겠어요? 오늘 없다면 비슷한 가격의 카페인 없는 다른 음료를 골라도 좋습니다."
+      ],
+      [
+        "Tell me about a time you received the wrong order at a cafe or takeout shop. How did you handle the situation?",
+        "카페나 포장 매장에서 잘못된 주문을 받은 경험을 말하세요. 어떻게 대처했나요?",
+        "받은 메뉴와 주문 내용의 차이, 직원에게 요청한 내용을 설명하세요.",
+        "order mix-up: 주문 착오|receipt: 영수증|replace: 교체하다",
+        "I ordered an iced coffee, but I got a hot one. I showed my receipt. The worker made a new drink.",
+        "아이스커피를 주문했는데 뜨거운 걸 받았어요. 영수증을 보여 줬어요. 직원이 새 음료를 만들었어요.",
+        "One afternoon, I ordered an iced latte at a cafe, but I received a hot one. I checked my receipt and politely told the barista about the mistake. She made me a new drink right away. I thanked her and left.",
+        "어느 오후 카페에서 아이스 라테를 주문했는데 뜨거운 것을 받았어요. 영수증을 확인하고 바리스타에게 정중히 실수를 말했어요. 바로 새 음료를 만들어 줬어요. 감사 인사를 하고 나왔어요.",
+        "At a crowded cafe one morning, I picked up a drink only to discover it belonged to another customer. I returned to the counter before taking a sip and explained the mix-up. The barista checked the order numbers and quickly prepared my actual order. I was glad we caught the mistake early, and the staff handled it very calmly despite the rush.",
+        "어느 아침 붐비는 카페에서 음료를 받았는데 다른 손님의 것이었어요. 마시기 전에 카운터로 돌아가 착오를 설명했어요. 바리스타가 주문 번호를 확인하고 제 음료를 빠르게 준비했어요. 일찍 실수를 발견해 다행이었고 직원은 바쁜 와중에도 침착하게 처리했어요."
+      ]
+    ]
+  ],
+  [
+    "picnic",
+    "친구·약속·파티",
+    "친구와 야외 모임",
+    [
+      "공원 가기",
+      "캠핑"
+    ],
+    [
+      [
+        "Your friends are organizing a picnic at a park. Call one of them and ask three or four questions about the plan.",
+        "친구들이 공원에서 피크닉을 준비 중입니다. 한 친구에게 전화해 계획에 대해 세네 가지 질문하세요.",
+        "모임 장소·시간·음식·준비물을 질문하세요.",
+        "picnic blanket: 피크닉 매트|meeting spot: 모임 장소|bring snacks: 간식을 가져오다",
+        "Hey! Which park are we going to? What time should I come? Should I bring some food?",
+        "안녕! 어느 공원에 가? 몇 시에 가면 돼? 음식을 가져갈까?",
+        "Hey, I'm looking forward to the picnic. Where exactly are we meeting in the park? What time are we getting together? Should I bring snacks or drinks, and do we need an extra picnic blanket?",
+        "안녕, 피크닉이 기대돼. 공원 어디에서 정확히 만나? 몇 시에 모여? 간식이나 음료를 가져갈까? 피크닉 매트가 하나 더 필요해?",
+        "Hey, I just wanted to make sure I'm prepared for Sunday's picnic. Which entrance should I use, and what time do you expect everyone to arrive? Are we sharing food or bringing our own lunches? Also, should I bring a blanket or some outdoor games to keep everyone entertained?",
+        "안녕, 일요일 피크닉을 잘 준비하고 싶어. 어느 입구를 이용하고 모두 몇 시에 도착할 예정이야? 음식을 나눠 먹을 거야, 아니면 각자 점심을 가져와? 매트나 함께 즐길 야외 게임을 가져갈까?"
+      ],
+      [
+        "It is going to rain on the day of your picnic. Call your friend and propose two alternative plans.",
+        "피크닉 당일에 비가 올 예정입니다. 친구에게 전화해 대체 계획 두 가지를 제안하세요.",
+        "일기예보를 말하고 실내 모임 또는 날짜 변경을 제안하세요.",
+        "rain forecast: 비 예보|move indoors: 실내로 옮기다|put it off: 미루다",
+        "Hey, it's going to rain on Sunday. Can we meet at my place instead? Or we can have the picnic next weekend.",
+        "안녕, 일요일에 비가 올 거래. 대신 우리 집에서 만날까? 아니면 다음 주말에 피크닉을 할 수 있어.",
+        "Hey, I checked the weather forecast, and it's supposed to rain all day on Sunday. How about having lunch at my apartment instead? If everyone still wants an outdoor picnic, we could move it to next Saturday.",
+        "안녕, 일기예보를 확인했는데 일요일에 하루 종일 비가 올 거래. 대신 우리 아파트에서 점심 먹는 건 어때? 모두 야외 피크닉을 원하면 다음 토요일로 옮길 수 있어.",
+        "Hey, I've just seen the forecast for Sunday, and it looks as though we're in for steady rain. Rather than canceling the get-together completely, we could have an indoor potluck at my place. If people would rather keep the original outdoor plan, let's postpone it until next weekend and check everyone's availability first.",
+        "안녕, 일요일 예보를 봤는데 계속 비가 올 것 같아. 모임을 완전히 취소하기보다 우리 집에서 각자 음식을 가져오는 실내 모임을 할 수 있어. 사람들이 원래 야외 계획을 원한다면 다음 주말로 미루고 먼저 모두의 일정을 확인하자."
+      ],
+      [
+        "Describe an outdoor gathering with friends that had to change because of the weather. What did you do, and how did it turn out?",
+        "날씨 때문에 변경해야 했던 친구들과의 야외 모임을 설명하세요. 무엇을 했고 결과는 어땠나요?",
+        "원래 계획·갑작스러운 변화·새로운 활동을 말하세요.",
+        "get caught in the rain: 비를 맞다|head indoors: 실내로 가다|turn out: 결과가 ~이 되다",
+        "We planned a picnic, but it started raining. We went to my friend's house and ate together. We had fun.",
+        "피크닉을 계획했는데 비가 오기 시작했어요. 친구 집에 가서 같이 먹었어요. 즐거웠어요.",
+        "Last spring, my friends and I met at a park for a picnic. It started raining before we had lunch. We packed our food and went to a friend's apartment nearby. We played board games and had a great afternoon.",
+        "지난봄 친구들과 피크닉을 위해 공원에서 만났어요. 점심을 먹기 전에 비가 오기 시작했어요. 음식을 챙겨 근처 친구 아파트로 갔어요. 보드게임을 하고 즐거운 오후를 보냈어요.",
+        "One weekend, a group of friends had planned an outdoor barbecue, but the weather suddenly turned windy and wet. Luckily, one friend lived nearby and offered to host us. We brought the food inside, cooked together, and spent the evening playing games. What started as a disappointing change ended up feeling more personal and relaxed than our original plan.",
+        "어느 주말 친구들과 야외 바비큐를 계획했는데 갑자기 바람이 불고 비가 왔어요. 다행히 근처에 사는 친구가 집으로 초대했어요. 음식을 안으로 가져와 함께 요리하고 저녁에 게임을 했어요. 처음에는 실망스러운 변경이었지만 원래 계획보다 더 편안하고 친근한 모임이 됐어요."
+      ]
+    ]
+  ],
+  [
+    "pharmacy",
+    "병원·약국",
+    "약국 이용 문의",
+    [],
+    [
+      [
+        "You need to pick up a prescription at a pharmacy you have never visited. Call the pharmacy and ask three or four questions about the visit.",
+        "처음 방문하는 약국에서 처방약을 받아야 합니다. 약국에 전화해 방문 관련 질문을 세네 가지 하세요.",
+        "운영시간, 필요 서류, 대기시간과 재고 확인을 문의하세요.",
+        "prescription: 처방전|fill a prescription: 처방약을 조제하다|waiting time: 대기 시간",
+        "Hello. Are you open until six? Can I fill a prescription there? What do I need to bring?",
+        "안녕하세요. 6시까지 영업하나요? 처방약을 받을 수 있나요? 무엇을 가져가야 하나요?",
+        "Hi, I need to pick up a prescription after work today. What time do you close? Do I need to bring the original prescription and my ID? How long does it usually take to prepare a prescription?",
+        "안녕하세요. 오늘 퇴근 후 처방약을 받아야 해요. 몇 시에 닫나요? 처방전 원본과 신분증을 가져가야 하나요? 조제에는 보통 얼마나 걸리나요?",
+        "Hello, I'm planning to visit your pharmacy this afternoon to have a prescription filled. Could you confirm your closing time? Is there a way to check availability before I come in? I'd also like to know what documents I need to bring and how long the usual waiting time is.",
+        "안녕하세요. 오늘 오후 약국에 방문해 처방약을 조제받을 예정이에요. 마감 시간을 확인해 주실 수 있나요? 방문 전에 재고를 확인할 방법이 있나요? 필요한 서류와 일반적인 대기시간도 알고 싶습니다."
+      ],
+      [
+        "At the pharmacy, you are told that your prescribed medication is not currently in stock. Ask the pharmacist about two possible arrangements without changing the prescription yourself.",
+        "약국에서 처방받은 약의 재고가 없다는 말을 들었습니다. 처방을 임의로 바꾸지 말고 약사에게 가능한 방법 두 가지를 문의하세요.",
+        "필요한 약의 재고 입고 또는 다른 약국 확인을 요청하세요.",
+        "out of stock: 재고가 없는|order it in: 주문해 들여오다|check another pharmacy: 다른 약국에 확인하다",
+        "I see. Can you order the medicine for me? If it won't arrive today, can you check another pharmacy?",
+        "알겠습니다. 약을 주문해 주실 수 있나요? 오늘 들어오지 않는다면 다른 약국을 확인해 주실 수 있나요?",
+        "I understand that the medicine is out of stock. Would you be able to order it, and when could I pick it up? If it will take too long, could you help me find another pharmacy that has it?",
+        "약의 재고가 없다는 건 이해해요. 주문해 주실 수 있고 언제 받을 수 있나요? 너무 오래 걸린다면 재고가 있는 다른 약국을 찾도록 도와주실 수 있나요?",
+        "Thanks for letting me know. Could you check whether your supplier can deliver the prescribed medication soon and tell me when it would be ready? If that's not possible within the required time, could you help me locate a nearby pharmacy with stock or advise me whom to contact? I'd like to follow the prescription as written.",
+        "알려 주셔서 감사합니다. 공급업체에서 처방약을 곧 배송할 수 있는지와 준비되는 시간을 확인해 주실 수 있나요? 필요한 시간 안에 어렵다면 재고가 있는 가까운 약국을 찾거나 누구에게 문의할지 안내해 주실 수 있나요? 처방대로 받고 싶어요."
+      ],
+      [
+        "Tell me about a time you had to visit more than one store or service location because something was unavailable. How did you finally get what you needed?",
+        "필요한 물건이나 서비스가 없어 여러 매장을 방문했던 경험을 이야기하세요. 결국 어떻게 해결했나요?",
+        "첫 방문의 문제와 재고 확인, 최종 방문 결과를 말하세요.",
+        "not available: 이용할 수 없는|call ahead: 미리 전화하다|nearby location: 가까운 지점",
+        "I went to a store, but they didn't have what I needed. I called another store. They had it, so I went there.",
+        "매장에 갔는데 필요한 물건이 없었어요. 다른 매장에 전화했어요. 재고가 있어서 거기에 갔어요.",
+        "Once, I went to a pharmacy after work, but they didn't have my prescription in stock. The pharmacist suggested calling another nearby pharmacy. I checked availability by phone before visiting. I was able to pick it up that evening.",
+        "한 번은 퇴근 후 약국에 갔는데 처방약 재고가 없었어요. 약사가 가까운 다른 약국에 전화하라고 제안했어요. 방문 전에 전화로 재고를 확인했어요. 그날 저녁 받을 수 있었어요.",
+        "A while ago, I needed to collect a prescription before leaving town. The first pharmacy I visited was unable to fill it because the medication was out of stock. The pharmacist recommended another location, so I called ahead to confirm availability. That saved me from making another wasted trip, and I collected my prescription before my departure.",
+        "얼마 전 여행을 떠나기 전에 처방약을 받아야 했어요. 처음 방문한 약국은 재고가 없어 조제할 수 없었어요. 약사가 다른 곳을 추천해 미리 전화로 재고를 확인했어요. 덕분에 헛걸음을 하지 않고 출발 전에 처방약을 받았어요."
+      ]
+    ]
+  ],
+  [
+    "laptop",
+    "전자제품·수리",
+    "노트북 수리 서비스",
+    [],
+    [
+      [
+        "Your laptop is running slowly, and you want a professional inspection. Call a repair shop and ask three or four questions.",
+        "노트북이 느려져 전문 점검을 받으려 합니다. 수리점에 전화해 세네 가지 질문하세요.",
+        "점검 비용·예약·수리 시간·데이터 보호를 문의하세요.",
+        "diagnostic fee: 점검 비용|appointment required: 예약 필요|back up files: 파일을 백업하다",
+        "Hi. Do you repair laptops? How much is a checkup? Do I need an appointment?",
+        "안녕하세요. 노트북을 수리하나요? 점검 비용은 얼마인가요? 예약이 필요한가요?",
+        "Hello, my laptop has been running slowly. Do you offer a diagnostic service? How much does it cost, and do I need an appointment? Should I back up my files before I bring it in?",
+        "안녕하세요. 노트북이 느려졌어요. 점검 서비스를 제공하나요? 비용은 얼마이고 예약이 필요한가요? 가져가기 전에 파일을 백업해야 하나요?",
+        "Good afternoon. My laptop has become noticeably slower, and I'd like to have it inspected. Could you explain your diagnostic fee and whether it is deducted from the repair cost? How long does an initial inspection usually take? Do I need to book in advance, and what should I do to protect my personal files before leaving the device with you?",
+        "안녕하세요. 노트북이 눈에 띄게 느려져 점검을 받고 싶어요. 점검 비용과 수리비에서 차감되는지 설명해 주실 수 있나요? 첫 점검은 보통 얼마나 걸리나요? 미리 예약해야 하고 기기를 맡기기 전에 개인 파일을 보호하려면 무엇을 해야 하나요?"
+      ],
+      [
+        "You were told your laptop would be repaired today, but the repair is delayed. You need the laptop for work tomorrow. Explain the situation and ask for two alternatives.",
+        "오늘 노트북 수리가 끝난다고 들었지만 지연됐습니다. 내일 업무에 필요합니다. 상황을 설명하고 대안 두 가지를 요청하세요.",
+        "업무에 필요한 시점을 설명하고 우선 수리나 임시 대여기를 요청하세요.",
+        "repair delay: 수리 지연|loaner laptop: 대여 노트북|prioritize: 우선 처리하다",
+        "Hi. I need my laptop for work tomorrow. Can you finish it today? If not, can I borrow a laptop?",
+        "안녕하세요. 내일 업무에 노트북이 필요해요. 오늘 끝낼 수 있나요? 아니면 노트북을 빌릴 수 있나요?",
+        "Hello, I was told my laptop would be ready today, but I heard the repair is delayed. I need it for a meeting tomorrow morning. Could you finish the repair by this evening? If that's not possible, do you offer a temporary loaner laptop?",
+        "안녕하세요. 오늘 노트북이 준비된다고 들었는데 수리가 지연됐다고 하네요. 내일 아침 회의에 필요해요. 오늘 저녁까지 끝내 주실 수 있나요? 어렵다면 임시 대여 노트북을 제공하나요?",
+        "I'm calling about the laptop I left with you earlier this week. I understand there's been a delay, but I'm relying on it for an important presentation tomorrow morning. Is there any way to prioritize the repair and have it ready by closing time? Otherwise, would you be able to arrange a loaner device until the repair is complete?",
+        "이번 주 초 맡긴 노트북 때문에 전화했어요. 지연된 건 이해하지만 내일 아침 중요한 발표에 필요해요. 우선 처리해서 마감 시간까지 준비할 수 있을까요? 아니면 수리가 끝날 때까지 대여 기기를 마련해 주실 수 있나요?"
+      ],
+      [
+        "Tell me about a time when a computer problem affected your daily life. What did you do while it was being fixed?",
+        "컴퓨터 문제가 일상에 영향을 준 경험을 이야기하세요. 수리 중 무엇을 했나요?",
+        "문제 발생 시점·대체 기기·복구 결과를 말하세요.",
+        "freeze: 멈추다|borrow a device: 기기를 빌리다|recover files: 파일을 복구하다",
+        "My laptop stopped working before a meeting. I borrowed my friend's computer. I took mine to a repair shop later.",
+        "회의 전에 노트북이 작동을 멈췄어요. 친구 컴퓨터를 빌렸어요. 나중에 제 것을 수리점에 가져갔어요.",
+        "Once, my computer kept freezing while I was preparing a presentation. I saved my files to an online drive and borrowed a laptop from a friend. I finished my work on time and took my own computer to a repair shop the next day.",
+        "한 번은 발표 준비 중 컴퓨터가 계속 멈췄어요. 파일을 온라인 드라이브에 저장하고 친구 노트북을 빌렸어요. 제시간에 일을 마치고 다음 날 제 컴퓨터를 수리점에 가져갔어요.",
+        "My laptop failed the night before an important presentation, and I couldn't get it to start again. Fortunately, I had saved most of my documents in the cloud. I borrowed a spare computer, downloaded the files, and managed to deliver the presentation as planned. The repair shop later replaced a faulty component. Since then, I keep backups and avoid relying on a single device.",
+        "중요한 발표 전날 밤 노트북이 고장 나 다시 켤 수 없었어요. 다행히 대부분의 문서를 클라우드에 저장해 뒀어요. 여분 컴퓨터를 빌려 파일을 내려받고 계획대로 발표했어요. 수리점에서 나중에 고장 난 부품을 교체했어요. 이후 백업을 유지하고 기기 하나에만 의존하지 않아요."
+      ]
+    ]
+  ],
+  [
+    "rental",
+    "교통·렌터카",
+    "렌터카 예약 및 차량 변경",
+    [
+      "드라이브",
+      "국내 여행",
+      "해외 여행"
+    ],
+    [
+      [
+        "You plan to rent a car for a weekend trip. Call the rental agency and ask three or four questions about renting a vehicle.",
+        "주말 여행을 위해 차를 빌리려고 합니다. 렌터카 업체에 전화해 세네 가지 질문하세요.",
+        "차량 종류·보험·요금·반납 장소를 문의하세요.",
+        "rental rate: 대여 요금|insurance coverage: 보험 보장 범위|drop-off location: 반납 장소",
+        "Hello. Do you have a small car for Saturday? How much is it per day? Is insurance included?",
+        "안녕하세요. 토요일에 소형차가 있나요? 하루에 얼마인가요? 보험이 포함되나요?",
+        "Hi, I'd like to rent a car this weekend. Do you have a compact car available? What's the daily rate, and does it include insurance? Can I return the car on Sunday evening?",
+        "안녕하세요. 이번 주말 차를 빌리고 싶어요. 소형차가 있나요? 하루 요금은 얼마이고 보험이 포함되나요? 일요일 저녁에 반납할 수 있나요?",
+        "Good afternoon. I'm planning a weekend road trip and would like to rent a compact car from Saturday morning to Sunday evening. Could you tell me the total cost, including insurance and any additional fees? Is there a mileage limit? Finally, can the car be returned after normal business hours?",
+        "안녕하세요. 주말 자동차 여행을 계획 중이라 토요일 아침부터 일요일 저녁까지 소형차를 빌리고 싶어요. 보험과 추가 비용을 포함한 총금액을 알려 주실 수 있나요? 주행거리 제한이 있나요? 영업시간 이후 반납도 가능한가요?"
+      ],
+      [
+        "You arrive to pick up your rental car, but the reserved vehicle is not available. Speak to the employee and suggest two solutions.",
+        "렌터카를 받으러 왔지만 예약한 차량이 없습니다. 직원에게 설명하고 해결책 두 가지를 제안하세요.",
+        "예약 차량 부재와 필요한 크기를 말하고 대체 차량 또는 다른 지점을 요청하세요.",
+        "reserved vehicle: 예약 차량|equivalent car: 동급 차량|at no extra charge: 추가 비용 없이",
+        "Hi. I booked a car, but it's not here. Can I get a different car for the same price? If not, is there a car at another location?",
+        "안녕하세요. 차를 예약했는데 없네요. 같은 가격으로 다른 차를 받을 수 있나요? 안 되면 다른 지점에 차가 있나요?",
+        "Hello, I reserved a compact car for this weekend, but I was told it isn't available. Could you provide another car at the same price? If there are no suitable cars here, could you check your nearest branch for an available vehicle?",
+        "안녕하세요. 이번 주말 소형차를 예약했는데 이용할 수 없다고 들었어요. 같은 가격으로 다른 차를 제공해 주실 수 있나요? 여기 적합한 차가 없다면 가까운 지점에 가능한 차가 있는지 확인해 주실 수 있나요?",
+        "I'm here to collect the compact car I reserved, but I understand that the vehicle is unavailable. Since I've already made plans for this afternoon, would you be able to offer an equivalent or upgraded car at no extra charge? Alternatively, could you arrange collection from a nearby branch without delaying my trip too much?",
+        "예약한 소형차를 받으러 왔는데 차량이 없다고 들었어요. 이미 오늘 오후 계획이 있어 동급 또는 상위 차량을 추가 비용 없이 제공해 주실 수 있나요? 또는 여행이 너무 지연되지 않도록 가까운 지점에서 받을 수 있게 해 주실 수 있나요?"
+      ],
+      [
+        "Describe a time when you had a problem with a vehicle or transportation reservation. How did you manage to continue your trip?",
+        "차량이나 교통 예약에 문제가 있었던 경험을 설명하세요. 어떻게 여행을 계속했나요?",
+        "예약 상황과 대체 수단, 여행 결과를 설명하세요.",
+        "booking confirmation: 예약 확인서|alternative vehicle: 대체 차량|get back on track: 계획대로 돌아가다",
+        "I booked a car, but it was not ready. The employee offered another car. We took it and started our trip.",
+        "차를 예약했는데 준비되지 않았어요. 직원이 다른 차를 제공했어요. 그 차로 여행을 시작했어요.",
+        "During a family trip, the rental car we booked was not ready when we arrived. We showed our confirmation email and asked about other cars. The staff gave us a slightly larger vehicle at the same price. We were able to leave after a short wait.",
+        "가족 여행 중 도착했는데 예약한 렌터카가 준비되지 않았어요. 확인 이메일을 보여 주고 다른 차를 문의했어요. 직원이 같은 가격으로 조금 더 큰 차를 줬어요. 잠깐 기다린 뒤 출발할 수 있었어요.",
+        "On a weekend trip, my reservation at a rental agency was confirmed, but the assigned car had been returned late by another customer. We were on a tight schedule, so I explained our situation and asked about alternative vehicles. The employee found a similar car at a nearby branch and arranged a transfer. Although we started an hour later, the rest of our trip went smoothly.",
+        "주말 여행 때 렌터카 예약은 확인됐지만 다른 고객이 지정 차량을 늦게 반납했어요. 일정이 빠듯해서 상황을 설명하고 대체 차량을 문의했어요. 직원이 가까운 지점에서 비슷한 차를 찾아 이동을 마련해 줬어요. 한 시간 늦게 시작했지만 나머지 여행은 순조로웠어요."
+      ]
+    ]
+  ],
+  [
+    "pool",
+    "운동·시설 이용",
+    "수영장 강습 등록",
+    [
+      "수영",
+      "헬스"
+    ],
+    [
+      [
+        "You want to take swimming lessons at a community pool. Call the pool and ask three or four questions about the lessons.",
+        "지역 수영장에서 수영 강습을 받으려고 합니다. 수영장에 전화해 강습 관련 질문을 세네 가지 하세요.",
+        "초급반 시간·가격·준비물·인원수를 문의하세요.",
+        "beginner class: 초급반|swimming cap: 수영모|class size: 수강 인원",
+        "Hi. Do you have a beginner class? What days are the lessons? How much does it cost?",
+        "안녕하세요. 초급반이 있나요? 무슨 요일에 강습하나요? 비용은 얼마인가요?",
+        "Hello, I'd like to sign up for beginner swimming lessons. What days and times are available? How much is the course? Do I need to bring my own swimming cap and goggles?",
+        "안녕하세요. 초급 수영 강습에 등록하고 싶어요. 가능한 요일과 시간은 언제인가요? 강습비는 얼마인가요? 수영모와 수경을 직접 가져가야 하나요?",
+        "Good morning. I'm interested in learning to swim and would like to know more about your beginner program. What time slots are available for adults, and how many students are in each class? Could you explain the course fee and let me know what equipment I need to bring to the first lesson?",
+        "안녕하세요. 수영을 배우고 싶어서 초급 프로그램에 대해 더 알고 싶어요. 성인에게 가능한 시간과 반별 인원수는 어떻게 되나요? 강습비를 설명하고 첫 수업에 필요한 준비물을 알려 주실 수 있나요?"
+      ],
+      [
+        "Your swimming lesson has been moved to a time when you are at work. Speak to the receptionist and suggest two alternatives.",
+        "수영 수업이 근무 시간으로 변경됐습니다. 접수 직원과 이야기하며 대안 두 가지를 제안하세요.",
+        "시간 변경과 충돌을 설명하고 다른 반 또는 보충 수업을 요청하세요.",
+        "schedule conflict: 일정 충돌|switch classes: 반을 변경하다|make-up lesson: 보충 수업",
+        "Hi. My class time changed, but I work then. Can I move to an evening class? Or can I take a make-up lesson?",
+        "안녕하세요. 수업 시간이 바뀌었는데 그때 일해요. 저녁반으로 옮길 수 있나요? 아니면 보충 수업을 받을 수 있나요?",
+        "Hello, I signed up for the morning swimming class, but the new time conflicts with my work schedule. Could I switch to an evening class at the same level? If there's no space, could I arrange make-up lessons on weekends?",
+        "안녕하세요. 오전 수영반에 등록했는데 변경된 시간이 근무 일정과 겹쳐요. 같은 수준의 저녁반으로 옮길 수 있나요? 자리가 없다면 주말 보충 수업을마련할 수 있나요?",
+        "I'm here about the beginner class whose schedule has recently changed. Unfortunately, the revised time falls during my working hours, and I can't attend regularly. Would it be possible to transfer to an equivalent evening class without an additional fee? If that class is full, could we arrange weekend make-up sessions until a suitable spot becomes available?",
+        "최근 시간이 변경된 초급반 때문에 왔어요. 안타깝게도 변경 시간이 근무 시간에 해당해 꾸준히 참석할 수 없어요. 추가 요금 없이 같은 수준의 저녁반으로 옮길 수 있나요? 그 반이 가득 찼다면 적절한 자리가 생길 때까지 주말 보충 수업을마련할 수 있을까요?"
+      ],
+      [
+        "Tell me about a time when you tried to learn a new sport or exercise. What difficulties did you face, and how did you overcome them?",
+        "새로운 스포츠나 운동을 배우려 했던 경험을 말하세요. 어떤 어려움이 있었고 어떻게 극복했나요?",
+        "배운 운동, 어려웠던 점, 도움을 받아 개선한 과정을 말하세요.",
+        "struggle with: ~에 어려움을 겪다|practice regularly: 꾸준히 연습하다|make progress: 발전하다",
+        "I tried swimming last summer. I was afraid of deep water. My teacher helped me, and I practiced every week. Now I feel better in the water.",
+        "지난여름 수영을 배웠어요. 깊은 물이 무서웠어요. 선생님이 도와주고 매주 연습했어요. 이제 물속에서 더 편해요.",
+        "I started taking swimming lessons last year, but I had trouble breathing while swimming. My instructor showed me how to practice near the edge of the pool. I practiced a little each week and slowly became more confident. It felt great to finish my first full lap.",
+        "작년에 수영 강습을 시작했지만 수영하면서 호흡하기가 어려웠어요. 강사가 수영장 가장자리에서 연습하는 법을 보여 줬어요. 매주 조금씩 연습해 자신감이 생겼어요. 처음 한 바퀴를 완주했을 때 기분이 좋았어요.",
+        "When I first joined a swimming class, I was frustrated because I couldn't coordinate my breathing with my strokes. I asked the instructor for individual feedback, and she suggested breaking the movement into smaller steps. I practiced basic drills regularly rather than trying to swim long distances immediately. Over several weeks, my technique improved noticeably. That experience taught me to be patient when learning a new skill.",
+        "수영 강습에 처음 등록했을 때 호흡과 팔 동작을 맞추지 못해 답답했어요. 강사에게 개별 피드백을 요청했더니 동작을 작은 단계로 나누라고 했어요. 처음부터 먼 거리를 수영하려 하기보다 기본 동작을 꾸준히 연습했어요. 몇 주 동안 기술이 눈에 띄게 향상됐어요. 새로운 기술을 배울 때 인내해야 한다는 걸 배웠어요."
+      ]
+    ]
   ]
 ];
