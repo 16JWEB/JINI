@@ -45,13 +45,16 @@
     const pool=related.length&&random()<0.65?related:roleplaySets;
     const roleplay=pool[Math.floor(random()*pool.length)];
     (roleplay?roleplay.examIds:["roleplay-info","roleplay-change","roleplay-solution"]).forEach(add);
-    // One comparison/deep item and one existing unexpected item. Keep saved question IDs stable.
+    // One comparison/deep item and one unexpected item from the shared bank.
     const comparisons=(sharedBank.comparisonIds||["comparison","travel-change"]).filter(id=>bank.has(id)&&!used.has(id));
     const matches=comparisons.filter(id=>survey.topics.includes(bank.get(id).category));
     const cmpPool=matches.length&&random()<0.65?matches:comparisons;
     const cmp=cmpPool[Math.floor(random()*cmpPool.length)]||"comparison";
-    const unexpectedPool=["unexpected","unexpected-weather"].filter(id=>id!==cmp&&!used.has(id)&&bank.has(id));
-    const surpriseId=unexpectedPool[Math.floor(random()*unexpectedPool.length)];
+    const unexpectedPool=(sharedBank.unexpectedIds?.length?sharedBank.unexpectedIds:["unexpected","unexpected-weather"]).filter(id=>id!==cmp&&!used.has(id)&&bank.has(id));
+    // At lower difficulty, favor concrete descriptions and everyday experiences, without excluding other types.
+    const approachable=unexpectedPool.filter(id=>["묘사","일상","과거 경험","선호"].includes(bank.get(id).type));
+    const surprisePool=survey.difficulty<=2&&approachable.length&&random()<0.65?approachable:unexpectedPool;
+    const surpriseId=surprisePool[Math.floor(random()*surprisePool.length)];
     const ending=survey.difficulty<=2?[surpriseId,cmp]:[cmp,surpriseId];
     for(const id of [...ending,"comparison","unexpected","unexpected-weather"]){if(result.length===15)break;add(id);}
     return result;
