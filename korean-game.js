@@ -200,7 +200,18 @@
     returnToGameList();
     return true;
   };
+  function syncGameMenu(mode) {
+    if (mode) section.dataset.gameMode = mode;
+    else if (mode === null) delete section.dataset.gameMode;
+    document.querySelectorAll('#korean-game-menu-children [data-game-mode]').forEach(function (button) {
+      const active = !section.hidden && button.dataset.gameMode === section.dataset.gameMode;
+      button.classList.toggle("active", active);
+      if (active) button.setAttribute("aria-current", "true");
+      else button.removeAttribute("aria-current");
+    });
+  }
   function dashboard() {
+    syncGameMenu(null);
     const due = wrongItems().filter(function (id) { return !!questionById(id); }).length;
     const remembered = reminderItems().filter(function (id) { return !!questionById(id); }).length;
     root.innerHTML = '<div class="kg-summary"><div><span>한글 게임 XP</span><strong>' + progress.xp + ' XP</strong></div><div><span>게임 성공률 (자가평가 포함)</span><strong>' + (progress.attempts ? Math.round(progress.correct / progress.attempts * 100) : 0) + '%</strong></div><div><span>오답 복습</span><strong>' + due + '개</strong></div></div>' +
@@ -301,6 +312,7 @@
   function start(mode) {
     if (!["word", "sound", "pron", "dialog", "review", "remind"].includes(mode)) return;
     stopMedia(); message = "";
+    syncGameMenu(mode);
     if (!gameScreenActive) {
       gameScreenActive = true;
       // Only one history entry for an entire game session, even while switching modes.
@@ -787,6 +799,7 @@
       stopMedia();
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     }
+    syncGameMenu();
   }).observe(section, { attributes: true, attributeFilter: ["hidden"] });
 
   function suspendGameMedia() {
