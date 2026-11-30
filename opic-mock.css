@@ -110,3 +110,12 @@
 .om-level-options .om-level-choice.is-selected{background:#5c49bb;color:#fff;border-color:#5c49bb;font-weight:800}
 #om-goal{min-height:48px}
 @media(max-width:340px){.om-level-options{gap:4px}.om-level-options .om-level-choice{font-size:12px}}
+
+/* Prominent, accessible early finish control; separate from next-question actions. */
+.om-end-top{display:flex;justify-content:flex-end;margin:12px 0 16px}
+.om-end-link{display:flex;justify-content:flex-end;margin:20px 0 24px}
+.om-button.om-end-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:50px;padding:12px 20px;border:1px solid #b42318;border-radius:11px;background:#b42318;color:#fff;font-size:16px;font-weight:800;text-decoration:none;line-height:1.5}
+.om-button.om-end-button:hover:not(:disabled){background:#912018;border-color:#912018;color:#fff}
+.om-button.om-end-button:focus-visible{outline:3px solid #b42318;outline-offset:3px}
+.om-end-button span{font-size:12px}
+@media(max-width:760px){.om-end-top,.om-end-link{justify-content:stretch}.om-button.om-end-button{width:100%;min-height:52px;font-size:16px}}
