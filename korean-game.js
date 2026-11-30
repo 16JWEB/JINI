@@ -356,7 +356,7 @@
           '<p><b>발음 (장단 생략)</b> <span lang="ko">[' + esc(q.reading) + ']</span></p>' +
           '<p><b>베트남어 뜻</b> <span lang="vi">' + esc(q.meaningVi) + '</span></p></div>';
       }
-      content += '<div class="kg-sound-actions">' + button("🔎 발음 확인하기", "recognize", "kg-primary") + button("🎙 내 목소리 녹음", "record", "kg-outline") + '</div>' +
+      content += '<div class="kg-sound-actions">' + button("🔎 발음 확인하기", "recognize", "kg-outline") + button("🎙 내 목소리 녹음", "record", "kg-outline") + '</div>' +
         '<div id="kg-recorder-area" class="kg-record-area" aria-live="polite"></div>' +
         '<div class="kg-tip"><b>발음 선생님 TIP</b><p>' + esc(q.note) + '</p><div class="kg-tip-grid"><span>👄 ' + esc(q.mouth) + '</span><span>💨 ' + esc(q.breath) + '</span></div>' +
         (q.clueVi ? '<p class="kg-pron-vi" lang="vi">' + esc(q.clueVi) + '</p>' : '') + '</div>' +
