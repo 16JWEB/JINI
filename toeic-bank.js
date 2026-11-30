@@ -764,6 +764,251 @@ window.JINI_TOEIC_BANK = {
       ],
       "reading": "Our online payment system will be temporarily unavailable on Sunday morning while we install a software update. / Customers can still browse products and save items to their shopping carts. / Normal payment services are expected to resume by noon. / We apologize for any inconvenience.",
       "pronunciation": "TEM-po-rar-i-ly, un-a-VAIL-a-ble, in-con-VEN-ience; noon의 긴 /uː/를 유지하세요."
+    },
+    {
+      "id": 35,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/supermarket.svg",
+      "alt": "과일 진열대에서 사과를 고르는 여성과 쇼핑카트를 밀고 있는 남성",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-supermarket",
+      "groupId": null,
+      "category": "마트",
+      "guide": "앞쪽 인물의 행동 → 뒤쪽 인물 → 진열된 과일을 설명하세요.",
+      "expressions": [
+        "pick out an apple — 사과를 고르다",
+        "push a shopping cart — 쇼핑카트를 밀다",
+        "fruit display — 과일 진열대"
+      ],
+      "answers": {
+        "IL": [
+          "A woman is looking at some apples. A man is pushing a shopping cart behind her. There is a lot of fruit on display.",
+          "여성이 사과를 보고 있어요. 뒤에 있는 남성이 쇼핑카트를 밀고 있어요. 많은 과일이 진열되어 있어요."
+        ],
+        "IM": [
+          "This picture was taken in a supermarket. In the foreground, a woman is holding an apple near a fruit display. Behind her, a man is pushing a shopping cart. There are several kinds of fruit on the shelves.",
+          "마트에서 찍은 사진이에요. 앞쪽에서 여성이 과일 진열대 근처에서 사과를 들고 있어요. 뒤에서는 남성이 쇼핑카트를 밀고 있어요. 선반에는 여러 종류의 과일이 있어요."
+        ],
+        "IH": [
+          "The scene appears to be a produce section of a supermarket. On the left, fruit is arranged in rows. A woman is examining an apple, while a man farther back is pushing a cart containing groceries. Both people appear to be shopping.",
+          "마트의 농산물 코너로 보여요. 왼쪽에는 과일이 줄지어 진열되어 있어요. 여성이 사과를 살펴보고 있고, 뒤쪽 남성은 식료품이 담긴 카트를 밀고 있어요. 두 사람 모두 장을 보는 것 같아요."
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/warehouse.svg",
+      "alt": "안전조끼를 입고 상자를 포장하는 두 사람",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-warehouse",
+      "groupId": null,
+      "category": "물류 창고",
+      "guide": "공통 복장과 각각의 행동을 대비하고 뒤쪽에 쌓인 상자를 묘사하세요.",
+      "expressions": [
+        "wear a safety vest — 안전조끼를 입다",
+        "seal a box — 상자를 밀봉하다",
+        "pack a box — 상자를 포장하다"
+      ],
+      "answers": {
+        "IL": [
+          "Two people are working in a warehouse. They are wearing safety vests. A man is closing a box, and a woman is packing another box.",
+          "두 사람이 창고에서 일하고 있어요. 안전조끼를 입고 있어요. 남성은 상자를 닫고 있고 여성은 다른 상자를 포장하고 있어요."
+        ],
+        "IM": [
+          "This looks like a warehouse. A man on the left is sealing a cardboard box with tape. A woman on the right is putting packing material into another box. Both are wearing safety vests.",
+          "창고처럼 보여요. 왼쪽 남성은 테이프로 골판지 상자를 밀봉하고 있어요. 오른쪽 여성은 다른 상자에 포장재를 넣고 있어요. 두 사람 모두 안전조끼를 입고 있어요."
+        ],
+        "IH": [
+          "In this warehouse scene, two workers are preparing cardboard boxes. The man on the left is using a tape dispenser, while the woman is placing packing material inside an open box. More boxes are stacked on shelves in the background.",
+          "창고에서 두 작업자가 골판지 상자를 준비하고 있어요. 왼쪽 남성은 테이프 커터를 사용하고 있고 여성은 열린 상자 안에 포장재를 넣고 있어요. 배경에는 더 많은 상자가 선반에 쌓여 있어요."
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/park.svg",
+      "alt": "개를 산책시키는 남성과 벤치에 앉아 책을 읽는 여성",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-park",
+      "groupId": null,
+      "category": "공원",
+      "guide": "왼쪽과 오른쪽의 활동을 구분하고 나무와 산책로를 설명하세요.",
+      "expressions": [
+        "walk a dog — 개를 산책시키다",
+        "sit on a bench — 벤치에 앉다",
+        "read a book — 책을 읽다"
+      ],
+      "answers": {
+        "IL": [
+          "A man is walking his dog in a park. A woman is sitting on a bench and reading a book. There are many trees around them.",
+          "남성이 공원에서 개를 산책시키고 있어요. 여성은 벤치에 앉아 책을 읽고 있어요. 주변에 나무가 많아요."
+        ],
+        "IM": [
+          "This picture shows a park. On the left, a man is walking a dog on a leash along a path. On the right, a woman is sitting on a bench with a book. There are trees and green grass.",
+          "공원 사진이에요. 왼쪽에서는 남성이 산책로에서 목줄을 한 개를 산책시키고 있어요. 오른쪽에서는 여성이 책을 들고 벤치에 앉아 있어요. 나무와 푸른 잔디가 있어요."
+        ],
+        "IH": [
+          "The picture shows people spending time outdoors in a leafy park. A man is walking along a path with a dog on a leash, while a woman is reading on a nearby bench. Sunlight is coming through the trees, and there are bushes behind the bench.",
+          "나무가 우거진 공원에서 사람들이 야외 시간을 보내는 사진이에요. 남성이 목줄을 한 개와 산책로를 걷고 있고 여성은 근처 벤치에서 책을 읽고 있어요. 나무 사이로 햇빛이 비치고 벤치 뒤에는 관목이 있어요."
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/kitchen.svg",
+      "alt": "조리복과 앞치마를 입은 두 사람이 채소를 손질하는 모습",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-kitchen",
+      "groupId": null,
+      "category": "주방",
+      "guide": "두 사람의 서로 다른 조리 행동과 주방 도구를 설명하세요.",
+      "expressions": [
+        "chop vegetables — 채소를 썰다",
+        "mix ingredients — 재료를 섞다",
+        "wear an apron — 앞치마를 입다"
+      ],
+      "answers": {
+        "IL": [
+          "Two people are preparing food in a kitchen. A man is cutting vegetables. A woman is mixing something in a bowl. They are wearing aprons.",
+          "두 사람이 주방에서 음식을 준비하고 있어요. 남성은 채소를 썰고 있고 여성은 그릇에서 무언가를 섞고 있어요. 앞치마를 입고 있어요."
+        ],
+        "IM": [
+          "This picture was taken in a kitchen. A man on the left is chopping vegetables on a cutting board. Next to him, a woman is mixing ingredients in a large metal bowl. Both are wearing white uniforms and dark aprons.",
+          "주방에서 찍은 사진이에요. 왼쪽 남성은 도마에서 채소를 썰고 있어요. 옆 여성은 큰 금속 그릇에서 재료를 섞고 있어요. 두 사람 모두 흰색 유니폼과 어두운 앞치마를 입고 있어요."
+        ],
+        "IH": [
+          "The scene shows two people preparing food at a kitchen counter. The man is chopping vegetables beside several colorful peppers, while the woman is using utensils to mix greens in a metal bowl. Metal containers are on the counter, and cookware is visible behind them.",
+          "주방 조리대에서 두 사람이 음식을 준비하고 있어요. 남성은 여러 색깔의 피망 옆에서 채소를 썰고 있고 여성은 도구로 금속 그릇의 채소를 섞고 있어요. 조리대에는 금속 용기가 있고 뒤에는 조리도구가 보여요."
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/train-platform.svg",
+      "alt": "열차 옆 승강장에서 여행 가방을 들고 기다리는 승객들",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-train-platform",
+      "groupId": null,
+      "category": "기차역",
+      "guide": "열차와 승강장, 앞쪽 승객의 소지품, 뒤쪽 사람들을 묘사하세요.",
+      "expressions": [
+        "stand on a platform — 승강장에 서 있다",
+        "rolling suitcase — 바퀴 달린 여행 가방",
+        "wear a backpack — 배낭을 메다"
+      ],
+      "answers": {
+        "IL": [
+          "People are standing on a train platform. A man has a backpack and a suitcase. There is a train next to him.",
+          "사람들이 기차 승강장에 서 있어요. 남성은 배낭과 여행 가방을 가지고 있어요. 옆에는 기차가 있어요."
+        ],
+        "IM": [
+          "This picture shows a train station. A man in the foreground is standing beside a train with a backpack and a rolling suitcase. Several other people are farther down the platform. The train is on the left.",
+          "기차역 사진이에요. 앞쪽 남성은 배낭과 바퀴 달린 여행 가방을 가지고 열차 옆에 서 있어요. 승강장 뒤쪽에도 몇 사람이 있어요. 왼쪽에 열차가 있어요."
+        ],
+        "IH": [
+          "At a covered train platform, several people appear to be waiting beside a train. The man closest to the camera is holding the handle of a suitcase and wearing a backpack. Another man is standing farther away, and a woman in the background has a light-colored suitcase.",
+          "지붕이 있는 기차 승강장에서 여러 사람이 열차 옆에서 기다리는 것 같아요. 카메라에 가장 가까운 남성은 여행 가방 손잡이를 잡고 배낭을 메고 있어요. 다른 남성은 더 멀리 서 있고 배경의 여성은 밝은색 여행 가방을 가지고 있어요."
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/library.svg",
+      "alt": "책장에 손을 뻗는 여성과 책상에서 독서하는 남성",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-library",
+      "groupId": null,
+      "category": "도서관",
+      "guide": "책장을 보는 사람과 책상에 앉아 있는 사람을 각각 설명하세요.",
+      "expressions": [
+        "reach for a book — 책을 향해 손을 뻗다",
+        "bookshelf — 책장",
+        "in the background — 배경에"
+      ],
+      "answers": {
+        "IL": [
+          "A woman is looking at books on a shelf. A man is sitting at a table and reading. There are many books in the room.",
+          "여성이 책장의 책을 보고 있어요. 남성은 책상에 앉아 책을 읽고 있어요. 방에 책이 많아요."
+        ],
+        "IM": [
+          "This looks like a library. A woman in the foreground is reaching for a book on a shelf. In the background, a man is sitting at a table and reading. There are large windows behind him.",
+          "도서관처럼 보여요. 앞쪽 여성이 책장의 책을 향해 손을 뻗고 있어요. 배경에서는 남성이 책상에 앉아 책을 읽고 있어요. 그의 뒤에는 큰 창문이 있어요."
+        ],
+        "IH": [
+          "The scene appears to be a library with tall shelves full of books. In the foreground, a woman carrying a shoulder bag is reaching toward the upper shelves. Farther back, a man is reading at a wooden table with several books stacked beside him.",
+          "책이 가득한 높은 책장이 있는 도서관으로 보여요. 앞쪽에서 어깨에 가방을 멘 여성이 위쪽 책장을 향해 손을 뻗고 있어요. 뒤쪽에서는 남성이 나무 책상에서 책을 읽고 있고 옆에 책 여러 권이 쌓여 있어요."
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/cafe-service.svg",
+      "alt": "야외 테이블에 케이크를 내려놓는 직원과 손님들",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-cafe-service",
+      "groupId": null,
+      "category": "야외 카페",
+      "guide": "서비스하는 직원의 행동과 손님, 테이블 위 물건을 순서대로 설명하세요.",
+      "expressions": [
+        "serve a piece of cake — 케이크 한 조각을 제공하다",
+        "hold a tray — 쟁반을 들다",
+        "outdoor seating area — 야외 좌석 공간"
+      ],
+      "answers": {
+        "IL": [
+          "A waitress is serving a piece of cake. Two people are sitting at a table outside. There is a cup and a small vase on the table.",
+          "직원이 케이크 한 조각을 내주고 있어요. 두 사람이 야외 테이블에 앉아 있어요. 테이블에는 컵과 작은 꽃병이 있어요."
+        ],
+        "IM": [
+          "This picture shows an outdoor café. A waitress is putting a piece of cake on a table while holding a tray. Two customers are sitting at the table. Another customer is reading at a table in the background.",
+          "야외 카페 사진이에요. 직원이 쟁반을 들고 테이블에 케이크 한 조각을 놓고 있어요. 두 손님이 테이블에 앉아 있어요. 배경에서는 다른 손님이 테이블에서 책을 읽고 있어요."
+        ],
+        "IH": [
+          "The scene shows an outdoor seating area next to a café. An employee wearing a dark apron is serving cake to two customers while holding a tray. A cup, a phone, and a small vase are on their table. Farther back, another person is reading.",
+          "카페 옆 야외 좌석 공간이에요. 어두운 앞치마를 입은 직원이 쟁반을 든 채 두 손님에게 케이크를 제공하고 있어요. 테이블에는 컵, 휴대전화, 작은 꽃병이 있어요. 더 뒤쪽에는 다른 사람이 책을 읽고 있어요."
+        ]
+      }
     }
   ],
   "initialExamIds": [
