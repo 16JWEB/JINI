@@ -17,7 +17,7 @@
   const Q=bank.initialExamIds.map(id=>byBankId.get(id));
   if(Q.some(q=>!q)||Q.length!==11)return;
   const MODES={learn:"학습 모드",practice:"연습 시험",real:"실전 시험"};
-  let chosenMode="learn",chosenLevel="IL",chosenDraw="random";
+  let chosenMode="learn",chosenLevel="IL";
   const pools=TYPE_NAMES.map((_,i)=>ALL.filter(q=>q.type===i));
   function setsFor(t){
     const groups=new Map();
@@ -237,8 +237,8 @@
   }
   async function startMock(useMic) {
     if(busy||session)return;
-    const token=++startToken,mode=chosenMode,goal=chosenLevel,draw=chosenDraw;
-    const questions=draw==="fixed"?Q.slice():buildExam(Math.random,record.history[0]?.ids||[]);
+    const token=++startToken,mode=chosenMode,goal=chosenLevel,draw="random";
+    const questions=buildExam(Math.random,record.history[0]?.ids||[]);
     busy=true;mockRoot.querySelector("#te-message").textContent=useMic?"마이크 권한을 확인하고 있어요…":"타이머 전용 모드를 준비하고 있어요…";
     let stream=null;
     if(useMic){
@@ -266,7 +266,7 @@
   }
   function renderMock(){
     if(!session){
-      mockRoot.innerHTML='<div class="te-heading"><h2>TOEIC Speaking 모의고사 · 11문항</h2><p>'+ALL.length+'문항 문제은행에서 시험을 구성해요. 학습 수준에 맞는 모드를 선택하세요. 실제 시험과 안내·전환 시간은 다를 수 있어요.</p></div><div class="te-start-info"><strong>시험 모드 선택</strong><div class="te-mode-options" role="group" aria-label="시험 모드">'+[["learn","힌트·예시 항상 표시, 준비 시간 자유롭게"],["practice","직접 답변하고 필요할 때 힌트 확인"],["real","힌트 없이 시간에 따라 자동 진행"]].map(([v,t])=>'<button type="button" class="te-secondary'+(v===chosenMode?' is-active':'')+'" data-te-mock="mode" data-value="'+v+'" aria-pressed="'+(v===chosenMode)+'"><strong>'+MODES[v]+'</strong><small>'+t+'</small></button>').join("")+'</div><label class="te-goal">목표 답변 수준 <select id="te-goal">'+["IL","IM","IH"].map(v=>'<option'+(v===chosenLevel?' selected':'')+'>'+v+(v==="IH"?" (참고)":"")+'</option>').join("").replaceAll('<option>IH (참고)</option>','<option value="IH">IH (참고)</option>').replaceAll('<option selected>IH (참고)</option>','<option value="IH" selected>IH (참고)</option>')+'</select></label><label class="te-goal te-draw">출제 방식 <select id="te-draw"><option value="random"'+(chosenDraw==="random"?" selected":"")+'>무작위 출제</option><option value="fixed"'+(chosenDraw==="fixed"?" selected":"")+'>기존 기본 11문항</option></select></label><ul><li>읽기 2 · 사진 2 · 질문 3 · 자료 3 · 의견 1문항으로 구성하며 연계 문제는 같은 세트를 유지해요.</li><li>학습·연습 모드에서는 일시정지, 반복 답변, 수동 이동을 제공해요.</li><li>실전 모드는 힌트와 예시 답변을 시험 종료 후 공개해요.</li><li>녹음은 마이크 권한이 필요하며 이 탭에 임시 저장돼요.</li></ul><div class="te-start-actions"><button type="button" class="te-secondary" data-te-mock="timer">⏱ 타이머만 시작</button><button type="button" class="te-secondary" data-te-mock="record">🎤 녹음하며 시험 시작</button></div><p id="te-message" class="te-status" role="status"></p></div>';return;
+      mockRoot.innerHTML='<div class="te-heading"><h2>TOEIC Speaking 모의고사 · 11문항</h2><p>'+ALL.length+'문항 문제은행에서 매번 11문항을 무작위로 출제해요. 학습 수준에 맞는 모드를 선택하세요. 실제 시험과 안내·전환 시간은 다를 수 있어요.</p></div><div class="te-start-info"><strong>시험 모드 선택</strong><div class="te-mode-options" role="group" aria-label="시험 모드">'+[["learn","힌트·예시 항상 표시, 준비 시간 자유롭게"],["practice","직접 답변하고 필요할 때 힌트 확인"],["real","힌트 없이 시간에 따라 자동 진행"]].map(([v,t])=>'<button type="button" class="te-secondary'+(v===chosenMode?' is-active':'')+'" data-te-mock="mode" data-value="'+v+'" aria-pressed="'+(v===chosenMode)+'"><strong>'+MODES[v]+'</strong><small>'+t+'</small></button>').join("")+'</div><label class="te-goal">목표 답변 수준 <select id="te-goal">'+["IL","IM","IH"].map(v=>'<option'+(v===chosenLevel?' selected':'')+'>'+v+(v==="IH"?" (참고)":"")+'</option>').join("").replaceAll('<option>IH (참고)</option>','<option value="IH">IH (참고)</option>').replaceAll('<option selected>IH (참고)</option>','<option value="IH" selected>IH (참고)</option>')+'</select></label><ul><li>읽기 2 · 사진 2 · 질문 3 · 자료 3 · 의견 1문항으로 구성하며 연계 문제는 같은 세트를 유지해요.</li><li>학습·연습 모드에서는 일시정지, 반복 답변, 수동 이동을 제공해요.</li><li>실전 모드는 힌트와 예시 답변을 시험 종료 후 공개해요.</li><li>녹음은 마이크 권한이 필요하며 이 탭에 임시 저장돼요.</li></ul><div class="te-start-actions"><button type="button" class="te-secondary" data-te-mock="timer">⏱ 타이머만 시작</button><button type="button" class="te-secondary" data-te-mock="record">🎤 녹음하며 시험 시작</button></div><p id="te-message" class="te-status" role="status"></p></div>';return;
     }
     const s=session,q=s.questions[s.position],assisted=s.mode!=="real",review=s.phase==="review",free=s.mode==="learn"&&s.paused&&!s.resumeClock;
     const title=({read:"자료 읽기",listen:"질문 듣기",prepare:"답변 준비",answer:"답변 중",review:"답변 복습"})[s.phase];
@@ -299,7 +299,7 @@
     setTimeout(()=>{if(!ended&&epoch===speechEpoch){try{window.speechSynthesis.cancel();}catch(_){}finish();}},Math.max(10000,value.split(/\s+/).length*1100*times+5000));
   }
   function speak(q,done){playText(q.question,q.repeat||1,done)}
-  mockRoot.addEventListener("change",event=>{if(session||busy)return;if(event.target.id==="te-goal"&&["IL","IM","IH"].includes(event.target.value))chosenLevel=event.target.value;else if(event.target.id==="te-draw"&&["random","fixed"].includes(event.target.value))chosenDraw=event.target.value;});
+  mockRoot.addEventListener("change",event=>{if(session||busy)return;if(event.target.id==="te-goal"&&["IL","IM","IH"].includes(event.target.value))chosenLevel=event.target.value;});
   mockRoot.addEventListener("click",event=>{
     const button=event.target.closest("[data-te-mock],[data-te-level]");if(!button||button.disabled)return;
     const a=button.dataset.teMock,s=session;
