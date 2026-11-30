@@ -188,3 +188,10 @@
   .kg-dialog-audio-row { gap: 8px; }
   .kg-dialog-header-listen { min-width: 66px; padding: 8px 6px; font-size: 12px; }
 }
+
+/* Dialogue translations are revealed only after submitting an answer. */
+.kg-dialog-translation { display: block; margin-top: 6px; font-size: 14px; font-weight: 500; line-height: 1.55; color: inherit; overflow-wrap: anywhere; }
+.kg-dialog-audio-row .kg-dialog-translation { color: #55516b; }
+.kg-dialog-choice-row .kg-choice > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.kg-dialog-explanation { margin-top: 12px; padding: 12px; border: 1px solid #00000012; border-radius: 10px; background: #ffffffb3; color: #34304f; overflow-wrap: anywhere; }
+.kg-dialog-explanation p { margin: 6px 0 0; line-height: 1.65; font-size: 14px; }
