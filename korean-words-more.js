@@ -310,6 +310,59 @@
     }));
   }, []);
   const rows = rowEntries.map(function (entry) { return entry.row; });
+  // Individually written Korean examples and Vietnamese translations (batch 01).
+  const curatedExamples = {
+    "사원": ["우리 회사에 새로운 사원이 들어왔어요.","Công ty chúng tôi có nhân viên mới."],
+    "동료": ["점심시간에 동료와 함께 식당에 갔어요.","Giờ nghỉ trưa, tôi đi ăn ở nhà hàng cùng đồng nghiệp."],
+    "상사": ["일정이 바뀌어서 상사에게 먼저 보고했어요.","Lịch trình thay đổi nên tôi báo cáo với cấp trên trước."],
+    "사장": ["사장이 직원들과 직접 이야기를 나눴어요.","Giám đốc đã trực tiếp trò chuyện với các nhân viên."],
+    "부장": ["부장님이 다음 달 업무 계획을 설명해 주셨어요.","Trưởng phòng đã giải thích kế hoạch công việc tháng sau cho chúng tôi."],
+    "팀장": ["모르는 부분은 팀장에게 물어보세요.","Nếu có phần nào chưa hiểu, hãy hỏi trưởng nhóm."],
+    "부서": ["저는 지난달에 다른 부서로 옮겼어요.","Tháng trước tôi chuyển sang phòng ban khác."],
+    "업무": ["오늘 업무를 모두 마치고 퇴근했어요.","Hôm nay tôi hoàn thành mọi công việc rồi tan làm."],
+    "직무": ["지원하기 전에 어떤 직무인지 확인하세요.","Trước khi ứng tuyển, hãy tìm hiểu vị trí công việc đó có nhiệm vụ gì."],
+    "근무": ["오늘은 오전 아홉 시부터 오후 여섯 시까지 근무해요.","Hôm nay tôi làm việc từ chín giờ sáng đến sáu giờ chiều."],
+    "회의": ["오후 두 시에 회의가 있어요.","Hai giờ chiều có cuộc họp."],
+    "회의록": ["회의가 끝나면 회의록을 이메일로 보내 주세요.","Sau khi cuộc họp kết thúc, hãy gửi biên bản họp qua email."],
+    "발표": ["내일 수업에서 한국의 음식 문화에 대해 발표할 거예요.","Ngày mai tôi sẽ thuyết trình về văn hóa ẩm thực Hàn Quốc trong lớp."],
+    "보고서": ["이번 달 매출 보고서를 작성하고 있어요.","Tôi đang viết báo cáo doanh thu tháng này."],
+    "서류": ["비자를 신청하려면 어떤 서류가 필요해요?","Cần những giấy tờ gì để xin thị thực?"],
+    "문서": ["중요한 문서는 따로 저장해 두세요.","Hãy lưu riêng những tài liệu quan trọng."],
+    "계약": ["다음 주에 새 집의 임대 계약을 할 예정이에요.","Tuần sau tôi dự định ký hợp đồng thuê nhà mới."],
+    "계약서": ["계약서에 서명하기 전에 내용을 꼼꼼히 읽었어요.","Tôi đọc kỹ nội dung hợp đồng trước khi ký."],
+    "신청서": ["신청서에 이름과 전화번호를 적어 주세요.","Vui lòng ghi họ tên và số điện thoại vào đơn đăng ký."],
+    "이력서": ["구직 사이트에 이력서를 올렸어요.","Tôi đã đăng hồ sơ xin việc lên trang web tìm việc."],
+    "면접": ["첫 면접이라서 조금 긴장돼요.","Vì là buổi phỏng vấn đầu tiên nên tôi hơi hồi hộp."],
+    "채용": ["이 회사는 다음 달에 신입 직원을 채용해요.","Công ty này sẽ tuyển nhân viên mới vào tháng sau."],
+    "승진": ["친구가 팀장으로 승진해서 축하해 줬어요.","Bạn tôi được thăng chức lên trưởng nhóm nên tôi đã chúc mừng."],
+    "월급": ["월급이 들어오면 부모님께 생활비를 보내요.","Khi nhận lương tháng, tôi gửi tiền sinh hoạt cho bố mẹ."],
+    "수당": ["휴일에 일하면 수당을 받을 수 있나요?","Nếu làm việc vào ngày nghỉ thì có được nhận phụ cấp không?"],
+    "야근": ["오늘은 야근을 해야 해서 집에 늦게 갈 것 같아요.","Hôm nay tôi phải làm thêm buổi tối nên có lẽ sẽ về nhà muộn."],
+    "초과근무": ["이번 주에는 초과근무를 두 시간 했어요.","Tuần này tôi đã làm thêm hai giờ ngoài giờ làm việc."],
+    "출장": ["다음 주에 부산으로 출장을 가요.","Tuần sau tôi đi công tác ở Busan."],
+    "명함": ["처음 만난 거래처 직원과 명함을 교환했어요.","Tôi đã trao đổi danh thiếp với nhân viên công ty đối tác mà tôi mới gặp lần đầu."],
+    "사무용품": ["복사용지가 부족해서 사무용품을 주문했어요.","Vì sắp hết giấy in nên tôi đã đặt mua đồ dùng văn phòng."],
+    "냄비": ["냄비에 물을 붓고 끓여 주세요.","Hãy đổ nước vào nồi rồi đun sôi."],
+    "프라이팬": ["프라이팬에 기름을 조금 두르고 달걀을 부쳤어요.","Tôi cho một ít dầu vào chảo rồi chiên trứng."],
+    "국자": ["국자로 미역국을 그릇에 담았어요.","Tôi dùng muôi múc canh rong biển vào bát."],
+    "도마": ["채소를 썰기 전에 도마를 깨끗이 씻으세요.","Hãy rửa sạch thớt trước khi thái rau."],
+    "식칼": ["식칼이 너무 날카로우니까 손을 조심하세요.","Dao làm bếp rất sắc nên hãy cẩn thận kẻo đứt tay."],
+    "접시": ["다 구운 만두를 접시에 올렸어요.","Tôi đặt những chiếc bánh mandu đã áp chảo xong lên đĩa."],
+    "그릇": ["이 그릇에 밥을 담아 주세요.","Vui lòng xới cơm vào bát này."],
+    "젓가락": ["한국에서는 밥을 먹을 때 숟가락과 젓가락을 많이 써요.","Ở Hàn Quốc, người ta thường dùng thìa và đũa khi ăn cơm."],
+    "숟가락": ["국을 먹으려고 숟가락을 가져왔어요.","Tôi lấy thìa để ăn canh."],
+    "포크": ["샐러드를 포크로 먹었어요.","Tôi ăn salad bằng nĩa."],
+    "나이프": ["스테이크가 커서 나이프로 잘라 먹었어요.","Miếng bít tết to nên tôi dùng dao cắt ra để ăn."],
+    "냅킨": ["소스가 입에 묻어서 냅킨으로 닦았어요.","Nước xốt dính vào miệng nên tôi lau bằng khăn ăn."],
+    "앞치마": ["옷에 음식이 튀지 않도록 앞치마를 입었어요.","Tôi đeo tạp dề để thức ăn không bắn lên quần áo."],
+    "조리법": ["처음 만드는 음식이라 조리법을 찾아봤어요.","Vì lần đầu nấu món này nên tôi tìm cách chế biến."],
+    "양념": ["고기에 양념을 골고루 바른 뒤 냉장고에 넣었어요.","Tôi ướp đều gia vị lên thịt rồi cho vào tủ lạnh."],
+    "소금": ["국이 싱거우면 소금을 조금 넣으세요.","Nếu canh nhạt, hãy cho thêm một ít muối."],
+    "후추": ["수프에 후추를 뿌리면 향이 더 좋아져요.","Rắc tiêu vào súp sẽ làm món ăn thơm hơn."],
+    "식초": ["오이무침에 식초를 넣었더니 새콤해졌어요.","Tôi cho giấm vào món dưa leo trộn nên món ăn có vị chua dịu."],
+    "간장": ["만두를 간장에 찍어 먹어요.","Tôi chấm bánh mandu vào nước tương để ăn."],
+    "된장": ["저녁에는 된장을 넣고 찌개를 끓였어요.","Buổi tối tôi dùng tương đậu nành để nấu món canh hầm."]
+  };
   const exampleTemplates = [
     [
       ["회의 자료를 검토하다가 '{word}' 관련 기준을 표시해 팀원들과 공유했어요.", "Khi xem lại tài liệu họp, tôi đánh dấu tiêu chí liên quan đến '{meaning}' rồi chia sẻ với cả nhóm."],
@@ -383,6 +436,7 @@
     existingWords.add(normalizedWord);
     const entry = rowEntries[index];
     const template = exampleTemplates[entry.groupIndex][entry.rowIndex % 3];
+    const curatedExample = curatedExamples[word];
     const finalSyllable = word.charCodeAt(word.length - 1);
     const hasFinalConsonant = finalSyllable >= 0xac00 && finalSyllable <= 0xd7a3 && (finalSyllable - 0xac00) % 28 !== 0;
     const objectParticle = hasFinalConsonant ? "을" : "를";
@@ -391,11 +445,16 @@
       word: word,
       ipa: ipa,
       meaning: meaning,
-      example: template[0].replace(/\{word\}/g, word).replace(/\{objectParticle\}/g, objectParticle),
-      exampleKo: template[1].replace(/\{meaning\}/g, meaning),
-      exampleReviewed: false
+      example: curatedExample ? curatedExample[0] : template[0].replace(/\{word\}/g, word).replace(/\{objectParticle\}/g, objectParticle),
+      exampleKo: curatedExample ? curatedExample[1] : template[1].replace(/\{meaning\}/g, meaning),
+      exampleReviewed: Boolean(curatedExample)
     };
   });
+
+  if (additions.filter(function (item) { return item.exampleReviewed; }).length !== Object.keys(curatedExamples).length ||
+      Object.values(curatedExamples).some(function (pair) { return !Array.isArray(pair) || pair.length !== 2 || pair.some(function (value) { return typeof value !== "string" || !value.trim(); }); })) {
+    throw new Error("Invalid individually reviewed Korean vocabulary examples.");
+  }
 
   if (new Set(additions.map(function (item) { return item.example; })).size !== 300 ||
       additions.some(function (item) { return /[가-힣]/.test(item.meaning) || /[가-힣]/.test(item.exampleKo); })) {
