@@ -327,6 +327,443 @@ window.JINI_TOEIC_BANK = {
         "save commuting time — 출퇴근 시간을 절약하다",
         "focus on tasks — 업무에 집중하다"
       ]
+    },
+    {
+      "id": 12,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-airport",
+      "groupId": null,
+      "category": "공항 안내",
+      "question": "Attention, passengers. Flight four twenty to Singapore will depart from Gate twelve instead of Gate eight. Boarding will begin at ten fifteen. Please have your boarding pass and identification ready before approaching the gate.",
+      "translation": "승객 여러분께 안내드립니다. 싱가포르행 420편은 8번 대신 12번 탑승구에서 출발합니다. 탑승은 10시 15분에 시작합니다. 탑승구로 가기 전에 탑승권과 신분증을 준비해 주세요.",
+      "guide": "변경된 탑승구와 탑승 시간을 대비해 읽으세요.",
+      "expressions": [
+        "depart from — ~에서 출발하다",
+        "boarding pass — 탑승권",
+        "identification — 신분증"
+      ],
+      "reading": "Attention, passengers. / Flight four twenty to Singapore will depart from Gate twelve instead of Gate eight. / Boarding will begin at ten fifteen. / Please have your boarding pass and identification ready before approaching the gate.",
+      "pronunciation": "de-PART, i-den-ti-fi-CA-tion; twelve와 eight의 끝소리를 명확히 읽으세요."
+    },
+    {
+      "id": 13,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-museum",
+      "groupId": null,
+      "category": "박물관 안내",
+      "question": "Welcome to the Riverside Museum. Our special exhibition features photographs taken more than a hundred years ago. Guided tours are available every afternoon. Visitors who wish to join a tour should meet in the main lobby five minutes before it begins.",
+      "translation": "리버사이드 박물관에 오신 것을 환영합니다. 특별 전시에서는 100년 이상 전에 찍은 사진을 소개합니다. 가이드 투어는 매일 오후에 이용할 수 있습니다. 참여를 원하는 방문객은 시작 5분 전 중앙 로비에 모여 주세요.",
+      "guide": "전시 소개와 참여 안내를 구분하세요.",
+      "expressions": [
+        "special exhibition — 특별 전시",
+        "guided tour — 가이드 투어",
+        "main lobby — 중앙 로비"
+      ],
+      "reading": "Welcome to the Riverside Museum. / Our special exhibition features photographs taken more than a hundred years ago. / Guided tours are available every afternoon. / Visitors who wish to join a tour should meet in the main lobby five minutes before it begins.",
+      "pronunciation": "ex-hi-BI-tion, PHO-to-graphs; guided의 마지막 /d/를 살리세요."
+    },
+    {
+      "id": 14,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-weather",
+      "groupId": null,
+      "category": "날씨 방송",
+      "question": "Here is your local weather update. Skies will remain cloudy this morning, with light rain expected in the afternoon. Temperatures will rise to eighteen degrees. If you plan to spend time outdoors, remember to bring a light jacket and an umbrella.",
+      "translation": "지역 날씨 소식입니다. 오전에는 흐린 날씨가 이어지고 오후에는 약한 비가 예상됩니다. 기온은 18도까지 오르겠습니다. 야외에서 시간을 보낼 계획이라면 가벼운 재킷과 우산을 챙기세요.",
+      "guide": "오전과 오후를 구분하고 기온을 분명히 전달하세요.",
+      "expressions": [
+        "remain cloudy — 계속 흐리다",
+        "light rain — 약한 비",
+        "rise to — ~까지 오르다"
+      ],
+      "reading": "Here is your local weather update. / Skies will remain cloudy this morning, with light rain expected in the afternoon. / Temperatures will rise to eighteen degrees. / If you plan to spend time outdoors, remember to bring a light jacket and an umbrella.",
+      "pronunciation": "TEM-per-a-tures, um-BREL-la, eigh-TEEN; eighteen과 eighty를 구분하세요."
+    },
+    {
+      "id": 15,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-maintenance",
+      "groupId": null,
+      "category": "사내 시설 공지",
+      "question": "The elevators in our west building will be inspected on Thursday morning. During the inspection, employees should use the stairs or the east elevator. We expect all elevators to be operating normally by two o'clock in the afternoon. Thank you for your patience.",
+      "translation": "서쪽 건물 엘리베이터는 목요일 오전에 점검합니다. 점검 중에는 직원들이 계단이나 동쪽 엘리베이터를 이용해야 합니다. 오후 2시까지 모든 엘리베이터가 정상 운행할 것으로 예상합니다. 기다려 주셔서 감사합니다.",
+      "guide": "점검 시간과 대체 이용 방법을 구분하세요.",
+      "expressions": [
+        "be inspected — 점검받다",
+        "during the inspection — 점검 중에",
+        "operate normally — 정상적으로 작동하다"
+      ],
+      "reading": "The elevators in our west building will be inspected on Thursday morning. / During the inspection, employees should use the stairs or the east elevator. / We expect all elevators to be operating normally by two o'clock in the afternoon. / Thank you for your patience.",
+      "pronunciation": "EL-e-va-tor, in-SPEC-tion, PA-tience; stairs의 끝소리를 살리세요."
+    },
+    {
+      "id": 16,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-hotel",
+      "groupId": null,
+      "category": "라디오 광고",
+      "question": "Looking for a comfortable place to stay on your next vacation? The Harbor View Hotel offers spacious rooms, free breakfast, and easy access to the beach. Reserve your room by the end of this month to receive a special weekend rate.",
+      "translation": "다음 휴가에 머물 편안한 곳을 찾으시나요? 하버뷰 호텔은 넓은 객실, 무료 조식, 편리한 해변 접근성을 제공합니다. 특별 주말 요금을 받으려면 이달 말까지 객실을 예약하세요.",
+      "guide": "첫 질문은 청자에게 말을 걸듯 읽고 시설 목록은 리듬 있게 나열하세요.",
+      "expressions": [
+        "spacious rooms — 넓은 객실",
+        "easy access — 편리한 접근",
+        "special rate — 특별 요금"
+      ],
+      "reading": "Looking for a comfortable place to stay on your next vacation? / The Harbor View Hotel offers spacious rooms, free breakfast, and easy access to the beach. / Reserve your room by the end of this month to receive a special weekend rate.",
+      "pronunciation": "COM-fort-a-ble, SPA-cious, re-SERVE; beach의 긴 /iː/를 유지하세요."
+    },
+    {
+      "id": 17,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-train",
+      "groupId": null,
+      "category": "철도 지연 안내",
+      "question": "We apologize for the delay of the northbound train. Due to maintenance work on the tracks, the next train is expected to arrive approximately twenty minutes late. Passengers with connecting services should speak to a member of staff at the information desk.",
+      "translation": "북쪽행 열차가 지연되어 죄송합니다. 선로 유지보수 작업으로 다음 열차는 약 20분 늦게 도착할 예정입니다. 환승하는 승객은 안내 데스크 직원에게 문의해 주세요.",
+      "guide": "사과와 지연 이유를 나누고 지연 시간을 강조하세요.",
+      "expressions": [
+        "northbound train — 북쪽행 열차",
+        "maintenance work — 유지보수 작업",
+        "connecting services — 환승 교통편"
+      ],
+      "reading": "We apologize for the delay of the northbound train. / Due to maintenance work on the tracks, the next train is expected to arrive approximately twenty minutes late. / Passengers with connecting services should speak to a member of staff at the information desk.",
+      "pronunciation": "a-POL-o-gize, MAIN-te-nance, ap-PROX-i-mate-ly; northbound의 /θ/에 주의하세요."
+    },
+    {
+      "id": 18,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-phone",
+      "groupId": null,
+      "category": "자동응답 안내",
+      "question": "Thank you for calling Lakewood Dental Clinic. Our office is currently closed. To change or cancel an appointment, please leave your name and phone number after the tone. A member of our staff will return your call during regular office hours on the next business day.",
+      "translation": "레이크우드 치과에 전화해 주셔서 감사합니다. 현재 진료시간이 아닙니다. 예약을 변경하거나 취소하려면 신호음 이후 이름과 전화번호를 남겨 주세요. 다음 영업일 정상 운영시간에 직원이 다시 전화드리겠습니다.",
+      "guide": "남겨야 할 정보를 차분하고 명확하게 읽으세요.",
+      "expressions": [
+        "leave your name — 이름을 남기다",
+        "after the tone — 신호음 이후",
+        "return your call — 다시 전화하다"
+      ],
+      "reading": "Thank you for calling Lakewood Dental Clinic. / Our office is currently closed. / To change or cancel an appointment, please leave your name and phone number after the tone. / A member of our staff will return your call during regular office hours on the next business day.",
+      "pronunciation": "DEN-tal, CUR-rent-ly, ap-POINT-ment; CAN-cel의 첫 음절을 강조하세요."
+    },
+    {
+      "id": 19,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-festival",
+      "groupId": null,
+      "category": "지역 행사",
+      "question": "The annual spring festival will take place in Central Park next Sunday. Local musicians will perform throughout the day, and food vendors will offer a variety of snacks. Admission is free, but visitors are encouraged to use public transportation because parking is limited.",
+      "translation": "연례 봄 축제는 다음 일요일 센트럴파크에서 열립니다. 지역 음악가들이 하루 종일 공연하고 음식 판매점은 다양한 간식을 제공합니다. 입장은 무료지만 주차 공간이 제한되어 대중교통 이용을 권장합니다.",
+      "guide": "축제 활동과 마지막 교통 안내를 구분하세요.",
+      "expressions": [
+        "annual festival — 연례 축제",
+        "food vendors — 음식 판매점",
+        "admission is free — 입장료가 무료다"
+      ],
+      "reading": "The annual spring festival will take place in Central Park next Sunday. / Local musicians will perform throughout the day, and food vendors will offer a variety of snacks. / Admission is free, but visitors are encouraged to use public transportation because parking is limited.",
+      "pronunciation": "AN-nu-al, mu-SI-cians, ad-MIS-sion; throughout의 /θ/를 연습하세요."
+    },
+    {
+      "id": 20,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-restaurant",
+      "groupId": null,
+      "category": "식당 영업 안내",
+      "question": "Beginning next week, the Maple Street Restaurant will serve lunch from eleven thirty until three. Our lunch menu includes soup, freshly baked bread, and a selection of main dishes. For groups of six or more, we recommend making a reservation in advance.",
+      "translation": "다음 주부터 메이플 스트리트 식당은 11시 30분부터 3시까지 점심을 제공합니다. 점심 메뉴에는 수프, 갓 구운 빵, 여러 주메뉴가 포함됩니다. 6명 이상의 단체에는 사전 예약을 권장합니다.",
+      "guide": "운영 시간과 메뉴를 구분하고 예약 조건을 강조하세요.",
+      "expressions": [
+        "freshly baked — 갓 구운",
+        "selection of — 여러 가지의",
+        "in advance — 미리"
+      ],
+      "reading": "Beginning next week, the Maple Street Restaurant will serve lunch from eleven thirty until three. / Our lunch menu includes soup, freshly baked bread, and a selection of main dishes. / For groups of six or more, we recommend making a reservation in advance.",
+      "pronunciation": "res-er-VA-tion, rec-om-MEND; baked의 /kt/를 살리세요."
+    },
+    {
+      "id": 21,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-workshop",
+      "groupId": null,
+      "category": "교육 프로그램",
+      "question": "If you are interested in improving your computer skills, join our free workshop this Saturday. The instructor will demonstrate several useful programs and answer questions from participants. No previous experience is required. Please register online before Friday evening to reserve your seat.",
+      "translation": "컴퓨터 활용 능력을 향상시키고 싶다면 이번 토요일 무료 워크숍에 참여하세요. 강사가 유용한 프로그램을 시연하고 참가자의 질문에 답합니다. 사전 경험은 필요하지 않습니다. 자리를 확보하려면 금요일 저녁 전에 온라인으로 등록하세요.",
+      "guide": "조건절 이후 쉬고 신청 마감일을 강조하세요.",
+      "expressions": [
+        "computer skills — 컴퓨터 활용 능력",
+        "previous experience — 사전 경험",
+        "reserve your seat — 자리를 확보하다"
+      ],
+      "reading": "If you are interested in improving your computer skills, join our free workshop this Saturday. / The instructor will demonstrate several useful programs and answer questions from participants. / No previous experience is required. / Please register online before Friday evening to reserve your seat.",
+      "pronunciation": "in-STRUC-tor, DEM-on-strate, par-TIC-i-pants; required의 끝 /d/를 살리세요."
+    },
+    {
+      "id": 22,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-delivery",
+      "groupId": null,
+      "category": "배송 안내",
+      "question": "Your order has been shipped and is scheduled to arrive on Wednesday. If you will not be at home, you can select a different delivery date through our website. Please keep your tracking number in case you need to contact our customer support team.",
+      "translation": "주문하신 상품이 발송되었으며 수요일에 도착할 예정입니다. 집에 계시지 않을 경우 웹사이트에서 다른 배송일을 선택할 수 있습니다. 고객 지원팀에 연락해야 할 경우를 대비해 배송 조회 번호를 보관하세요.",
+      "guide": "배송 상태와 변경 방법을 나누어 읽으세요.",
+      "expressions": [
+        "be shipped — 발송되다",
+        "delivery date — 배송일",
+        "tracking number — 배송 조회 번호"
+      ],
+      "reading": "Your order has been shipped and is scheduled to arrive on Wednesday. / If you will not be at home, you can select a different delivery date through our website. / Please keep your tracking number in case you need to contact our customer support team.",
+      "pronunciation": "de-LIV-er-y, CUS-tom-er, sup-PORT; shipped의 /pt/에 주의하세요."
+    },
+    {
+      "id": 23,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-school",
+      "groupId": null,
+      "category": "학교 공개 행사",
+      "question": "Parents and students are invited to our school's open house on Tuesday evening. Teachers will be available to discuss course options, and visitors can tour the science laboratories. The event begins at six thirty and is expected to finish by eight. We look forward to seeing you.",
+      "translation": "학부모와 학생 여러분을 화요일 저녁 학교 공개 행사에 초대합니다. 교사와 수강 과목에 대해 이야기할 수 있고 과학 실험실을 둘러볼 수 있습니다. 행사는 6시 30분에 시작해 8시까지 끝날 예정입니다. 여러분을 만나 뵙기를 기대합니다.",
+      "guide": "초대와 일정 안내를 구분하세요.",
+      "expressions": [
+        "open house — 공개 행사",
+        "course options — 수강 과목 선택지",
+        "look forward to — ~을 기대하다"
+      ],
+      "reading": "Parents and students are invited to our school's open house on Tuesday evening. / Teachers will be available to discuss course options, and visitors can tour the science laboratories. / The event begins at six thirty and is expected to finish by eight. / We look forward to seeing you.",
+      "pronunciation": "a-VAIL-a-ble, LAB-o-ra-tor-ies(미국식); thirty의 /θ/에 주의하세요."
+    },
+    {
+      "id": 24,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-sports",
+      "groupId": null,
+      "category": "체육시설 공지",
+      "question": "The swimming pool at the recreation center will reopen next Monday following several weeks of repairs. Morning exercise classes will resume on the same day. Members who have questions about their passes can contact the front desk between nine and five.",
+      "translation": "여가 체육센터 수영장은 몇 주간의 수리를 마치고 다음 월요일 다시 문을 엽니다. 오전 운동 수업도 같은 날 재개됩니다. 이용권에 대해 질문이 있는 회원은 9시부터 5시 사이 프런트 데스크에 문의할 수 있습니다.",
+      "guide": "재개 날짜와 문의 시간을 구분하세요.",
+      "expressions": [
+        "reopen — 다시 문을 열다",
+        "following repairs — 수리 이후",
+        "resume — 재개하다"
+      ],
+      "reading": "The swimming pool at the recreation center will reopen next Monday following several weeks of repairs. / Morning exercise classes will resume on the same day. / Members who have questions about their passes can contact the front desk between nine and five.",
+      "pronunciation": "rec-re-A-tion, re-OPEN, re-SUME; pool의 긴 /uː/를 유지하세요."
+    },
+    {
+      "id": 25,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-speaker",
+      "groupId": null,
+      "category": "제품 소개",
+      "question": "This portable speaker is designed for people who enjoy music outdoors. It can be connected to most smartphones without a cable. A fully charged battery provides up to twelve hours of playback. The package includes a charging cable and a quick start guide.",
+      "translation": "이 휴대용 스피커는 야외에서 음악을 즐기는 사람을 위해 설계되었습니다. 케이블 없이 대부분의 스마트폰에 연결할 수 있습니다. 완전히 충전된 배터리는 최대 12시간의 재생 시간을 제공합니다. 패키지에는 충전 케이블과 빠른 시작 안내서가 포함됩니다.",
+      "guide": "기능과 구성품을 나누고 최대 사용 시간을 정확하게 읽으세요.",
+      "expressions": [
+        "portable speaker — 휴대용 스피커",
+        "fully charged — 완전히 충전된",
+        "up to — 최대 ~까지"
+      ],
+      "reading": "This portable speaker is designed for people who enjoy music outdoors. / It can be connected to most smartphones without a cable. / A fully charged battery provides up to twelve hours of playback. / The package includes a charging cable and a quick start guide.",
+      "pronunciation": "POR-ta-ble, con-NECT-ed, BAT-ter-y; hours의 h는 발음하지 않아요."
+    },
+    {
+      "id": 26,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-volunteer",
+      "groupId": null,
+      "category": "봉사활동 모집",
+      "question": "Our neighborhood association is looking for volunteers to help clean up the riverbank this weekend. Gloves and trash bags will be provided. Participants should wear comfortable shoes and bring their own drinking water. We will meet near the pedestrian bridge at nine on Saturday morning.",
+      "translation": "지역 주민 협회는 이번 주말 강둑 청소를 도울 자원봉사자를 찾고 있습니다. 장갑과 쓰레기봉투가 제공됩니다. 참가자는 편한 신발을 신고 마실 물을 챙겨야 합니다. 토요일 오전 9시에 보행자 다리 근처에서 모이겠습니다.",
+      "guide": "제공 물품과 직접 챙길 물품을 대비해 읽으세요.",
+      "expressions": [
+        "riverbank — 강둑",
+        "trash bags — 쓰레기봉투",
+        "pedestrian bridge — 보행자 다리"
+      ],
+      "reading": "Our neighborhood association is looking for volunteers to help clean up the riverbank this weekend. / Gloves and trash bags will be provided. / Participants should wear comfortable shoes and bring their own drinking water. / We will meet near the pedestrian bridge at nine on Saturday morning.",
+      "pronunciation": "vol-un-TEERS, par-TIC-i-pants, pe-DES-tri-an; gloves의 /vz/에 주의하세요."
+    },
+    {
+      "id": 27,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-bookstore",
+      "groupId": null,
+      "category": "서점 행사",
+      "question": "Join us at the Willow Bookstore for a conversation with local author Emma Reed. She will discuss her latest novel and share stories about her writing process. The discussion will be followed by a book signing. Seats are limited, so please register at the bookstore's website.",
+      "translation": "윌로우 서점에서 지역 작가 에마 리드와의 대화에 참여하세요. 작가는 최신 소설을 소개하고 집필 과정에 관한 이야기를 나눌 것입니다. 대화 이후 책 사인회가 이어집니다. 좌석이 제한되어 있으니 서점 웹사이트에서 등록해 주세요.",
+      "guide": "작가 소개와 행사 진행, 신청 안내 순서로 읽으세요.",
+      "expressions": [
+        "local author — 지역 작가",
+        "latest novel — 최신 소설",
+        "book signing — 책 사인회"
+      ],
+      "reading": "Join us at the Willow Bookstore for a conversation with local author Emma Reed. / She will discuss her latest novel and share stories about her writing process. / The discussion will be followed by a book signing. / Seats are limited, so please register at the bookstore's website.",
+      "pronunciation": "AU-thor, NOV-el, dis-CUSS-ion; signing의 gn에서 g는 발음하지 않아요."
+    },
+    {
+      "id": 28,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-conference",
+      "groupId": null,
+      "category": "회의 등록",
+      "question": "Registration for the regional business conference opens on the first of June. Attendees may choose from several panel discussions and networking sessions. Those who register before June fifteenth will receive a discount on the admission fee. Additional details are available on our event page.",
+      "translation": "지역 비즈니스 회의 등록은 6월 1일에 시작됩니다. 참석자는 여러 패널 토론과 교류 세션 중에서 선택할 수 있습니다. 6월 15일 전에 등록하면 입장료 할인을 받습니다. 추가 정보는 행사 페이지에서 확인할 수 있습니다.",
+      "guide": "두 날짜와 할인 조건을 명확히 구분하세요.",
+      "expressions": [
+        "panel discussion — 패널 토론",
+        "networking session — 교류 세션",
+        "admission fee — 입장료"
+      ],
+      "reading": "Registration for the regional business conference opens on the first of June. / Attendees may choose from several panel discussions and networking sessions. / Those who register before June fifteenth will receive a discount on the admission fee. / Additional details are available on our event page.",
+      "pronunciation": "reg-is-TRA-tion, at-ten-DEES, ad-DI-tion-al; fifteenth의 끝 /θ/에 주의하세요."
+    },
+    {
+      "id": 29,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-news",
+      "groupId": null,
+      "category": "지역 뉴스",
+      "question": "The city has completed construction of a new bicycle path along Oak Avenue. The path connects the downtown area with several residential neighborhoods. Officials hope the project will make short trips easier for cyclists and pedestrians. A small opening ceremony is planned for this weekend.",
+      "translation": "시는 오크 애비뉴를 따라 새로운 자전거 도로 건설을 완료했습니다. 이 길은 도심과 여러 주거 지역을 연결합니다. 관계자들은 이 사업이 자전거 이용자와 보행자의 짧은 이동을 더 쉽게 만들기를 기대합니다. 이번 주말에는 소규모 개통식이 예정되어 있습니다.",
+      "guide": "뉴스처럼 사실을 분명하게 전달하고 긴 명사구에서 속도를 조절하세요.",
+      "expressions": [
+        "bicycle path — 자전거 도로",
+        "residential neighborhood — 주거 지역",
+        "opening ceremony — 개통식"
+      ],
+      "reading": "The city has completed construction of a new bicycle path along Oak Avenue. / The path connects the downtown area with several residential neighborhoods. / Officials hope the project will make short trips easier for cyclists and pedestrians. / A small opening ceremony is planned for this weekend.",
+      "pronunciation": "con-STRUC-tion, res-i-DEN-tial, CER-e-mo-ny; cyclists의 자음군을 연습하세요."
+    },
+    {
+      "id": 30,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-laundry",
+      "groupId": null,
+      "category": "숙박시설 이용",
+      "question": "Guests who wish to use the laundry room will find it on the second floor. Washing machines and dryers are available from seven in the morning until ten at night. Please remove your clothes promptly after the cycle ends so other guests can use the equipment.",
+      "translation": "세탁실을 이용하려는 투숙객은 2층에서 찾을 수 있습니다. 세탁기와 건조기는 오전 7시부터 밤 10시까지 이용할 수 있습니다. 다른 투숙객이 장비를 이용하도록 세탁 과정이 끝나면 옷을 신속하게 꺼내 주세요.",
+      "guide": "층수와 운영 시간, 이용 예절을 차례로 읽으세요.",
+      "expressions": [
+        "laundry room — 세탁실",
+        "washing machines — 세탁기",
+        "remove promptly — 신속하게 꺼내다"
+      ],
+      "reading": "Guests who wish to use the laundry room will find it on the second floor. / Washing machines and dryers are available from seven in the morning until ten at night. / Please remove your clothes promptly after the cycle ends so other guests can use the equipment.",
+      "pronunciation": "LAUN-dry, PROMPT-ly, e-QUIP-ment; clothes의 끝소리에 주의하세요."
+    },
+    {
+      "id": 31,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-orientation",
+      "groupId": null,
+      "category": "신입 직원 안내",
+      "question": "Welcome to the marketing department. This morning, you will meet your team members and receive a brief introduction to our current projects. After lunch, a staff member will show you how to use the internal computer system. Please feel free to ask questions throughout the day.",
+      "translation": "마케팅 부서에 오신 것을 환영합니다. 오전에 팀원들을 만나 현재 프로젝트에 관한 간단한 소개를 받습니다. 점심 이후 직원이 사내 컴퓨터 시스템 사용 방법을 알려 줄 것입니다. 하루 동안 자유롭게 질문해 주세요.",
+      "guide": "오전과 오후 일정을 구분하고 환영 인사의 억양을 연습하세요.",
+      "expressions": [
+        "brief introduction — 간단한 소개",
+        "current projects — 현재 프로젝트",
+        "feel free to — 부담 없이 ~하다"
+      ],
+      "reading": "Welcome to the marketing department. / This morning, you will meet your team members and receive a brief introduction to our current projects. / After lunch, a staff member will show you how to use the internal computer system. / Please feel free to ask questions throughout the day.",
+      "pronunciation": "MAR-ket-ing, in-tro-DUC-tion, in-TER-nal; projects의 끝 자음을 살리세요."
+    },
+    {
+      "id": 32,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-tour",
+      "groupId": null,
+      "category": "관광 안내",
+      "question": "Before we begin our walking tour, please take a moment to check your belongings. We will visit three historic buildings and stop for a short break near the fountain. Please stay with the group and let your guide know if you need any assistance.",
+      "translation": "도보 투어를 시작하기 전에 잠시 소지품을 확인해 주세요. 역사적인 건물 세 곳을 방문하고 분수 근처에서 잠시 쉴 예정입니다. 일행과 함께 이동하고 도움이 필요하면 가이드에게 알려 주세요.",
+      "guide": "투어 일정과 안내 사항을 구분하고 숫자를 분명히 읽으세요.",
+      "expressions": [
+        "walking tour — 도보 투어",
+        "historic buildings — 역사적인 건물",
+        "need assistance — 도움이 필요하다"
+      ],
+      "reading": "Before we begin our walking tour, please take a moment to check your belongings. / We will visit three historic buildings and stop for a short break near the fountain. / Please stay with the group and let your guide know if you need any assistance.",
+      "pronunciation": "be-LONG-ings, his-TOR-ic, as-SIS-tance; three의 /θr/에 주의하세요."
+    },
+    {
+      "id": 33,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-recipe",
+      "groupId": null,
+      "category": "요리 프로그램",
+      "question": "Today on our cooking program, we will prepare a simple vegetable soup. First, chop the onions and carrots into small pieces. Next, cook them gently in a large pot before adding the remaining ingredients. The soup should simmer for about twenty minutes before it is ready to serve.",
+      "translation": "오늘 요리 프로그램에서는 간단한 채소 수프를 만들겠습니다. 먼저 양파와 당근을 작은 조각으로 써세요. 다음으로 큰 냄비에서 약하게 익힌 뒤 나머지 재료를 넣으세요. 수프는 먹기 전에 약 20분간 약한 불로 끓여야 합니다.",
+      "guide": "First와 Next로 이어지는 순서를 살리고 조리 동사를 명확히 읽으세요.",
+      "expressions": [
+        "chop into pieces — 조각으로 썰다",
+        "remaining ingredients — 나머지 재료",
+        "simmer — 약한 불로 끓이다"
+      ],
+      "reading": "Today on our cooking program, we will prepare a simple vegetable soup. / First, chop the onions and carrots into small pieces. / Next, cook them gently in a large pot before adding the remaining ingredients. / The soup should simmer for about twenty minutes before it is ready to serve.",
+      "pronunciation": "VEG-e-ta-ble, in-GRE-di-ents, SIM-mer; chop과 cook의 첫소리를 구분하세요."
+    },
+    {
+      "id": 34,
+      "type": 0,
+      "prep": 45,
+      "time": 45,
+      "bankId": "toeic-reading-service",
+      "groupId": null,
+      "category": "온라인 서비스 공지",
+      "question": "Our online payment system will be temporarily unavailable on Sunday morning while we install a software update. Customers can still browse products and save items to their shopping carts. Normal payment services are expected to resume by noon. We apologize for any inconvenience.",
+      "translation": "소프트웨어 업데이트 설치로 일요일 오전 온라인 결제 시스템을 일시적으로 이용할 수 없습니다. 고객은 상품을 둘러보고 장바구니에 저장할 수 있습니다. 정상 결제 서비스는 정오까지 재개될 예정입니다. 불편을 드려 죄송합니다.",
+      "guide": "이용 불가 기능과 가능한 기능을 대비하고 재개 시각을 강조하세요.",
+      "expressions": [
+        "temporarily unavailable — 일시적으로 이용 불가",
+        "browse products — 상품을 둘러보다",
+        "resume by noon — 정오까지 재개하다"
+      ],
+      "reading": "Our online payment system will be temporarily unavailable on Sunday morning while we install a software update. / Customers can still browse products and save items to their shopping carts. / Normal payment services are expected to resume by noon. / We apologize for any inconvenience.",
+      "pronunciation": "TEM-po-rar-i-ly, un-a-VAIL-a-ble, in-con-VEN-ience; noon의 긴 /uː/를 유지하세요."
     }
   ],
   "initialExamIds": [
