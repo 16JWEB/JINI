@@ -2117,7 +2117,90 @@
     ]
   }
 ];
-  const studyQuestions=records.map(q=>({id:q.studyId,examId:q.examId,category:q.category,type:q.type,topic:q.topic,en:q.en,ko:q.ko,hint:q.hint,expressions:q.expressions,foundation:q.foundation,answers:{basic:q.foundation.text,ilExpanded:q.answers.il.text,intermediate:q.answers.im.text,ih:q.answers.ih.text},answerTranslations:{il:q.answers.il.ko,im:q.answers.im.ko,ih:q.answers.ih.ko}}));
+  // Interview-style practice wording; preserve canonical exam prompts for saved mock sessions.
+  const interviewPrompts = {
+  "intro": [
+    "Let's start the interview. Please tell me a little about yourself. Where do you live, and what do you like to do in your free time?",
+    "인터뷰를 시작하겠습니다. 자기소개를 간단히 해 주세요. 어디에 살고 여가 시간에는 무엇을 하기 좋아하나요?"
+  ],
+  "routine": [
+    "I'd like to hear about your daily routine. What is a typical weekday like for you? Tell me what you usually do from morning to evening.",
+    "일상에 대해 듣고 싶습니다. 평소 평일 하루는 어떤가요? 아침부터 저녁까지 보통 하는 일을 이야기해 주세요."
+  ],
+  "workplace": [
+    "Let's talk about your workplace. Where do you work, and what is your office like? Tell me about your work and the people you work with.",
+    "직장에 대해 이야기해 봅시다. 어디에서 일하고 사무실은 어떤가요? 하는 일과 함께 일하는 사람들에 대해 말해 주세요."
+  ],
+  "work-break": [
+    "Think about your lunch break on a typical workday. What do you usually do during that time? Where do you go, and who do you spend it with?",
+    "평소 근무일의 점심시간을 떠올려 보세요. 보통 무엇을 하나요? 어디에 가고 누구와 시간을 보내나요?"
+  ],
+  "weekend": [
+    "Now tell me about your weekends. What do you normally do on Saturdays and Sundays? Walk me through your usual weekend.",
+    "이제 주말에 대해 이야기해 주세요. 토요일과 일요일에는 보통 무엇을 하나요? 평소 주말을 순서대로 설명해 주세요."
+  ],
+  "last-weekend": [
+    "Think back to last weekend. Tell me about something you did. Where did you go, who were you with, and how did you spend your time?",
+    "지난 주말을 떠올려 보세요. 했던 일을 이야기해 주세요. 어디에 갔고 누구와 함께했으며 어떻게 시간을 보냈나요?"
+  ],
+  "hobby": [
+    "I'd like to know about your hobbies. What do you enjoy doing in your free time? Tell me how you usually spend time on that hobby and why you like it.",
+    "취미에 대해 알고 싶습니다. 여가 시간에 무엇을 즐겨 하나요? 그 취미를 보통 어떻게 즐기고 왜 좋아하는지 말해 주세요."
+  ],
+  "music": [
+    "Let's talk about music. What kind of music do you enjoy listening to? When and where do you usually listen to it?",
+    "음악에 대해 이야기해 봅시다. 어떤 음악을 즐겨 듣나요? 보통 언제 어디에서 음악을 듣나요?"
+  ],
+  "favorite-food": [
+    "Tell me about one of your favorite foods. What does it taste like, and when do you usually eat it? Why do you enjoy it so much?",
+    "가장 좋아하는 음식 중 하나를 이야기해 주세요. 어떤 맛이고 보통 언제 먹나요? 왜 그렇게 좋아하나요?"
+  ],
+  "restaurant": [
+    "Think of a restaurant you visit often. Where is it, and what kind of food do you order there? Tell me what you like about the restaurant.",
+    "자주 방문하는 식당을 떠올려 보세요. 어디에 있고 어떤 음식을 주문하나요? 그 식당의 마음에 드는 점을 말해 주세요."
+  ],
+  "travel": [
+    "I'd like to hear about a trip you enjoyed. Where did you go, and who did you travel with? Tell me about the things you did during the trip.",
+    "즐거웠던 여행에 대해 듣고 싶습니다. 어디에 갔고 누구와 여행했나요? 여행 중 했던 일을 이야기해 주세요."
+  ],
+  "travel-problem": [
+    "Have you ever had a problem while traveling? Tell me about a specific time when something went wrong. What happened, and how did you deal with it?",
+    "여행 중 문제가 생긴 적이 있나요? 문제가 생겼던 구체적인 경험을 이야기해 주세요. 무슨 일이 있었고 어떻게 대처했나요?"
+  ],
+  "home": [
+    "Let's talk about your home. What kind of place do you live in? Describe your home and tell me which part of it you like best.",
+    "집에 대해 이야기해 봅시다. 어떤 곳에 살고 있나요? 집을 묘사하고 가장 좋아하는 공간을 이야기해 주세요."
+  ],
+  "neighborhood": [
+    "Tell me about the neighborhood where you live. What is it like? What kinds of places can you find there, and what do you like about the area?",
+    "살고 있는 동네에 대해 이야기해 주세요. 어떤 곳인가요? 어떤 시설이 있고 동네의 어떤 점을 좋아하나요?"
+  ],
+  "friend": [
+    "I'd like you to tell me about a close friend. How did you meet this person? Describe what your friend is like and how you keep in touch.",
+    "친한 친구에 대해 이야기해 주세요. 어떻게 만나게 되었나요? 친구의 성격과 어떻게 연락을 주고받는지 설명해 주세요."
+  ],
+  "meet-friends": [
+    "When you get together with your friends, what do you normally do? Tell me where you usually meet and how you spend your time together.",
+    "친구들과 만날 때 보통 무엇을 하나요? 주로 어디에서 만나고 함께 어떻게 시간을 보내는지 이야기해 주세요."
+  ],
+  "exercise": [
+    "Let's talk about staying active. What kind of exercise do you usually do? When do you do it, and how does it help you?",
+    "운동에 대해 이야기해 봅시다. 보통 어떤 운동을 하나요? 언제 하고 어떤 도움이 되나요?"
+  ],
+  "exercise-memory": [
+    "Tell me about a memorable time when you exercised outdoors. Where did you go, and what happened? Describe how you felt about the experience.",
+    "야외에서 운동했던 기억에 남는 경험을 이야기해 주세요. 어디에 갔고 무슨 일이 있었나요? 그 경험에 대한 느낌을 설명해 주세요."
+  ],
+  "shopping": [
+    "Now I'd like to ask you about shopping for clothes. Where do you usually shop? Tell me how you choose clothes and what kinds of clothes you like to buy.",
+    "이제 의류 쇼핑에 대해 묻겠습니다. 보통 어디에서 쇼핑하나요? 옷을 어떻게 고르고 어떤 종류의 옷을 사기 좋아하는지 말해 주세요."
+  ],
+  "shopping-problem": [
+    "Think of a time when you had to return or exchange something you bought. What was the problem with the item? Tell me what you did to solve the problem.",
+    "구매한 물건을 반품하거나 교환해야 했던 때를 떠올려 보세요. 물건에 어떤 문제가 있었나요? 문제를 해결하기 위해 한 일을 이야기해 주세요."
+  ]
+};
+  const studyQuestions=records.map(q=>({id:q.studyId,examId:q.examId,category:q.category,type:q.type,topic:q.topic,en:interviewPrompts[q.studyId]?.[0] || q.en,ko:interviewPrompts[q.studyId]?.[1] || q.ko,hint:q.hint,expressions:q.expressions,foundation:q.foundation,answers:{basic:q.foundation.text,ilExpanded:q.answers.il.text,intermediate:q.answers.im.text,ih:q.answers.ih.text},answerTranslations:{il:q.answers.il.ko,im:q.answers.im.ko,ih:q.answers.ih.ko}}));
   const examQuestions=records.map(q=>({id:q.examId,studyId:q.studyId,topic:q.topic,category:q.category,type:q.type,prompt:q.en,meaning:q.ko,...q.answers}));
   const examById=new Map(examQuestions.map(q=>[q.id,q]));
   window.JINI_OPIC_BANK={records,studyQuestions,examQuestions,legacyIds,surveyPacks,examById};
