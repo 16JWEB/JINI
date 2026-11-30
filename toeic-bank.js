@@ -1009,6 +1009,146 @@ window.JINI_TOEIC_BANK = {
           "카페 옆 야외 좌석 공간이에요. 어두운 앞치마를 입은 직원이 쟁반을 든 채 두 손님에게 케이크를 제공하고 있어요. 테이블에는 컵, 휴대전화, 작은 꽃병이 있어요. 더 뒤쪽에는 다른 사람이 책을 읽고 있어요."
         ]
       }
+    },
+    {
+      "id": 42,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/hotel-reception.svg",
+      "alt": "호텔 프런트 직원과 작은 카드를 주고받는 남성, 옆에서 기다리는 여성",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-hotel-reception",
+      "groupId": null,
+      "category": "호텔 프런트",
+      "guide": "카운터 앞뒤에 있는 인물의 위치부터 설명하고, 카드와 여행 가방처럼 눈에 보이는 단서를 덧붙이세요. 카드의 정확한 용도는 단정하지 않아도 됩니다.",
+      "expressions": [
+        "behind the front desk — 프런트 데스크 뒤에",
+        "hand a card to someone — 누군가에게 카드를 건네다",
+        "hold the handle of a suitcase — 여행 가방 손잡이를 잡다"
+      ],
+      "answers": {
+        "IL": [
+          "This is a hotel lobby. A woman is standing behind a desk. A man is taking a card from her. Another woman is standing next to him.",
+          "호텔 로비예요. 한 여성이 데스크 뒤에 서 있어요. 남성이 그녀에게서 카드를 받고 있어요. 또 다른 여성은 그의 옆에 서 있어요."
+        ],
+        "IM": [
+          "This picture shows a hotel reception area. A receptionist is handing a small card to a man with a backpack. He is holding the handle of a suitcase, and a woman with a shoulder bag is waiting beside him.",
+          "호텔 접수 공간을 보여주는 사진이에요. 프런트 직원이 배낭을 멘 남성에게 작은 카드를 건네고 있어요. 남성은 여행 가방 손잡이를 잡고 있고, 어깨에 가방을 멘 여성은 그의 옆에서 기다리고 있어요."
+        ],
+        "IH": [
+          "In this picture, two travelers appear to be checking in at a hotel. A receptionist behind a marble counter is handing a card to the man, who has a suitcase beside him. The other traveler is watching the interaction. Flowers and a computer are visible on the counter.",
+          "이 사진에서는 여행객 두 사람이 호텔에 체크인하는 것 같아요. 대리석 카운터 뒤의 프런트 직원이 옆에 여행 가방을 둔 남성에게 카드를 건네고 있어요. 다른 여행객은 그 모습을 보고 있어요. 카운터에는 꽃과 컴퓨터가 보여요."
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/bike-repair.svg",
+      "alt": "수리 거치대에 올려진 자전거를 정비하는 남성과 팔짱을 끼고 지켜보는 사람",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-bike-repair",
+      "groupId": null,
+      "category": "자전거 수리점",
+      "guide": "정비 중인 자전거와 작업자의 손동작을 중심으로 설명하고, 오른쪽 사람의 자세와 배경에 걸린 공구를 언급하세요.",
+      "expressions": [
+        "work on a bicycle — 자전거를 정비하다",
+        "fold one's arms — 팔짱을 끼다",
+        "hang on the wall — 벽에 걸려 있다"
+      ],
+      "answers": {
+        "IL": [
+          "A man is fixing a bicycle. Another man is watching him. There are many tools on the wall behind them.",
+          "한 남성이 자전거를 수리하고 있어요. 다른 남성은 그를 지켜보고 있어요. 두 사람 뒤쪽 벽에는 공구가 많이 있어요."
+        ],
+        "IM": [
+          "This picture was taken in a bicycle repair shop. A man wearing a cap is working on the rear wheel of a bicycle on a stand. On the right, another man is watching with his arms folded. Several tools are hanging on the wall.",
+          "자전거 수리점에서 찍은 사진이에요. 모자를 쓴 남성이 거치대에 올려진 자전거의 뒷바퀴 쪽을 정비하고 있어요. 오른쪽에서는 다른 남성이 팔짱을 끼고 지켜보고 있어요. 벽에는 여러 공구가 걸려 있어요."
+        ],
+        "IH": [
+          "The scene appears to be a bicycle workshop. A mechanic is concentrating on the gears near the rear wheel of a bicycle mounted on a repair stand. A customer wearing a backpack is observing him with his arms crossed. Spare wheels and hand tools are visible around the workshop.",
+          "자전거 작업장으로 보여요. 정비사가 수리 거치대에 고정된 자전거 뒷바퀴 근처의 기어에 집중하고 있어요. 배낭을 멘 손님은 팔짱을 낀 채 그를 지켜보고 있어요. 작업장 주변에는 여분의 바퀴와 수공구가 보여요."
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/flower-shop.svg",
+      "alt": "앞치마를 입고 꽃을 손질하는 직원과 분홍색 꽃다발을 들고 있는 여성",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-flower-shop",
+      "groupId": null,
+      "category": "꽃가게",
+      "guide": "두 인물의 손에 든 꽃과 행동을 구분하고, 주변의 다양한 꽃과 화분을 묘사하세요.",
+      "expressions": [
+        "arrange flowers — 꽃을 손질해 배치하다",
+        "hold a bouquet — 꽃다발을 들다",
+        "potted plants — 화분에 심은 식물"
+      ],
+      "answers": {
+        "IL": [
+          "Two women are in a flower shop. One woman is arranging flowers. The other is holding a bouquet. There are many flowers around them.",
+          "두 여성이 꽃가게에 있어요. 한 여성은 꽃을 손질하고 있어요. 다른 여성은 꽃다발을 들고 있어요. 주변에는 많은 꽃이 있어요."
+        ],
+        "IM": [
+          "This looks like a flower shop. A woman wearing an apron is arranging yellow flowers in a glass vase. Across the table, another woman is holding a bouquet of pink flowers. There are many plants and flowers near the window.",
+          "꽃가게처럼 보여요. 앞치마를 입은 여성이 유리 꽃병에 노란 꽃을 손질해 꽂고 있어요. 테이블 건너편에서는 다른 여성이 분홍색 꽃다발을 들고 있어요. 창문 근처에는 많은 식물과 꽃이 있어요."
+        ],
+        "IH": [
+          "A florist is arranging flowers at a wooden worktable, while a customer stands nearby holding a bouquet wrapped in paper. Different kinds of flowers are displayed in buckets and vases around the shop. Natural light is coming through the large windows behind them.",
+          "꽃가게 직원이 나무 작업대에서 꽃을 손질하고 있고 손님은 근처에서 종이로 포장된 꽃다발을 들고 서 있어요. 가게 곳곳에는 다양한 꽃이 양동이와 꽃병에 진열되어 있어요. 뒤쪽 큰 창문을 통해 자연광이 들어오고 있어요."
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "type": 1,
+      "prep": 45,
+      "time": 30,
+      "question": "Describe the picture in as much detail as you can.",
+      "translation": "사진을 가능한 한 자세하게 묘사하세요.",
+      "image": "assets/toeic/photos/beach-promenade.svg",
+      "alt": "바닷가 산책로를 걷는 두 사람과 벤치에 앉아 바다를 바라보는 남성",
+      "credit": "JINI · AI 생성 학습용 사진",
+      "source": "generated",
+      "bankId": "toeic-photo-beach-promenade",
+      "groupId": null,
+      "category": "해변 산책로",
+      "guide": "가까이 있는 두 사람의 행동과 복장을 설명한 뒤 오른쪽 벤치와 멀리 보이는 바다를 묘사하세요.",
+      "expressions": [
+        "walk along the promenade — 산책로를 따라 걷다",
+        "sit on a bench — 벤치에 앉다",
+        "look out toward the ocean — 바다 쪽을 바라보다"
+      ],
+      "answers": {
+        "IL": [
+          "Two people are walking near the beach. A man is sitting on a bench. I can see the ocean and some trees.",
+          "두 사람이 해변 근처를 걷고 있어요. 한 남성은 벤치에 앉아 있어요. 바다와 나무가 보여요."
+        ],
+        "IM": [
+          "This picture shows a seaside walkway. A man wearing sunglasses and a woman wearing a cap are walking together. On the right, a man in a hat is sitting on a bench facing the beach. There are people on the sand in the distance.",
+          "해변 산책로를 보여주는 사진이에요. 선글라스를 쓴 남성과 모자를 쓴 여성이 함께 걷고 있어요. 오른쪽에서는 모자를 쓴 남성이 해변 쪽을 향해 벤치에 앉아 있어요. 멀리 모래사장에는 사람들이 있어요."
+        ],
+        "IH": [
+          "In the foreground, two people are walking along a paved promenade beside the sea and appear to be talking. A man is seated on a bench overlooking the beach. A metal railing separates the walkway from the sand, and trees and distant buildings frame the coastal scene.",
+          "앞쪽에서는 두 사람이 바다 옆 포장된 산책로를 걸으며 이야기하는 것 같아요. 한 남성은 해변이 내려다보이는 벤치에 앉아 있어요. 금속 난간이 산책로와 모래사장을 구분하고 있고, 나무와 멀리 보이는 건물들이 해안 풍경을 둘러싸고 있어요."
+        ]
+      }
     }
   ],
   "initialExamIds": [
