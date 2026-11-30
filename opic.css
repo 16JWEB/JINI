@@ -241,3 +241,10 @@ button.op-hub-card:hover{transform:translateY(-2px);border-color:#aaa0f4}
  .op-record-stats>div{padding:10px 4px}
  #opic-records-section .op-card{padding:15px}
 }
+
+/* Shared bank filters and direct review actions. */
+.op-bank-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.op-bank-filters label{display:grid;gap:5px;min-width:0;font-weight:700;color:var(--ink)}
+.op-bank-filters select{width:100%;min-width:0;min-height:46px;padding:8px;border:1px solid #c8c0eb;border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
+.om-study-link{min-height:48px;max-width:100%;white-space:normal;margin-top:12px}
+@media(max-width:400px){.op-bank-filters{gap:8px}.op-bank-filters select{font-size:14px}.om-study-link{width:100%}}
