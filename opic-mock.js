@@ -3,18 +3,51 @@
   "use strict";
   const root = document.getElementById("opic-mock-root");
   const section = document.getElementById("opic-mock-section");
-  const baseQuestions = window.JINI_OPIC_MOCK_QUESTIONS;
+  const sharedBank = window.JINI_OPIC_BANK;
+  const baseQuestions = sharedBank ? sharedBank.legacyIds.map(id=>sharedBank.examById.get(id)) : window.JINI_OPIC_MOCK_QUESTIONS;
   if (!root || !section || !Array.isArray(baseQuestions) || baseQuestions.length !== 15) return;
   const packs = Array.isArray(window.JINI_OPIC_SURVEY_PACKS) ? window.JINI_OPIC_SURVEY_PACKS : [];
-  const surprise = window.JINI_OPIC_SURVEY_UNEXPECTED;
-  const bank = new Map([...baseQuestions, ...packs.flatMap(p=>p.questions), ...(surprise?[surprise]:[])].map(q=>[q.id,q]));
+  const surprise = sharedBank ? sharedBank.examById.get("unexpected-weather") : window.JINI_OPIC_SURVEY_UNEXPECTED;
+  const bank = sharedBank ? sharedBank.examById : new Map([...baseQuestions, ...packs.flatMap(p=>p.questions), ...(surprise?[surprise]:[])].map(q=>[q.id,q]));
   const byId = id => bank.get(id);
   function shuffled(items, random = Math.random) {
     const a=items.slice();
     for(let i=a.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}
     return a;
   }
+  function buildSharedExam(survey, random) {
+    const selected = shuffled(sharedBank.surveyPacks.filter(p=>survey.topics.includes(p.topic)),random);
+    const fallback = [
+      {slots:[["home","basic-home"],["neighborhood","basic-neighborhood"],["weekend","basic-routine","basic-weekend"]]},
+      {slots:[["hobby","basic-hobby"],["music","basic-music"],["memorable-weekend","basic-last-weekend"]]},
+      {slots:[["travel","basic-travel"],["travel-change"],["travel-problem","basic-travel-problem"]]},
+      {slots:[["basic-workplace"],["basic-work-break"],["basic-routine"]]},
+      {slots:[["basic-favorite-food"],["basic-restaurant"],["basic-hobby"]]},
+      {slots:[["basic-friend"],["basic-meet-friends"],["basic-last-weekend","basic-weekend"]]},
+      {slots:[["walk-1"],["basic-exercise","walk-2"],["basic-exercise-memory","walk-3"]]}
+    ];
+    const used = new Set();
+    const result = [];
+    function add(id){if(!bank.has(id)||used.has(id))return false;used.add(id);result.push(id);return true;}
+    add(survey.difficulty<=2 && random()<0.5?"basic-intro":"intro");
+    for(const pack of [...selected,...shuffled(fallback,random)]){
+      if(result.length>=10)break;
+      const local = new Set(used), group=[];
+      for(const slot of pack.slots){
+        const candidates=shuffled(slot.filter(id=>bank.has(id)&&!local.has(id)),random);
+        if(!candidates.length)break;
+        const id=candidates[0];group.push(id);local.add(id);
+      }
+      if(group.length===3)group.forEach(add);
+    }
+    ["roleplay-info","roleplay-change","roleplay-solution"].forEach(add);
+    const ending=survey.difficulty<=2?["unexpected","comparison","unexpected-weather"]:["comparison","unexpected","unexpected-weather"];
+    if(random()<0.5)ending.splice(1,2,ending[2],ending[1]);
+    for(const id of ending){if(result.length===15)break;add(id);}
+    return result;
+  }
   function buildExam(survey, random = Math.random) {
+    if(sharedBank)return buildSharedExam(survey,random);
     const chosen = shuffled(packs.filter(p=>survey.topics.includes(p.topic)),random);
     const general = [
       ["home","neighborhood","weekend"],
@@ -261,7 +294,7 @@
   const surveyGroups = [["여가 활동",2,["영화 보기","공연 보기","콘서트 보기","공원 가기","캠핑","해변 가기","카페 가기","쇼핑","TV 시청","게임","드라이브","박물관"]],["취미·관심사",1,["음악 감상","요리","독서","사진 촬영","악기 연주","글쓰기"]],["운동",1,["걷기","조깅","등산","자전거","수영","헬스","운동하지 않음"]],["휴가·출장",1,["국내 여행","해외 여행","집에서 보내는 휴가","국내 출장","해외 출장"]]];
   function surveyMarkup() {
     const radio = (name, label, items) => '<fieldset><legend>'+label+'</legend>'+items.map(v=>'<label class="om-survey-option"><input required type="radio" name="'+name+'" value="'+escape(v)+'"> '+escape(v)+'</label>').join("")+'</fieldset>';
-    return '<form id="om-survey"><div id="om-survey-step"><p class="om-step-label">STEP 1 / 2</p><h3 tabindex="-1" id="om-survey-title">Background Survey · 사전 설문</h3>'+radio("work","1. 직업",["직장인","자영업","일 경험 없음","기타"])+radio("student","2. 학생 여부",["학생","학생 아님"])+radio("home","3. 거주 형태",["혼자 거주","가족과 거주","친구와 거주","기숙사","기타"])+surveyGroups.map((g,i)=>'<fieldset><legend>'+(i+4)+'. '+g[0]+' (최소 '+g[1]+'개)</legend><div class="om-survey-grid">'+g[2].map(v=>'<label class="om-survey-option"><input type="checkbox" name="topic'+i+'" value="'+escape(v)+'"> '+escape(v)+'</label>').join("")+'</div></fieldset>').join("")+'<p id="om-survey-count" role="status">선택 0 / 최소 12개</p><p class="om-note">이 설문은 JINI 연습용이며 실제 시험의 전체 선택지를 그대로 복제한 것은 아닙니다. 현재 맞춤 출제 지원 주제: 영화 보기, 카페 가기, 음악 감상, 요리, 걷기, 국내 여행, 집에서 보내는 휴가. 그 외 선택지는 공통 문제로 보완해요.</p><button type="button" class="om-button om-primary om-step-button" data-mock="survey-next">다음 · 자기평가 →</button></div><div id="om-assessment-step" hidden><p class="om-step-label">STEP 2 / 2</p><h3 tabindex="-1" id="om-assessment-title">Self Assessment · 자기평가</h3><p class="om-note">현재 말하기 실력에 맞는 난이도를 선택하세요. 목표 등급과는 별개예요.</p><fieldset><legend>최초 난이도</legend><select id="om-difficulty-initial" aria-label="최초 난이도">'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'" '+(n===3?'selected':'')+'>'+n+'단계 · '+["단어 중심","짧은 문장","일상 설명","경험 설명","상세한 비교","복잡한 의견"][n-1]+'</option>').join("")+'</select></fieldset><p id="om-survey-summary" class="om-note"></p></div></form>';
+    return '<form id="om-survey"><div id="om-survey-step"><p class="om-step-label">STEP 1 / 2</p><h3 tabindex="-1" id="om-survey-title">Background Survey · 사전 설문</h3>'+radio("work","1. 직업",["직장인","자영업","일 경험 없음","기타"])+radio("student","2. 학생 여부",["학생","학생 아님"])+radio("home","3. 거주 형태",["혼자 거주","가족과 거주","친구와 거주","기숙사","기타"])+surveyGroups.map((g,i)=>'<fieldset><legend>'+(i+4)+'. '+g[0]+' (최소 '+g[1]+'개)</legend><div class="om-survey-grid">'+g[2].map(v=>'<label class="om-survey-option"><input type="checkbox" name="topic'+i+'" value="'+escape(v)+'"> '+escape(v)+'</label>').join("")+'</div></fieldset>').join("")+'<p id="om-survey-count" role="status">선택 0 / 최소 12개</p><p class="om-note">이 설문은 JINI 연습용이며 실제 시험의 전체 선택지를 그대로 복제한 것은 아닙니다. 현재 맞춤 출제 지원 주제: 영화 보기, 카페 가기, 음악 감상, 요리, 걷기, 국내 여행, 집에서 보내는 휴가· 쇼핑. 그 외 선택지는 공통 문제로 보완해요.</p><button type="button" class="om-button om-primary om-step-button" data-mock="survey-next">다음 · 자기평가 →</button></div><div id="om-assessment-step" hidden><p class="om-step-label">STEP 2 / 2</p><h3 tabindex="-1" id="om-assessment-title">Self Assessment · 자기평가</h3><p class="om-note">현재 말하기 실력에 맞는 난이도를 선택하세요. 목표 등급과는 별개예요.</p><fieldset><legend>최초 난이도</legend><select id="om-difficulty-initial" aria-label="최초 난이도">'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'" '+(n===3?'selected':'')+'>'+n+'단계 · '+["단어 중심","짧은 문장","일상 설명","경험 설명","상세한 비교","복잡한 의견"][n-1]+'</option>').join("")+'</select></fieldset><p id="om-survey-summary" class="om-note"></p></div></form>';
   }
   function readSurvey() {
     const form=root.querySelector("#om-survey");
@@ -326,7 +359,7 @@
       questions.map((q, i) => '<details class="om-review"><summary><span>' + String(i + 1).padStart(2, "0") + ' · ' + escape(q.topic) + '</span><strong>' + (state.answered[i] ? "연습 완료" : "건너뜀") + '</strong></summary><p lang="en" class="om-review-q">' + escape(questionText(q,i)[0]) + '</p><p class="om-note">' + escape(questionText(q,i)[1]) + '</p>' +
         (state.notes[i] ? '<div class="om-review-notes"><strong>내 답변 메모</strong><p>' + escape(state.notes[i]) + '</p></div>' : '') +
         (recordings.has(i) ? '<div class="om-audio"><strong>내 녹음</strong><audio controls preload="none" src="' + recordings.get(i) + '"></audio></div>' : '') +
-        '<div class="om-review-examples"><strong>IL 예시</strong><p lang="en">' + escape(q.il.text) + '</p><p class="om-note">' + escape(q.il.ko) + '</p><strong>IM 예시</strong><p lang="en">' + escape(q.im.text) + '</p><p class="om-note">' + escape(q.im.ko) + '</p><strong>IH 예시</strong><p lang="en">' + escape(q.ih.text) + '</p><p class="om-note">' + escape(q.ih.ko) + '</p></div></details>').join("") + '</div>';
+        '<div class="om-review-examples"><strong>IL 예시</strong><p lang="en">' + escape(q.il.text) + '</p><p class="om-note">' + escape(q.il.ko) + '</p><strong>IM 예시</strong><p lang="en">' + escape(q.im.text) + '</p><p class="om-note">' + escape(q.im.ko) + '</p><strong>IH 예시</strong><p lang="en">' + escape(q.ih.text) + '</p><p class="om-note">' + escape(q.ih.ko) + '</p>' + (q.studyId ? '<button type="button" class="om-button om-study-link" data-mock="study-question" data-value="' + escape(q.studyId) + '">이 문제 기초 답변 훈련으로 복습 →</button>' : "") + '</div></details>').join("") + '</div>';
   }
   function render() {
     stopSpeech();
@@ -415,6 +448,10 @@
     if (action === "start" && state.phase === "setup") { start(); return; }
     if (action === "restart") { if(state.unavailableExam && !window.confirm("기존 시험 기록을 새 시험으로 바꿀까요?")) return; restart(); return; }
     if (state.unavailableExam) return;
+    if (action === "study-question" && state.phase === "finished") {
+      if(typeof window.JINI_OPIC_OPEN_STUDY==="function")window.JINI_OPIC_OPEN_STUDY(button.dataset.value);
+      return;
+    }
     if (action === "difficulty") {
       if (state.phase !== "active" || state.index !== 7) return;
       state.difficulty = button.dataset.value;
