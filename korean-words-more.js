@@ -310,7 +310,7 @@
     }));
   }, []);
   const rows = rowEntries.map(function (entry) { return entry.row; });
-  // Individually written Korean examples and Vietnamese translations (batches 01–04).
+  // Individually written Korean examples and Vietnamese translations (batches 01–05).
   const curatedExamples = {
     "사원": ["우리 회사에 새로운 사원이 들어왔어요.","Công ty chúng tôi có nhân viên mới."],
     "동료": ["점심시간에 동료와 함께 식당에 갔어요.","Giờ nghỉ trưa, tôi đi ăn ở nhà hàng cùng đồng nghiệp."],
@@ -514,7 +514,58 @@
     "존중": ["서로 생각이 달라도 상대방의 의견을 존중해야 해요.","Dù suy nghĩ khác nhau, chúng ta vẫn nên tôn trọng ý kiến của nhau."],
     "신뢰": ["약속을 잘 지키는 사람은 다른 사람의 신뢰를 얻어요.","Người giữ lời hứa sẽ có được sự tin tưởng của người khác."],
     "책임": ["반려동물을 키우는 데에는 책임이 따릅니다.","Nuôi thú cưng đi kèm với trách nhiệm."],
-    "습관": ["자기 전에 책을 읽는 습관이 있어요.","Tôi có thói quen đọc sách trước khi đi ngủ."]
+    "습관": ["자기 전에 책을 읽는 습관이 있어요.","Tôi có thói quen đọc sách trước khi đi ngủ."],
+    // Batch 05: feelings, education, arts and digital devices.
+    "관심": ["한국 음식에 관심이 많아서 요리 수업을 듣고 있어요.","Tôi rất quan tâm đến ẩm thực Hàn Quốc nên đang theo học một lớp nấu ăn."],
+    "취향": ["친구와 저는 음악 취향이 비슷해요.","Tôi và bạn có gu âm nhạc khá giống nhau."],
+    "추억": ["이 사진을 보면 어린 시절의 추억이 떠올라요.","Mỗi khi nhìn bức ảnh này, tôi lại nhớ về những kỷ niệm thời thơ ấu."],
+    "목표": ["올해 제 목표는 한국어로 일상 대화를 할 수 있게 되는 거예요.","Mục tiêu của tôi trong năm nay là có thể trò chuyện hằng ngày bằng tiếng Hàn."],
+    "노력": ["매일 조금씩 공부한 노력이 좋은 결과로 이어졌어요.","Những nỗ lực học tập từng chút mỗi ngày đã mang lại kết quả tốt."],
+    "성공": ["오랜 준비 끝에 첫 가게를 여는 데 성공했어요.","Sau một thời gian dài chuẩn bị, tôi đã mở được cửa hàng đầu tiên của mình."],
+    "실패": ["이번 실패를 통해 무엇을 고쳐야 하는지 알게 됐어요.","Qua thất bại lần này, tôi đã hiểu mình cần cải thiện điều gì."],
+    "선택": ["여러 가지 방법 중에서 자신에게 맞는 것을 선택하세요.","Hãy chọn phương pháp phù hợp với mình trong số nhiều phương pháp khác nhau."],
+    "기대": ["다음 주에 갈 여행이 정말 기대돼요.","Tôi rất mong chờ chuyến du lịch vào tuần sau."],
+    "후회": ["바쁘다는 이유로 가족에게 자주 연락하지 않은 것을 후회해요.","Tôi hối tiếc vì đã không thường xuyên liên lạc với gia đình chỉ vì bận rộn."],
+    "강의": ["오늘 강의에서는 한국의 전통문화에 대해 배웠어요.","Trong bài giảng hôm nay, tôi đã học về văn hóa truyền thống của Hàn Quốc."],
+    "강사": ["강사가 어려운 문법을 쉬운 예문으로 설명해 줬어요.","Giảng viên đã giải thích ngữ pháp khó bằng những câu ví dụ dễ hiểu."],
+    "수강생": ["이 한국어 수업에는 베트남에서 온 수강생이 많아요.","Lớp tiếng Hàn này có nhiều học viên đến từ Việt Nam."],
+    "학기": ["이번 학기에는 아침 수업이 세 개나 있어요.","Học kỳ này tôi có tới ba lớp học buổi sáng."],
+    "학점": ["졸업하려면 이번 학기에 여섯 학점을 더 이수해야 해요.","Để tốt nghiệp, tôi phải hoàn thành thêm sáu tín chỉ trong học kỳ này."],
+    "시험지": ["시험을 시작하기 전에 시험지에 이름을 적으세요.","Hãy ghi tên vào đề thi trước khi bắt đầu làm bài."],
+    "성적": ["지난 학기보다 성적이 많이 올랐어요.","Kết quả học tập của tôi đã cải thiện đáng kể so với học kỳ trước."],
+    "점수": ["이번 한국어 시험에서는 지난번보다 높은 점수를 받았어요.","Trong kỳ thi tiếng Hàn lần này, tôi đạt điểm cao hơn lần trước."],
+    "합격": ["친구가 운전면허 시험에 합격했다는 소식을 들었어요.","Tôi nghe tin bạn mình đã thi đỗ kỳ thi bằng lái xe."],
+    "불합격": ["첫 시험에서는 불합격했지만 다음 시험을 다시 준비하고 있어요.","Tôi đã thi trượt lần đầu nhưng đang chuẩn bị lại cho kỳ thi tiếp theo."],
+    "장학금": ["동생이 장학금을 받아서 학비 부담을 줄일 수 있었어요.","Em tôi nhận được học bổng nên có thể giảm bớt gánh nặng học phí."],
+    "등록금": ["다음 학기 등록금은 이달 말까지 내야 해요.","Phải đóng học phí của học kỳ tới trước cuối tháng này."],
+    "졸업": ["대학교를 졸업한 뒤 한국에서 일하고 싶어요.","Sau khi tốt nghiệp đại học, tôi muốn làm việc ở Hàn Quốc."],
+    "입학": ["우리 아이는 내년에 초등학교에 입학해요.","Con tôi sẽ vào học tiểu học vào năm sau."],
+    "전공": ["대학교에서 어떤 전공을 선택했어요?","Bạn đã chọn chuyên ngành nào ở trường đại học?"],
+    "교재": ["수업에 필요한 교재를 미리 준비했어요.","Tôi đã chuẩn bị trước giáo trình cần thiết cho buổi học."],
+    "참고서": ["이 참고서는 문법 설명이 자세해서 혼자 공부하기 좋아요.","Cuốn sách tham khảo này giải thích ngữ pháp chi tiết nên rất phù hợp để tự học."],
+    "연습문제": ["오늘 배운 내용을 복습하려고 연습문제를 풀었어요.","Tôi làm bài tập luyện để ôn lại nội dung đã học hôm nay."],
+    "과제": ["이번 주 금요일까지 과제를 제출해야 해요.","Tôi phải nộp bài tập trước hoặc vào thứ Sáu tuần này."],
+    "연구": ["그 교수님은 한국어를 배우는 외국인들의 학습 방법을 연구해요.","Vị giáo sư ấy nghiên cứu phương pháp học tiếng Hàn của người nước ngoài."],
+    "실험": ["과학 시간에 물의 온도에 따른 변화를 알아보는 실험을 했어요.","Trong giờ khoa học, chúng tôi làm thí nghiệm tìm hiểu sự thay đổi của nước theo nhiệt độ."],
+    "관찰": ["아이들은 화분에 심은 씨앗이 자라는 모습을 관찰했어요.","Các em nhỏ quan sát quá trình hạt giống gieo trong chậu nảy mầm và phát triển."],
+    "토론": ["수업 시간에 환경 보호를 주제로 토론을 했어요.","Trong giờ học, chúng tôi thảo luận về chủ đề bảo vệ môi trường."],
+    "작품": ["미술관에서 제가 좋아하는 화가의 작품을 봤어요.","Tại bảo tàng mỹ thuật, tôi đã xem tác phẩm của họa sĩ mình yêu thích."],
+    "전시회": ["주말에 친구와 사진 전시회에 다녀왔어요.","Cuối tuần tôi cùng bạn đi xem triển lãm ảnh."],
+    "공연": ["공연이 시작되기 전에 휴대폰을 무음으로 바꿨어요.","Tôi chuyển điện thoại sang chế độ im lặng trước khi buổi biểu diễn bắt đầu."],
+    "무대": ["가수가 무대에 올라오자 사람들이 박수를 쳤어요.","Khi ca sĩ bước lên sân khấu, mọi người vỗ tay."],
+    "관객": ["영화가 끝나고 관객들이 하나둘 극장을 나갔어요.","Sau khi phim kết thúc, khán giả lần lượt rời rạp."],
+    "연주": ["동생의 피아노 연주를 듣고 감동했어요.","Tôi rất xúc động khi nghe em mình chơi đàn piano."],
+    "악기": ["어렸을 때부터 여러 가지 악기를 배우고 싶었어요.","Từ nhỏ tôi đã muốn học chơi nhiều loại nhạc cụ."],
+    "노트북": ["카페에 노트북을 가져가서 과제를 했어요.","Tôi mang máy tính xách tay đến quán cà phê để làm bài tập."],
+    "데스크톱": ["집에서는 큰 화면을 사용할 수 있는 데스크톱으로 작업해요.","Ở nhà tôi làm việc bằng máy tính để bàn có thể dùng màn hình lớn."],
+    "모니터": ["모니터가 너무 밝아서 밝기를 조금 낮췄어요.","Màn hình quá sáng nên tôi đã giảm độ sáng một chút."],
+    "마우스": ["무선 마우스의 배터리가 다 된 것 같아요.","Có vẻ chuột không dây đã hết pin."],
+    "프린터": ["프린터에 종이가 없어서 문서를 출력하지 못했어요.","Máy in hết giấy nên tôi không in được tài liệu."],
+    "복사기": ["회의 자료를 열 부 준비하려고 복사기를 사용했어요.","Tôi dùng máy photocopy để chuẩn bị mười bản tài liệu cho cuộc họp."],
+    "스캐너": ["종이로 된 계약서를 스캐너로 읽어 파일로 저장했어요.","Tôi dùng máy quét để số hóa bản hợp đồng giấy rồi lưu thành tệp."],
+    "파일": ["중요한 파일을 실수로 삭제하지 않도록 조심하세요.","Hãy cẩn thận để không vô tình xóa những tệp quan trọng."],
+    "폴더": ["여행 사진을 날짜별로 폴더에 정리했어요.","Tôi sắp xếp ảnh du lịch vào các thư mục theo ngày."],
+    "첨부파일": ["이메일을 보내기 전에 첨부파일이 맞는지 확인했어요.","Trước khi gửi email, tôi kiểm tra xem tệp đính kèm có đúng không."]
   };
   const exampleTemplates = [
     [
