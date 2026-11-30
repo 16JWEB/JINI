@@ -1,0 +1,146 @@
+/* Korean entry point only. Keep the shared English layout and storage code unchanged. */
+@media (max-width: 900px) {
+  html[data-jini-mode="korean"] .word-card {
+    grid-template-columns: minmax(0, 1fr) 44px;
+    gap: 10px 12px;
+    padding: 15px;
+  }
+  html[data-jini-mode="korean"] .word-primary,
+  html[data-jini-mode="korean"] .word-meaning {
+    grid-column: 1;
+    min-width: 0;
+    padding-left: 0;
+    border-left: 0;
+  }
+  html[data-jini-mode="korean"] .word-example {
+    grid-column: 1 / -1;
+    min-width: 0;
+    padding-top: 10px;
+    border-top: 1px solid #eeedf5;
+  }
+  html[data-jini-mode="korean"] .word-card .play-button {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: start;
+    width: 44px;
+    height: 44px;
+  }
+  html[data-jini-mode="korean"] :is(.word-title, .word-meaning, .word-pronunciation, .word-example,
+    .player-word, .player-ipa, .player-pronunciation-vi, .player-meaning, .player-example,
+    .player-example-translation, .player-other-senses, .player-example-extra) {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  html[data-jini-mode="korean"] .word-title { font-size: 19px; line-height: 1.5; word-break: keep-all; }
+  html[data-jini-mode="korean"] .word-meaning { font-size: 15px; line-height: 1.6; }
+  html[data-jini-mode="korean"] :is(.word-pronunciation-vi, .word-ipa, .word-meaning-label, .example-label) {
+    font-size: 12px;
+    line-height: 1.55;
+    color: #62647a;
+  }
+  html[data-jini-mode="korean"] .example-en { display: block; font-size: 15px; line-height: 1.75; word-break: keep-all; }
+  html[data-jini-mode="korean"] .example-translation { font-size: 14px; line-height: 1.7; color: #55586e; margin-top: 7px; }
+  html[data-jini-mode="korean"] :is(.word-meaning-extra, .word-extra-example) { font-size: 13px; line-height: 1.65; }
+}
+
+@media (max-width: 760px) {
+  html[data-jini-mode="korean"] {
+    --mobile-player-dock-height: 76px;
+    scroll-padding-bottom: calc(var(--mobile-nav-height) + var(--page-bottom-gap) + env(safe-area-inset-bottom, 0px));
+  }
+  html[data-jini-mode="korean"]:has(.player-section:not([hidden])) {
+    scroll-padding-bottom: calc(var(--mobile-nav-height) + var(--mobile-player-dock-height) + var(--page-bottom-gap) + env(safe-area-inset-bottom, 0px));
+  }
+  html[data-jini-mode="korean"] .main-content {
+    min-width: 0;
+    padding-left: max(14px, env(safe-area-inset-left, 0px));
+    padding-right: max(14px, env(safe-area-inset-right, 0px));
+  }
+  html[data-jini-mode="korean"] .sidebar {
+    height: calc(var(--mobile-nav-height) + env(safe-area-inset-bottom, 0px));
+    padding-bottom: calc(5px + env(safe-area-inset-bottom, 0px));
+  }
+  html[data-jini-mode="korean"] #korean-study-menu { overscroll-behavior-x: contain; }
+  html[data-jini-mode="korean"] #korean-study-menu .nav-item:not(.practice-menu-child) {
+    width: 76px !important;
+    min-width: 76px !important;
+    font-size: 11px !important;
+  }
+  html[data-jini-mode="korean"] #korean-study-menu .practice-menu-toggle {
+    position: static;
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+  }
+  html[data-jini-mode="korean"] #korean-study-menu .practice-menu-children {
+    bottom: calc(var(--mobile-nav-height) + env(safe-area-inset-bottom, 0px));
+    max-height: min(65dvh, 460px);
+    overscroll-behavior-y: contain;
+  }
+  html[data-jini-mode="korean"] :is(.topbar-start, .study-hub-copy) { min-width: 0; overflow-wrap: anywhere; }
+  html[data-jini-mode="korean"] .study-hub-card { min-width: 0; }
+  html[data-jini-mode="korean"] .study-hub-copy small { font-size: 13px; }
+  html[data-jini-mode="korean"] .search-box { height: auto; min-height: 48px; }
+  html[data-jini-mode="korean"] .search-box input { min-width: 0; font-size: 16px; }
+  html[data-jini-mode="korean"] .search-clear { flex-basis: 44px; width: 44px; height: 44px; }
+  html[data-jini-mode="korean"] .search-box kbd { display: none; }
+  html[data-jini-mode="korean"] :is(.bookmark-button, .bookmark-link, .filter-chip, .player-mode-button,
+    .player-item-select, .page-button, .page-select, .player-level, .study-sync-link) {
+    min-height: 44px;
+    font-size: 13px;
+  }
+  html[data-jini-mode="korean"] :is(.player-item-select, .page-select) { font-size: 16px; max-width: 100%; }
+  html[data-jini-mode="korean"] .page-button { min-width: 44px; }
+  html[data-jini-mode="korean"] .bookmark-entry { max-width: 100%; min-width: 0; }
+  html[data-jini-mode="korean"] .bookmark-link { min-width: 0; overflow-wrap: anywhere; white-space: normal; }
+  html[data-jini-mode="korean"] .bookmark-remove { flex: 0 0 44px; width: 44px; height: 44px; }
+  html[data-jini-mode="korean"] .vocabulary-item-navigation .player-item-select { width: 100%; }
+  html[data-jini-mode="korean"] .player-card { min-width: 0; padding: 18px 14px; }
+  html[data-jini-mode="korean"] .player-card-top { flex-wrap: wrap; align-items: center; gap: 8px; }
+  html[data-jini-mode="korean"] .player-progress-tools { flex: 1 1 170px; flex-wrap: wrap; justify-content: flex-end; gap: 7px; }
+  html[data-jini-mode="korean"] .player-progress { font-size: 12px; overflow-wrap: anywhere; }
+  html[data-jini-mode="korean"] #player-item-select { width: min(100%, 165px); min-width: 0; }
+  html[data-jini-mode="korean"] .player-word { font-size: clamp(24px, 6vw, 34px); line-height: 1.45; letter-spacing: -.5px; word-break: keep-all; }
+  html[data-jini-mode="korean"] .player-ipa { color: #62647a; font-size: 13px; line-height: 1.6; }
+  html[data-jini-mode="korean"] .player-meaning { font-size: 16px; line-height: 1.6; }
+  html[data-jini-mode="korean"] .player-example { font-size: 16px; line-height: 1.75; word-break: keep-all; padding: 14px 12px; }
+  html[data-jini-mode="korean"] .player-example-translation { font-size: 15px; line-height: 1.7; color: #55586e; }
+  html[data-jini-mode="korean"] .player-controls-dock {
+    bottom: calc(var(--mobile-nav-height) + env(safe-area-inset-bottom, 0px));
+    padding: 9px max(12px, env(safe-area-inset-right, 0px)) 9px max(12px, env(safe-area-inset-left, 0px));
+  }
+  html[data-jini-mode="korean"] .player-controls { width: 100%; max-width: 420px; margin: 0 auto; gap: 7px; }
+  html[data-jini-mode="korean"] .player-controls .control-button { min-height: 44px; }
+  html[data-jini-mode="korean"] .player-controls .control-button.secondary { flex: 0 0 44px; width: 44px; }
+  html[data-jini-mode="korean"] .player-controls .control-button.primary { flex: 1 1 auto; min-width: 0; padding: 0 6px; white-space: nowrap; font-size: 14px; }
+  html[data-jini-mode="korean"] .player-status { font-size: 12px; line-height: 1.5; overflow-wrap: anywhere; }
+  html[data-jini-mode="korean"] #korean-game-section :is(.kg-quiz-card, .kg-finish, .kg-summary > div,
+    .kg-mode-text, .kg-quiz-top, .kg-question-word, .kg-choice, .kg-feedback, .kg-tip,
+    .kg-example, .kg-analysis, .kg-record-area) { min-width: 0; overflow-wrap: anywhere; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  html[data-jini-mode="korean"] #korean-game-section .kg-summary strong { font-size: clamp(15px, 4vw, 20px); }
+  html[data-jini-mode="korean"] #korean-game-section .kg-quiz-top { flex-wrap: wrap; gap: 6px; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-question-word { font-size: clamp(20px, 5vw, 28px); }
+  html[data-jini-mode="korean"] #korean-game-section .kg-choices { grid-template-columns: minmax(0, 1fr); }
+  html[data-jini-mode="korean"] #korean-game-section .kg-choice { font-size: 15px; min-height: 56px; line-height: 1.6; }
+  html[data-jini-mode="korean"] #korean-game-section :is(.kg-btn, .kg-dialog-listen, .kg-word-card-play) { min-height: 44px; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-word-card-play { width: 44px; height: 44px; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-dialog-listen { flex: 0 0 66px; min-width: 66px; align-self: center; }
+  html[data-jini-mode="korean"] #korean-game-section :is(.kg-example-text, .kg-example-translation) { font-size: 15px; line-height: 1.75; overflow-wrap: anywhere; }
+  html[data-jini-mode="korean"] #kg-word-typing { min-width: 0; max-width: 100%; font-size: 16px; }
+  html[data-jini-mode="korean"] #korean-game-section audio { width: 100%; max-width: 100%; }
+  html[data-jini-mode="korean"] .jsy-buttons > * { min-width: 0; overflow-wrap: anywhere; }
+  html[data-jini-mode="korean"] .jst-switch button { min-height: 44px; }
+  html[data-jini-mode="korean"] .toast { max-width: calc(100% - 24px); overflow-wrap: anywhere; bottom: calc(var(--mobile-nav-height) + 12px + env(safe-area-inset-bottom, 0px)); }
+  html[data-jini-mode="korean"]:has(.player-section:not([hidden])) .toast { bottom: calc(var(--mobile-nav-height) + var(--mobile-player-dock-height) + 12px + env(safe-area-inset-bottom, 0px)); }
+}
+
+@media (max-width: 360px) {
+  html[data-jini-mode="korean"] .word-card { padding: 12px; gap: 8px; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-quiz-card { padding: 13px; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-dialog-choice-row { flex-direction: column; gap: 5px; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-dialog-listen { flex: 0 0 auto; width: 100%; }
+  html[data-jini-mode="korean"] .jsy-buttons { grid-template-columns: minmax(0, 1fr); }
+}
