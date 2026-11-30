@@ -1149,6 +1149,924 @@ window.JINI_TOEIC_BANK = {
           "앞쪽에서는 두 사람이 바다 옆 포장된 산책로를 걸으며 이야기하는 것 같아요. 한 남성은 해변이 내려다보이는 벤치에 앉아 있어요. 금속 난간이 산책로와 모래사장을 구분하고 있고, 나무와 멀리 보이는 건물들이 해안 풍경을 둘러싸고 있어요."
         ]
       }
+    },
+    {
+      "id": 46,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-commuting-1",
+      "groupId": "response-commuting",
+      "groupOrder": 1,
+      "category": "교통·출퇴근",
+      "scenario": "Imagine that a transportation company is surveying people about their daily travel habits.",
+      "scenarioTranslation": "교통 회사가 사람들의 일상적인 이동 습관을 조사한다고 가정하세요.",
+      "question": "How do you usually get to work or school?",
+      "translation": "보통 직장이나 학교에 어떻게 가나요?",
+      "guide": "교통수단을 먼저 말하고 이동 시간이나 편리한 점을 덧붙이세요.",
+      "expressions": [
+        "take the subway — 지하철을 타다",
+        "commute — 통근하다",
+        "rush hour — 출퇴근 혼잡 시간"
+      ],
+      "answers": {
+        "IL": [
+          "I usually take the subway.",
+          "보통 지하철을 타요."
+        ],
+        "IM": [
+          "I take the subway and walk about ten minutes to my office.",
+          "지하철을 타고 사무실까지 약 10분 걸어요."
+        ],
+        "IH": [
+          "I commute by subway because the travel time is fairly predictable, even during rush hour.",
+          "출퇴근 혼잡 시간에도 이동 시간이 비교적 예측 가능해서 지하철로 출퇴근해요."
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-commuting-2",
+      "groupId": "response-commuting",
+      "groupOrder": 2,
+      "category": "교통·출퇴근",
+      "scenario": "Imagine that a transportation company is surveying people about their daily travel habits.",
+      "scenarioTranslation": "교통 회사가 사람들의 일상적인 이동 습관을 조사한다고 가정하세요.",
+      "question": "When was the last time you used a taxi, and where did you go?",
+      "translation": "마지막으로 택시를 탄 때는 언제이며 어디에 갔나요?",
+      "guide": "과거 시점과 목적지를 모두 말하세요.",
+      "expressions": [
+        "last Friday — 지난 금요일",
+        "take a taxi — 택시를 타다",
+        "heavy luggage — 무거운 짐"
+      ],
+      "answers": {
+        "IL": [
+          "I took a taxi last Friday. I went to the station.",
+          "지난 금요일에 택시를 탔어요. 역에 갔어요."
+        ],
+        "IM": [
+          "Last Friday, I took a taxi to the train station because I had heavy luggage.",
+          "지난 금요일에 짐이 무거워서 기차역까지 택시를 탔어요."
+        ],
+        "IH": [
+          "I last took a taxi on Friday evening to get to the station before my train departed.",
+          "마지막으로 금요일 저녁에 기차가 출발하기 전에 역에 도착하려고 택시를 탔어요."
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-commuting-3",
+      "groupId": "response-commuting",
+      "groupOrder": 3,
+      "category": "교통·출퇴근",
+      "scenario": "Imagine that a transportation company is surveying people about their daily travel habits.",
+      "scenarioTranslation": "교통 회사가 사람들의 일상적인 이동 습관을 조사한다고 가정하세요.",
+      "question": "What would encourage you to use public transportation more often?",
+      "translation": "무엇이 대중교통을 더 자주 이용하게 만들까요?",
+      "guide": "개선점 하나를 고르고 현재 불편과 개선 효과를 연결하세요.",
+      "expressions": [
+        "run more frequently — 더 자주 운행하다",
+        "waiting time — 대기 시간",
+        "reliable service — 믿을 만한 운행 서비스"
+      ],
+      "answers": {
+        "IL": [
+          "More buses would help. Sometimes I wait a long time. I would take the bus more often if it came sooner.",
+          "버스가 더 많으면 좋겠어요. 가끔 오래 기다려요. 버스가 더 빨리 온다면 더 자주 탈 거예요."
+        ],
+        "IM": [
+          "I would use public transportation more often if buses ran more frequently in the evening. I sometimes wait twenty minutes after work, so shorter waiting times would make buses more convenient.",
+          "저녁에 버스가 더 자주 운행한다면 대중교통을 더 자주 이용할 거예요. 퇴근 후 가끔 20분을 기다리기 때문에 대기 시간이 줄면 버스가 더 편리할 거예요."
+        ],
+        "IH": [
+          "Reliable evening service would make the biggest difference for me. If buses arrived every ten minutes instead of twenty, I could leave work without constantly checking the schedule. That would make public transportation a more attractive alternative to driving.",
+          "믿을 만한 저녁 운행이 가장 큰 차이를 만들 거예요. 버스가 20분 대신 10분마다 온다면 계속 시간표를 확인하지 않고 퇴근할 수 있어요. 그러면 대중교통이 운전보다 더 매력적인 대안이 될 거예요."
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-shopping-1",
+      "groupId": "response-shopping",
+      "groupOrder": 1,
+      "category": "온라인 쇼핑",
+      "scenario": "Imagine that an online retailer is asking customers about their shopping habits.",
+      "scenarioTranslation": "온라인 판매업체가 고객의 쇼핑 습관에 관해 질문한다고 가정하세요.",
+      "question": "What kinds of products do you usually buy online?",
+      "translation": "보통 어떤 종류의 상품을 온라인으로 구매하나요?",
+      "guide": "상품 종류를 말하고 한 가지 구체적인 예를 덧붙이세요.",
+      "expressions": [
+        "household items — 생활용품",
+        "laundry detergent — 세탁 세제",
+        "bulky items — 부피가 큰 물건"
+      ],
+      "answers": {
+        "IL": [
+          "I usually buy household items online.",
+          "보통 생활용품을 온라인으로 사요."
+        ],
+        "IM": [
+          "I mainly order household items, such as laundry detergent and paper towels, online.",
+          "주로 세탁 세제와 종이 타월 같은 생활용품을 온라인으로 주문해요."
+        ],
+        "IH": [
+          "I tend to order everyday household supplies online, particularly bulky items that are inconvenient to carry home.",
+          "주로 집까지 들고 오기 불편한 부피 큰 생활용품을 온라인으로 주문하는 편이에요."
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-shopping-2",
+      "groupId": "response-shopping",
+      "groupOrder": 2,
+      "category": "온라인 쇼핑",
+      "scenario": "Imagine that an online retailer is asking customers about their shopping habits.",
+      "scenarioTranslation": "온라인 판매업체가 고객의 쇼핑 습관에 관해 질문한다고 가정하세요.",
+      "question": "Do you read customer reviews before buying something online? Why or why not?",
+      "translation": "온라인에서 물건을 사기 전에 고객 후기를 읽나요? 그 이유는 무엇인가요?",
+      "guide": "Yes 또는 No에 이어 실제 이유를 짧게 말하세요.",
+      "expressions": [
+        "customer reviews — 고객 후기",
+        "check the quality — 품질을 확인하다",
+        "product description — 상품 설명"
+      ],
+      "answers": {
+        "IL": [
+          "Yes, I do. Reviews help me choose good products.",
+          "네, 읽어요. 후기는 좋은 제품을 고르는 데 도움이 돼요."
+        ],
+        "IM": [
+          "Yes. I read reviews to check the quality before I spend my money.",
+          "네. 돈을 쓰기 전에 품질을 확인하려고 후기를 읽어요."
+        ],
+        "IH": [
+          "Yes. Reviews from actual buyers often reveal problems that aren't mentioned in the product description.",
+          "네. 실제 구매자 후기는 상품 설명에 나오지 않은 문제점을 알려 주는 경우가 많아요."
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-shopping-3",
+      "groupId": "response-shopping",
+      "groupOrder": 3,
+      "category": "온라인 쇼핑",
+      "scenario": "Imagine that an online retailer is asking customers about their shopping habits.",
+      "scenarioTranslation": "온라인 판매업체가 고객의 쇼핑 습관에 관해 질문한다고 가정하세요.",
+      "question": "Would you prefer free delivery or a discount on the product when shopping online? Why?",
+      "translation": "온라인 쇼핑을 할 때 무료 배송과 상품 할인 중 어느 쪽을 선호하며 왜 그런가요?",
+      "guide": "혜택 하나를 선택하고 평소 구매 습관과 연결하세요.",
+      "expressions": [
+        "free delivery — 무료 배송",
+        "place an order — 주문하다",
+        "total cost — 총비용"
+      ],
+      "answers": {
+        "IL": [
+          "I prefer free delivery. I often buy small things online. Shipping can be expensive, so free delivery helps me save money.",
+          "무료 배송을 선호해요. 온라인으로 작은 물건을 자주 사요. 배송비가 비쌀 수 있어서 무료 배송은 돈을 아끼는 데 도움이 돼요."
+        ],
+        "IM": [
+          "I would choose free delivery because I often place small orders. For example, a five-dollar delivery fee on a ten-dollar item is quite high. Free shipping keeps the total cost reasonable.",
+          "소액 주문을 자주 해서 무료 배송을 선택할 거예요. 예를 들어 10달러 상품에 배송비 5달러는 꽤 비싸요. 무료 배송은 총비용을 적당하게 유지해 줘요."
+        ],
+        "IH": [
+          "For my usual shopping habits, free delivery would be more valuable. I frequently order inexpensive essentials, and separate shipping charges add up over time. A discount might be better for an expensive item, but free shipping would benefit me more consistently.",
+          "제 평소 쇼핑 습관에는 무료 배송이 더 가치 있을 거예요. 저렴한 필수품을 자주 주문하고 개별 배송비는 시간이 지나면서 쌓여요. 비싼 물건에는 할인이 나을 수도 있지만 무료 배송이 더 꾸준히 도움이 될 거예요."
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-exercise-1",
+      "groupId": "response-exercise",
+      "groupOrder": 1,
+      "category": "운동",
+      "scenario": "Imagine that a local fitness center is collecting information about exercise habits.",
+      "scenarioTranslation": "지역 체육시설이 운동 습관에 관한 정보를 수집한다고 가정하세요.",
+      "question": "How many days a week do you usually exercise?",
+      "translation": "보통 일주일에 며칠 운동하나요?",
+      "guide": "일수를 먼저 답하고 운동 종류를 덧붙이세요.",
+      "expressions": [
+        "three days a week — 일주일에 3일",
+        "lift weights — 웨이트 트레이닝을 하다",
+        "stay active — 활동적으로 지내다"
+      ],
+      "answers": {
+        "IL": [
+          "I exercise three days a week.",
+          "일주일에 3일 운동해요."
+        ],
+        "IM": [
+          "I exercise three days a week, usually by walking or lifting weights.",
+          "일주일에 3일 운동하는데 보통 걷거나 웨이트 트레이닝을 해요."
+        ],
+        "IH": [
+          "I try to stay active at least three days a week, mainly through walking and strength training.",
+          "주로 걷기와 근력 운동을 통해 적어도 일주일에 3일은 활동적으로 지내려고 해요."
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-exercise-2",
+      "groupId": "response-exercise",
+      "groupOrder": 2,
+      "category": "운동",
+      "scenario": "Imagine that a local fitness center is collecting information about exercise habits.",
+      "scenarioTranslation": "지역 체육시설이 운동 습관에 관한 정보를 수집한다고 가정하세요.",
+      "question": "Where do you prefer to exercise?",
+      "translation": "어디에서 운동하는 것을 선호하나요?",
+      "guide": "장소와 그곳의 장점을 말하세요.",
+      "expressions": [
+        "at the gym — 헬스장에서",
+        "exercise equipment — 운동 기구",
+        "regardless of — ~에 상관없이"
+      ],
+      "answers": {
+        "IL": [
+          "I prefer to exercise at the gym.",
+          "헬스장에서 운동하는 것을 선호해요."
+        ],
+        "IM": [
+          "I prefer the gym because it has different kinds of exercise equipment.",
+          "여러 종류의 운동 기구가 있어서 헬스장을 선호해요."
+        ],
+        "IH": [
+          "I prefer a gym near my home because I can exercise regardless of the weather.",
+          "날씨에 상관없이 운동할 수 있어서 집 근처 헬스장을 선호해요."
+        ]
+      }
+    },
+    {
+      "id": 54,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-exercise-3",
+      "groupId": "response-exercise",
+      "groupOrder": 3,
+      "category": "운동",
+      "scenario": "Imagine that a local fitness center is collecting information about exercise habits.",
+      "scenarioTranslation": "지역 체육시설이 운동 습관에 관한 정보를 수집한다고 가정하세요.",
+      "question": "What advice would you give someone who wants to start exercising regularly?",
+      "translation": "규칙적으로 운동을 시작하고 싶은 사람에게 어떤 조언을 하겠어요?",
+      "guide": "실천 가능한 조언과 구체적인 시작 방법을 제시하세요.",
+      "expressions": [
+        "set a small goal — 작은 목표를 세우다",
+        "build a habit — 습관을 들이다",
+        "gradually — 점차적으로"
+      ],
+      "answers": {
+        "IL": [
+          "Start with a short walk. You do not need to exercise for a long time. Try to do it regularly.",
+          "짧은 산책부터 시작하세요. 오래 운동할 필요는 없어요. 규칙적으로 하려고 노력하세요."
+        ],
+        "IM": [
+          "I would suggest starting with a small goal, such as walking for fifteen minutes every day. Once exercise becomes a habit, the person can gradually increase the time or try other activities.",
+          "매일 15분 걷기 같은 작은 목표부터 시작하라고 권하겠어요. 운동이 습관이 되면 점차 시간을 늘리거나 다른 활동을 시도할 수 있어요."
+        ],
+        "IH": [
+          "My advice would be to choose an activity that fits your schedule and that you actually enjoy. For instance, a short walk after dinner is easier to maintain than an ambitious routine. Consistency matters more than intensity when you are just getting started.",
+          "일정에 맞고 실제로 즐길 수 있는 활동을 고르라는 게 제 조언이에요. 예를 들어 저녁 식사 후 짧은 산책은 무리한 운동 루틴보다 유지하기 쉬워요. 막 시작할 때는 강도보다 꾸준함이 더 중요해요."
+        ]
+      }
+    },
+    {
+      "id": 55,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-movies-1",
+      "groupId": "response-movies",
+      "groupOrder": 1,
+      "category": "영화 관람",
+      "scenario": "Imagine that a movie theater is conducting a survey about viewing preferences.",
+      "scenarioTranslation": "영화관이 사람들의 영화 관람 선호도에 관한 설문을 진행한다고 가정하세요.",
+      "question": "What type of movie do you enjoy watching most?",
+      "translation": "어떤 종류의 영화를 가장 즐겨 보나요?",
+      "guide": "장르와 좋아하는 이유를 간단히 말하세요.",
+      "expressions": [
+        "action movies — 액션 영화",
+        "exciting scenes — 흥미진진한 장면",
+        "fast-paced plots — 빠른 전개"
+      ],
+      "answers": {
+        "IL": [
+          "I like action movies the most.",
+          "액션 영화를 가장 좋아해요."
+        ],
+        "IM": [
+          "I enjoy action movies because they have exciting scenes and fast-paced stories.",
+          "흥미진진한 장면과 빠른 전개가 있어서 액션 영화를 즐겨 봐요."
+        ],
+        "IH": [
+          "I mostly enjoy action movies because the fast-paced plots and visual effects keep me engaged.",
+          "빠른 전개와 시각 효과가 계속 몰입하게 해 줘서 주로 액션 영화를 즐겨 봐요."
+        ]
+      }
+    },
+    {
+      "id": 56,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-movies-2",
+      "groupId": "response-movies",
+      "groupOrder": 2,
+      "category": "영화 관람",
+      "scenario": "Imagine that a movie theater is conducting a survey about viewing preferences.",
+      "scenarioTranslation": "영화관이 사람들의 영화 관람 선호도에 관한 설문을 진행한다고 가정하세요.",
+      "question": "Who did you watch a movie with most recently?",
+      "translation": "가장 최근에 누구와 영화를 봤나요?",
+      "guide": "사람을 먼저 말하고 시점이나 장소를 덧붙이세요.",
+      "expressions": [
+        "a close friend — 친한 친구",
+        "last weekend — 지난 주말",
+        "downtown — 시내에서"
+      ],
+      "answers": {
+        "IL": [
+          "I watched a movie with my friend last weekend.",
+          "지난 주말에 친구와 영화를 봤어요."
+        ],
+        "IM": [
+          "I went to a movie theater with a close friend last Saturday evening.",
+          "지난 토요일 저녁에 친한 친구와 영화관에 갔어요."
+        ],
+        "IH": [
+          "Most recently, I watched a movie with a close friend after we had dinner together downtown.",
+          "가장 최근에는 친한 친구와 시내에서 저녁을 함께 먹은 뒤 영화를 봤어요."
+        ]
+      }
+    },
+    {
+      "id": 57,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-movies-3",
+      "groupId": "response-movies",
+      "groupOrder": 3,
+      "category": "영화 관람",
+      "scenario": "Imagine that a movie theater is conducting a survey about viewing preferences.",
+      "scenarioTranslation": "영화관이 사람들의 영화 관람 선호도에 관한 설문을 진행한다고 가정하세요.",
+      "question": "Do you think watching a movie at a theater is better than watching it at home? Why?",
+      "translation": "영화관에서 영화를 보는 것이 집에서 보는 것보다 낫다고 생각하나요? 왜 그런가요?",
+      "guide": "한쪽을 선택하고 화면, 소리, 편의성 중 구체적인 이유를 들어 설명하세요.",
+      "expressions": [
+        "large screen — 큰 화면",
+        "surround sound — 입체 음향",
+        "without distractions — 방해받지 않고"
+      ],
+      "answers": {
+        "IL": [
+          "Yes, I like movie theaters better. The screen is big and the sound is great. I can enjoy action movies more.",
+          "네, 영화관이 더 좋아요. 화면이 크고 소리가 훌륭해요. 액션 영화를 더 즐길 수 있어요."
+        ],
+        "IM": [
+          "I prefer watching movies at a theater, especially action movies. The large screen and powerful sound make the scenes more exciting. I can also focus on the movie without checking my phone.",
+          "특히 액션 영화는 영화관에서 보는 것을 선호해요. 큰 화면과 강력한 음향이 장면을 더 흥미롭게 만들어요. 휴대전화를 확인하지 않고 영화에 집중할 수도 있어요."
+        ],
+        "IH": [
+          "Although watching at home is convenient, I prefer theaters for movies with impressive visuals. The large screen and surround sound create an experience that is difficult to reproduce at home. Going out to see a movie also feels like a special occasion.",
+          "집에서 보는 것이 편리하지만 시각 효과가 인상적인 영화는 영화관을 선호해요. 큰 화면과 입체 음향은 집에서 재현하기 어려운 경험을 만들어 줘요. 영화를 보러 나가는 것 자체도 특별한 행사처럼 느껴져요."
+        ]
+      }
+    },
+    {
+      "id": 58,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-travel-1",
+      "groupId": "response-travel",
+      "groupOrder": 1,
+      "category": "여행",
+      "scenario": "Imagine that a travel agency is surveying customers about short vacations.",
+      "scenarioTranslation": "여행사가 고객에게 짧은 휴가에 관한 설문을 진행한다고 가정하세요.",
+      "question": "When do you usually take a short vacation?",
+      "translation": "보통 언제 짧은 휴가를 가나요?",
+      "guide": "시기와 그 시기를 선택하는 이유를 말하세요.",
+      "expressions": [
+        "in spring — 봄에",
+        "pleasant weather — 쾌적한 날씨",
+        "avoid crowds — 인파를 피하다"
+      ],
+      "answers": {
+        "IL": [
+          "I usually take a short vacation in the spring.",
+          "보통 봄에 짧은 휴가를 가요."
+        ],
+        "IM": [
+          "I usually travel in spring when the weather is warm and pleasant.",
+          "날씨가 따뜻하고 쾌적한 봄에 주로 여행해요."
+        ],
+        "IH": [
+          "I tend to travel during spring weekends because the weather is mild and destinations are less crowded.",
+          "날씨가 온화하고 여행지가 덜 붐비기 때문에 봄 주말에 여행하는 편이에요."
+        ]
+      }
+    },
+    {
+      "id": 59,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-travel-2",
+      "groupId": "response-travel",
+      "groupOrder": 2,
+      "category": "여행",
+      "scenario": "Imagine that a travel agency is surveying customers about short vacations.",
+      "scenarioTranslation": "여행사가 고객에게 짧은 휴가에 관한 설문을 진행한다고 가정하세요.",
+      "question": "What do you usually check before booking a hotel?",
+      "translation": "호텔을 예약하기 전에 보통 무엇을 확인하나요?",
+      "guide": "확인하는 기준 한두 가지를 구체적으로 말하세요.",
+      "expressions": [
+        "room rate — 객실 요금",
+        "hotel location — 호텔 위치",
+        "guest ratings — 투숙객 평점"
+      ],
+      "answers": {
+        "IL": [
+          "I check the price and location.",
+          "가격과 위치를 확인해요."
+        ],
+        "IM": [
+          "I usually check the room rate and how close the hotel is to public transportation.",
+          "보통 객실 요금과 호텔이 대중교통에서 얼마나 가까운지 확인해요."
+        ],
+        "IH": [
+          "Before making a reservation, I compare recent guest ratings, room rates, and access to public transportation.",
+          "예약하기 전에 최근 투숙객 평점, 객실 요금, 대중교통 접근성을 비교해요."
+        ]
+      }
+    },
+    {
+      "id": 60,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-travel-3",
+      "groupId": "response-travel",
+      "groupOrder": 3,
+      "category": "여행",
+      "scenario": "Imagine that a travel agency is surveying customers about short vacations.",
+      "scenarioTranslation": "여행사가 고객에게 짧은 휴가에 관한 설문을 진행한다고 가정하세요.",
+      "question": "Would you rather spend a weekend exploring a new city or relaxing at a resort? Explain your choice.",
+      "translation": "주말 동안 새로운 도시를 둘러보는 것과 리조트에서 쉬는 것 중 무엇을 선호하나요? 선택한 이유를 설명하세요.",
+      "guide": "선호를 밝히고 하고 싶은 구체적인 활동을 말하세요.",
+      "expressions": [
+        "explore a city — 도시를 둘러보다",
+        "local attractions — 지역 명소",
+        "try local food — 현지 음식을 맛보다"
+      ],
+      "answers": {
+        "IL": [
+          "I would explore a new city. I like trying local food and visiting interesting places. I can take pictures and make good memories.",
+          "새로운 도시를 둘러볼 거예요. 현지 음식을 맛보고 흥미로운 장소에 가는 것을 좋아해요. 사진을 찍고 좋은 추억을 만들 수 있어요."
+        ],
+        "IM": [
+          "I would rather explore a new city because I enjoy discovering local restaurants and attractions. Even on a short trip, I can visit a museum, walk around a neighborhood, and try food that I cannot find at home.",
+          "지역 식당과 명소를 발견하는 것을 즐겨서 새로운 도시를 둘러보고 싶어요. 짧은 여행이라도 박물관에 가고 동네를 걸으며 집에서는 찾기 어려운 음식을 맛볼 수 있어요."
+        ],
+        "IH": [
+          "Exploring a new city appeals to me more because each trip offers something different. I enjoy walking through unfamiliar neighborhoods, visiting local markets, and learning about the area's history. A resort would be relaxing, but I would rather use my limited weekend to have new experiences.",
+          "여행마다 다른 경험을 할 수 있어서 새로운 도시 탐방이 더 끌려요. 낯선 동네를 걷고 지역 시장에 가며 그 지역의 역사를 배우는 것을 즐겨요. 리조트는 편안하겠지만 제한된 주말을 새로운 경험에 쓰고 싶어요."
+        ]
+      }
+    },
+    {
+      "id": 61,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-smartphone-1",
+      "groupId": "response-smartphone",
+      "groupOrder": 1,
+      "category": "스마트폰",
+      "scenario": "Imagine that a technology company is interviewing people about smartphone use.",
+      "scenarioTranslation": "기술 회사가 스마트폰 사용에 관해 사람들을 인터뷰한다고 가정하세요.",
+      "question": "What do you use your smartphone for most often?",
+      "translation": "스마트폰을 가장 자주 어떤 용도로 사용하나요?",
+      "guide": "주요 사용 목적을 말하고 사용 상황을 덧붙이세요.",
+      "expressions": [
+        "send messages — 메시지를 보내다",
+        "check my schedule — 일정을 확인하다",
+        "keep track of — ~을 관리하다"
+      ],
+      "answers": {
+        "IL": [
+          "I use my smartphone to send messages.",
+          "메시지를 보내는 데 스마트폰을 사용해요."
+        ],
+        "IM": [
+          "I mainly use my smartphone to send messages and check my daily schedule.",
+          "주로 메시지를 보내고 하루 일정을 확인하는 데 스마트폰을 사용해요."
+        ],
+        "IH": [
+          "I primarily use my phone to communicate with others and keep track of appointments throughout the day.",
+          "주로 다른 사람들과 연락하고 하루 동안 약속 일정을 관리하는 데 휴대전화를 사용해요."
+        ]
+      }
+    },
+    {
+      "id": 62,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-smartphone-2",
+      "groupId": "response-smartphone",
+      "groupOrder": 2,
+      "category": "스마트폰",
+      "scenario": "Imagine that a technology company is interviewing people about smartphone use.",
+      "scenarioTranslation": "기술 회사가 스마트폰 사용에 관해 사람들을 인터뷰한다고 가정하세요.",
+      "question": "How long have you had your current smartphone?",
+      "translation": "현재 스마트폰을 사용한 지 얼마나 되었나요?",
+      "guide": "기간을 for 또는 시작 시점을 since로 답하세요.",
+      "expressions": [
+        "for two years — 2년 동안",
+        "current phone — 현재 휴대전화",
+        "replace — 교체하다"
+      ],
+      "answers": {
+        "IL": [
+          "I have had it for two years.",
+          "2년 동안 사용했어요."
+        ],
+        "IM": [
+          "I have had my current phone for two years, and it still works well.",
+          "현재 휴대전화를 2년 동안 사용했고 아직 잘 작동해요."
+        ],
+        "IH": [
+          "I've been using the same smartphone for about two years and haven't felt the need to replace it.",
+          "같은 스마트폰을 약 2년 동안 사용하고 있으며 바꿀 필요성을 느끼지 않았어요."
+        ]
+      }
+    },
+    {
+      "id": 63,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-smartphone-3",
+      "groupId": "response-smartphone",
+      "groupOrder": 3,
+      "category": "스마트폰",
+      "scenario": "Imagine that a technology company is interviewing people about smartphone use.",
+      "scenarioTranslation": "기술 회사가 스마트폰 사용에 관해 사람들을 인터뷰한다고 가정하세요.",
+      "question": "When choosing a new smartphone, which matters more to you, battery life or camera quality? Why?",
+      "translation": "새 스마트폰을 고를 때 배터리 지속 시간과 카메라 품질 중 무엇이 더 중요하며 왜 그런가요?",
+      "guide": "중요한 기능을 선택하고 실제 사용 상황에 근거해 설명하세요.",
+      "expressions": [
+        "battery life — 배터리 지속 시간",
+        "charge my phone — 휴대전화를 충전하다",
+        "last all day — 하루 종일 지속되다"
+      ],
+      "answers": {
+        "IL": [
+          "Battery life is more important to me. I use my phone a lot during the day. I do not want to charge it all the time.",
+          "배터리 지속 시간이 더 중요해요. 낮에 휴대전화를 많이 사용해요. 계속 충전하고 싶지 않아요."
+        ],
+        "IM": [
+          "I care more about battery life because I use my phone for navigation and messaging when I am outside. A phone that lasts all day is much more convenient, even if its camera is not the best.",
+          "밖에서 길 찾기와 메시지 전송에 휴대전화를 사용해서 배터리 지속 시간을 더 중요하게 생각해요. 카메라가 최고가 아니더라도 하루 종일 지속되는 휴대전화가 훨씬 편리해요."
+        ],
+        "IH": [
+          "Battery life would be my priority. On busy days, I rely on my phone for directions, mobile tickets, and communication, and charging opportunities are limited. A better camera would be nice, but a reliable battery has a much greater impact on my daily routine.",
+          "배터리 지속 시간이 제 우선순위예요. 바쁜 날에는 길 찾기, 모바일 티켓, 연락을 휴대전화에 의존하고 충전할 기회가 제한돼요. 더 좋은 카메라도 좋겠지만 믿을 만한 배터리가 일상에 훨씬 큰 영향을 미쳐요."
+        ]
+      }
+    },
+    {
+      "id": 64,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-learning-1",
+      "groupId": "response-learning",
+      "groupOrder": 1,
+      "category": "교육·자기계발",
+      "scenario": "Imagine that an education company wants to know how adults learn new skills.",
+      "scenarioTranslation": "교육 회사가 성인들이 새로운 기술을 배우는 방법을 알아보고 싶다고 가정하세요.",
+      "question": "What skill would you like to learn in the near future?",
+      "translation": "가까운 미래에 어떤 기술을 배우고 싶나요?",
+      "guide": "배우고 싶은 능력과 사용 목적을 말하세요.",
+      "expressions": [
+        "improve my English — 영어 실력을 향상시키다",
+        "speak confidently — 자신 있게 말하다",
+        "become more fluent — 더 유창해지다"
+      ],
+      "answers": {
+        "IL": [
+          "I would like to improve my English speaking skills.",
+          "영어 말하기 능력을 향상시키고 싶어요."
+        ],
+        "IM": [
+          "I want to improve my English so I can communicate more confidently when traveling.",
+          "여행할 때 더 자신 있게 의사소통할 수 있도록 영어 실력을 향상시키고 싶어요."
+        ],
+        "IH": [
+          "I'd like to become more fluent in spoken English, particularly for everyday conversations while traveling abroad.",
+          "특히 해외여행 중 일상 대화를 위해 영어 말하기를 더 유창하게 하고 싶어요."
+        ]
+      }
+    },
+    {
+      "id": 65,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-learning-2",
+      "groupId": "response-learning",
+      "groupOrder": 2,
+      "category": "교육·자기계발",
+      "scenario": "Imagine that an education company wants to know how adults learn new skills.",
+      "scenarioTranslation": "교육 회사가 성인들이 새로운 기술을 배우는 방법을 알아보고 싶다고 가정하세요.",
+      "question": "Have you ever taken an online class?",
+      "translation": "온라인 수업을 들어 본 적이 있나요?",
+      "guide": "경험 여부를 답하고 수업 종류나 특징을 말하세요.",
+      "expressions": [
+        "take an online course — 온라인 강의를 듣다",
+        "video lessons — 영상 수업",
+        "at my own pace — 내 속도에 맞춰"
+      ],
+      "answers": {
+        "IL": [
+          "Yes, I have taken an English class online.",
+          "네, 온라인 영어 수업을 들어 본 적이 있어요."
+        ],
+        "IM": [
+          "Yes. Last year, I took an online English course with short video lessons.",
+          "네. 작년에 짧은 영상 수업으로 구성된 온라인 영어 강의를 들었어요."
+        ],
+        "IH": [
+          "Yes. I completed an online English course last year, which allowed me to study at my own pace.",
+          "네. 작년에 제 속도에 맞춰 공부할 수 있는 온라인 영어 강의를 수료했어요."
+        ]
+      }
+    },
+    {
+      "id": 66,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-learning-3",
+      "groupId": "response-learning",
+      "groupOrder": 3,
+      "category": "교육·자기계발",
+      "scenario": "Imagine that an education company wants to know how adults learn new skills.",
+      "scenarioTranslation": "교육 회사가 성인들이 새로운 기술을 배우는 방법을 알아보고 싶다고 가정하세요.",
+      "question": "What is the most important factor when choosing a course: the instructor, the price, or the schedule? Why?",
+      "translation": "강의를 선택할 때 강사, 가격, 일정 중 가장 중요한 요소는 무엇이며 왜 그런가요?",
+      "guide": "한 기준을 고르고 학습 지속에 미치는 영향을 설명하세요.",
+      "expressions": [
+        "flexible schedule — 유연한 일정",
+        "fit into my routine — 일상 일정에 맞다",
+        "keep up with lessons — 수업을 따라가다"
+      ],
+      "answers": {
+        "IL": [
+          "The schedule is most important. I am busy during the week. I need a class that I can take after work.",
+          "일정이 가장 중요해요. 평일에는 바빠요. 퇴근 후 들을 수 있는 수업이 필요해요."
+        ],
+        "IM": [
+          "I would choose a course with a flexible schedule. Even if an instructor is excellent, I cannot benefit from the class if I keep missing lessons. Evening or recorded classes would fit my routine better.",
+          "유연한 일정의 강의를 선택할 거예요. 강사가 훌륭하더라도 계속 수업을 놓치면 도움을 받을 수 없어요. 저녁 수업이나 녹화 수업이 제 일상에 더 잘 맞을 거예요."
+        ],
+        "IH": [
+          "Scheduling flexibility is the deciding factor for me. I have other responsibilities, so a fixed class time can make consistent attendance difficult. A course with recorded lessons or several time slots would help me keep up and finish the program.",
+          "일정의 유연성이 저에게 결정적인 요소예요. 다른 책임이 있어서 고정된 수업 시간은 꾸준한 참석을 어렵게 할 수 있어요. 녹화 수업이나 여러 시간대를 제공하는 강의라면 수업을 따라가고 프로그램을 마치는 데 도움이 될 거예요."
+        ]
+      }
+    },
+    {
+      "id": 67,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-workplace-1",
+      "groupId": "response-workplace",
+      "groupOrder": 1,
+      "category": "직장·업무",
+      "scenario": "Imagine that a business magazine is collecting opinions about workplace environments.",
+      "scenarioTranslation": "비즈니스 잡지가 직장 환경에 관한 의견을 수집한다고 가정하세요.",
+      "question": "What time do you usually start your workday?",
+      "translation": "보통 몇 시에 업무를 시작하나요?",
+      "guide": "시각과 시작하는 일과를 짧게 말하세요.",
+      "expressions": [
+        "start work — 업무를 시작하다",
+        "check emails — 이메일을 확인하다",
+        "prioritize tasks — 업무의 우선순위를 정하다"
+      ],
+      "answers": {
+        "IL": [
+          "I usually start work at nine a.m.",
+          "보통 오전 9시에 일을 시작해요."
+        ],
+        "IM": [
+          "I start work at nine and check my emails before doing other tasks.",
+          "9시에 일을 시작하고 다른 업무를 하기 전에 이메일을 확인해요."
+        ],
+        "IH": [
+          "I normally begin work at nine, reviewing my schedule and prioritizing tasks for the day.",
+          "보통 9시에 업무를 시작해 일정을 확인하고 그날 업무의 우선순위를 정해요."
+        ]
+      }
+    },
+    {
+      "id": 68,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-workplace-2",
+      "groupId": "response-workplace",
+      "groupOrder": 2,
+      "category": "직장·업무",
+      "scenario": "Imagine that a business magazine is collecting opinions about workplace environments.",
+      "scenarioTranslation": "비즈니스 잡지가 직장 환경에 관한 의견을 수집한다고 가정하세요.",
+      "question": "Do you prefer to work alone or with a team?",
+      "translation": "혼자 일하는 것과 팀으로 일하는 것 중 어느 쪽을 선호하나요?",
+      "guide": "선호 방식과 장점을 한 가지 말하세요.",
+      "expressions": [
+        "work independently — 독립적으로 일하다",
+        "concentrate on — ~에 집중하다",
+        "write reports — 보고서를 작성하다"
+      ],
+      "answers": {
+        "IL": [
+          "I prefer to work alone because it is quiet.",
+          "조용하기 때문에 혼자 일하는 것을 선호해요."
+        ],
+        "IM": [
+          "I prefer working alone when I need to concentrate on a difficult task.",
+          "어려운 업무에 집중해야 할 때는 혼자 일하는 것을 선호해요."
+        ],
+        "IH": [
+          "I generally prefer working independently on tasks that require sustained concentration, such as writing reports.",
+          "보고서 작성처럼 지속적인 집중이 필요한 업무는 대체로 혼자 하는 것을 선호해요."
+        ]
+      }
+    },
+    {
+      "id": 69,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-workplace-3",
+      "groupId": "response-workplace",
+      "groupOrder": 3,
+      "category": "직장·업무",
+      "scenario": "Imagine that a business magazine is collecting opinions about workplace environments.",
+      "scenarioTranslation": "비즈니스 잡지가 직장 환경에 관한 의견을 수집한다고 가정하세요.",
+      "question": "What could a company do to help employees communicate more effectively?",
+      "translation": "회사가 직원들의 효과적인 의사소통을 돕기 위해 무엇을 할 수 있을까요?",
+      "guide": "개선책과 그것이 줄이는 문제를 설명하세요.",
+      "expressions": [
+        "team meeting — 팀 회의",
+        "share updates — 진행 상황을 공유하다",
+        "avoid misunderstandings — 오해를 피하다"
+      ],
+      "answers": {
+        "IL": [
+          "Companies could have short team meetings. Employees can share their plans and ask questions. This can help everyone understand their tasks.",
+          "회사는 짧은 팀 회의를 할 수 있어요. 직원들이 계획을 공유하고 질문할 수 있어요. 모두 자신의 업무를 이해하는 데 도움이 돼요."
+        ],
+        "IM": [
+          "I think a short weekly meeting would help. Team members could share their progress and mention problems before they become serious. This would reduce misunderstandings and allow people to support each other.",
+          "짧은 주간 회의가 도움이 될 거라고 생각해요. 팀원들은 진행 상황을 공유하고 문제가 심각해지기 전에 알릴 수 있어요. 그러면 오해가 줄고 서로 도울 수 있어요."
+        ],
+        "IH": [
+          "Companies could introduce a simple system for sharing project updates, such as a shared document with responsibilities and deadlines. Employees would spend less time searching for information, and brief meetings could then focus on unresolved issues instead of repeating routine updates.",
+          "회사는 담당 업무와 마감일을 적는 공유 문서처럼 프로젝트 진행 상황을 공유하는 시스템을 도입할 수 있어요. 직원들은 정보를 찾는 시간을 줄이고 짧은 회의에서 일상적인 진행 상황을 반복하는 대신 해결되지 않은 문제에 집중할 수 있어요."
+        ]
+      }
+    },
+    {
+      "id": 70,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-food-1",
+      "groupId": "response-food",
+      "groupOrder": 1,
+      "category": "식사·요리",
+      "scenario": "Imagine that a food company is conducting a survey about meals at home.",
+      "scenarioTranslation": "식품 회사가 집에서 먹는 식사에 관한 설문을 진행한다고 가정하세요.",
+      "question": "How often do you cook meals at home?",
+      "translation": "집에서 얼마나 자주 요리하나요?",
+      "guide": "빈도를 답하고 시기를 덧붙이세요.",
+      "expressions": [
+        "cook at home — 집에서 요리하다",
+        "three times a week — 일주일에 세 번",
+        "prepare dinner — 저녁을 준비하다"
+      ],
+      "answers": {
+        "IL": [
+          "I cook at home three times a week.",
+          "일주일에 세 번 집에서 요리해요."
+        ],
+        "IM": [
+          "I usually cook dinner at home three times a week, mostly on weekdays.",
+          "보통 평일 위주로 일주일에 세 번 집에서 저녁을 요리해요."
+        ],
+        "IH": [
+          "I prepare dinner at home about three times a week, depending on how busy I am.",
+          "얼마나 바쁜지에 따라 일주일에 세 번 정도 집에서 저녁을 준비해요."
+        ]
+      }
+    },
+    {
+      "id": 71,
+      "type": 2,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-response-food-2",
+      "groupId": "response-food",
+      "groupOrder": 2,
+      "category": "식사·요리",
+      "scenario": "Imagine that a food company is conducting a survey about meals at home.",
+      "scenarioTranslation": "식품 회사가 집에서 먹는 식사에 관한 설문을 진행한다고 가정하세요.",
+      "question": "What kitchen appliance do you use most often?",
+      "translation": "어떤 주방 가전을 가장 자주 사용하나요?",
+      "guide": "기기 이름과 사용 목적을 말하세요.",
+      "expressions": [
+        "rice cooker — 전기밥솥",
+        "prepare rice — 밥을 짓다",
+        "save time — 시간을 절약하다"
+      ],
+      "answers": {
+        "IL": [
+          "I use my rice cooker most often.",
+          "전기밥솥을 가장 자주 사용해요."
+        ],
+        "IM": [
+          "I use my rice cooker almost every day because I eat rice with most meals.",
+          "대부분의 식사에 밥을 먹어서 거의 매일 전기밥솥을 사용해요."
+        ],
+        "IH": [
+          "My rice cooker gets the most use because it makes preparing rice convenient and saves me time.",
+          "전기밥솥은 밥 짓기를 편리하게 해 주고 시간을 절약해 줘서 가장 많이 사용해요."
+        ]
+      }
+    },
+    {
+      "id": 72,
+      "type": 2,
+      "prep": 3,
+      "time": 30,
+      "bankId": "toeic-response-food-3",
+      "groupId": "response-food",
+      "groupOrder": 3,
+      "category": "식사·요리",
+      "scenario": "Imagine that a food company is conducting a survey about meals at home.",
+      "scenarioTranslation": "식품 회사가 집에서 먹는 식사에 관한 설문을 진행한다고 가정하세요.",
+      "question": "What are the advantages of preparing meals at home instead of ordering food for delivery?",
+      "translation": "배달 음식을 주문하는 대신 집에서 식사를 준비하는 것의 장점은 무엇인가요?",
+      "guide": "장점과 구체적인 생활 사례를 설명하세요.",
+      "expressions": [
+        "control the ingredients — 재료를 조절하다",
+        "leftovers — 남은 음식",
+        "adjust portions — 양을 조절하다"
+      ],
+      "answers": {
+        "IL": [
+          "Cooking at home saves money. I can also choose fresh ingredients. It is good to make food the way I like it.",
+          "집에서 요리하면 돈을 절약해요. 신선한 재료도 선택할 수 있어요. 제가 좋아하는 방식으로 음식을 만들 수 있어서 좋아요."
+        ],
+        "IM": [
+          "Preparing meals at home is usually cheaper, and I can control the ingredients. For example, I can use less salt and add more vegetables. I can also save leftovers for lunch the next day.",
+          "집에서 식사를 준비하면 보통 더 저렴하고 재료를 조절할 수 있어요. 예를 들어 소금을 줄이고 채소를 더 넣을 수 있어요. 남은 음식을 다음 날 점심으로 먹을 수도 있어요."
+        ],
+        "IH": [
+          "One advantage is having greater control over both cost and nutrition. I can plan several meals around the same ingredients instead of paying delivery fees repeatedly. Home cooking also allows me to adjust portions and seasoning to suit my preferences.",
+          "한 가지 장점은 비용과 영양을 모두 더 잘 조절할 수 있다는 거예요. 반복해서 배달비를 내는 대신 같은 재료로 여러 끼를 계획할 수 있어요. 집에서 요리하면 취향에 맞게 양과 간도 조절할 수 있어요."
+        ]
+      }
     }
   ],
   "initialExamIds": [
