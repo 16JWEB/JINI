@@ -43,7 +43,27 @@
     { id: "p5", word: "같이 가요", clue: "'같이'는 [가치]로 발음해요. ㅌ과 ㅣ가 만나 ㅊ 소리가 돼요.", mouth: "혀 앞부분을 입천장 가까이", breath: "차와 비슷한 ㅊ 소리로" },
     { id: "p6", word: "한국말", clue: "‘한국말’은 [한궁말]로 발음해요. ㄱ 받침이 뒤의 ㅁ을 만나 ㅇ 소리로 바뀌어요.", mouth: "혀 뒤쪽을 입천장에 닿게", breath: "받침 뒤에 '으'를 넣지 않기" },
     { id: "p7", word: "학교", clue: "‘학교’는 [학꾜]로 발음해요. 뒤 음절의 ㄱ이 된소리로 바뀌어요.", mouth: "혀 뒤쪽의 닿는 위치 의식", breath: "단어의 리듬 유지" },
-    { id: "p8", word: "밥 먹었어요?", clue: "단어별로 끊기보다 질문 억양을 살려 자연스럽게 이어 말해 보세요.", mouth: "ㅂ에서 두 입술을 닫기", breath: "문장 끝 질문 억양 연습" }
+    { id: "p8", word: "밥 먹었어요?", clue: "단어별로 끊기보다 질문 억양을 살려 자연스럽게 이어 말해 보세요.", mouth: "ㅂ에서 두 입술을 닫기", breath: "문장 끝 질문 억양 연습" },
+    {"id":"p9","topic":"기본 자음·모음","word":"나무","reading":"나무","meaningVi":"cây","clue":"ㄴ과 ㅁ은 코로 공기가 지나가는 소리예요. ㅏ에서 ㅜ로 입 모양을 바꿔요.","mouth":"혀끝을 윗잇몸에 댄 뒤 두 입술을 닫고, ㅜ에서 둥글게 모으세요.","breath":"ㄴ과 ㅁ에서 코로 숨이 흐르게 하세요.","clueVi":"Âm ㄴ và ㅁ là âm mũi. Chuyển từ miệng mở khi nói ㅏ sang môi tròn khi nói ㅜ.","example":"공원에 나무가 많아요.","exampleVi":"Trong công viên có nhiều cây."},
+    {"id":"p10","topic":"기본 자음·모음","word":"바다","reading":"바다","meaningVi":"biển","clue":"첫소리 ㅂ과 가운데 ㄷ의 위치가 달라요. 두 음절의 ㅏ는 같은 모음이에요.","mouth":"ㅂ은 두 입술, ㄷ은 혀끝과 윗잇몸으로 만들어요.","breath":"두 자음을 과하게 세게 터뜨리지 마세요.","clueVi":"Âm ㅂ được tạo bằng hai môi, còn ㄷ bằng đầu lưỡi chạm lợi trên. Giữ nguyên nguyên âm ㅏ ở cả hai âm tiết.","example":"바다가 정말 예뻐요.","exampleVi":"Biển thật đẹp."},
+    {"id":"p11","topic":"기본 자음·모음","word":"가구","reading":"가구","meaningVi":"đồ nội thất","clue":"ㄱ은 혀 뒤쪽에서 만드는 소리예요. ㅏ와 ㅜ의 입 모양을 구별하세요.","mouth":"혀 뒤쪽을 연구개에 댔다 떼고, ㅜ에서는 입술을 둥글게 모으세요.","breath":"ㄱ을 지나치게 세게 터뜨리지 말고 부드럽게 이어 말하세요.","clueVi":"Tạo âm ㄱ bằng phần sau lưỡi chạm ngạc mềm. Mở miệng khi nói ㅏ và tròn môi khi nói ㅜ.","example":"새 가구를 샀어요.","exampleVi":"Tôi đã mua đồ nội thất mới."},
+    {"id":"p12","topic":"기본 자음·모음","word":"다리","reading":"다리","meaningVi":"chân","clue":"ㄷ 다음의 ㅏ를 충분히 열고, 두 번째 음절의 ㄹ은 혀끝을 짧게 튕겨요.","mouth":"ㄷ은 혀끝을 윗잇몸에 댔다 떼고, ㄹ은 한 번 가볍게 닿게 하세요.","breath":"ㄹ을 길게 굴리지 말고 한 번에 이어 말하세요.","clueVi":"Với ㄷ, đầu lưỡi chạm lợi trên rồi rời ra. Với ㄹ giữa hai nguyên âm, chỉ chạm nhẹ một lần.","example":"다리가 조금 아파요.","exampleVi":"Chân tôi hơi đau."},
+    {"id":"p13","topic":"기본 자음·모음","word":"모자","reading":"모자","meaningVi":"mũ","clue":"ㅁ은 두 입술을 닫는 비음이고 ㅈ은 혀 앞부분으로 내는 소리예요.","mouth":"ㅁ 뒤 ㅗ에서 입술을 둥글게 하고, ㅈ은 혀 앞부분을 윗잇몸 뒤쪽에 가까이하세요.","breath":"ㅁ에서 코로 공기를 보내고 ㅈ은 과한 숨을 내지 마세요.","clueVi":"Khép hai môi khi nói ㅁ, tròn môi ở ㅗ. Đưa phần trước lưỡi gần vùng sau lợi trên khi nói ㅈ.","example":"모자를 써요.","exampleVi":"Tôi đội mũ."},
+    {"id":"p14","topic":"기본 자음·모음","word":"구두","reading":"구두","meaningVi":"giày da","clue":"두 음절 모두 ㅜ예요. ㄱ은 혀 뒤쪽, ㄷ은 혀끝에서 만들어요.","mouth":"입술을 둥글게 유지하며 혀의 접촉 위치만 바꾸세요.","breath":"모음을 끊거나 사이에 다른 소리를 넣지 마세요.","clueVi":"Cả hai âm tiết đều có ㅜ. Giữ môi tròn, chuyển điểm tiếp xúc từ phần sau lưỡi ở ㄱ sang đầu lưỡi ở ㄷ.","example":"구두가 편해요.","exampleVi":"Đôi giày da rất thoải mái."},
+    {"id":"p15","topic":"기본 자음·모음","word":"비누","reading":"비누","meaningVi":"xà phòng","clue":"ㅂ과 ㄴ은 발음 위치가 달라요. ㅣ와 ㅜ에서 입술 모양도 달라져요.","mouth":"ㅣ에서는 혀 앞부분을 높이고, ㅜ에서는 입술을 둥글게 모으세요.","breath":"ㄴ에서 코로 공기가 통하도록 하세요.","clueVi":"Nâng phần trước lưỡi khi nói ㅣ, tròn môi khi nói ㅜ. Để không khí đi qua mũi khi nói ㄴ.","example":"비누로 손을 씻어요.","exampleVi":"Tôi rửa tay bằng xà phòng."},
+    {"id":"p16","topic":"기본 자음·모음","word":"지도","reading":"지도","meaningVi":"bản đồ","clue":"ㅈ은 혀 앞부분으로, ㄷ은 혀끝으로 내요. ㅣ에서 ㅗ로 모음을 바꿔요.","mouth":"ㅈ에서 혀 앞부분을 윗잇몸 뒤쪽에 가까이하고, ㅗ에서는 입술을 둥글게 하세요.","breath":"ㅈ을 ㅊ처럼 강하게 내뿜지 않도록 하세요.","clueVi":"Đưa phần trước lưỡi gần vùng sau lợi trên ở ㅈ, rồi dùng đầu lưỡi cho ㄷ. Tròn môi khi nói ㅗ.","example":"지도를 봐요.","exampleVi":"Tôi xem bản đồ."},
+    {"id":"p17","topic":"기본 자음·모음","word":"사다","reading":"사다","meaningVi":"mua","clue":"ㅅ은 좁은 틈 사이로 공기가 지나가는 소리이고 ㄷ은 혀끝을 댔다 떼는 소리예요.","mouth":"ㅅ에서는 혀끝을 윗니 뒤쪽 가까이에 두되 공기가 통할 틈을 남기세요.","breath":"ㅅ의 마찰음을 짧게 낸 뒤 ㅏ로 이어 가세요.","clueVi":"우유를 사러 가요.","example":"Tôi đi mua sữa.","exampleVi":"Khi mua sữa, tôi cũng muốn mua bánh mì."},
+    {"id":"p18","topic":"기본 자음·모음","word":"오이","reading":"오이","meaningVi":"dưa chuột","clue":"초성 ㅇ은 소리가 없어요. ㅗ와 ㅣ를 각각 한 음절로 발음해요.","mouth":"ㅗ에서 입술을 둥글게 했다가 ㅣ에서 입술을 풀고 혀 앞부분을 높이세요.","breath":"두 모음을 한 음절로 합치지 마세요.","clueVi":"Âm ㅇ đứng đầu âm tiết không phát ra âm. Nói ㅗ và ㅣ thành hai âm tiết riêng, không gộp thành một.","example":"오이를 먹어요.","exampleVi":"Tôi ăn dưa chuột."},
+    {"id":"p19","topic":"기본 자음·모음","word":"아기","reading":"아기","meaningVi":"em bé","clue":"첫 음절은 모음 ㅏ로 시작하고, 다음 음절은 ㄱ과 ㅣ를 연결해요.","mouth":"ㅏ에서 턱을 내리고, ㄱ에서 혀 뒤쪽을 댔다 뗀 뒤 ㅣ에서 혀 앞부분을 높이세요.","breath":"두 음절을 부드럽게 이어 말하세요.","clueVi":"Bắt đầu bằng ㅏ với miệng mở. Tạo ㄱ bằng phần sau lưỡi rồi nâng phần trước lưỡi để nói ㅣ.","example":"아기가 자요.","exampleVi":"Em bé đang ngủ."},
+    {"id":"p20","topic":"기본 자음·모음","word":"어머니","reading":"어머니","meaningVi":"mẹ","clue":"ㅓ와 ㅣ의 혀 위치가 달라요. ㅁ과 ㄴ은 코로 울리는 소리예요.","mouth":"ㅓ에서 입술을 둥글게 하지 말고, ㅁ은 입술, ㄴ은 혀끝으로 막으세요.","breath":"ㅁ과 ㄴ에서 코로 공기를 보내고 음절을 이어 주세요.","clueVi":"Không tròn môi khi nói ㅓ. Khép môi ở ㅁ và chạm đầu lưỡi vào lợi trên ở ㄴ, để không khí đi qua mũi.","example":"어머니와 전화했어요.","exampleVi":"Tôi đã gọi điện cho mẹ."},
+    {"id":"p21","topic":"기본 자음·모음","word":"거미","reading":"거미","meaningVi":"con nhện","clue":"ㅓ를 ㅗ처럼 둥글게 발음하지 않도록 연습해요.","mouth":"ㄱ은 혀 뒤쪽으로 내고 ㅓ에서는 입술을 편안하게, ㅁ에서는 두 입술을 닫으세요.","breath":"ㅁ의 코 울림을 유지하며 ㅣ로 넘어가세요.","clueVi":"Giữ môi thư giãn, không tròn môi như ㅗ khi nói ㅓ. Khép môi ở ㅁ rồi chuyển sang ㅣ.","example":"거미가 보여요.","exampleVi":"Tôi nhìn thấy một con nhện."},
+    {"id":"p22","topic":"기본 자음·모음","word":"머리","reading":"머리","meaningVi":"đầu; tóc","clue":"ㅁ과 ㄹ을 구별해요. ㅓ에서 입술을 둥글게 하지 않아요.","mouth":"ㅁ은 두 입술을 닫고, ㄹ은 혀끝을 윗잇몸에 짧게 닿게 하세요.","breath":"ㅁ은 코로 울리고 ㄹ은 길게 끌지 마세요.","clueVi":"Khép hai môi ở ㅁ, không tròn môi khi nói ㅓ. Chạm nhẹ đầu lưỡi vào lợi trên một lần ở ㄹ.","example":"머리를 감아요.","exampleVi":"Tôi gội đầu."},
+    {"id":"p23","topic":"기본 자음·모음","word":"소리","reading":"소리","meaningVi":"âm thanh","clue":"ㅅ의 마찰음과 ㅗ의 둥근 입 모양을 구별해요.","mouth":"혀끝을 윗니 뒤쪽에 가까이한 뒤 입술을 둥글게 하고, ㄹ은 혀끝으로 짧게 튕겨요.","breath":"ㅅ에서 좁은 틈으로 공기를 내고 ㄹ은 길게 굴리지 마세요.","clueVi":"Tạo khe hẹp gần sau răng trên khi nói ㅅ, tròn môi ở ㅗ. Âm ㄹ chỉ cần một lần chạm nhẹ của đầu lưỡi.","example":"소리가 너무 커요.","exampleVi":"Âm thanh to quá."},
+    {"id":"p24","topic":"기본 자음·모음","word":"두부","reading":"두부","meaningVi":"đậu phụ","clue":"같은 ㅜ 앞에서 ㄷ과 ㅂ의 위치를 구별해요.","mouth":"ㄷ에서는 혀끝을 윗잇몸에, ㅂ에서는 두 입술을 붙였다 떼세요.","breath":"입술의 둥근 모양을 유지하면서 부드럽게 이어 말하세요.","clueVi":"Cả hai âm tiết có ㅜ. Dùng đầu lưỡi cho ㄷ và hai môi cho ㅂ, giữ nguyên môi tròn ở nguyên âm.","example":"두부를 좋아해요.","exampleVi":"Tôi thích đậu phụ."},
+    {"id":"p25","topic":"기본 자음·모음","word":"고기","reading":"고기","meaningVi":"thịt","clue":"ㄱ이 두 번 나와요. ㅗ와 ㅣ를 구별하는 연습이에요.","mouth":"ㄱ은 혀 뒤쪽에서 만들고, ㅗ는 둥근 입술, ㅣ는 높은 앞쪽 혀로 발음하세요.","breath":"가운데 ㄱ을 과하게 세게 발음하지 마세요.","clueVi":"Tạo ㄱ bằng phần sau lưỡi ở cả hai âm tiết. Tròn môi ở ㅗ, nâng phần trước lưỡi ở ㅣ.","example":"고기를 먹어요.","exampleVi":"Tôi ăn thịt."},
+    {"id":"p26","topic":"기본 자음·모음","word":"그네","reading":"그네","meaningVi":"xích đu","clue":"ㅡ는 입술을 둥글게 하지 않는 모음이에요. ㅔ는 혀 앞부분에서 만들어요.","mouth":"ㅡ에서 혀의 가운데와 뒤쪽을 높이고 입술을 편안하게 유지하세요. ㅔ에서는 혀 앞부분을 앞으로 옮기세요.","breath":"ㄴ에서 코로 공기가 지나가게 하고 ㅡ 뒤에 다른 모음을 덧붙이지 마세요.","clueVi":"Khi nói ㅡ, nâng phần giữa và sau lưỡi, không tròn môi. Chuyển lưỡi ra trước ở ㅔ, để hơi qua mũi khi nói ㄴ.","example":"아이가 그네를 타요.","exampleVi":"Đứa trẻ đang chơi xích đu."},
+    {"id":"p27","topic":"기본 자음·모음","word":"이마","reading":"이마","meaningVi":"trán","clue":"초성 ㅇ은 소리가 없고 ㅁ은 코로 울리는 소리예요. ㅣ에서 ㅏ로 바꿔요.","mouth":"ㅣ에서 혀 앞부분을 높인 뒤 두 입술을 닫아 ㅁ을 만들고 턱을 내려 ㅏ를 발음하세요.","breath":"ㅁ에서 코로 공기를 보내면서 자연스럽게 이어 주세요.","clueVi":"Âm ㅇ đầu âm tiết không phát ra âm. Nâng phần trước lưỡi ở ㅣ, khép môi ở ㅁ rồi mở miệng ở ㅏ.","example":"이마에 땀이 나요.","exampleVi":"Trán tôi đổ mồ hôi."},
+    {"id":"p28","topic":"기본 자음·모음","word":"나비","reading":"나비","meaningVi":"con bướm","clue":"ㄴ과 ㅂ은 서로 다른 위치에서 내고 ㅏ와 ㅣ의 혀 높이를 구별해요.","mouth":"ㄴ은 혀끝을 윗잇몸에 대고 ㅂ은 두 입술을 닫았다 떼세요.","breath":"ㄴ의 코 울림에서 ㅏ로, 이어 ㅂ과 ㅣ로 부드럽게 넘어가세요.","clueVi":"Đầu lưỡi chạm lợi trên ở ㄴ, hai môi khép lại rồi mở ở ㅂ. Mở miệng ở ㅏ và nâng phần trước lưỡi ở ㅣ.","example":"나비가 날아가요.","exampleVi":"Con bướm đang bay đi."}
   ];
 
   function emptyProgress() { return { xp: 0, attempts: 0, correct: 0, items: {} }; }
@@ -98,7 +118,7 @@
     return { id: "sound:" + set.id + ":" + answer, type: "sound", label: "발음 듣고 맞히기", prompt: "소리를 듣고 들리는 단어를 고르세요.", text: "🔊 소리를 듣고 선택하세요", target: answer, choices: shuffle(set.set), correct: -1, note: set.note, mouth: set.mouth, breath: set.airflow };
   }
   function dialogQuestion(x) { return { id: "dialog:" + x.id, type: "dialog", label: "실전 회화", prompt: x.prompt, text: x.line, scene: x.scene, target: x.line, choices: x.choices, correct: x.correct, note: x.note }; }
-  function pronunciationQuestion(x) { return { id: "pron:" + x.id, type: "pron", label: "따라 말하기", prompt: "원어민 음성을 듣고 직접 따라 말하세요.", text: x.word, target: x.word, note: x.clue, mouth: x.mouth, breath: x.breath }; }
+  function pronunciationQuestion(x) { return { id: "pron:" + x.id, type: "pron", label: "따라 말하기", prompt: "한국어 음성을 듣고 직접 따라 말하세요.", text: x.word, target: x.word, note: x.clue, mouth: x.mouth, breath: x.breath, topic: x.topic, reading: x.reading, meaningVi: x.meaningVi, clueVi: x.clueVi, example: x.example, exampleVi: x.exampleVi }; }
   function normalizeQuestion(q) { if (q.type === "sound") q.correct = q.choices.indexOf(q.target); return q; }
   function wrongItems() {
     return Object.keys(progress.items).filter(function (id) {
@@ -244,9 +264,18 @@
     let content = '<div class="kg-quiz-top"><span class="kg-pill">' + esc(q.label) + (q.scene ? ' · ' + esc(q.scene) : '') + '</span><span>' + (session.pos + 1) + ' / ' + session.queue.length + '</span></div>' +
       '<div class="kg-track"><span style="width:' + fraction + '%"></span></div>' + (q.type === "dialog" ? "" : prompt) + intro;
     if (q.type === "pron") {
+      if (q.reading && q.meaningVi) {
+        content += '<div class="kg-pron-details"><span class="kg-pron-topic">' + esc(q.topic) + '</span>' +
+          '<p><b>발음 (장단 생략)</b> <span lang="ko">[' + esc(q.reading) + ']</span></p>' +
+          '<p><b>베트남어 뜻</b> <span lang="vi">' + esc(q.meaningVi) + '</span></p></div>';
+      }
       content += '<div class="kg-sound-actions">' + button("▶ 표준 음성 듣기", "listen", "kg-outline") + button("🔎 발음 확인하기", "recognize", "kg-primary") + button("🎙 내 목소리 녹음", "record", "kg-outline") + '</div>' +
         '<div id="kg-recorder-area" class="kg-record-area" aria-live="polite"></div>' +
-        '<div class="kg-tip"><b>발음 선생님 TIP</b><p>' + esc(q.note) + '</p><div class="kg-tip-grid"><span>👄 ' + esc(q.mouth) + '</span><span>💨 ' + esc(q.breath) + '</span></div></div>' +
+        '<div class="kg-tip"><b>발음 선생님 TIP</b><p>' + esc(q.note) + '</p><div class="kg-tip-grid"><span>👄 ' + esc(q.mouth) + '</span><span>💨 ' + esc(q.breath) + '</span></div>' +
+        (q.clueVi ? '<p class="kg-pron-vi" lang="vi">' + esc(q.clueVi) + '</p>' : '') + '</div>' +
+        (q.example ? '<div class="kg-example kg-pron-example"><div class="kg-example-label">실생활 연습 문장</div><p class="kg-example-text" lang="ko">' + esc(q.example) + '</p>' +
+          button("🔊 문장 듣기", "listen-pron-example", "kg-outline") +
+          '<p class="kg-example-translation" lang="vi">' + esc(q.exampleVi) + '</p></div>' : '') +
         '<p class="kg-footnote">‘발음 확인하기’를 누르고 한국어로 말하면 인식된 문구와 정답을 비교해요. 녹음은 다시 듣기 전용이며 녹음된 파일이 자동 분석되는 것은 아니에요. 글자 일치는 발음 정확도 점수가 아니에요.</p>' +
         (typeof q._grade === "boolean" ?
           '<div class="kg-feedback ' + (q._grade ? "kg-good" : "kg-bad") + '"><strong>' +
@@ -772,6 +801,10 @@
       const q = session.queue[session.pos];
       if (q && q.type === "sound") speakQuizWordThreeTimes();
       else if (q) speak(q.target);
+    }
+    else if (action === "listen-pron-example" && session) {
+      const q = session.queue[session.pos];
+      if (q && q.type === "pron" && q.example && !recordPending && !recorder && !recognition) speakKoreanRepeated(q.example, 1);
     }
     else if (action === "listen-example" && session) {
       const q=session.queue[session.pos];
