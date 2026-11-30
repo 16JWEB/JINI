@@ -144,3 +144,15 @@
 .kg-example-translation{font-size:13px;line-height:1.7;margin:4px 0 0;color:#426b58}
 .kg-example-listen{margin:2px 0 6px;min-height:40px}
 
+/* Post-answer minimal-pair listening: independent audio controls, not answer buttons. */
+.kg-sound-compare-hint { margin: 16px 0 0; color: #514b83; font-size: 14px; line-height: 1.65; font-weight: 600; }
+.kg-choices.kg-sound-compare-choices { grid-template-columns: minmax(0, 1fr); gap: 10px; margin-top: 10px; }
+.kg-sound-choice-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px; min-width: 0; }
+.kg-sound-choice-row .kg-choice { min-width: 0; width: 100%; overflow-wrap: anywhere; }
+.kg-sound-listen { min-width: 76px; min-height: 44px; padding: 9px 10px; border: 1px solid #d9d4ff; border-radius: 11px; background: #faf9ff; color: #5142b2; font-size: 13px; font-weight: 750; cursor: pointer; white-space: nowrap; }
+.kg-sound-listen:hover { background: #ede9ff; }
+.kg-sound-listen:focus-visible { outline: 3px solid #9284f6; outline-offset: 2px; }
+@media (max-width: 360px) {
+  .kg-sound-listen { min-width: 66px; padding: 8px 6px; font-size: 12px; }
+  .kg-sound-choice-row { gap: 6px; }
+}
