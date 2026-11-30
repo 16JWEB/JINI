@@ -331,7 +331,7 @@
   function loadStudyStates() {
     try {
       const saved = JSON.parse(window.localStorage.getItem(STUDY_STATE_KEY) || "null");
-      const validPages = ["vocabulary", "ko-vocabulary", "player", "ko-player", "ko-expressions", "ko-expression-player", "ko-game", "verb-forms", "english-expressions", "english-expression-player", "english-game", "speaking", "opic-home", "toeic-speaking", "toeic-basic", "toeic-types", "toeic-mock", "toeic-results", "opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison"];
+      const validPages = ["vocabulary", "ko-vocabulary", "player", "ko-player", "ko-expressions", "ko-expression-player", "ko-game", "verb-forms", "english-expressions", "english-expression-player", "english-game", "speaking", "opic-home", "toeic-speaking", "toeic-basic", "toeic-types", "toeic-mock", "toeic-results", "opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison", "opic-unexpected"];
       if (!saved) return { english: null, korean: null, lastStudy: null };
       function isValidState(state) {
         return state && validPages.includes(state.page);
@@ -413,7 +413,7 @@
   }
 
   function saveStudyState() {
-    const validPages = ["vocabulary", "ko-vocabulary", "player", "ko-player", "ko-expressions", "ko-expression-player", "ko-game", "verb-forms", "english-expressions", "english-expression-player", "english-game", "speaking", "opic-home", "toeic-speaking", "toeic-basic", "toeic-types", "toeic-mock", "toeic-results", "opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison"];
+    const validPages = ["vocabulary", "ko-vocabulary", "player", "ko-player", "ko-expressions", "ko-expression-player", "ko-game", "verb-forms", "english-expressions", "english-expression-player", "english-game", "speaking", "opic-home", "toeic-speaking", "toeic-basic", "toeic-types", "toeic-mock", "toeic-results", "opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison", "opic-unexpected"];
     if (restoringStudyState || !validPages.includes(currentPageView)) return;
     try {
       const state = {
@@ -549,6 +549,7 @@
         "opic-records": "오픽 학습 기록·복습",
         "opic-roleplay": "오픽 롤플레이 연습",
         "opic-comparison": "오픽 비교·심화 질문 연습",
+        "opic-unexpected": "오픽 돌발 질문 연습",
         "ko-game": "연습 게임"
       };
       button.textContent = "마지막 공부 화면 · " + (pageLabels[state.page] || "학습 화면");
@@ -1597,7 +1598,7 @@
     const showingEnglishGame = page === "english-game";
     const showingSpeaking = page === "speaking";
     const showingOpicHome = page === "opic-home";
-    const showingOpic = ["opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison"].includes(page);
+    const showingOpic = ["opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison", "opic-unexpected"].includes(page);
     const showingToeic = ["toeic-speaking", "toeic-basic", "toeic-types", "toeic-mock", "toeic-results"].includes(page);
     const showingToeicHome = page === "toeic-speaking";
     const koreanStudy = currentStudy === "korean";
@@ -1626,6 +1627,8 @@
     if (opicRoleplaySection) opicRoleplaySection.hidden = page !== "opic-roleplay";
     const opicComparisonSection = document.getElementById("opic-comparison-section");
     if (opicComparisonSection) opicComparisonSection.hidden = page !== "opic-comparison";
+    const opicUnexpectedSection = document.getElementById("opic-unexpected-section");
+    if (opicUnexpectedSection) opicUnexpectedSection.hidden = page !== "opic-unexpected";
     const toeicSection = document.getElementById("toeic-speaking-section");
     if (toeicSection) toeicSection.hidden = !showingToeicHome;
     ["toeic-basic", "toeic-types", "toeic-mock", "toeic-results"].forEach(function (name) {
@@ -1648,7 +1651,7 @@
     breadcrumbLevel.textContent = (showingHome || showingStudyMenu || showingStudyInfo || showingSync) ? "" : showingEssentialExpressions ? "필수 표현" : showingVocabulary ?
       (koreanStudy ? "필수 단어" : levelNames[activeLevel]) :
       showingPlayer ? (playingExpressions || playingEnglishExpressions ? "표현 재생" : koreanStudy ? "단어 재생" : playerLevel + " 단어 재생") :
-      showingLanguagePacks ? "언어팩 설치" : showingKoreanGame ? "연습 게임" : showingEnglishGame ? "연습 게임" : showingSpeaking ? "스피킹 대비" : showingOpicHome ? "스피킹 대비 / 오픽" : showingToeic ? (page === "toeic-basic" ? "토익스피킹 / 기초 답변" : page === "toeic-types" ? "토익스피킹 / 유형별 연습" : page === "toeic-mock" ? "토익스피킹 / 모의고사" : page === "toeic-results" ? "토익스피킹 / 결과·복습" : "스피킹 대비 / 토익스피킹") : showingOpic ? (page === "opic-basic" ? "스피킹 대비 / 기초 답변 훈련" : page === "opic-mock" ? "오픽 / 실전 모의시험" : page === "opic-records" ? "오픽 / 학습 기록·복습" : page === "opic-roleplay" ? "오픽 / 롤플레이 연습" : page === "opic-comparison" ? "오픽 / 비교·심화 질문 연습" : "오픽 / 주제별 질문 목록") : "동사 변화";
+      showingLanguagePacks ? "언어팩 설치" : showingKoreanGame ? "연습 게임" : showingEnglishGame ? "연습 게임" : showingSpeaking ? "스피킹 대비" : showingOpicHome ? "스피킹 대비 / 오픽" : showingToeic ? (page === "toeic-basic" ? "토익스피킹 / 기초 답변" : page === "toeic-types" ? "토익스피킹 / 유형별 연습" : page === "toeic-mock" ? "토익스피킹 / 모의고사" : page === "toeic-results" ? "토익스피킹 / 결과·복습" : "스피킹 대비 / 토익스피킹") : showingOpic ? (page === "opic-basic" ? "스피킹 대비 / 기초 답변 훈련" : page === "opic-mock" ? "오픽 / 실전 모의시험" : page === "opic-records" ? "오픽 / 학습 기록·복습" : page === "opic-roleplay" ? "오픽 / 롤플레이 연습" : page === "opic-comparison" ? "오픽 / 비교·심화 질문 연습" : page === "opic-unexpected" ? "오픽 / 돌발 질문 연습" : "오픽 / 주제별 질문 목록") : "동사 변화";
     document.getElementById("section-title").textContent = "필수 단어";
     if (showingExpressions) document.getElementById("section-title").textContent = "일상생활 표현";
     document.querySelector(".bookmark-toolbar").hidden = showingExpressions;
@@ -1783,7 +1786,7 @@
     if (["toeic-basic", "toeic-types", "toeic-mock", "toeic-results"].includes(page)) return "toeic-speaking";
     if (page === "toeic-speaking" || page === "opic-home") return "speaking";
     if (page === "opic-basic") return "opic";
-    if (page === "opic" || page === "opic-mock" || page === "opic-records" || page === "opic-roleplay" || page === "opic-comparison") return "opic-home";
+    if (page === "opic" || page === "opic-mock" || page === "opic-records" || page === "opic-roleplay" || page === "opic-comparison" || page === "opic-unexpected") return "opic-home";
     if (page === "ko-language-packs") return "ko-player";
     return currentStudy === "korean" ? "ko-study-menu" : "study-menu";
   }
