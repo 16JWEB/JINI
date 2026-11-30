@@ -65,6 +65,8 @@
   let recognized = "";
   let recognitionStatus = "";
   let isRecording = false;
+  let recordPending = false;
+  let mediaGeneration = 0;
   let quizWordRepeatTimer = null;
   let quizWordRepeatToken = 0;
 
@@ -527,13 +529,28 @@
     if (voice) utterance.voice = voice;
     window.speechSynthesis.speak(utterance);
   }
+  function releaseStream(stream) {
+    if (stream) stream.getTracks().forEach(function (track) { track.stop(); });
+  }
   function stopMedia() {
+    mediaGeneration += 1;
+    recordPending = false;
     cancelQuizWordRepeat();
     if (window.speechSynthesis) window.speechSynthesis.cancel();
-    if (recognition) { try { recognition.abort(); } catch (e) {} recognition = null; }
-    if (recorder && recorder.state !== "inactive") { try { recorder.stop(); } catch (e) {} }
-    if (mediaStream) mediaStream.getTracks().forEach(function (track) { track.stop(); });
-    mediaStream = null; recorder = null; isRecording = false;
+    const oldRecognition = recognition;
+    recognition = null;
+    if (oldRecognition) { try { oldRecognition.abort(); } catch (e) {} }
+    const oldRecorder = recorder, oldStream = mediaStream;
+    recorder = null; mediaStream = null; isRecording = false;
+    if (oldRecorder) {
+      oldRecorder.ondataavailable = null;
+      oldRecorder.onstop = null;
+      oldRecorder.onerror = null;
+      if (oldRecorder.state !== "inactive") { try { oldRecorder.stop(); } catch (e) {} }
+    }
+    releaseStream(oldStream);
+    const audio = document.getElementById("kg-my-audio");
+    if (audio) { audio.pause(); audio.removeAttribute("src"); audio.load(); }
     if (recordedUrl) { URL.revokeObjectURL(recordedUrl); recordedUrl = null; }
     recognized = "";
     recognitionStatus = "";
@@ -560,7 +577,8 @@
         (!match ? '<p>💡 ' + esc(q.note || "") + '</p>' : "") +
         '<small>음성 인식의 글자 비교이며, 발음의 음향적 정확도를 평가한 점수는 아니에요.</small></div>';
     }
-    area.innerHTML = (isRecording ? '<p>🔴 내 목소리 녹음 중… ' + button("■ 녹음 끝내기", "stop-record", "kg-outline") + '</p>' :
+    area.innerHTML = (recordPending ? '<p>마이크 권한 확인 중… ' + button("취소", "cancel-record", "kg-outline") + '</p>' :
+      isRecording ? '<p>🔴 내 목소리 녹음 중… ' + button("■ 녹음 끝내기", "stop-record", "kg-outline") + '</p>' :
       recordedUrl ? '<p>내 목소리 녹음 (직접 듣기)</p><audio id="kg-my-audio" controls></audio>' :
       '<p>🔎 발음 확인하기: 버튼을 누르고 다시 말해 보세요. 🎙 녹음은 듣기용으로 따로 저장돼요.</p>') +
       (recognitionStatus ? '<p class="kg-recognition-status" role="status">' + esc(recognitionStatus) + '</p>' : '') + analysis;
@@ -570,31 +588,56 @@
     }
   }
   async function beginRecord() {
-    if (!session || session.queue[session.pos].type !== "pron") return;
+    if (!session || section.hidden || document.hidden || !session.queue[session.pos] ||
+        session.queue[session.pos].type !== "pron" || recordPending || recorder) return;
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia || !window.MediaRecorder) {
       message = "이 브라우저에서는 녹음을 지원하지 않아요. HTTPS 환경과 마이크 권한을 확인해 주세요."; questionView(); return;
     }
     stopMedia();
-    const expectedPosition = session.pos;
+    const generation = mediaGeneration, expectedSession = session, expectedPosition = session.pos;
+    const valid = () => generation === mediaGeneration && session === expectedSession &&
+      session.pos === expectedPosition && !section.hidden && !document.hidden;
+    recordPending = true;
+    showRecordedArea();
+    let stream = null;
     try {
-      mediaStream = await navigator.mediaDevices.getUserMedia({ audio: true });
-      if (section.hidden || !session || session.pos !== expectedPosition) { stopMedia(); return; }
+      stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      if (!valid()) { releaseStream(stream); return; }
+      mediaStream = stream;
+      recordPending = false;
       const chunks = [];
-      recorder = new MediaRecorder(mediaStream);
-      recorder.ondataavailable = function (e) { if (e.data && e.data.size) chunks.push(e.data); };
-      recorder.onstop = function () {
-        if (mediaStream) { mediaStream.getTracks().forEach(function (t) { t.stop(); }); mediaStream = null; }
-        isRecording = false;
-        if (chunks.length && session && session.pos === expectedPosition && !section.hidden) {
+      const instance = new window.MediaRecorder(stream);
+      recorder = instance;
+      instance.ondataavailable = function (e) {
+        if (valid() && recorder === instance && e.data && e.data.size) chunks.push(e.data);
+      };
+      instance.onstop = function () {
+        releaseStream(stream);
+        if (!valid() || recorder !== instance) return;
+        mediaStream = null; recorder = null; isRecording = false;
+        if (chunks.length) {
           if (recordedUrl) URL.revokeObjectURL(recordedUrl);
-          recordedUrl = URL.createObjectURL(new Blob(chunks, { type: recorder && recorder.mimeType || chunks[0].type || "audio/webm" }));
+          recordedUrl = URL.createObjectURL(new Blob(chunks, { type: instance.mimeType || chunks[0].type || "audio/webm" }));
+        } else {
+          recognitionStatus = "녹음된 소리가 없어요. 다시 녹음해 주세요.";
         }
         showRecordedArea();
       };
-      recorder.start();
+      instance.onerror = function () {
+        if (!valid() || recorder !== instance) return;
+        stopMedia();
+        recognitionStatus = "녹음 중 문제가 발생했어요. 다시 시도해 주세요.";
+        showRecordedArea();
+      };
+      instance.start();
       isRecording = true;
       showRecordedArea();
-    } catch (e) { stopMedia(); message = "마이크 권한이 거부되었거나 녹음할 수 없어요."; questionView(); }
+    } catch (e) {
+      if (!valid()) { releaseStream(stream); return; }
+      stopMedia();
+      recognitionStatus = "마이크 권한이 거부되었거나 녹음할 수 없어요.";
+      showRecordedArea();
+    }
   }
   function speechErrorMessage(code) {
     switch (code) {
@@ -618,7 +661,7 @@
     if (!session || section.hidden) return;
     const question = session.queue[session.pos];
     if (!question || question.type !== "pron") return;
-    if (isRecording || (recorder && recorder.state === "recording")) {
+    if (recordPending || recorder) {
       recognitionStatus = "녹음을 먼저 끝낸 다음 ‘발음 확인하기’를 눌러 다시 말해 주세요.";
       showRecordedArea();
       return;
@@ -714,7 +757,18 @@
       if(q && q.type==="word" && Number.isInteger(q._answer) && q._answer===q.correct && q.example)speakKoreanRepeated(q.example,2);
     }
     else if (action === "record") beginRecord();
-    else if (action === "stop-record" && recorder && recorder.state !== "inactive") recorder.stop();
+    else if (action === "cancel-record" && recordPending) {
+      stopMedia();
+      recognitionStatus = "녹음 요청을 취소했어요.";
+      showRecordedArea();
+    }
+    else if (action === "stop-record" && recorder && recorder.state !== "inactive") {
+      try { recorder.stop(); } catch (e) {
+        stopMedia();
+        recognitionStatus = "녹음을 종료하지 못했어요. 다시 시도해 주세요.";
+        showRecordedArea();
+      }
+    }
     else if (action === "recognize") recognize();
   });
   root.addEventListener("keydown",function(event){
@@ -734,6 +788,18 @@
       if ("speechSynthesis" in window) window.speechSynthesis.cancel();
     }
   }).observe(section, { attributes: true, attributeFilter: ["hidden"] });
+
+  function suspendGameMedia() {
+    if (section.hidden) return;
+    const wasUsingMicrophone = recordPending || !!recorder || !!recognition;
+    stopMedia();
+    if (wasUsingMicrophone) recognitionStatus = "화면을 벗어나 마이크 사용을 중단했어요. 다시 시작해 주세요.";
+    showRecordedArea();
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) suspendGameMedia();
+  });
+  window.addEventListener("pagehide", suspendGameMedia);
 
   // Preserve the open exercise while refreshing cached credits after Drive merge.
   window.addEventListener("jini-learning-progress-merged", function () {
