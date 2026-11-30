@@ -38,6 +38,8 @@
   const foundationMeaning = q => q.foundation?.ko || basicTranslations[q.id] || "";
   const ids = new Set(questions.map(q => q.id));
   let topicFilter = "", typeFilter = "";
+  const roleplaySets = sharedBank?.roleplaySets || [];
+  let roleplayScope = null, roleplayCategory = "";
   let storageFailed = false;
   function load() {
     const clean = { lastId: questions[0].id, level: "il", completed: [], answers: {} };
@@ -63,6 +65,8 @@
   const hub = document.getElementById("speaking-hub-root");
   const recordsRoot = document.getElementById("opic-records-root");
   const recordsSection = document.getElementById("opic-records-section");
+  const roleplayRoot = document.getElementById("opic-roleplay-root");
+  const roleplaySection = document.getElementById("opic-roleplay-section");
   const synth = window.speechSynthesis;
   const canSpeak = !!(synth && window.SpeechSynthesisUtterance);
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -118,7 +122,7 @@
       { icon: "🎤", title: "실전 모의시험", summary: "서베이·15문제·40분·녹음", action: "mock" },
       { icon: "📊", title: "학습 기록·복습", summary: "완료한 질문·내 답변·최근 모의시험", action: recordsRoot ? "records" : "topics" },
       { icon: "🎧", title: "질문 듣고 답하기", summary: "질문을 듣고 즉석에서 말하기", coming: true },
-      { icon: "🎭", title: "롤플레이 연습", summary: "상황별 요청과 문제 해결", coming: true }
+      { icon: "🎭", title: "롤플레이 연습", summary: roleplaySets.length+"개 상황 · 정보 문의·문제 해결·관련 경험", action: "roleplay", coming: !roleplayRoot || !roleplaySets.length }
     ];
     hub.innerHTML = '<div class="op-hub-target"><label for="op-hub-level">🎯 목표 수준</label><select id="op-hub-level" aria-label="스피킹 목표 수준">' + Object.entries(levels).map(([key, label]) => '<option value="' + key + '"' + (key === state.level ? " selected" : "") + '>' + label + '</option>').join("") + '</select><p>IL: 짧고 명확하게 · IM: 이유와 경험을 연결 · IH: 구체적이고 풍부하게</p></div>' + '<div class="op-hub-grid">' + cards.map(card =>
         (card.coming ? '<article class="op-hub-card op-hub-coming">' : '<button type="button" class="op-hub-card" data-hub="' + card.action + '">') +
@@ -161,10 +165,52 @@
   if (hub) hub.addEventListener("click", event => {
     const target = event.target.closest("[data-hub]");
     if (!target) return;
-    const dest = target.dataset.hub === "basic" ? "opic-basic" : target.dataset.hub === "mock" ? "opic-mock" : target.dataset.hub === "records" ? "opic-records" : "opic";
+    if(target.dataset.hub==="basic"){roleplayScope=null;renderQuestion();}
+    const dest = target.dataset.hub === "basic" ? "opic-basic" : target.dataset.hub === "mock" ? "opic-mock" : target.dataset.hub === "records" ? "opic-records" : target.dataset.hub === "roleplay" ? "opic-roleplay" : "opic";
     const nav = document.querySelector('.nav-item[data-page="' + dest + '"]');
     if (nav) nav.click();
   });
+  function roleplayQuestions(set) {
+    return set.examIds.map(id=>questions.find(q=>q.examId===id)).filter(Boolean);
+  }
+  function roleplayPosition(){
+    return roleplayScope ? roleplayQuestions(roleplayScope).findIndex(q=>q.id===current().id) : -1;
+  }
+  function roleplayMove(delta){
+    if(!roleplayScope){go(index+delta);return;}
+    const list=roleplayQuestions(roleplayScope);
+    const target=list[roleplayPosition()+delta];
+    if(target)go(questions.findIndex(q=>q.id===target.id));
+  }
+  function renderRoleplay(){
+    if(!roleplayRoot)return;
+    const categories=[...new Set(roleplaySets.map(g=>g.category))];
+    const visible=roleplaySets.filter(g=>!roleplayCategory||g.category===roleplayCategory);
+    const total=roleplaySets.reduce((n,g)=>n+g.examIds.length,0);
+    const completed=roleplaySets.flatMap(roleplayQuestions).filter(q=>state.completed.includes(q.id)).length;
+    roleplayRoot.innerHTML='<article class="op-card"><h2>상황별 롤플레이 집중 연습</h2><p>같은 상황의 연속 질문을 실제 상대방에게 말하듯 연습해 보세요. 정보 문의, 문제 해결, 관련 경험을 익히며 박물관 세트는 기존 문제 해결형 구성을 유지해요.</p><div class="op-record-stats"><div><small>상황</small><strong>'+roleplaySets.length+'</strong></div><div><small>문항</small><strong>'+total+'</strong></div><div><small>학습 완료</small><strong>'+completed+'</strong></div></div><div class="op-bank-filters"><label>목표 수준<select id="op-roleplay-level">'+Object.entries(levels).map(([v,l])=>'<option value="'+v+'"'+(state.level===v?' selected':'')+'>'+escape(l)+'</option>').join("")+'</select></label><label>상황 분류<select id="op-roleplay-category"><option value="">전체</option>'+categories.map(c=>'<option value="'+escape(c)+'"'+(c===roleplayCategory?' selected':'')+'>'+escape(c)+'</option>').join("")+'</select></label></div></article><div class="op-roleplay-grid">'+visible.map(g=>{const qs=roleplayQuestions(g);return '<article class="op-card op-roleplay-card"><span class="op-roleplay-tag">'+escape(g.category)+'</span><h3>'+escape(g.title)+'</h3><p class="op-note">'+qs.filter(q=>state.completed.includes(q.id)).length+' / '+qs.length+' 완료</p><div class="op-roleplay-questions">'+qs.map((q,i)=>'<button type="button" class="op-topic" data-roleplay-set="'+escape(g.id)+'" data-roleplay-id="'+escape(q.id)+'"><span>Q'+(i+1)+' · '+escape(q.roleplayType||q.type)+'</span><strong lang="en">'+escape(q.en)+'</strong><small>'+(state.completed.includes(q.id)?"✓ 학습 완료":"연습 시작 →")+'</small></button>').join("")+'</div><button class="op-btn op-primary" type="button" data-roleplay-set="'+escape(g.id)+'" data-roleplay-id="'+escape(qs[0]?.id||"")+'">세트 처음부터 연습 →</button></article>'}).join("")+'</div>';
+  }
+  if(roleplayRoot&&roleplaySection){
+    roleplayRoot.addEventListener("change",event=>{
+      if(event.target.id==="op-roleplay-category"){roleplayCategory=event.target.value;renderRoleplay();}
+      else if(event.target.id==="op-roleplay-level"){updateLevel(event.target.value);renderRoleplay();}
+      else return;
+      document.getElementById(event.target.id)?.focus();
+    });
+    roleplayRoot.addEventListener("click",event=>{
+      const control=event.target.closest("[data-roleplay-id]");
+      if(!control)return;
+      const set=roleplaySets.find(g=>g.id===control.dataset.roleplaySet);
+      const idx=questions.findIndex(q=>q.id===control.dataset.roleplayId);
+      if(!set||idx<0||!roleplayQuestions(set).some(q=>q.id===questions[idx].id))return;
+      roleplayScope=set;
+      go(idx,false);
+      document.querySelector('.nav-item[data-page="opic-basic"]')?.click();
+      document.getElementById("op-question-heading")?.focus({preventScroll:true});
+      section.scrollIntoView({block:"start"});
+    });
+    new MutationObserver(()=>{if(!roleplaySection.hidden)renderRoleplay();}).observe(roleplaySection,{attributes:true,attributeFilter:["hidden"]});
+  }
   function renderList() {
     const categories = [...new Set(questions.map(q=>q.category || q.topic))];
     const types = [...new Set(questions.map(q=>q.type).filter(Boolean))];
@@ -195,6 +241,7 @@
       if(control.dataset.recordId){
         const idx=questions.findIndex(q=>q.id===control.dataset.recordId);
         if(idx<0)return;
+        roleplayScope=null;
         go(idx,false);
         document.querySelector('.nav-item[data-page="opic-basic"]')?.click();
       }
@@ -204,14 +251,14 @@
   function renderQuestion() {
     const q = current();
     const done = state.completed.includes(q.id);
-    root.innerHTML = '<div class="op-top"><div><span class="eyebrow section-eyebrow">SPEAKING · BASIC ANSWER PRACTICE</span><h1 class="page-title">기초 답변 훈련</h1><p>현재 주제 <strong>' + escape(q.topic) + '</strong></p></div><label class="op-level">목표 수준<select id="op-level" aria-label="스피킹 목표 수준">' + Object.entries(levels).map(([v, label]) => '<option value="' + v + '" ' + (v === state.level ? "selected" : "") + '>' + label + '</option>').join("") + '</select></label></div>' +
+    root.innerHTML = '<div class="op-top"><div><span class="eyebrow section-eyebrow">SPEAKING · BASIC ANSWER PRACTICE</span><h1 class="page-title">' + (roleplayScope?"롤플레이 연습":"기초 답변 훈련") + '</h1><p>현재 주제 <strong>' + escape(q.topic) + '</strong>' + (roleplayScope?' · 세트 '+(roleplayPosition()+1)+' / '+roleplayQuestions(roleplayScope).length:'') + '</p></div><label class="op-level">목표 수준<select id="op-level" aria-label="스피킹 목표 수준">' + Object.entries(levels).map(([v, label]) => '<option value="' + v + '" ' + (v === state.level ? "selected" : "") + '>' + label + '</option>').join("") + '</select></label></div>' +
       '<div class="op-progress"><span>문제 ' + (index + 1) + ' / ' + questions.length + '</span><span>학습 완료 ' + state.completed.length + ' / ' + questions.length + ' (' + Math.round(state.completed.length / questions.length * 100) + '%)</span></div><progress max="' + questions.length + '" value="' + state.completed.length + '" aria-label="학습 완료 진행률"></progress>' +
       '<article class="op-card"><h2 id="op-question-heading" tabindex="-1">1. 실전 질문 듣고 이해하기</h2><p class="op-question" lang="en">' + escape(q.en) + '</p><p>' + escape(q.ko) + '</p><div class="op-actions">' + button("🔊 질문 음성 재생", "question", true) + button("음성 멈추기", "stop-audio") + '</div><p id="op-audio-status" class="op-note" role="status">' + (canSpeak ? "미국 영어 음성을 우선 사용해요. 사용 가능한 음성은 기기 설정에 따라 달라요." : "이 브라우저는 음성 재생을 지원하지 않아요. 영어 문장으로 연습해 주세요.") + '</p></article>' +
       '<article class="op-card op-example-card"><div class="op-card-heading"><h2>2. 기본 답변 익히기</h2>' + button("🔊 예시 답변 듣기", "stage-basic-audio", true) + '</div><div class="op-first-example"><p class="op-sample-text" lang="en">' + escape(q.answers.basic) + '</p><p class="op-sample-translation">' + escape(foundationMeaning(q)) + '</p></div><p class="op-note">영어 문장을 듣고 한 문장씩 따라 읽어 보세요. 나중에는 자신의 경험으로 바꿔 말하면 돼요.</p><div class="op-example-hint"><h3>표현 힌트</h3><p class="op-hint-guide">' + escape(q.hint) + '</p><h4>핵심 단어와 표현</h4><ul>' + q.expressions.map(e => '<li>' + escape(e) + '</li>').join("") + '</ul></div><div class="op-inline-expanded"><div class="op-card-heading"><h3>확장 답변 · ' + state.level.toUpperCase() + '</h3>' + button("🔊 확장 답변 듣기", "stage-intermediate-audio") + '</div><p class="op-note">위 표현을 참고해서 자신의 경험으로 바꿔 말해 보세요.</p><p class="op-expanded-text" lang="en">' + escape(expandedAnswer(q)) + '</p><p class="op-sample-translation">' + escape(expandedTranslation(q)) + '</p></div></article>' +
             '<article class="op-card"><h2>3. 나만의 영어 답변 연습하기</h2><label for="op-answer">앞에서 본 예시를 참고해 내 경험으로 바꿔 말하거나 써 보세요.</label><textarea id="op-answer" lang="en" rows="6" maxlength="10000" placeholder="Start with one or two sentences…" spellcheck="true"></textarea><div class="op-actions">' + (canRecognize ? button("🎤 말해서 입력", "mic", false, 'id="op-mic" aria-pressed="false"') : "") + '</div><p class="op-note" id="op-mic-status" role="status">' + (canRecognize ? "마이크를 허용하면 영어로 말한 내용을 답변 끝에 추가해요. 인식된 문장은 직접 고칠 수 있어요. 브라우저에 따라 음성 처리를 위해 인터넷 연결이 필요할 수 있어요." : "이 환경에서는 음성 인식을 사용할 수 없어요. 위 입력란에 직접 작성하며 연습해 주세요.") + '</p><p id="op-save-status" class="op-note" role="status">' + (storageFailed ? "브라우저 저장을 사용할 수 없어요. 중요한 답변은 복사해 주세요." : "답변과 학습 기록은 이 브라우저에 자동 저장돼요.") + '</p></article>' +
       '<article class="op-card"><div class="op-card-heading"><h2>4. 모범 답변과 비교하기</h2>' + button("모범 답변 보기", "model", false, 'aria-expanded="false" aria-controls="op-model"') + '</div><div id="op-model" hidden><p class="op-note">' + levels[state.level] + ' 참고 답변 · 실제 등급이나 점수를 보장하는 답변이 아니에요. 내 경험에 맞게 바꿔 말해 보세요.</p><p class="op-model" lang="en">' + escape(modelAnswer(q)) + '</p><p class="op-sample-translation">' + escape(expandedTranslation(q)) + '</p>' + button("🔊 모범 답변 음성 듣기", "model-audio", true) + '</div></article>' +
       '<div class="op-card op-finish">' + button(done ? "✓ 학습 완료 · 누르면 표시 취소" : "이 문제 학습 완료 표시", "complete", !done, 'aria-pressed="' + done + '"') + '<p class="op-note" id="op-complete-status" role="status">직접 연습하고 복습했다면 완료를 표시해 주세요. 다음 문제로 이동해도 작성한 답변은 저장돼요.</p>' + (state.completed.length === questions.length ? '<p>🎉 모든 문제를 학습했어요! 목록에서 원하는 문제를 다시 연습할 수 있어요.</p>' : "") + '</div>' +
-      '<nav class="op-bottom" aria-label="오픽 문제 이동">' + button("← 주제별 질문 목록", "list") + '<div class="op-actions">' + button("이전 문제", "previous", false, index === 0 ? "disabled" : "") + button("다음 문제 →", "next", true, index === questions.length - 1 ? "disabled" : "") + '</div></nav>';
+      '<nav class="op-bottom" aria-label="오픽 문제 이동">' + button(roleplayScope?"← 롤플레이 목록":"← 주제별 질문 목록", "list") + '<div class="op-actions">' + button("이전 문제", "previous", false, (roleplayScope?roleplayPosition()===0:index===0) ? "disabled" : "") + button("다음 문제 →", "next", true, (roleplayScope?roleplayPosition()===roleplayQuestions(roleplayScope).length-1:index===questions.length-1) ? "disabled" : "") + '</div></nav>';
     document.getElementById("op-answer").value = state.answers[q.id] || "";
     decorateQuestion();
   }
@@ -298,14 +345,15 @@
         document.getElementById("op-complete-status").textContent = state.completed.length === questions.length ? "🎉 모든 문제를 학습했어요! 목록에서 원하는 문제를 복습해 보세요." : done ? "완료 표시를 취소했어요." : "학습 완료를 기록했어요. 다음 문제로 이어가 보세요.";
         break;
       }
-      case "previous": go(index - 1); break;
-      case "next": go(index + 1); break;
-      case "list": stop(); renderList(); document.querySelector('.nav-item[data-page="opic"]').click(); break;
+      case "previous": roleplayMove(-1); break;
+      case "next": roleplayMove(1); break;
+      case "list": { const dest=roleplayScope?"opic-roleplay":"opic"; roleplayScope=null; stop(); renderList(); renderRoleplay(); document.querySelector('.nav-item[data-page="'+dest+'"]')?.click(); break; }
     }
   });
   list.addEventListener("click", event => {
     const control = event.target.closest("button");
     if (!control) return;
+    roleplayScope=null;
     if (control.hasAttribute("data-index")) go(Number(control.dataset.index), false);
     else if (control.dataset.op === "resume") go(index, false);
     else return;
@@ -313,13 +361,14 @@
     document.getElementById("op-question-heading").focus({ preventScroll: true });
     section.scrollIntoView({ block: "start" });
   });
-  new MutationObserver(() => { if (section.hidden) { stop(); status("음성을 멈췄어요. 버튼을 눌러 다시 들을 수 있어요."); } }).observe(section, { attributes: true, attributeFilter: ["hidden"] });
+  new MutationObserver(() => { if (section.hidden) { roleplayScope=null; stop(); renderQuestion(); status("음성을 멈췄어요. 버튼을 눌러 다시 들을 수 있어요."); } }).observe(section, { attributes: true, attributeFilter: ["hidden"] });
   new MutationObserver(() => { if (!document.getElementById("opic-list-section").hidden) renderList(); }).observe(document.getElementById("opic-list-section"), { attributes: true, attributeFilter: ["hidden"] });
   document.addEventListener("visibilitychange", () => { if (document.hidden) stop(); });
   window.addEventListener("pagehide", stop);
   window.JINI_OPIC_OPEN_STUDY = function(id) {
     const idx=questions.findIndex(q=>q.id===id);
     if(idx<0)return false;
+    roleplayScope=null;
     go(idx,false);
     const nav=document.querySelector('.nav-item[data-page="opic-basic"]');
     if(!nav)return false;
@@ -327,8 +376,9 @@
   };
   window.JINI_OPIC_BACK = function () {
     if (section.hidden) return false;
-    document.querySelector('.nav-item[data-page="opic"]').click(); return true;
+    const dest=roleplayScope?"opic-roleplay":"opic";roleplayScope=null;
+    document.querySelector('.nav-item[data-page="'+dest+'"]')?.click(); return true;
   };
-  renderQuestion(); renderList(); renderHub(); renderRecords();
+  renderQuestion(); renderList(); renderHub(); renderRecords(); renderRoleplay();
 }());
 
