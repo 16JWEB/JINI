@@ -93,12 +93,12 @@
     owner.remaining=seconds*1000;owner.paused=false;owner.resumeClock=null;
     let advancing=false;
     function step(){
-      if(session!==owner||owner.cancelled||owner.phaseToken!==token)return;
+      if(session!==owner||owner.cancelled||owner.phaseToken!==token||owner.paused)return;
       const node=mockRoot.querySelector("#te-seconds");
       owner.remaining=Math.max(0,deadline-Date.now());
       const remain=Math.ceil(owner.remaining/1000);
       if(node)node.textContent=String(Math.floor(remain/60)).padStart(2,"0")+":"+String(remain%60).padStart(2,"0");
-      if(remain===0&&!advancing){advancing=true;clearTick();Promise.resolve().then(()=>{if(session===owner&&!owner.cancelled&&owner.phaseToken===token&&!owner.transitioning)return next();});}
+      if(remain===0&&!advancing){advancing=true;clearTick();Promise.resolve().then(()=>{if(session===owner&&!owner.cancelled&&owner.phaseToken===token&&!owner.transitioning&&!owner.paused)return next();});}
     }
     owner.resumeClock=()=>{deadline=Date.now()+owner.remaining;tick=setInterval(step,200);step();};
     tick=setInterval(step,200);step();
@@ -242,7 +242,7 @@
     const btn=(action,label,extra="")=>'<button type="button" class="te-secondary" data-te-mock="'+action+'" '+extra+'>'+label+'</button>';
     mockRoot.innerHTML='<div class="te-exam-bar"><div><strong>'+MODES[s.mode]+'</strong><span>문제 '+q.id+' / 11 · '+esc(TYPE_NAMES[q.type])+'</span></div>'+btn("stop","시험 중단")+'</div><div class="te-exam-clock"><span>'+title+(s.paused&&!free?" · 일시정지":"")+'</span><strong id="te-seconds">'+(review?"완료":String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0"))+'</strong><small>'+(free?"준비가 되면 시작하세요.":review?"복습 후 다음 문제로 이동하세요.":s.phase==="answer"&&s.record?"● 녹음 모드":"시간에 따라 진행")+'</small></div>'+
       (s.phase==="read"&&s.mode==="real"?'<div class="te-info"><pre>'+esc(q.info)+'</pre></div>':subject(q))+
-      '<div class="te-exam-note">'+(assisted||q.type<2?btn("speak","🔊 질문 듣기"+(q.repeat?" × 2":"")):'<span>실전 모드는 질문을 자동 재생해요.</span>')+'</div>'+
+      '<div class="te-exam-note">'+(assisted?btn("speak","🔊 질문 듣기"+(q.repeat?" × 2":"")):'<span>'+(q.type>=2?'실전 모드는 질문을 자동 재생해요.':'주어진 지문 또는 사진을 보고 답변하세요.')+'</span>')+'</div>'+
       (assisted?'<div class="te-assist-actions">'+btn("translation",s.showTranslation?"해석 숨기기":"한국어 해석 보기",'aria-expanded="'+s.showTranslation+'"')+btn("hint",s.showHint?"힌트 숨기기":"표현 힌트 보기",'aria-expanded="'+s.showHint+'"')+btn("example",s.showAnswer?"예시 숨기기":"예시 답변 보기",'aria-expanded="'+s.showAnswer+'"')+'</div>'+
         (s.showTranslation?'<p class="te-translation">'+esc(q.translation)+'</p>':'')+(s.showHint?guide(q):'')+
         (s.showAnswer?examples(q,s.goal)+btn("model","🔊 "+(q.answers?"예시 답변":"지문")+" 듣기"):'')+
@@ -257,14 +257,14 @@
     function finish(){if(ended||epoch!==speechEpoch)return;ended=true;done();}
     if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){finish();return;}
     function next(){
-      if(epoch!==speechEpoch)return;
+      if(ended||epoch!==speechEpoch)return;
       if(spoken>=times){finish();return;}
       spoken++;
       try{const u=new window.SpeechSynthesisUtterance(value);u.lang="en-US";u.rate=.95;u.onend=next;u.onerror=finish;window.speechSynthesis.speak(u);}
       catch(_){finish();}
     }
     next();
-    setTimeout(finish,Math.max(10000,value.split(/\s+/).length*1100*times+5000));
+    setTimeout(()=>{if(!ended&&epoch===speechEpoch){try{window.speechSynthesis.cancel();}catch(_){}finish();}},Math.max(10000,value.split(/\s+/).length*1100*times+5000));
   }
   function speak(q,done){playText(q.question,q.repeat||1,done)}
   mockRoot.addEventListener("change",event=>{if(!session&&!busy&&event.target.id==="te-goal"&&["IL","IM","IH"].includes(event.target.value))chosenLevel=event.target.value;});
@@ -280,7 +280,7 @@
     if(a==="stop"){if(window.confirm("모의고사를 중단할까요? 현재 시험의 녹음은 사라져요."))abortMock();return;}
     if(s.transitioning)return;
     const q=Q[s.position];
-    if(a==="speak"&&(s.mode!=="real"||q.type<2)){speak(q);return;}
+    if(a==="speak"&&s.mode!=="real"){if(s.phase==="answer"&&!s.paused)togglePause(s);speak(q);return;}
     if(s.mode==="real")return;
     if(button.dataset.teLevel&&["IL","IM","IH"].includes(button.dataset.teLevel)){s.goal=button.dataset.teLevel;renderMock();return;}
     if(a==="next"&&Number(button.dataset.position)===s.position){advanceQuestion(s,s.position);return;}
@@ -297,7 +297,7 @@
     else renderMock();
   });
   new MutationObserver(()=>{
-    if(mockSection.hidden && session){abortMock();}
+    if(mockSection.hidden && (session||busy)){abortMock();}
     if(mockSection.hidden)stopSpeech();
   }).observe(mockSection,{attributes:true,attributeFilter:["hidden"]});
   window.addEventListener("pagehide",()=>{if(session)abortMock();});
