@@ -156,3 +156,16 @@
   .kg-sound-listen { min-width: 66px; padding: 8px 6px; font-size: 12px; }
   .kg-sound-choice-row { gap: 6px; }
 }
+
+/* Pronunciation study metadata for individually authored exercises. */
+.kg-pron-details { margin: 10px 0 16px; padding: 14px 16px; border: 1px solid #e2def7; border-radius: 12px; background: #faf9ff; color: #302651; line-height: 1.65; overflow-wrap: anywhere; }
+.kg-pron-topic { display: inline-block; color: #5142b2; font-size: 13px; font-weight: 750; }
+.kg-pron-details p { display: flex; flex-wrap: wrap; gap: 6px 12px; margin: 6px 0 0; font-size: 15px; }
+.kg-pron-details p b { color: #55516b; font-size: 13px; }
+.kg-tip .kg-pron-vi { margin: 12px 0 0; padding-top: 12px; border-top: 1px solid #dcd5f5; font-size: 14px; line-height: 1.7; overflow-wrap: anywhere; }
+.kg-pron-example { margin: 16px 0; overflow-wrap: anywhere; }
+.kg-pron-example .kg-btn { min-height: 44px; }
+@media (max-width: 760px) {
+  .kg-pron-details { padding: 12px; }
+  .kg-pron-details p { font-size: 16px; }
+}
