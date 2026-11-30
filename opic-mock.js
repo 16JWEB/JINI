@@ -16,7 +16,16 @@
     return a;
   }
   function buildSharedExam(survey, random) {
-    const selected = shuffled(sharedBank.surveyPacks.filter(p=>survey.topics.includes(p.topic)),random);
+    const noWork=survey.work==="일 경험 없음";
+    const noExercise=survey.topics.includes("운동하지 않음");
+    const compatible=id=>{
+      const q=bank.get(id);
+      if(!q)return false;
+      if(noWork&&(q.category==="직장"||id==="rp-pool-2"))return false;
+      if(noExercise&&(["운동","걷기","등산","운동·시설 이용"].includes(q.category)||/^rp-(gym|pool)-/.test(id)))return false;
+      return true;
+    };
+    const selected = shuffled(sharedBank.surveyPacks.filter(p=>survey.topics.includes(p.topic)&&(!noExercise||p.topic!=="걷기")),random);
     const fallback = [
       {slots:[["home","basic-home"],["neighborhood","basic-neighborhood"],["weekend","basic-routine","basic-weekend"]]},
       {slots:[["hobby","basic-hobby"],["music","basic-music"],["memorable-weekend","basic-last-weekend"]]},
@@ -34,19 +43,19 @@
       if(result.length>=10)break;
       const local = new Set(used), group=[];
       for(const slot of pack.slots){
-        const candidates=shuffled(slot.filter(id=>bank.has(id)&&!local.has(id)),random);
+        const candidates=shuffled(slot.filter(id=>compatible(id)&&!local.has(id)),random);
         if(!candidates.length)break;
         const id=candidates[0];group.push(id);local.add(id);
       }
       if(group.length===3)group.forEach(add);
     }
-    const roleplaySets=(sharedBank.roleplaySets||[]).filter(set=>set.examIds.length===3&&set.examIds.every(id=>bank.has(id)&&!used.has(id)));
+    const roleplaySets=(sharedBank.roleplaySets||[]).filter(set=>set.examIds.length===3&&set.examIds.every(id=>compatible(id)&&!used.has(id)));
     const related=roleplaySets.filter(set=>set.surveyTopics.some(topic=>survey.topics.includes(topic)));
     const pool=related.length&&random()<0.65?related:roleplaySets;
     const roleplay=pool[Math.floor(random()*pool.length)];
     (roleplay?roleplay.examIds:["roleplay-info","roleplay-change","roleplay-solution"]).forEach(add);
     // One comparison/deep item and one unexpected item from the shared bank.
-    const comparisons=(sharedBank.comparisonIds||["comparison","travel-change"]).filter(id=>bank.has(id)&&!used.has(id));
+    const comparisons=(sharedBank.comparisonIds||["comparison","travel-change"]).filter(id=>compatible(id)&&!used.has(id));
     const matches=comparisons.filter(id=>survey.topics.includes(bank.get(id).category));
     const cmpPool=matches.length&&random()<0.65?matches:comparisons;
     const cmp=cmpPool[Math.floor(random()*cmpPool.length)]||"comparison";
@@ -92,6 +101,7 @@
   let recordStarted = 0;
   let busy = false;
   let finishing = false;
+  let transitioning = false;
   const recordings = new Map();
   let displayLevel = null;
 
@@ -206,7 +216,7 @@
     try {
       const requestedIndex = state.index;
       const acquired = await navigator.mediaDevices.getUserMedia({ audio: true });
-      if (section.hidden || state.phase !== "active" || state.index !== requestedIndex) {
+      if (section.hidden || finishing || state.phase !== "active" || state.index !== requestedIndex) {
         acquired.getTracks().forEach(t => t.stop()); return;
       }
       stream = acquired;
@@ -404,15 +414,19 @@
     finishing = false;
   }
   async function next() {
-    if (busy) return;
-    await stopRecording();
-    stopSpeech();
-    displayLevel = null;
-    if (state.index >= 14) { await finish("completed"); return; }
-    state.index += 1;
-    save();
-    render();
-    if (!section.hidden) section.scrollIntoView({ block: "start", behavior: "smooth" });
+    if (busy || transitioning || finishing || state.phase !== "active") return;
+    transitioning=true;
+    try{
+      await stopRecording();
+      if(finishing||state.phase!=="active")return;
+      stopSpeech();
+      displayLevel = null;
+      if (state.index >= 14) { await finish("completed"); return; }
+      state.index += 1;
+      save();
+      render();
+      if (!section.hidden) section.scrollIntoView({ block: "start", behavior: "smooth" });
+    }finally{transitioning=false;}
   }
   function start() {
     const choice = root.querySelector("#om-goal");
@@ -475,7 +489,7 @@
       renderQuestion();
       return;
     }
-    if (state.phase !== "active" || finishing) return;
+    if (state.phase !== "active" || finishing || transitioning) return;
     const q = questions[state.index];
     if (action === "listen") { speak(promptFor(q), true); return; }
     if (action === "meaning") {
@@ -485,12 +499,17 @@
     }
     if (action === "record") { await startRecording(); return; }
     if (action === "answer") {
-      await stopRecording();
-      state.answered[state.index] = true;
-      state.revealed[state.index] = true;
-      displayLevel = state.level;
-      save();
-      renderQuestion();
+      if(busy)return;
+      transitioning=true;
+      try{
+        await stopRecording();
+        if(finishing||state.phase!=="active")return;
+        state.answered[state.index] = true;
+        state.revealed[state.index] = true;
+        displayLevel = state.level;
+        save();
+        renderQuestion();
+      }finally{transitioning=false;}
       return;
     }
     if (action === "alternate") {

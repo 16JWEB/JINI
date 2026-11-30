@@ -1832,7 +1832,8 @@
     setPage(syncReturnPage);
   });
   document.querySelectorAll("[data-page]").forEach(function (button) {
-    button.addEventListener("click", function () {
+    button.addEventListener("click", function (event) {
+      if(event.isTrusted && button.dataset.page==="opic-basic" && typeof window.JINI_OPIC_RESET_SCOPE==="function")window.JINI_OPIC_RESET_SCOPE();
       const group = button.closest(".opic-menu-group, .practice-menu-group");
       const isHeader = button.parentElement && (button.parentElement.classList.contains("opic-menu-header") ||
         button.parentElement.classList.contains("practice-menu-header"));
