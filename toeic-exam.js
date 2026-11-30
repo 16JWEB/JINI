@@ -156,16 +156,17 @@
   }
   function startAnswerRecord(s,q) {
     if(!s.record||!s.stream||typeof MediaRecorder==="undefined")return;
+    const pos=s.position;
     try{
       const rec=new MediaRecorder(s.stream);
       const chunks=[];
       s.recorder=rec;
       rec.addEventListener("dataavailable",event=>{if(event.data&&event.data.size)chunks.push(event.data);});
       rec.addEventListener("stop",()=>{
-        if(s.cancelled||!chunks.length)return;
+        if(s.cancelled||s.recorder!==rec||!chunks.length)return;
         const blob=new Blob(chunks,{type:rec.mimeType||"audio/webm"});
-        const old=s.clips[q.id-1];if(old&&old.url)URL.revokeObjectURL(old.url);
-        s.clips[q.id-1]={url:URL.createObjectURL(blob),extension:(rec.mimeType||"").includes("mp4")?"m4a":"webm"};
+        const old=s.clips[pos];if(old&&old.url)URL.revokeObjectURL(old.url);
+        s.clips[pos]={url:URL.createObjectURL(blob),extension:(rec.mimeType||"").includes("mp4")?"m4a":"webm"};
       },{once:true});
       rec.start();
     }catch(_){s.recordError=true;}
@@ -189,10 +190,11 @@
       }
       s.recorder=null;
       if(retry){const clip=s.clips[position];if(clip?.url)URL.revokeObjectURL(clip.url);s.clips[position]=null;s.transitioning=false;runQuestion(true);return;}
+      s.outcomes[position]=answered?"completed":"skipped";
       if(answered)s.completed++;else s.skipped++;
       s.position++;
       s.transitioning=false;
-      if(s.position<Q.length)runQuestion();else finishMock();
+      if(s.position<s.questions.length)runQuestion();else finishMock();
     }finally{s.transitioning=false;}
   }
   async function reviewAnswer(s,pos){
@@ -204,8 +206,10 @@
   }
   function runQuestion(retry=false){
     const s=session;if(!s||s.cancelled)return;
-    const q=Q[s.position],pos=s.position;
+    const q=s.questions[s.position],pos=s.position;
     s.recordError=false;s.paused=false;s.showHint=s.mode==="learn";s.showTranslation=s.mode==="learn";s.showAnswer=s.mode==="learn";
+    if(s.mode==="learn"){s.hintUsed.add(q.bankId);if(q.answers)s.answerUsed.add(q.bankId);}
+    const firstInGroup=pos===0||s.questions[pos-1].groupId!==q.groupId;
     function answer(){
       if(session!==s||s.cancelled||s.position!==pos)return;
       stopSpeech();s.phase="answer";s.seconds=q.time;s.remaining=q.time*1000;renderMock();
@@ -221,7 +225,8 @@
     function listen(){
       if(s.mode==="real"&&q.type>=2){
         s.phase="listen";s.seconds=0;s.remaining=0;renderMock();
-        speak(q,()=>{if(session===s&&!s.cancelled&&s.position===pos&&s.phase==="listen")prep();});
+        const next=()=>{if(session===s&&!s.cancelled&&s.position===pos&&s.phase==="listen")prep();};
+        if(q.type===2&&firstInGroup&&q.scenario)playText(q.scenario,1,()=>speak(q,next));else speak(q,next);
       }else prep();
     }
     if(q.infoPrep&&(!s.infoViewed||retry)){
@@ -232,7 +237,8 @@
   }
   async function startMock(useMic) {
     if(busy||session)return;
-    const token=++startToken,mode=chosenMode,goal=chosenLevel;
+    const token=++startToken,mode=chosenMode,goal=chosenLevel,draw=chosenDraw;
+    const questions=draw==="fixed"?Q.slice():buildExam(Math.random,record.history[0]?.ids||[]);
     busy=true;mockRoot.querySelector("#te-message").textContent=useMic?"마이크 권한을 확인하고 있어요…":"타이머 전용 모드를 준비하고 있어요…";
     let stream=null;
     if(useMic){
@@ -240,19 +246,19 @@
         mockRoot.querySelector("#te-message").textContent="이 브라우저에서는 녹음할 수 없어요. 크롬의 HTTPS 페이지에서 열거나 타이머 전용 모드를 사용해 주세요.";busy=false;return;
       }
       try{stream=await navigator.mediaDevices.getUserMedia({audio:true});}
-      catch(_){mockRoot.querySelector("#te-message").textContent="마이크 권한을 받지 못했어요. 사이트의 마이크 권한을 허용하거나 타이머 전용 모드를 선택해 주세요.";busy=false;return;}
+      catch(_){if(token===startToken){const node=mockRoot.querySelector("#te-message");if(node)node.textContent="마이크 권한을 받지 못했어요. 사이트의 마이크 권한을 허용하거나 타이머 전용 모드를 선택해 주세요.";busy=false;}return;}
     }
     if(token!==startToken||mockSection.hidden){safeStopStream(stream);if(token===startToken)busy=false;return;}
     if(lastSession){cleanUrls(lastSession);lastSession=null;}
-    session={position:0,phase:"",record:useMic,stream,recorder:null,clips:Array(Q.length).fill(null),startedAt:Date.now(),cancelled:false,infoViewed:false,recordError:false,mode,goal,remaining:0,paused:false,hintUsed:new Set(),answerUsed:new Set(),phaseToken:0,transitioning:false,completed:0,skipped:0};
+    session={questions,draw,outcomes:Array(questions.length).fill(null),position:0,phase:"",record:useMic,stream,recorder:null,clips:Array(questions.length).fill(null),startedAt:Date.now(),cancelled:false,infoViewed:false,recordError:false,mode,goal,remaining:0,paused:false,hintUsed:new Set(),answerUsed:new Set(),phaseToken:0,transitioning:false,completed:0,skipped:0};
     busy=false;runQuestion();
   }
   function finishMock() {
     const s=session;if(!s)return;
     clearTick();stopSpeech();stopMedia(s);session=null;
-    lastSession=s;
+    lastSession=s;resultId=s.questions[0].id;resultLevel=s.goal;historyIndex=0;resultFilter="all";
     const recorded=s.clips.filter(Boolean).length;
-    record.history.unshift({date:Date.now(),finished:s.completed,skipped:s.skipped,recorded:recorded,mode:s.mode,hints:s.hintUsed.size,examples:s.answerUsed.size});
+    record.history.unshift({date:Date.now(),finished:s.completed,skipped:s.skipped,recorded:recorded,mode:s.mode,draw:s.draw,ids:s.questions.map(q=>q.bankId),outcomes:s.outcomes.slice(),hintIds:[...s.hintUsed],exampleIds:[...s.answerUsed],hints:s.hintUsed.size,examples:s.answerUsed.size});
     record.history=record.history.slice(0,12);persist();
     renderMock();renderResults();
     const nav=document.querySelector('.nav-item[data-page="toeic-results"]');
@@ -260,22 +266,22 @@
   }
   function renderMock(){
     if(!session){
-      mockRoot.innerHTML='<div class="te-heading"><h2>TOEIC Speaking 모의고사 · 11문항</h2><p>학습 수준에 맞는 모드를 선택하세요. 실제 시험과 안내·전환 시간은 다를 수 있어요.</p></div><div class="te-start-info"><strong>시험 모드 선택</strong><div class="te-mode-options" role="group" aria-label="시험 모드">'+[["learn","힌트·예시 항상 표시, 준비 시간 자유롭게"],["practice","직접 답변하고 필요할 때 힌트 확인"],["real","힌트 없이 시간에 따라 자동 진행"]].map(([v,t])=>'<button type="button" class="te-secondary'+(v===chosenMode?' is-active':'')+'" data-te-mock="mode" data-value="'+v+'" aria-pressed="'+(v===chosenMode)+'"><strong>'+MODES[v]+'</strong><small>'+t+'</small></button>').join("")+'</div><label class="te-goal">목표 답변 수준 <select id="te-goal">'+["IL","IM","IH"].map(v=>'<option'+(v===chosenLevel?' selected':'')+'>'+v+(v==="IH"?" (참고)":"")+'</option>').join("").replaceAll('<option>IH (참고)</option>','<option value="IH">IH (참고)</option>').replaceAll('<option selected>IH (참고)</option>','<option value="IH" selected>IH (참고)</option>')+'</select></label><ul><li>학습·연습 모드에서는 일시정지, 반복 답변, 수동 이동을 제공해요.</li><li>실전 모드는 힌트와 예시 답변을 시험 종료 후 공개해요.</li><li>녹음은 마이크 권한이 필요하며 이 탭에 임시 저장돼요.</li></ul><div class="te-start-actions"><button type="button" class="te-primary" data-te-mock="record">🎤 녹음하며 시험 시작</button><button type="button" class="te-secondary" data-te-mock="timer">⏱ 타이머만 시작</button></div><p id="te-message" class="te-status" role="status"></p></div>';return;
+      mockRoot.innerHTML='<div class="te-heading"><h2>TOEIC Speaking 모의고사 · 11문항</h2><p>'+ALL.length+'문항 문제은행에서 시험을 구성해요. 학습 수준에 맞는 모드를 선택하세요. 실제 시험과 안내·전환 시간은 다를 수 있어요.</p></div><div class="te-start-info"><strong>시험 모드 선택</strong><div class="te-mode-options" role="group" aria-label="시험 모드">'+[["learn","힌트·예시 항상 표시, 준비 시간 자유롭게"],["practice","직접 답변하고 필요할 때 힌트 확인"],["real","힌트 없이 시간에 따라 자동 진행"]].map(([v,t])=>'<button type="button" class="te-secondary'+(v===chosenMode?' is-active':'')+'" data-te-mock="mode" data-value="'+v+'" aria-pressed="'+(v===chosenMode)+'"><strong>'+MODES[v]+'</strong><small>'+t+'</small></button>').join("")+'</div><label class="te-goal">목표 답변 수준 <select id="te-goal">'+["IL","IM","IH"].map(v=>'<option'+(v===chosenLevel?' selected':'')+'>'+v+(v==="IH"?" (참고)":"")+'</option>').join("").replaceAll('<option>IH (참고)</option>','<option value="IH">IH (참고)</option>').replaceAll('<option selected>IH (참고)</option>','<option value="IH" selected>IH (참고)</option>')+'</select></label><label class="te-goal te-draw">출제 방식 <select id="te-draw"><option value="random"'+(chosenDraw==="random"?" selected":"")+'>무작위 출제</option><option value="fixed"'+(chosenDraw==="fixed"?" selected":"")+'>기존 기본 11문항</option></select></label><ul><li>읽기 2 · 사진 2 · 질문 3 · 자료 3 · 의견 1문항으로 구성하며 연계 문제는 같은 세트를 유지해요.</li><li>학습·연습 모드에서는 일시정지, 반복 답변, 수동 이동을 제공해요.</li><li>실전 모드는 힌트와 예시 답변을 시험 종료 후 공개해요.</li><li>녹음은 마이크 권한이 필요하며 이 탭에 임시 저장돼요.</li></ul><div class="te-start-actions"><button type="button" class="te-primary" data-te-mock="record">🎤 녹음하며 시험 시작</button><button type="button" class="te-secondary" data-te-mock="timer">⏱ 타이머만 시작</button></div><p id="te-message" class="te-status" role="status"></p></div>';return;
     }
-    const s=session,q=Q[s.position],assisted=s.mode!=="real",review=s.phase==="review",free=s.mode==="learn"&&s.paused&&!s.resumeClock;
+    const s=session,q=s.questions[s.position],assisted=s.mode!=="real",review=s.phase==="review",free=s.mode==="learn"&&s.paused&&!s.resumeClock;
     const title=({read:"자료 읽기",listen:"질문 듣기",prepare:"답변 준비",answer:"답변 중",review:"답변 복습"})[s.phase];
     const seconds=Math.ceil(s.remaining/1000);
     const btn=(action,label,extra="")=>'<button type="button" class="te-secondary" data-te-mock="'+action+'" '+extra+'>'+label+'</button>';
-    mockRoot.innerHTML='<div class="te-exam-bar"><div><strong>'+MODES[s.mode]+'</strong><span>문제 '+q.id+' / 11 · '+esc(TYPE_NAMES[q.type])+'</span></div>'+btn("stop","시험 중단")+'</div><div class="te-exam-clock"><span>'+title+(s.paused&&!free?" · 일시정지":"")+'</span><strong id="te-seconds">'+(review?"완료":String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0"))+'</strong><small>'+(free?"준비가 되면 시작하세요.":review?"복습 후 다음 문제로 이동하세요.":s.phase==="answer"&&s.record?"● 녹음 모드":"시간에 따라 진행")+'</small></div>'+
-      (s.phase==="read"&&s.mode==="real"?'<div class="te-info"><pre>'+esc(q.info)+'</pre></div>':subject(q))+
+    mockRoot.innerHTML='<div class="te-exam-bar"><div><strong>'+MODES[s.mode]+'</strong><span>문제 '+(s.position+1)+' / 11 · '+esc(TYPE_NAMES[q.type])+'</span></div>'+btn("stop","시험 중단")+'</div><div class="te-exam-clock"><span>'+title+(s.paused&&!free?" · 일시정지":"")+'</span><strong id="te-seconds">'+(review?"완료":String(Math.floor(seconds/60)).padStart(2,"0")+":"+String(seconds%60).padStart(2,"0"))+'</strong><small>'+(free?"준비가 되면 시작하세요.":review?"복습 후 다음 문제로 이동하세요.":s.phase==="answer"&&s.record?"● 녹음 모드":"시간에 따라 진행")+'</small></div>'+
+      (s.phase==="read"&&s.mode==="real"?(q.scenario?'<p class="te-scenario" lang="en">'+esc(q.scenario)+'</p>':"")+infoCard(q):subject(q,s.position+1,true,s.mode==="real"))+
       '<div class="te-exam-note">'+(assisted?btn("speak","🔊 질문 듣기"+(q.repeat?" × 2":"")):'<span>'+(q.type>=2?'실전 모드는 질문을 자동 재생해요.':'주어진 지문 또는 사진을 보고 답변하세요.')+'</span>')+'</div>'+
       (assisted?'<div class="te-assist-actions">'+btn("translation",s.showTranslation?"해석 숨기기":"한국어 해석 보기",'aria-expanded="'+s.showTranslation+'"')+btn("hint",s.showHint?"힌트 숨기기":"표현 힌트 보기",'aria-expanded="'+s.showHint+'"')+btn("example",s.showAnswer?"예시 숨기기":"예시 답변 보기",'aria-expanded="'+s.showAnswer+'"')+'</div>'+
-        (s.showTranslation?'<p class="te-translation">'+esc(q.translation)+'</p>':'')+(s.showHint?guide(q):'')+
+        (s.showTranslation?translation(q):'')+(s.showHint?guide(q):'')+
         (s.showAnswer?examples(q,s.goal)+btn("model","🔊 "+(q.answers?"예시 답변":"지문")+" 듣기"):'')+
         (review&&s.clips[s.position]?'<div class="te-audio-box"><strong>내 녹음 듣기</strong><audio controls src="'+esc(s.clips[s.position].url)+'"></audio></div>':'')+
         '<div class="te-assist-actions">'+(free?btn("begin",s.phase==="read"?"자료 읽기 완료":"답변 시작"):review?"":btn("pause",s.paused?"타이머 계속":"일시정지"))+(review||s.phase==="answer"?btn("retry","다시 답변하기"):"")+(s.phase==="answer"?btn("review","답변 완료 · 복습"):"")+'</div>'+
-        '<div class="te-mock-next"><button type="button" class="te-primary" data-te-mock="next" data-position="'+s.position+'">'+(s.position===Q.length-1?"시험 종료 · 결과 보기":"다음 문제 →")+'</button><small>'+(review||s.phase==="answer"?"답변을 마치고 이동해요.":"현재 문제를 건너뛰어요.")+'</small></div>':'')+
-      '<div class="te-progress"><div style="width:'+Math.round(s.position/11*100)+'%"></div></div>'+(s.recordError?'<p class="te-status">녹음을 시작하지 못했어요. 타이머는 계속 진행돼요.</p>':'')+'<p class="te-fineprint">학습용 모의고사 · 공식 점수는 제공하지 않아요.</p>';
+        '<div class="te-mock-next"><button type="button" class="te-primary" data-te-mock="next" data-position="'+s.position+'">'+(s.position===s.questions.length-1?"시험 종료 · 결과 보기":"다음 문제 →")+'</button><small>'+(review||s.phase==="answer"?"답변을 마치고 이동해요.":"현재 문제를 건너뛰어요.")+'</small></div>':'')+
+      '<div class="te-progress"><div style="width:'+Math.round(s.position/s.questions.length*100)+'%"></div></div>'+(s.recordError?'<p class="te-status">녹음을 시작하지 못했어요. 타이머는 계속 진행돼요.</p>':'')+'<p class="te-fineprint">학습용 모의고사 · 공식 점수는 제공하지 않아요.</p>';
   }
   function playText(value,times=1,done=()=>{}){
     stopSpeech();
@@ -293,7 +299,7 @@
     setTimeout(()=>{if(!ended&&epoch===speechEpoch){try{window.speechSynthesis.cancel();}catch(_){}finish();}},Math.max(10000,value.split(/\s+/).length*1100*times+5000));
   }
   function speak(q,done){playText(q.question,q.repeat||1,done)}
-  mockRoot.addEventListener("change",event=>{if(!session&&!busy&&event.target.id==="te-goal"&&["IL","IM","IH"].includes(event.target.value))chosenLevel=event.target.value;});
+  mockRoot.addEventListener("change",event=>{if(session||busy)return;if(event.target.id==="te-goal"&&["IL","IM","IH"].includes(event.target.value))chosenLevel=event.target.value;else if(event.target.id==="te-draw"&&["random","fixed"].includes(event.target.value))chosenDraw=event.target.value;});
   mockRoot.addEventListener("click",event=>{
     const button=event.target.closest("[data-te-mock],[data-te-level]");if(!button||button.disabled)return;
     const a=button.dataset.teMock,s=session;
@@ -305,7 +311,7 @@
     }
     if(a==="stop"){if(window.confirm("모의고사를 중단할까요? 현재 시험의 녹음은 사라져요."))abortMock();return;}
     if(s.transitioning)return;
-    const q=Q[s.position];
+    const q=s.questions[s.position];
     if(a==="speak"&&s.mode!=="real"){if(s.phase==="answer"&&!s.paused)togglePause(s);speak(q);return;}
     if(s.mode==="real")return;
     if(button.dataset.teLevel&&["IL","IM","IH"].includes(button.dataset.teLevel)){s.goal=button.dataset.teLevel;renderMock();return;}
@@ -317,7 +323,7 @@
     if(a==="model"){if(s.phase==="answer"&&!s.paused)togglePause(s);playText(q.answers?.[s.goal]?.[0]||q.question);return;}
     if(a==="translation")s.showTranslation=!s.showTranslation;
     else if(a==="hint"){s.showHint=!s.showHint;if(s.showHint)s.hintUsed.add(q.bankId);}
-    else if(a==="example"){s.showAnswer=!s.showAnswer;if(s.showAnswer)s.answerUsed.add(q.bankId);}
+    else if(a==="example"){s.showAnswer=!s.showAnswer;if(s.showAnswer&&q.answers)s.answerUsed.add(q.bankId);}
     else return;
     if((a==="hint"&&s.showHint||a==="example"&&s.showAnswer||a==="translation"&&s.showTranslation)&&!s.paused&&s.phase!=="review")togglePause(s);
     else renderMock();
@@ -328,28 +334,41 @@
   }).observe(mockSection,{attributes:true,attributeFilter:["hidden"]});
   window.addEventListener("pagehide",()=>{if(session)abortMock();});
 
-  let resultId=3,resultLevel="IL";
-  function renderResults(){
-    const latest=record.history[0];
-    const q=qOf(resultId);
-    const last=lastSession;
-    resultsRoot.innerHTML='<div class="te-heading"><h2>시험 결과·복습</h2><p>공식 점수 대신 시험 완료 여부와 내 녹음, 유형별 연습 상태를 확인할 수 있어요.</p></div>' +
-      '<div class="te-result-summary"><div><strong>'+record.done.length+' / 11</strong><span>유형별 학습 완료</span></div><div><strong>'+(latest?latest.finished+" / 11":"—")+'</strong><span>최근 모의고사 완료 문항</span></div><div><strong>'+(latest?latest.recorded+"개":"—")+'</strong><span>최근 시험 녹음 수</span></div></div>' +
-      (latest?'<p class="te-result-date">최근 완료: '+new Date(latest.date).toLocaleString("ko-KR")+(Number.isInteger(latest.skipped)?' · 건너뛴 문항 '+latest.skipped+'개':'')+'</p>':'<p class="te-result-date">아직 완료한 모의고사가 없어요.</p>') +
-      '<div class="te-result-review"><h3>문제별 녹음·답변 복습</h3><div class="te-question-list">' + Q.map(item => '<button type="button" data-te-result="'+item.id+'" class="'+(resultId===item.id?"is-active":"")+'">Q'+item.id+'</button>').join("")+'</div>' +
-      '<div class="te-type-card">'+subject(q)+'<p class="te-translation">'+esc(q.translation)+'</p>' +
-      (last&&last.clips[q.id-1]?'<div class="te-audio-box"><strong>내 녹음</strong><audio controls preload="none" src="'+esc(last.clips[q.id-1].url)+'"></audio><a download="JINI-TOEIC-Q'+q.id+'.'+last.clips[q.id-1].extension+'" href="'+esc(last.clips[q.id-1].url)+'">녹음 파일 저장</a></div>':
-        '<p class="te-audio-empty">이 문제의 녹음이 현재 탭에 없어요. 녹음 없이 시험을 봤거나 페이지를 새로고침한 경우예요.</p>') +
-      guide(q)+examples(q,resultLevel)+modelAudio(q,resultLevel)+'</div></div>' +
-      '<p class="te-fineprint">녹음 데이터는 서버에 전송하거나 자동 영구 저장하지 않아요. 새로고침하면 녹음은 사라지지만 학습 완료 표시와 시험 완료 이력은 이 브라우저에 남아요. AI·공식 시험 채점은 제공하지 않아요.</p>';
+  let resultId=3,resultLevel="IL",historyIndex=0,resultFilter="all";
+  function resultQuestions(){return historyIndex===0&&lastSession?lastSession.questions:storedExam(record.history[historyIndex]);}
+  function resultItems(){
+    const all=resultQuestions(),h=record.history[historyIndex];
+    if(resultFilter==="skipped")return all.filter((q,i)=>h?.outcomes?.[i]==="skipped");
+    if(resultFilter==="assisted")return all.filter(q=>h?.hintIds?.includes(q.bankId)||h?.exampleIds?.includes(q.bankId));
+    if(resultFilter==="todo")return all.filter(q=>!record.done.includes(q.id));
+    return all;
   }
+  function renderResults(){
+    const latest=record.history[historyIndex],exam=resultQuestions(),items=resultItems(),q=items.find(q=>q.id===resultId)||items[0];
+    if(q)resultId=q.id;
+    const pos=q?exam.findIndex(a=>a.id===q.id):-1,clip=historyIndex===0&&lastSession&&q?lastSession.clips[pos]:null;
+    const outcomes=latest?.outcomes||[],mode=MODES[latest?.mode]||"기존 시험";
+    resultsRoot.innerHTML='<div class="te-heading"><h2>시험 결과·복습</h2><p>공식 점수 대신 실제 출제된 문제, 내 녹음, 유형별 연습 상태를 확인하세요.</p></div>'+
+      '<div class="te-result-summary"><div><strong>'+record.done.length+' / '+ALL.length+'</strong><span>유형별 학습 완료</span></div><div><strong>'+(latest?esc(latest.finished)+" / 11":"—")+'</strong><span>선택 시험 완료 문항</span></div><div><strong>'+(latest?esc(latest.recorded)+"개":"—")+'</strong><span>시험 녹음 수</span></div></div>'+
+      (latest?'<div class="te-bank-tools"><label class="te-bank-select">시험 이력 <select id="te-history">'+record.history.map((h,i)=>'<option value="'+i+'"'+(i===historyIndex?" selected":"")+'>'+esc(new Date(h.date).toLocaleString("ko-KR"))+' · '+esc(MODES[h.mode]||"기존 시험")+'</option>').join("")+'</select></label></div><p class="te-result-date">'+esc(mode)+' · '+(latest.draw==="random"?"무작위":"기본")+' · 건너뜀 '+esc(latest.skipped??"—")+' · 힌트/예시 확인 '+esc(latest.hints??"—")+'/'+esc(latest.examples??"—")+'</p>':'<p class="te-result-date">아직 완료한 모의고사가 없어요. 기본 문제를 복습할 수 있어요.</p>')+
+      '<div class="te-result-review"><h3>문제별 녹음·답변 복습</h3><div class="te-bank-tools"><label>복습 범위 <select id="te-result-filter">'+[["all","전체"],["skipped","건너뛴 문제"],["assisted","도움말 확인 문제"],["todo","미완료 학습 문제"]].map(([v,t])=>'<option value="'+v+'"'+(resultFilter===v?" selected":"")+'>'+t+'</option>').join("")+'</select></label></div><div class="te-question-list">'+items.map(item=>{const i=exam.indexOf(item);return '<button type="button" data-te-result="'+item.id+'" class="'+(resultId===item.id?"is-active":"")+'">Q'+(i+1)+(outcomes[i]==="skipped"?" · 건너뜀":"")+'</button>';}).join("")+'</div>'+
+      (q?'<div class="te-type-card">'+subject(q,pos+1)+translation(q)+(clip?'<div class="te-audio-box"><strong>내 녹음</strong><audio controls preload="none" src="'+esc(clip.url)+'"></audio><a download="JINI-TOEIC-Q'+(pos+1)+'.'+esc(clip.extension)+'" href="'+esc(clip.url)+'">녹음 파일 저장</a></div>':'<p class="te-audio-empty">이 문제의 녹음이 현재 탭에 없어요. 녹음 없이 시험을 봤거나 새 시험을 시작했거나 페이지를 새로고침한 경우예요.</p>')+
+      guide(q)+examples(q,resultLevel)+modelAudio(q,resultLevel)+'<div class="te-type-footer"><button type="button" class="te-primary" data-te-result-done="'+q.id+'">'+(record.done.includes(q.id)?"✓ 학습 완료 표시 취소":"✓ 이 문제 학습 완료")+'</button></div></div>':'<p class="te-audio-empty">이 조건에 해당하는 복습 문제가 없어요.</p>')+'</div>'+
+      '<p class="te-fineprint">녹음은 이 탭에만 임시 저장돼요. 새 시험을 시작하거나 새로고침하면 사라집니다. 학습 완료 표시와 최근 12회 출제 문제·시험 이력은 이 브라우저에 남아요. AI·공식 시험 채점은 제공하지 않아요.</p>';
+  }
+  resultsRoot.addEventListener("change",event=>{
+    if(event.target.id==="te-history"){const i=Number(event.target.value);if(!record.history[i])return;historyIndex=i;resultFilter="all";resultId=resultQuestions()[0].id;}
+    else if(event.target.id==="te-result-filter"&&["all","skipped","assisted","todo"].includes(event.target.value))resultFilter=event.target.value;
+    else return;stopSpeech();renderResults();
+  });
   resultsRoot.addEventListener("click",event=>{
-    const b=event.target.closest("button");if(!b)return;
-    if(b.hasAttribute("data-te-audio")){playText(qOf(Number(b.dataset.teAudio)).answers?.[b.dataset.level]?.[0]||qOf(Number(b.dataset.teAudio)).question);return;}
-    if(b.hasAttribute("data-te-result"))resultId=Number(b.dataset.teResult);
-    else if(b.hasAttribute("data-te-level"))resultLevel=b.dataset.teLevel;
+    const b=event.target.closest("button");if(!b||b.disabled)return;
+    if(b.hasAttribute("data-te-audio")){const q=qOf(Number(b.dataset.teAudio));playText(q.answers?.[b.dataset.level]?.[0]||q.question);return;}
+    if(b.hasAttribute("data-te-result")&&resultItems().some(q=>q.id===Number(b.dataset.teResult)))resultId=Number(b.dataset.teResult);
+    else if(b.hasAttribute("data-te-level")&&["IL","IM","IH"].includes(b.dataset.teLevel))resultLevel=b.dataset.teLevel;
+    else if(b.hasAttribute("data-te-result-done")&&resultItems().some(q=>q.id===Number(b.dataset.teResultDone))){const id=Number(b.dataset.teResultDone);record.done=record.done.includes(id)?record.done.filter(x=>x!==id):record.done.concat(id);persist();renderTypes();}
     else return;
-    renderResults();
+    stopSpeech();renderResults();
   });
   for(const root of [typesRoot,resultsRoot]){const parent=root.closest?.(".toeic-section");if(parent)new MutationObserver(()=>{if(parent.hidden)stopSpeech();}).observe(parent,{attributes:true,attributeFilter:["hidden"]});}
   renderTypes();renderMock();renderResults();
