@@ -679,5 +679,141 @@ window.JINI_OPIC_UNEXPECTED_GROUPS = [
         "사람들에게 더 잘하라고 말하는 캠페인에만 의존하기보다 재활용을 불편하게 만드는 일상적인 장애물을 없애는 데 집중하겠어요. 주민 의견을 수집하면 지역사회가 시스템을 개선하고 더 꾸준한 참여를 장려하는 데 도움이 될 수 있어요."
       ]
     ]
+  ],
+  [
+    "technology",
+    "기술·스마트폰",
+    [
+      [
+        "묘사",
+        "Tell me about the smartphone you use most often. What features are useful to you, and what do you like about the way it works?",
+        "가장 자주 사용하는 스마트폰에 대해 말해 주세요. 어떤 기능이 유용하며 작동 방식의 어떤 점이 마음에 드나요?",
+        "화면, 카메라, 자주 쓰는 기능과 그 이유를 묘사하세요.",
+        "large screen: 큰 화면|take clear pictures: 선명한 사진을 찍다|easy to navigate: 조작하기 쉬운",
+        "My smartphone has a large screen and a good camera. I can take clear pictures with it. The menus are easy to use.",
+        "제 스마트폰은 화면이 크고 카메라가 좋아요. 선명한 사진을 찍을 수 있어요. 메뉴도 사용하기 쉬워요.",
+        "I often use the camera to save information from signs or remember places I've visited. I also like being able to adjust the text size when I read long articles.",
+        "표지판의 정보를 저장하거나 방문한 장소를 기억하기 위해 카메라를 자주 사용해요. 긴 글을 읽을 때 글자 크기를 조절할 수 있는 점도 좋아요.",
+        "What matters to me is that the interface is easy to navigate, rather than having dozens of features I might never use. A reliable device that helps me complete everyday tasks quickly is more valuable to me than the latest model.",
+        "저에게 중요한 것은 사용하지 않을지도 모르는 수십 가지 기능보다 조작하기 쉬운 화면 구성이에요. 일상적인 업무를 빨리 처리하도록 도와주는 믿을 만한 기기가 최신 모델보다 더 가치 있어요."
+      ],
+      [
+        "일상",
+        "I'd like to know how you use your smartphone from morning to evening. Walk me through a typical day and tell me which functions you rely on most.",
+        "아침부터 저녁까지 스마트폰을 어떻게 사용하는지 알고 싶습니다. 평소 하루를 순서대로 설명하고 가장 많이 의존하는 기능을 말해 주세요.",
+        "아침 알람, 낮의 연락과 정보 확인, 저녁 활동을 순서대로 설명하세요.",
+        "set an alarm: 알람을 맞추다|check messages: 메시지를 확인하다|set a reminder: 알림을 설정하다",
+        "I use my phone as an alarm clock in the morning. During the day, I check messages and look at my calendar. At night, I listen to music.",
+        "아침에는 휴대전화를 알람 시계로 사용해요. 낮에는 메시지를 확인하고 일정표를 봐요. 밤에는 음악을 들어요.",
+        "The calendar is especially useful because I can set a reminder for an appointment. When I'm out, I also use the map app to check where I need to go.",
+        "약속에 대한 알림을 설정할 수 있어서 일정표가 특히 유용해요. 외출했을 때는 어디로 가야 하는지 확인하려고 지도 앱도 사용해요.",
+        "Although the phone helps me organize nearly every part of my day, I've started putting it away during meals and before bedtime. I find it easier to concentrate on the people around me when I'm not constantly checking the screen.",
+        "휴대전화가 하루의 거의 모든 부분을 정리하도록 돕지만, 식사 중과 잠자기 전에는 치워 두기 시작했어요. 화면을 계속 확인하지 않으면 주변 사람들에게 더 집중하기 쉬워요."
+      ],
+      [
+        "과거 경험",
+        "Think back to a time when you learned to use a new app that made an everyday task easier. What did you want to accomplish, and how did you learn to use it?",
+        "일상적인 일을 더 쉽게 해 주는 새로운 앱의 사용법을 배웠던 때를 떠올려 보세요. 무엇을 하고 싶었고 사용법은 어떻게 배웠나요?",
+        "앱을 쓰기 시작한 이유, 익힌 과정, 실제로 도움이 된 점을 말하세요.",
+        "download an app: 앱을 내려받다|figure out: 알아내다|scan a document: 문서를 스캔하다",
+        "I needed to send a copy of a document. I downloaded an app that could scan it with my phone. A friend showed me how to use it.",
+        "문서 사본을 보내야 했어요. 휴대전화로 문서를 스캔할 수 있는 앱을 내려받았어요. 친구가 사용법을 알려 줬어요.",
+        "At first, my pictures were too dark, but I figured out how to use better lighting and adjust the edges. I saved the result as a PDF and sent it by email.",
+        "처음에는 사진이 너무 어두웠지만 더 좋은 조명을 사용하고 테두리를 조정하는 방법을 알아냈어요. 결과물을 PDF로 저장해 이메일로 보냈어요.",
+        "That experience changed the way I handle simple paperwork. I no longer assume that I need a separate machine for every task, although I still check how an app handles personal documents before using it for sensitive information.",
+        "그 경험은 간단한 서류 업무를 처리하는 방식을 바꿨어요. 이제 모든 업무에 별도의 기기가 필요하다고 생각하지 않지만 민감한 정보를 다룰 때는 여전히 앱이 개인 문서를 어떻게 처리하는지 확인해요."
+      ],
+      [
+        "문제 해결",
+        "Imagine that your phone battery is almost empty while you're waiting to meet a friend in an unfamiliar area. What would you do to make sure you can still meet your friend?",
+        "낯선 지역에서 친구를 만나려고 기다리는데 휴대전화 배터리가 거의 없다고 상상해 보세요. 친구를 만날 수 있도록 어떻게 하겠나요?",
+        "약속 장소와 시간을 먼저 확정하고 배터리를 절약하거나 충전할 방법을 설명하세요.",
+        "low battery: 배터리 부족|meeting point: 약속 장소|power-saving mode: 절전 모드",
+        "I would send my friend the meeting point and time right away. Then I would turn on power-saving mode. I would stay near the meeting point.",
+        "즉시 친구에게 만날 장소와 시간을 보낼 거예요. 그런 다음 절전 모드를 켤 거예요. 약속 장소 근처에 머물 거예요.",
+        "If there were a cafe nearby with a charging outlet, I would tell my friend before moving there. I would also write down the address so I could find it even if my phone turned off.",
+        "근처에 충전할 콘센트가 있는 카페가 있다면 이동하기 전에 친구에게 알려 줄 거예요. 휴대전화가 꺼져도 찾을 수 있도록 주소를 적어 둘 거예요.",
+        "I'd avoid spending the remaining battery on unnecessary browsing and concentrate on making the plan clear to both of us. The situation would remind me to agree on a specific landmark before a meeting and carry a charged power bank on longer outings.",
+        "남은 배터리를 불필요한 인터넷 검색에 쓰지 않고 두 사람 모두 계획을 명확히 알도록 하는 데 집중할 거예요. 이 상황은 만나기 전에 구체적인 기준 장소를 정하고 오래 외출할 때 충전된 보조 배터리를 챙겨야 한다는 점을 상기시켜 줄 거예요."
+      ],
+      [
+        "변화",
+        "How has the way people take and share photographs changed since you were younger? Describe the differences you have noticed in your own life.",
+        "어렸을 때와 비교해 사람들이 사진을 찍고 공유하는 방식은 어떻게 달라졌나요? 자신의 생활에서 느낀 차이를 설명하세요.",
+        "과거 카메라와 인화 사진, 현재 스마트폰과 공유 방식의 차이를 말하세요.",
+        "digital camera: 디지털카메라|print photos: 사진을 인화하다|share instantly: 즉시 공유하다",
+        "When I was younger, my family used a digital camera. We sometimes printed photos. Now I take pictures with my phone and share them with friends.",
+        "어렸을 때 가족은 디지털카메라를 사용했어요. 가끔 사진을 인화했어요. 지금은 휴대전화로 사진을 찍어 친구들과 공유해요.",
+        "I can send photos to my family as soon as I take them. We have a shared album where everyone can add pictures from a family gathering.",
+        "사진을 찍자마자 가족에게 보낼 수 있어요. 가족 모임 사진을 모두가 추가할 수 있는 공유 앨범도 있어요.",
+        "The convenience has made it easier to keep in touch, but I also take far more photos than I used to. I've started choosing a few meaningful pictures from each event and organizing them, so they don't simply disappear among thousands of other images.",
+        "편리해져 연락하기 쉬워졌지만 예전보다 훨씬 많은 사진을 찍기도 해요. 각 행사에서 의미 있는 사진 몇 장을 골라 정리하기 시작했어요. 수천 장의 다른 사진 속에 묻히지 않도록요."
+      ],
+      [
+        "비교",
+        "Compare reading a printed book with reading on a smartphone or tablet. How does each method affect your reading experience?",
+        "종이책을 읽는 것과 스마트폰이나 태블릿으로 읽는 것을 비교하세요. 각각의 방식은 독서 경험에 어떤 영향을 주나요?",
+        "휴대성, 집중도, 읽기 편한 환경을 비교하고 본인의 선호를 말하세요.",
+        "printed book: 종이책|adjust the font size: 글자 크기를 조절하다|get distracted: 집중력이 흐트러지다",
+        "A printed book helps me concentrate. My phone is easier to carry, but I sometimes get distracted by messages. I prefer books at home.",
+        "종이책은 집중하는 데 도움이 돼요. 휴대전화는 가지고 다니기 쉽지만 가끔 메시지 때문에 집중력이 흐트러져요. 집에서는 책을 더 좋아해요.",
+        "When I'm on a train, I like reading on my phone because I don't need to carry anything extra. I can also adjust the font size to make reading more comfortable.",
+        "기차에 있을 때는 추가로 물건을 챙길 필요가 없어 휴대전화로 읽는 것이 좋아요. 더 편하게 읽도록 글자 크기도 조절할 수 있어요.",
+        "For longer novels, however, I enjoy the feeling of turning physical pages and being able to see my progress through the book. I don't think one format has to replace the other; each suits a different situation in my life.",
+        "하지만 긴 소설은 실제 종이 페이지를 넘기는 느낌과 책을 얼마나 읽었는지 확인할 수 있는 점이 좋아요. 한 형식이 다른 형식을 대신할 필요는 없다고 생각해요. 각각 제 생활의 서로 다른 상황에 맞아요."
+      ],
+      [
+        "일상",
+        "What do you do when you want to concentrate but your phone keeps sending you notifications? Describe the habits or settings you use to manage interruptions.",
+        "집중하고 싶은데 휴대전화에서 계속 알림이 오면 무엇을 하나요? 방해를 관리하기 위해 사용하는 습관이나 설정을 설명하세요.",
+        "알림 제한, 집중할 시간 정하기, 중요한 연락을 확인하는 방법을 말하세요.",
+        "turn off notifications: 알림을 끄다|silent mode: 무음 모드|check at set times: 정해진 시간에 확인하다",
+        "I turn off notifications from apps I don't need. When I study, I put my phone in silent mode and leave it on the desk away from me.",
+        "필요하지 않은 앱의 알림을 꺼요. 공부할 때는 휴대전화를 무음 모드로 설정하고 저와 떨어진 책상 위에 둬요.",
+        "I try to check messages at set times instead of looking at every notification. I keep alerts from important contacts enabled in case someone needs to reach me urgently.",
+        "알림마다 확인하는 대신 정해진 시간에 메시지를 확인하려고 해요. 누군가 급하게 연락해야 할 상황을 대비해 중요한 연락처의 알림은 켜 둬요.",
+        "I've noticed that even a brief interruption can make it difficult to return to a demanding task. By choosing which notifications deserve my attention, I can use my phone as a helpful tool without allowing it to dictate my entire schedule.",
+        "잠깐의 방해도 집중이 필요한 일에 다시 몰입하기 어렵게 할 수 있다는 것을 알았어요. 어떤 알림에 주의를 기울일지 선택함으로써 휴대전화가 전체 일정을 좌우하지 않으면서도 유용한 도구로 활용할 수 있어요."
+      ],
+      [
+        "과거 경험",
+        "Tell me about a time when you helped someone learn to use a digital service or device. What did they find difficult, and how did you explain it?",
+        "누군가에게 디지털 서비스나 기기 사용법을 알려 줬던 경험을 말하세요. 그 사람은 무엇을 어려워했고 어떻게 설명했나요?",
+        "상대가 어려워한 기능, 설명 방법, 결과와 배운 점을 과거형으로 말하세요.",
+        "show someone step by step: 단계별로 보여 주다|make a video call: 영상 통화를 하다|practice together: 함께 연습하다",
+        "I helped my father learn to make a video call. He couldn't find the right button. I showed him step by step, and we practiced together.",
+        "아버지께 영상 통화하는 방법을 알려 드렸어요. 아버지는 알맞은 버튼을 찾지 못하셨어요. 단계별로 보여 드리고 함께 연습했어요.",
+        "Instead of doing everything for him, I let him press the buttons himself. I wrote down three simple steps on a piece of paper so he could try again later.",
+        "모든 것을 대신 해 드리기보다 직접 버튼을 누르게 했어요. 나중에 다시 시도할 수 있도록 종이에 간단한 세 단계를 적어 드렸어요.",
+        "A few days later, he called me on video without asking for help, which made both of us happy. I realized that a clear explanation should match the learner's pace, and that letting someone practice independently is often more useful than demonstrating a feature repeatedly.",
+        "며칠 뒤 아버지는 도움을 요청하지 않고 영상 통화를 걸어 오셨고 둘 다 기뻤어요. 명확한 설명은 배우는 사람의 속도에 맞아야 하며, 기능을 반복해서 보여 주기보다 스스로 연습하게 하는 것이 더 유용할 때가 많다는 것을 깨달았어요."
+      ],
+      [
+        "문제 해결",
+        "Suppose your home internet connection stops working just before an important online meeting. How would you handle the situation?",
+        "중요한 온라인 회의 직전에 집의 인터넷 연결이 끊겼다고 가정하세요. 어떻게 대처하겠나요?",
+        "연결 상태 확인, 상대에게 알리기, 가능한 대체 접속 방법을 설명하세요.",
+        "internet connection: 인터넷 연결|mobile hotspot: 모바일 핫스팟|let someone know: ~에게 알리다",
+        "I would check if the internet connection was down on other devices, too. I would let my coworkers know about the problem. If possible, I would use my phone as a mobile hotspot.",
+        "다른 기기에서도 인터넷 연결이 끊겼는지 확인할 거예요. 동료들에게 문제를 알릴 거예요. 가능하다면 휴대전화를 모바일 핫스팟으로 이용할 거예요.",
+        "If my mobile connection was also weak, I would ask whether I could join by phone or reschedule the meeting. After the meeting, I would contact my internet provider if the problem continued.",
+        "모바일 연결도 약하다면 전화로 참여할 수 있는지 또는 회의 일정을 변경할 수 있는지 물을 거예요. 회의 후에도 문제가 계속된다면 인터넷 서비스 업체에 연락할 거예요.",
+        "For an important presentation, I try to keep an offline copy of any materials I need. Having a backup plan allows me to respond calmly when technology fails, rather than spending the entire meeting time trying to restore a connection.",
+        "중요한 발표를 할 때는 필요한 자료의 오프라인 사본을 보관하려고 해요. 대안이 있으면 기술에 문제가 생겼을 때 회의 시간 전체를 연결 복구에 쓰지 않고 침착하게 대응할 수 있어요."
+      ],
+      [
+        "의견",
+        "Many everyday services are becoming digital, from restaurant menus to ticket machines. Do you think people should still have the option to use these services without a smartphone? Explain your opinion.",
+        "식당 메뉴부터 발권기까지 많은 일상 서비스가 디지털화되고 있습니다. 스마트폰 없이도 이런 서비스를 이용할 선택권이 있어야 한다고 생각하나요? 의견을 설명하세요.",
+        "디지털 방식의 편리함, 이용하기 어려운 사람의 입장, 대체 방법을 말하세요.",
+        "digital services: 디지털 서비스|offer an alternative: 대안을 제공하다|without access to: ~에 접근할 수 없는",
+        "I think people should have another option. Smartphones are useful, but not everyone has one. A restaurant should still offer a paper menu.",
+        "다른 선택지가 있어야 한다고 생각해요. 스마트폰은 유용하지만 모든 사람이 갖고 있는 건 아니에요. 식당은 여전히 종이 메뉴를 제공해야 해요.",
+        "For example, an electronic menu can be updated easily, but it can be difficult for someone who has trouble reading a small screen. Staff could help customers who need another way to order.",
+        "예를 들어 전자 메뉴는 쉽게 갱신할 수 있지만 작은 화면을 읽기 어려운 사람에게는 힘들 수 있어요. 직원은 다른 주문 방식이 필요한 고객을 도울 수 있어요.",
+        "I support digital services when they make tasks faster, provided that businesses also consider people without access to the necessary devices. Offering an alternative doesn't mean rejecting technology; it means designing a service that works for a wider range of customers.",
+        "업무를 더 빠르게 만들어 주는 디지털 서비스를 지지하지만 기업이 필요한 기기를 이용할 수 없는 사람들도 고려해야 해요. 대안을 제공하는 것이 기술을 거부한다는 뜻은 아니에요. 더 다양한 고객이 이용할 수 있는 서비스를 설계한다는 뜻이에요."
+      ]
+    ]
   ]
 ];
