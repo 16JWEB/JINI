@@ -1223,5 +1223,141 @@ window.JINI_OPIC_UNEXPECTED_GROUPS = [
         "저에게는 실용적인 필요를 놓친 비싼 객실보다 잘 설계된 소박한 객실이 더 편안할 수 있어요. 실제 숙박 경험을 개선하지 않는 장식적인 요소보다는 여행 중 활동에 돈을 쓰는 편이 좋아요."
       ]
     ]
+  ],
+  [
+    "public-facilities",
+    "공공시설",
+    [
+      [
+        "묘사",
+        "I'd like to hear about a public library in your area. Describe its layout, the facilities it offers, and the atmosphere inside.",
+        "사는 지역의 공공도서관에 대해 듣고 싶습니다. 내부 구조, 제공하는 시설, 분위기를 묘사하세요.",
+        "도서관 위치, 서가와 열람 공간, 이용 시설과 분위기를 설명하세요.",
+        "bookshelves: 책장|reading area: 열람 공간|study desks: 학습용 책상",
+        "There is a public library near my home. It has tall bookshelves and a quiet reading area. There are also several study desks near the windows.",
+        "집 근처에 공공도서관이 있어요. 높은 책장과 조용한 열람 공간이 있어요. 창문 근처에는 학습용 책상도 여러 개 있어요.",
+        "The library has a separate children's section and a few computers that visitors can use. I usually choose a seat upstairs because it is less crowded than the main floor.",
+        "도서관에는 별도의 어린이 자료실과 방문객이 이용할 수 있는 컴퓨터 몇 대가 있어요. 주층보다 덜 붐비기 때문에 보통 위층 자리를 골라요.",
+        "What I appreciate most is how the space serves different needs without feeling chaotic. People who want to study quietly can find a suitable place, while families can spend time together in a more relaxed section of the building.",
+        "가장 마음에 드는 점은 공간이 혼란스럽지 않으면서 다양한 필요를 충족한다는 거예요. 조용히 공부하고 싶은 사람은 알맞은 장소를 찾을 수 있고 가족들은 건물의 더 편안한 구역에서 함께 시간을 보낼 수 있어요."
+      ],
+      [
+        "일상",
+        "Tell me how you usually use a post office when you need to send a package. What do you do before you go, and what happens once you arrive?",
+        "소포를 보낼 때 우체국을 보통 어떻게 이용하는지 이야기하세요. 방문 전에 무엇을 하고 도착하면 어떤 일이 진행되나요?",
+        "포장, 주소 확인, 창구 이용, 영수증 보관 과정을 설명하세요.",
+        "pack a parcel: 소포를 포장하다|shipping label: 배송 라벨|tracking number: 배송 조회 번호",
+        "I pack the parcel at home and check the address. At the post office, I fill out a shipping label and pay for delivery. I keep the receipt.",
+        "집에서 소포를 포장하고 주소를 확인해요. 우체국에서 배송 라벨을 작성하고 배송비를 내요. 영수증을 보관해요.",
+        "I ask the employee which delivery option is suitable for my package. If the receipt includes a tracking number, I send it to the person who is receiving the parcel.",
+        "직원에게 제 소포에 어떤 배송 방식이 적합한지 물어봐요. 영수증에 배송 조회 번호가 있다면 소포를 받을 사람에게 보내요.",
+        "I used to arrive with everything loosely packed and spend extra time getting it ready at the counter. Now I prepare the address and packaging beforehand, which makes the visit much quicker and avoids holding up the people behind me.",
+        "예전에는 물건을 대충 포장한 채 도착해서 창구에서 준비하느라 시간을 더 썼어요. 이제는 주소와 포장을 미리 준비해서 방문이 훨씬 빨라지고 뒤에 기다리는 사람들을 지체시키지 않아요."
+      ],
+      [
+        "과거 경험",
+        "Think of a time when you attended an event at a community center or another public facility. What kind of event was it, who took part, and what do you remember about it?",
+        "주민센터나 다른 공공시설에서 행사에 참여했던 때를 떠올려 보세요. 어떤 행사였고 누가 참여했으며 무엇이 기억나나요?",
+        "행사 종류, 참여자, 구체적인 활동, 기억에 남는 장면을 과거형으로 설명하세요.",
+        "community center: 주민센터|sign up for: ~에 신청하다|hands-on activity: 직접 체험하는 활동",
+        "Last year, I signed up for a pottery class at a community center. People of different ages joined the class. I made a small cup with the help of the instructor.",
+        "작년에 주민센터에서 도예 수업을 신청했어요. 다양한 연령대의 사람들이 참여했어요. 강사의 도움을 받아 작은 컵을 만들었어요.",
+        "It was my first hands-on activity of that kind, so my cup was a little uneven. The other participants were friendly, and we laughed when our first attempts didn't turn out as expected.",
+        "그런 종류의 체험 활동은 처음이라 컵 모양이 조금 고르지 않았어요. 다른 참여자들은 친절했고 처음 만든 결과가 예상과 다를 때 함께 웃었어요.",
+        "The class reminded me that public facilities can offer more than practical services. They can also create opportunities for neighbors to meet and learn from one another. I left with a handmade cup and a greater interest in taking part in local events.",
+        "수업을 통해 공공시설은 실용적인 서비스 이상의 것을 제공할 수 있다는 점을 느꼈어요. 이웃들이 만나 서로에게 배울 기회도 만들 수 있어요. 직접 만든 컵과 지역 행사에 참여하고 싶은 더 큰 관심을 가지고 돌아왔어요."
+      ],
+      [
+        "문제 해결",
+        "Imagine you visit a public library to study, but all the seats in the reading room are occupied. What would you do to find another suitable place to work?",
+        "공부하기 위해 공공도서관에 갔는데 열람실의 모든 자리가 차 있다고 상상해 보세요. 공부할 다른 적합한 장소를 어떻게 찾겠나요?",
+        "다른 열람 공간 확인, 직원 문의, 대체 장소 선택 순서로 설명하세요.",
+        "all the seats are taken: 자리가 모두 차 있다|available space: 이용 가능한 공간|an alternative location: 대체 장소",
+        "I would ask a librarian if there was another reading room. If all the seats were taken, I would look for a quiet place nearby, such as another library or a cafe.",
+        "사서에게 다른 열람실이 있는지 물어볼 거예요. 자리가 모두 차 있다면 다른 도서관이나 카페처럼 근처의 조용한 장소를 찾아볼 거예요.",
+        "I would check whether the library had a waiting list or a system for reserving seats. If I had an important deadline, I would choose an alternative location instead of waiting for an uncertain amount of time.",
+        "도서관에 대기 명단이나 좌석 예약 시스템이 있는지 확인할 거예요. 중요한 마감 시간이 있다면 얼마나 기다려야 할지 모르는 상황에서 기다리기보다 대체 장소를 선택할 거예요.",
+        "The best option would depend on the task I needed to finish. For reading, I might be able to use a quieter common area if permitted, whereas a task that requires a laptop might need a proper desk and a power outlet. I would check the facilities before deciding.",
+        "최선의 방법은 마쳐야 하는 과제에 따라 달라질 거예요. 독서라면 허용되는 경우 조용한 공용 공간을 사용할 수도 있지만 노트북이 필요한 과제라면 적절한 책상과 콘센트가 필요할 수도 있어요. 결정하기 전에 시설을 확인할 거예요."
+      ],
+      [
+        "변화",
+        "How has the way you obtain documents from public offices changed over the years? Tell me about the differences between your past and present experiences.",
+        "시간이 지나면서 공공기관에서 서류를 발급받는 방식이 어떻게 변했나요? 과거와 현재 경험의 차이를 이야기하세요.",
+        "예전 직접 방문 방식과 현재 온라인 이용 방식, 편리해진 점을 설명하세요.",
+        "issue a document: 서류를 발급하다|in-person visit: 직접 방문|download a certificate: 증명서를 내려받다",
+        "In the past, I usually visited a public office to get a document. Now I can obtain some documents online. It saves me a lot of time.",
+        "예전에는 서류를 받기 위해 보통 공공기관을 방문했어요. 지금은 일부 서류를 온라인으로 발급받을 수 있어요. 시간이 많이 절약돼요.",
+        "For example, I once downloaded a certificate at home instead of taking time off work to visit an office. I could check the information and print it when I needed it.",
+        "예를 들어 한 번은 공공기관에 방문하려고 일을 쉬는 대신 집에서 증명서를 내려받았어요. 내용을 확인하고 필요할 때 인쇄할 수 있었어요.",
+        "Although digital services have made many routine requests easier, not every procedure can be completed online. I think it is useful to keep in-person visits available for people who need help with a complicated request or have difficulty using digital services.",
+        "디지털 서비스 덕분에 많은 일상적인 신청이 쉬워졌지만 모든 절차를 온라인으로 완료할 수 있는 것은 아니에요. 복잡한 신청에 도움이 필요하거나 디지털 서비스 이용에 어려움을 겪는 사람들을 위해 직접 방문 방식도 유지하는 것이 유용하다고 생각해요."
+      ],
+      [
+        "비교",
+        "Compare exercising at a public sports center with exercising at a free outdoor facility in your neighborhood. What are the differences, and which suits you better?",
+        "공공 체육센터에서 운동하는 것과 동네의 무료 야외 시설에서 운동하는 것을 비교하세요. 어떤 차이가 있고 어느 쪽이 더 잘 맞나요?",
+        "비용, 시설, 날씨의 영향, 개인적인 이용 목적을 비교하세요.",
+        "exercise equipment: 운동 기구|admission fee: 입장료|weather conditions: 기상 조건",
+        "A public sports center has more exercise equipment, but I may have to pay an admission fee. Outdoor facilities are free. I prefer exercising outdoors when the weather is nice.",
+        "공공 체육센터에는 운동 기구가 더 많지만 입장료를 내야 할 수도 있어요. 야외 시설은 무료예요. 날씨가 좋을 때는 야외에서 운동하는 것을 선호해요.",
+        "I can use the sports center when it is raining or very cold. At an outdoor facility, I enjoy the fresh air and can combine exercise with a walk around the neighborhood.",
+        "비가 오거나 매우 추울 때는 체육센터를 이용할 수 있어요. 야외 시설에서는 신선한 공기를 즐기고 동네 산책과 운동을 함께 할 수 있어요.",
+        "For me, the decision is less about which facility is better overall and more about what I want to accomplish on a particular day. Indoor equipment is useful for a planned workout, whereas an outdoor space makes it easier to stay active without committing to a fixed schedule.",
+        "저에게는 어느 시설이 전체적으로 더 좋은지보다 특정한 날에 무엇을 하고 싶은지가 중요해요. 실내 운동 기구는 계획된 운동에 유용하고 야외 공간은 정해진 일정에 얽매이지 않고 활동하기 쉽게 해 줘요."
+      ],
+      [
+        "일상",
+        "When you need information about a local public service, how do you usually find out where to go and what you need to bring? Describe your usual process.",
+        "지역 공공서비스에 관한 정보가 필요할 때 어디로 가야 하고 무엇을 가져가야 하는지 보통 어떻게 알아보나요? 평소 과정을 설명하세요.",
+        "공식 안내 확인, 운영시간과 준비물 확인, 필요한 경우 문의하는 과정을 말하세요.",
+        "official website: 공식 웹사이트|required documents: 필요한 서류|contact the office: 기관에 연락하다",
+        "I usually check the official website first. I look for the address, opening hours, and required documents. If I cannot find the answer, I contact the office.",
+        "보통 먼저 공식 웹사이트를 확인해요. 주소, 운영시간, 필요한 서류를 찾아봐요. 답을 찾을 수 없다면 기관에 연락해요.",
+        "I also check whether I need to make an appointment before visiting. I save the information on my phone so I can look at it again on the way.",
+        "방문 전에 예약이 필요한지도 확인해요. 이동 중 다시 볼 수 있도록 휴대전화에 정보를 저장해요.",
+        "I try to distinguish between official guidance and information shared by other visitors, because procedures may change. Checking the most relevant official instructions in advance helps me avoid making an unnecessary trip or arriving without something important.",
+        "절차가 달라질 수 있으므로 공식 안내와 다른 방문자가 공유한 정보를 구분하려고 해요. 가장 관련 있는 공식 안내를 미리 확인하면 불필요하게 방문하거나 중요한 것을 빠뜨린 채 도착하는 일을 피할 수 있어요."
+      ],
+      [
+        "과거 경험",
+        "Tell me about a time when you used a public facility that made your neighborhood more enjoyable. What did you do there, and how did it affect your daily life afterward?",
+        "동네 생활을 더 즐겁게 만들어 준 공공시설을 이용했던 경험을 이야기하세요. 그곳에서 무엇을 했고 이후 일상에 어떤 영향을 주었나요?",
+        "시설을 발견한 계기, 실제 이용 경험, 새롭게 생긴 습관을 설명하세요.",
+        "walking trail: 산책로|public park: 공원|make it a habit: 습관으로 만들다",
+        "A new public park opened near my apartment last year. I visited it with a friend and walked along the walking trail. I liked it so much that I started going there regularly.",
+        "작년에 아파트 근처에 새 공원이 문을 열었어요. 친구와 방문해서 산책로를 따라 걸었어요. 너무 좋아서 정기적으로 그곳에 가기 시작했어요.",
+        "There were benches, trees, and a small area where children could play. I began visiting after dinner because it gave me a pleasant way to relax and get some fresh air.",
+        "벤치, 나무, 아이들이 놀 수 있는 작은 공간이 있었어요. 편안하게 쉬고 신선한 공기를 마실 수 있어서 저녁 식사 후 방문하기 시작했어요.",
+        "The park changed my perception of the neighborhood because I no longer felt that I had to travel far to enjoy time outdoors. Having a welcoming public space within walking distance made it much easier to make evening walks a habit.",
+        "공원 때문에 야외에서 시간을 즐기려면 멀리 가야 한다고 느끼지 않게 되면서 동네에 대한 인식이 달라졌어요. 걸어서 갈 수 있는 거리에 편안한 공공공간이 있어서 저녁 산책을 습관으로 만들기가 훨씬 쉬웠어요."
+      ],
+      [
+        "상황 설명",
+        "A visitor to your neighborhood wants to use a public library but has never been to one in your country. How would you explain what they should know before visiting?",
+        "동네를 방문한 사람이 공공도서관을 이용하고 싶지만 당신의 나라에서는 가 본 적이 없습니다. 방문 전에 알아야 할 내용을 어떻게 설명하겠나요?",
+        "운영시간, 이용 규칙, 대출 가능 조건과 직원에게 도움을 요청하는 방법을 설명하세요.",
+        "library card: 도서관 회원증|borrow books: 책을 빌리다|keep your voice down: 목소리를 낮추다",
+        "I would tell the visitor to check the opening hours before going. I would explain that people usually keep their voices down inside. If they wanted to borrow books, I would suggest asking about a library card.",
+        "방문객에게 가기 전에 운영시간을 확인하라고 말할 거예요. 안에서는 보통 목소리를 낮춘다고 설명할 거예요. 책을 빌리고 싶다면 도서관 회원증에 대해 문의해 보라고 제안할 거예요.",
+        "I would show the visitor where the information desk and reading areas are. I would also explain that membership requirements and borrowing rules can differ from one library to another.",
+        "방문객에게 안내 데스크와 열람 공간이 어디인지 보여 줄 거예요. 회원 가입 조건과 대출 규칙이 도서관마다 다를 수 있다는 점도 설명할 거예요.",
+        "Rather than assuming that all services are available to every visitor, I would help them ask the staff what they could use. Even if they couldn't borrow books, they might still be able to read materials on site or enjoy other facilities that are open to visitors.",
+        "모든 서비스를 모든 방문객이 이용할 수 있다고 단정하기보다 어떤 서비스를 이용할 수 있는지 직원에게 물어보도록 도울 거예요. 책을 대출하지 못하더라도 현장에서 자료를 읽거나 방문객에게 개방된 다른 시설을 이용할 수 있을지 몰라요."
+      ],
+      [
+        "의견",
+        "What improvements would make public facilities in your neighborhood more useful to people of different ages and abilities? Give specific suggestions and explain your reasons.",
+        "동네 공공시설을 다양한 연령대와 능력을 가진 사람들이 더 유용하게 이용하려면 무엇을 개선해야 할까요? 구체적인 제안과 이유를 설명하세요.",
+        "쉬운 접근, 명확한 안내, 다양한 이용자에게 필요한 시설을 제안하세요.",
+        "accessible entrance: 접근하기 편한 출입구|clear signs: 명확한 안내 표지|meet different needs: 다양한 필요를 충족하다",
+        "I think public facilities need accessible entrances and clear signs. They should have enough places to sit. These changes would help more people use them comfortably.",
+        "공공시설에는 접근하기 편한 출입구와 명확한 안내 표지가 필요하다고 생각해요. 앉을 곳도 충분해야 해요. 이러한 변화는 더 많은 사람이 편안하게 시설을 이용하는 데 도움이 될 거예요.",
+        "For example, a community center could provide large-print instructions and seating near the entrance. It could also offer some activities at different times so people with different schedules could take part.",
+        "예를 들어 주민센터에서 큰 글씨로 된 안내문과 입구 근처 좌석을 마련할 수 있어요. 일정이 다른 사람들이 참여하도록 일부 활동을 여러 시간대에 제공할 수도 있어요.",
+        "I would start by asking regular users and people who currently find the facilities difficult to access what they need. Improvements based on those experiences are more likely to meet different needs than changes made without consulting the people who will actually use the services.",
+        "정기 이용자와 현재 시설 이용에 어려움을 겪는 사람들에게 무엇이 필요한지 묻는 것부터 시작하겠어요. 그런 경험을 바탕으로 개선하는 것이 실제 서비스를 이용할 사람들의 의견을 듣지 않고 변경하는 것보다 다양한 필요를 충족할 가능성이 높아요."
+      ]
+    ]
   ]
 ];
