@@ -6,9 +6,10 @@
   const section = document.getElementById("opic-basic-section");
   if (!root || !list || !questions || !questions.length) return;
   const KEY = "jini-opic-basic-v1";
-  const levels = { il: "IL 목표", ih: "IH 목표" };
-  // Both targets start with a simple answer and then expand to their target.
-  const expandedAnswer = q => state.level === "ih" ? q.answers.ih : q.answers.intermediate.split(/(?<=[.!?])\s+/).slice(0, 3).join(" ");
+  const levels = { il: "IL 목표", im: "IM 목표", ih: "IH 목표" };
+  // All targets start with the same short foundation and then use a complete level-specific answer.
+  const expandedAnswer = q => state.level === "ih" ? q.answers.ih : state.level === "im" ? q.answers.intermediate : q.answers.ilExpanded || q.answers.basic;
+  const expandedTranslation = q => q.answerTranslations?.[state.level] || "";
   const modelAnswer = q => expandedAnswer(q);
   // Natural Korean meanings for the short examples; these are study examples, not the learner's details.
   const basicTranslations = {
@@ -42,7 +43,8 @@
       if (!saved || typeof saved !== "object") return clean;
       if (ids.has(saved.lastId)) clean.lastId = saved.lastId;
       if (Object.hasOwn(levels, saved.level)) clean.level = saved.level;
-      else if (saved.level === "basic" || saved.level === "intermediate") clean.level = "il";
+      else if (saved.level === "basic") clean.level = "il";
+      else if (saved.level === "intermediate") clean.level = "im";
       if (Array.isArray(saved.completed)) clean.completed = [...new Set(saved.completed.filter(id => ids.has(id)))];
       questions.forEach(q => {
         if (saved.answers && Object.hasOwn(saved.answers, q.id) && typeof saved.answers[q.id] === "string")
@@ -57,6 +59,8 @@
   let session = 0, speechSession = 0;
   let activeStage = 1;
   const hub = document.getElementById("speaking-hub-root");
+  const recordsRoot = document.getElementById("opic-records-root");
+  const recordsSection = document.getElementById("opic-records-section");
   const synth = window.speechSynthesis;
   const canSpeak = !!(synth && window.SpeechSynthesisUtterance);
   const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
@@ -109,12 +113,12 @@
     const cards = [
       { icon: "📘", title: "기초 답변 훈련", summary: "예시 듣기·답변 확장·직접 말하기", action: "basic" },
       { icon: "💬", title: "주제별 답변 연습", summary: "일상·직장·여행 등 20개 질문", action: "topics" },
+      { icon: "🎤", title: "실전 모의시험", summary: "서베이·15문제·40분·녹음", action: "mock" },
+      { icon: "📊", title: "학습 기록·복습", summary: "완료한 질문·내 답변·최근 모의시험", action: recordsRoot ? "records" : "topics" },
       { icon: "🎧", title: "질문 듣고 답하기", summary: "질문을 듣고 즉석에서 말하기", coming: true },
-      { icon: "🎭", title: "롤플레이 연습", summary: "상황별 요청과 문제 해결", coming: true },
-      { icon: "🎤", title: "오픽 실전 연습", summary: "15문제·40분·질문 듣기와 녹음", action: "mock" },
-      { icon: "📊", title: "나의 학습 기록", summary: "완료한 질문과 작성한 답변 확인", action: "topics" }
+      { icon: "🎭", title: "롤플레이 연습", summary: "상황별 요청과 문제 해결", coming: true }
     ];
-    hub.innerHTML = '<div class="op-hub-target"><label for="op-hub-level">🎯 목표 수준</label><select id="op-hub-level" aria-label="스피킹 목표 수준">' + Object.entries(levels).map(([key, label]) => '<option value="' + key + '"' + (key === state.level ? " selected" : "") + '>' + label + '</option>').join("") + '</select><p>IL: 짧고 명확하게 · IH: 이유와 경험까지 풍부하게</p></div>' + '<div class="op-hub-grid">' + cards.map(card =>
+    hub.innerHTML = '<div class="op-hub-target"><label for="op-hub-level">🎯 목표 수준</label><select id="op-hub-level" aria-label="스피킹 목표 수준">' + Object.entries(levels).map(([key, label]) => '<option value="' + key + '"' + (key === state.level ? " selected" : "") + '>' + label + '</option>').join("") + '</select><p>IL: 짧고 명확하게 · IM: 이유와 경험을 연결 · IH: 구체적이고 풍부하게</p></div>' + '<div class="op-hub-grid">' + cards.map(card =>
         (card.coming ? '<article class="op-hub-card op-hub-coming">' : '<button type="button" class="op-hub-card" data-hub="' + card.action + '">') +
         '<span class="op-hub-icon" aria-hidden="true">' + card.icon + '</span><span class="op-hub-copy"><strong>' + card.title + '</strong><small>' + card.summary + '</small></span>' +
         (card.coming ? '<span class="op-hub-upcoming">준비 중</span></article>' : '<span class="op-hub-arrow" aria-hidden="true">›</span></button>')
@@ -148,7 +152,7 @@
     });
     const labels = {
       1: "기본 예시를 먼저 보고 들어 보세요. 뜻을 이해하고 한 문장씩 따라 말해 보세요.",
-      2: state.level === "ih" ? "IH 목표: 이유와 경험을 자세히 연결한 답변을 연습해 보세요." : "IL 목표: 짧고 명확한 답변에 한두 가지 설명을 덧붙여 보세요.",
+      2: state.level === "ih" ? "IH 목표: 이유와 경험을 자세히 연결한 답변을 연습해 보세요." : state.level === "im" ? "IM 목표: 일상적인 문장으로 이유와 구체적인 경험을 연결해 보세요." : "IL 목표: 짧고 명확한 답변에 한두 가지 설명을 덧붙여 보세요.",
       3: "예시를 참고한 다음 내 경험에 맞춰 직접 말해 보세요. 말한 문장은 수정할 수 있어요."
     };
     const guide = document.getElementById("op-stage-guide");
@@ -179,7 +183,7 @@
     expanding.innerHTML = '<span class="op-stage-tag">STEP 02 · 문장 확장</span><h2>한 문장에 이유와 상황을 덧붙여 보세요</h2>' +
       '<p class="op-note">아래 문장은 외울 정답이 아니라 표현 방식의 예시예요. 내 경험에 맞는 단어로 바꿔 연습해 보세요.</p>' +
       '<div class="op-answer-example"><div class="op-card-heading"><strong>기본 답변</strong>' + button("🔊 듣기", "stage-basic-audio") + '</div><p lang="en">' + escape(q.answers.basic) + '</p><p class="op-sample-translation">' + escape(basicTranslations[q.id] || "") + '</p></div>' +
-      '<div class="op-answer-example"><div class="op-card-heading"><strong>확장 답변 (' + (state.level === "ih" ? "IH" : "IL") + ')</strong>' + button("🔊 듣기", "stage-intermediate-audio") + '</div><p lang="en">' + escape(expandedAnswer(q)) + '</p></div>' +
+      '<div class="op-answer-example"><div class="op-card-heading"><strong>확장 답변 (' + state.level.toUpperCase() + ')</strong>' + button("🔊 듣기", "stage-intermediate-audio") + '</div><p lang="en">' + escape(expandedAnswer(q)) + '</p><p class="op-sample-translation">' + escape(expandedTranslation(q)) + '</p></div>' +
       '<div class="op-stage-hint"><strong>이렇게 확장해요</strong><p>' + escape(q.hint) + '</p><p>예: <strong>because</strong> (이유) · <strong>for example</strong> (구체적인 예) · <strong>usually</strong> (평소 습관)</p></div>';
     cards[2].before(expanding);
     const answer = document.getElementById("op-answer");
@@ -208,12 +212,35 @@
   if (hub) hub.addEventListener("click", event => {
     const target = event.target.closest("[data-hub]");
     if (!target) return;
-    const dest = target.dataset.hub === "basic" ? "opic-basic" : target.dataset.hub === "mock" ? "opic-mock" : "opic";
+    const dest = target.dataset.hub === "basic" ? "opic-basic" : target.dataset.hub === "mock" ? "opic-mock" : target.dataset.hub === "records" ? "opic-records" : "opic";
     const nav = document.querySelector('.nav-item[data-page="' + dest + '"]');
     if (nav) nav.click();
   });
   function renderList() {
-    list.innerHTML = '<div class="op-card"><h2>기초 답변 훈련</h2><p>20개의 일상 질문을 예시 답변부터 익히고, 표현을 확장해 내 답변까지 만들어 보세요.</p><p><strong>' + state.completed.length + ' / 20문제 학습 완료</strong> · 마지막 학습: ' + (index + 1) + '번 ' + escape(current().topic) + '</p>' + button("마지막 문제부터 이어하기 →", "resume", true) + '<p class="op-note">아래에서 원하는 문제를 골라 시작할 수도 있어요. 완료 표시는 직접 학습한 기록이며 점수가 아니에요.</p></div><div class="op-topic-grid">' + questions.map((q, i) => '<button type="button" class="op-topic" data-index="' + i + '"><span>' + String(i + 1).padStart(2, "0") + ' · ' + escape(q.topic) + '</span><strong lang="en">' + escape(q.en) + '</strong><small>' + (state.completed.includes(q.id) ? "✓ 학습 완료" : state.answers[q.id] ? "작성한 답변 있음" : "연습 시작 →") + '</small></button>').join("") + '</div>';
+    list.innerHTML = '<div class="op-card"><h2>주제별 답변 연습</h2><p>20개의 일상 질문을 예시 답변부터 익히고, 표현을 확장해 내 답변까지 만들어 보세요.</p><p><strong>' + state.completed.length + ' / 20문제 학습 완료</strong> · 마지막 학습: ' + (index + 1) + '번 ' + escape(current().topic) + '</p>' + button("마지막 문제부터 이어하기 →", "resume", true) + '<p class="op-note">아래에서 원하는 문제를 골라 시작할 수도 있어요. 완료 표시는 직접 학습한 기록이며 점수가 아니에요.</p></div><div class="op-topic-grid">' + questions.map((q, i) => '<button type="button" class="op-topic" data-index="' + i + '"><span>' + String(i + 1).padStart(2, "0") + ' · ' + escape(q.topic) + '</span><strong lang="en">' + escape(q.en) + '</strong><small>' + (state.completed.includes(q.id) ? "✓ 학습 완료" : state.answers[q.id] ? "작성한 답변 있음" : "연습 시작 →") + '</small></button>').join("") + '</div>';
+  }
+  function renderRecords() {
+    if (!recordsRoot) return;
+    const written = questions.filter(q=>String(state.answers[q.id] || "").trim());
+    const review = questions.filter(q=>state.completed.includes(q.id) || written.includes(q));
+    let mock = null;
+    try { mock = JSON.parse(localStorage.getItem("jini-opic-mock-v1") || "null"); } catch (_) {}
+    const mockStatus = mock && mock.phase==="finished" ? "최근 시험 완료 · "+(Array.isArray(mock.answered)?mock.answered.filter(x=>x===true).length:0)+" / 15문제 연습 완료" : mock && mock.phase==="active" ? "진행 중인 모의시험 · "+(Math.max(0,Math.min(14,Number(mock.index)||0))+1)+"번 문항" : "아직 완료된 모의시험이 없어요.";
+    recordsRoot.innerHTML = '<article class="op-card"><h2>나의 학습 기록</h2><p class="op-note">현재 브라우저의 기존 오픽 학습 기록을 표시해요. 점수나 공식 등급이 아니에요.</p><div class="op-record-stats"><div><small>목표</small><strong>'+escape(state.level.toUpperCase())+'</strong></div><div><small>학습 완료</small><strong>'+state.completed.length+' / '+questions.length+'</strong></div><div><small>내 답변 작성</small><strong>'+written.length+'개</strong></div></div></article><article class="op-card"><h2>최근 모의시험</h2><p>'+escape(mockStatus)+'</p><button class="op-btn op-primary" type="button" data-record-mock>모의시험 · 결과 확인 →</button><p class="op-note">현재 저장된 최근 시험만 표시해요. 새 시험으로 이전 기록을 대체할 수 있어요.</p></article><article class="op-card"><h2>학습한 질문과 내 답변</h2>'+ (review.length?review.map(q=>'<details class="op-record-item"><summary>'+escape(q.topic)+' · '+(state.completed.includes(q.id)?"완료":"작성 중")+'</summary><p lang="en">'+escape(q.en)+'</p><p>'+escape(q.ko)+'</p><strong>내 답변</strong><p class="op-record-answer">'+escape(state.answers[q.id]||"작성한 답변 없음")+'</p><button type="button" class="op-btn" data-record-id="'+escape(q.id)+'">이 질문 다시 연습 →</button></details>').join(""):'<p class="op-note">기초 답변 훈련을 시작하면 이곳에 기록이 표시돼요.</p>')+'</article>';
+  }
+  if(recordsRoot && recordsSection){
+    recordsRoot.addEventListener("click",event=>{
+      const control=event.target.closest("button");
+      if(!control)return;
+      if(control.hasAttribute("data-record-mock")){document.querySelector('.nav-item[data-page="opic-mock"]')?.click();return;}
+      if(control.dataset.recordId){
+        const idx=questions.findIndex(q=>q.id===control.dataset.recordId);
+        if(idx<0)return;
+        go(idx,false);
+        document.querySelector('.nav-item[data-page="opic-basic"]')?.click();
+      }
+    });
+    new MutationObserver(()=>{if(!recordsSection.hidden)renderRecords();}).observe(recordsSection,{attributes:true,attributeFilter:["hidden"]});
   }
   function renderQuestion() {
     const q = current();
@@ -223,7 +250,7 @@
       '<article class="op-card"><h2 id="op-question-heading" tabindex="-1">1. 질문 듣고 이해하기</h2><p class="op-question" lang="en">' + escape(q.en) + '</p><p>' + escape(q.ko) + '</p><div class="op-actions">' + button("🔊 질문 음성 재생", "question", true) + button("음성 멈추기", "stop-audio") + '</div><p id="op-audio-status" class="op-note" role="status">' + (canSpeak ? "미국 영어 음성을 우선 사용해요. 사용 가능한 음성은 기기 설정에 따라 달라요." : "이 브라우저는 음성 재생을 지원하지 않아요. 영어 문장으로 연습해 주세요.") + '</p></article>' +
       '<article class="op-card op-example-card"><div class="op-card-heading"><h2>2. 예시 답변 먼저 보고 듣기</h2>' + button("🔊 예시 답변 듣기", "stage-basic-audio", true) + '</div><div class="op-first-example"><p class="op-sample-text" lang="en">' + escape(q.answers.basic) + '</p><p class="op-sample-translation">' + escape(basicTranslations[q.id] || "") + '</p></div><p class="op-note">영어 문장을 듣고 한 문장씩 따라 읽어 보세요. 나중에는 자신의 경험으로 바꿔 말하면 돼요.</p><div class="op-example-hint"><div class="op-card-heading"><strong>어떤 표현을 쓰면 좋을까요?</strong>' + button("표현 힌트 보기", "hint", false, 'aria-expanded="false" aria-controls="op-hint"') + '</div><div id="op-hint" hidden><p>' + escape(q.hint) + '</p><h3>핵심 단어와 표현</h3><ul>' + q.expressions.map(e => '<li>' + escape(e) + '</li>').join("") + '</ul></div></div></article>' +
             '<article class="op-card"><h2>3. 나만의 영어 답변 연습하기</h2><label for="op-answer">앞에서 본 예시를 참고해 내 경험으로 바꿔 말하거나 써 보세요.</label><textarea id="op-answer" lang="en" rows="6" maxlength="10000" placeholder="Start with one or two sentences…" spellcheck="true"></textarea><div class="op-actions">' + (canRecognize ? button("🎤 말해서 입력", "mic", false, 'id="op-mic" aria-pressed="false"') : "") + '</div><p class="op-note" id="op-mic-status" role="status">' + (canRecognize ? "마이크를 허용하면 영어로 말한 내용을 답변 끝에 추가해요. 인식된 문장은 직접 고칠 수 있어요. 브라우저에 따라 음성 처리를 위해 인터넷 연결이 필요할 수 있어요." : "이 환경에서는 음성 인식을 사용할 수 없어요. 위 입력란에 직접 작성하며 연습해 주세요.") + '</p><p id="op-save-status" class="op-note" role="status">' + (storageFailed ? "브라우저 저장을 사용할 수 없어요. 중요한 답변은 복사해 주세요." : "답변과 학습 기록은 이 브라우저에 자동 저장돼요.") + '</p></article>' +
-      '<article class="op-card"><div class="op-card-heading"><h2>4. 모범 답변과 비교하기</h2>' + button("모범 답변 보기", "model", false, 'aria-expanded="false" aria-controls="op-model"') + '</div><div id="op-model" hidden><p class="op-note">' + levels[state.level] + ' 참고 답변 · 실제 등급이나 점수를 보장하는 답변이 아니에요. 내 경험에 맞게 바꿔 말해 보세요.</p><p class="op-model" lang="en">' + escape(modelAnswer(q)) + '</p>' + button("🔊 모범 답변 음성 듣기", "model-audio", true) + '</div></article>' +
+      '<article class="op-card"><div class="op-card-heading"><h2>4. 모범 답변과 비교하기</h2>' + button("모범 답변 보기", "model", false, 'aria-expanded="false" aria-controls="op-model"') + '</div><div id="op-model" hidden><p class="op-note">' + levels[state.level] + ' 참고 답변 · 실제 등급이나 점수를 보장하는 답변이 아니에요. 내 경험에 맞게 바꿔 말해 보세요.</p><p class="op-model" lang="en">' + escape(modelAnswer(q)) + '</p><p class="op-sample-translation">' + escape(expandedTranslation(q)) + '</p>' + button("🔊 모범 답변 음성 듣기", "model-audio", true) + '</div></article>' +
       '<div class="op-card op-finish">' + button(done ? "✓ 학습 완료 · 누르면 표시 취소" : "이 문제 학습 완료 표시", "complete", !done, 'aria-pressed="' + done + '"') + '<p class="op-note" id="op-complete-status" role="status">직접 연습하고 복습했다면 완료를 표시해 주세요. 다음 문제로 이동해도 작성한 답변은 저장돼요.</p>' + (state.completed.length === questions.length ? '<p>🎉 20문제를 모두 학습했어요! 목록에서 원하는 문제를 다시 연습할 수 있어요.</p>' : "") + '</div>' +
       '<nav class="op-bottom" aria-label="오픽 문제 이동">' + button("← 주제별 질문 목록", "list") + '<div class="op-actions">' + button("이전 문제", "previous", false, index === 0 ? "disabled" : "") + button("다음 문제 →", "next", true, index === questions.length - 1 ? "disabled" : "") + '</div></nav>';
     document.getElementById("op-answer").value = state.answers[q.id] || "";
@@ -341,6 +368,6 @@
     if (section.hidden) return false;
     document.querySelector('.nav-item[data-page="opic"]').click(); return true;
   };
-  renderQuestion(); renderList(); renderHub();
+  renderQuestion(); renderList(); renderHub(); renderRecords();
 }());
 
