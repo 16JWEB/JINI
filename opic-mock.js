@@ -40,7 +40,11 @@
       }
       if(group.length===3)group.forEach(add);
     }
-    ["roleplay-info","roleplay-change","roleplay-solution"].forEach(add);
+    const roleplaySets=(sharedBank.roleplaySets||[]).filter(set=>set.examIds.length===3&&set.examIds.every(id=>bank.has(id)&&!used.has(id)));
+    const related=roleplaySets.filter(set=>set.surveyTopics.some(topic=>survey.topics.includes(topic)));
+    const pool=related.length&&random()<0.65?related:roleplaySets;
+    const roleplay=pool[Math.floor(random()*pool.length)];
+    (roleplay?roleplay.examIds:["roleplay-info","roleplay-change","roleplay-solution"]).forEach(add);
     const ending=survey.difficulty<=2?["unexpected","comparison","unexpected-weather"]:["comparison","unexpected","unexpected-weather"];
     if(random()<0.5)ending.splice(1,2,ending[2],ending[1]);
     for(const id of ending){if(result.length===15)break;add(id);}

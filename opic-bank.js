@@ -2200,8 +2200,26 @@
     "구매한 물건을 반품하거나 교환해야 했던 때를 떠올려 보세요. 물건에 어떤 문제가 있었나요? 문제를 해결하기 위해 한 일을 이야기해 주세요."
   ]
 };
-  const studyQuestions=records.map(q=>({id:q.studyId,examId:q.examId,category:q.category,type:q.type,topic:q.topic,en:interviewPrompts[q.studyId]?.[0] || q.en,ko:interviewPrompts[q.studyId]?.[1] || q.ko,hint:q.hint,expressions:q.expressions,foundation:q.foundation,answers:{basic:q.foundation.text,ilExpanded:q.answers.il.text,intermediate:q.answers.im.text,ih:q.answers.ih.text},answerTranslations:{il:q.answers.il.ko,im:q.answers.im.ko,ih:q.answers.ih.ko}}));
-  const examQuestions=records.map(q=>({id:q.examId,studyId:q.studyId,topic:q.topic,category:q.category,type:q.type,prompt:q.en,meaning:q.ko,...q.answers}));
+  // Role-play sets share the same records, study IDs, and exam IDs as all other questions.
+  const roleplaySets=[{id:"museum",category:"박물관",title:"박물관 입장 및 예약",surveyTopics:["박물관"],examIds:["roleplay-info","roleplay-change","roleplay-solution"]}];
+  const roleplayTypes=["정보 문의","문제 해결","관련 경험"];
+  for(const group of (window.JINI_OPIC_ROLEPLAY_SCENARIOS || [])){
+    const [id,category,title,surveyTopics,items]=group;
+    const examIds=[];
+    items.forEach((row,i)=>{
+      const [en,ko,hint,expressions,il,ilKo,im,imKo,ih,ihKo]=row;
+      const examId="rp-"+id+"-"+(i+1);
+      examIds.push(examId);
+      records.push({id:examId,studyId:examId,examId,source:"roleplay",topic:title+" · "+roleplayTypes[i],category,type:i===2?"과거 경험":"롤플레이",roleplaySet:id,roleplayType:roleplayTypes[i],en,ko,hint,expressions:expressions.split("|"),foundation:{text:il,ko:ilKo},answers:{il:{text:il,ko:ilKo},im:{text:im,ko:imKo},ih:{text:ih,ko:ihKo}}});
+    });
+    roleplaySets.push({id,category,title,surveyTopics,examIds});
+  }
+  roleplaySets[0].examIds.forEach((id,i)=>{
+    const q=records.find(r=>r.examId===id);
+    if(q){q.roleplaySet="museum";q.roleplayType=i===0?"정보 문의":"문제 해결";}
+  });
+  const studyQuestions=records.map(q=>({id:q.studyId,examId:q.examId,category:q.category,type:q.type,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,topic:q.topic,en:interviewPrompts[q.studyId]?.[0] || q.en,ko:interviewPrompts[q.studyId]?.[1] || q.ko,hint:q.hint,expressions:q.expressions,foundation:q.foundation,answers:{basic:q.foundation.text,ilExpanded:q.answers.il.text,intermediate:q.answers.im.text,ih:q.answers.ih.text},answerTranslations:{il:q.answers.il.ko,im:q.answers.im.ko,ih:q.answers.ih.ko}}));
+  const examQuestions=records.map(q=>({id:q.examId,studyId:q.studyId,topic:q.topic,category:q.category,type:q.type,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,prompt:q.en,meaning:q.ko,...q.answers}));
   const examById=new Map(examQuestions.map(q=>[q.id,q]));
-  window.JINI_OPIC_BANK={records,studyQuestions,examQuestions,legacyIds,surveyPacks,examById};
+  window.JINI_OPIC_BANK={records,studyQuestions,examQuestions,legacyIds,surveyPacks,examById,roleplaySets};
 }());
