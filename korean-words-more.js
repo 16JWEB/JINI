@@ -310,7 +310,7 @@
     }));
   }, []);
   const rows = rowEntries.map(function (entry) { return entry.row; });
-  // Individually written Korean examples and Vietnamese translations (batches 01–03).
+  // Individually written Korean examples and Vietnamese translations (batches 01–04).
   const curatedExamples = {
     "사원": ["우리 회사에 새로운 사원이 들어왔어요.","Công ty chúng tôi có nhân viên mới."],
     "동료": ["점심시간에 동료와 함께 식당에 갔어요.","Giờ nghỉ trưa, tôi đi ăn ở nhà hàng cùng đồng nghiệp."],
@@ -463,7 +463,58 @@
     "화산": ["이 섬에는 오래전에 활동했던 화산이 있어요.","Trên hòn đảo này có một ngọn núi lửa từng hoạt động từ lâu."],
     "지진": ["지진으로 건물이 흔들려서 사람들이 놀랐어요.","Tòa nhà rung chuyển do động đất khiến mọi người hoảng sợ."],
     "산사태": ["며칠 동안 비가 내려 산사태가 발생했어요.","Mưa kéo dài nhiều ngày đã gây ra sạt lở đất."],
-    "산불": ["건조한 날씨에는 작은 불씨도 큰 산불로 이어질 수 있어요.","Khi thời tiết khô hanh, ngay cả một tia lửa nhỏ cũng có thể dẫn đến cháy rừng lớn."]
+    "산불": ["건조한 날씨에는 작은 불씨도 큰 산불로 이어질 수 있어요.","Khi thời tiết khô hanh, ngay cả một tia lửa nhỏ cũng có thể dẫn đến cháy rừng lớn."],
+    // Batch 04: health, emotions and interpersonal qualities.
+    "증상": ["언제부터 이런 증상이 나타났어요?","Những triệu chứng này xuất hiện từ khi nào?"],
+    "진찰": ["열이 계속 나서 병원에 가서 진찰을 받았어요.","Vì sốt liên tục nên tôi đến bệnh viện khám."],
+    "검사": ["검사 결과는 내일 나온대요.","Nghe nói ngày mai sẽ có kết quả xét nghiệm."],
+    "혈압": ["간호사가 진료 전에 제 혈압을 쟀어요.","Y tá đo huyết áp cho tôi trước khi khám."],
+    "체온": ["아이가 열이 나는 것 같아서 체온을 재 봤어요.","Tôi thấy con có vẻ bị sốt nên đã đo thân nhiệt."],
+    "맥박": ["의사가 제 손목을 잡고 맥박을 확인했어요.","Bác sĩ cầm cổ tay tôi để kiểm tra mạch."],
+    "처방": ["의사의 처방에 따라 약을 먹고 있어요.","Tôi đang uống thuốc theo đơn của bác sĩ."],
+    "복용": ["이 약의 복용 방법을 약사에게 물어봤어요.","Tôi hỏi dược sĩ cách uống loại thuốc này."],
+    "부작용": ["약을 먹은 뒤 부작용이 의심되면 의사와 상담하세요.","Nếu nghi ngờ có tác dụng phụ sau khi uống thuốc, hãy hỏi ý kiến bác sĩ."],
+    "알레르기": ["저는 땅콩 알레르기가 있어서 음식을 주문할 때 꼭 확인해요.","Tôi bị dị ứng với đậu phộng nên luôn kiểm tra khi gọi món."],
+    "예방접종": ["다음 주에 독감 예방접종을 받기로 했어요.","Tôi đã hẹn tiêm vắc xin phòng cúm vào tuần sau."],
+    "영양": ["성장기 아이들에게는 균형 잡힌 영양 섭취가 중요해요.","Việc bổ sung dinh dưỡng cân đối rất quan trọng đối với trẻ đang lớn."],
+    "영양소": ["다양한 음식을 먹으면 여러 가지 영양소를 섭취할 수 있어요.","Ăn nhiều loại thực phẩm giúp cơ thể hấp thu nhiều chất dinh dưỡng khác nhau."],
+    "단백질": ["달걀과 두부에는 단백질이 들어 있어요.","Trứng và đậu phụ có chứa chất đạm."],
+    "탄수화물": ["밥과 빵은 탄수화물이 많은 음식이에요.","Cơm và bánh mì là những thực phẩm giàu carbohydrate."],
+    "지방": ["아보카도에는 지방이 많이 들어 있어요.","Quả bơ chứa nhiều chất béo."],
+    "비타민": ["귤은 비타민 C가 풍부한 과일이에요.","Quýt là loại trái cây giàu vitamin C."],
+    "칼로리": ["간식을 고를 때 포장지에 적힌 칼로리를 확인해요.","Khi chọn đồ ăn vặt, tôi xem lượng calo ghi trên bao bì."],
+    "운동량": ["지난달보다 운동량을 조금 늘렸어요.","Tôi đã tăng mức độ vận động một chút so với tháng trước."],
+    "스트레칭": ["오래 앉아 있다가 일어나서 가볍게 스트레칭을 했어요.","Sau khi ngồi lâu, tôi đứng dậy và giãn cơ nhẹ nhàng."],
+    "체력": ["요즘 꾸준히 걷다 보니 체력이 좋아졌어요.","Dạo này nhờ đi bộ đều đặn mà thể lực của tôi đã tốt hơn."],
+    "피로": ["며칠 동안 잠을 제대로 못 자서 피로가 쌓였어요.","Tôi ngủ không đủ trong vài ngày nên ngày càng mệt mỏi."],
+    "스트레스": ["음악을 들으면 스트레스가 조금 풀려요.","Nghe nhạc giúp tôi giảm bớt căng thẳng."],
+    "불면증": ["불면증 때문에 밤에 잠들기가 어려워요.","Vì bị chứng mất ngủ nên tôi khó chìm vào giấc ngủ ban đêm."],
+    "두통": ["어제부터 두통이 심해서 집중하기가 어려워요.","Từ hôm qua tôi bị đau đầu dữ dội nên khó tập trung."],
+    "소화": ["저녁을 너무 많이 먹어서 소화가 잘 안 돼요.","Tôi ăn quá nhiều vào bữa tối nên khó tiêu hóa."],
+    "소화불량": ["소화불량이 자주 생겨서 병원에 가 봤어요.","Tôi thường xuyên bị khó tiêu nên đã đến bệnh viện khám."],
+    "재채기": ["먼지가 많은 방에 들어가자 재채기가 나왔어요.","Vừa bước vào căn phòng nhiều bụi, tôi đã hắt hơi."],
+    "콧물": ["감기에 걸려서 콧물이 계속 나요.","Tôi bị cảm nên nước mũi chảy liên tục."],
+    "근육통": ["오랜만에 등산을 했더니 다리에 근육통이 생겼어요.","Lâu rồi mới leo núi nên tôi bị đau cơ ở chân."],
+    "기쁨": ["합격 소식을 듣고 가족과 함께 기쁨을 나눴어요.","Khi nghe tin thi đỗ, tôi chia sẻ niềm vui với gia đình."],
+    "슬픔": ["친구와 헤어지는 날에는 슬픔을 감추기 어려웠어요.","Vào ngày chia tay bạn, tôi khó giấu được nỗi buồn."],
+    "분노": ["억울한 일을 겪었지만 분노를 가라앉히려고 노력했어요.","Dù gặp chuyện oan ức, tôi cố gắng kiềm chế cơn giận."],
+    "불안": ["결과를 기다리는 동안 불안이 점점 커졌어요.","Trong lúc chờ kết quả, tôi ngày càng lo âu."],
+    "긴장": ["사람들 앞에서 발표할 때는 긴장이 돼요.","Tôi cảm thấy căng thẳng khi thuyết trình trước mọi người."],
+    "안도": ["잃어버린 지갑을 찾고 나서 안도의 한숨을 쉬었어요.","Sau khi tìm lại được chiếc ví bị mất, tôi thở phào nhẹ nhõm."],
+    "실망": ["기대했던 여행이 취소돼서 실망이 컸어요.","Tôi rất thất vọng vì chuyến du lịch mong đợi đã bị hủy."],
+    "만족": ["새로 산 의자가 편해서 아주 만족해요.","Tôi rất hài lòng vì chiếc ghế mới mua rất thoải mái."],
+    "자신감": ["한국어로 주문하는 연습을 하면서 자신감이 생겼어요.","Nhờ luyện gọi món bằng tiếng Hàn, tôi dần có thêm tự tin."],
+    "용기": ["용기를 내서 처음 보는 사람에게 말을 걸었어요.","Tôi lấy hết can đảm để bắt chuyện với người mới gặp."],
+    "인내심": ["어린아이에게 새로운 것을 가르치려면 인내심이 필요해요.","Cần có sự kiên nhẫn khi dạy trẻ nhỏ điều mới."],
+    "성격": ["제 동생은 밝고 활발한 성격이에요.","Em tôi có tính cách vui vẻ và năng động."],
+    "태도": ["실수를 인정하고 고치려는 태도가 중요해요.","Thái độ biết thừa nhận và sửa chữa sai lầm rất quan trọng."],
+    "친절": ["낯선 도시에서 만난 사람들의 친절이 오래 기억에 남았어요.","Tôi nhớ mãi sự tử tế của những người đã gặp ở thành phố xa lạ."],
+    "예의": ["처음 만난 사람에게 정중하게 인사하는 것은 기본적인 예의예요.","Chào hỏi lịch sự người mới gặp là phép lịch sự cơ bản."],
+    "배려": ["버스에서 자리를 양보하는 작은 배려가 고마웠어요.","Tôi biết ơn sự quan tâm nhỏ bé khi được nhường chỗ trên xe buýt."],
+    "존중": ["서로 생각이 달라도 상대방의 의견을 존중해야 해요.","Dù suy nghĩ khác nhau, chúng ta vẫn nên tôn trọng ý kiến của nhau."],
+    "신뢰": ["약속을 잘 지키는 사람은 다른 사람의 신뢰를 얻어요.","Người giữ lời hứa sẽ có được sự tin tưởng của người khác."],
+    "책임": ["반려동물을 키우는 데에는 책임이 따릅니다.","Nuôi thú cưng đi kèm với trách nhiệm."],
+    "습관": ["자기 전에 책을 읽는 습관이 있어요.","Tôi có thói quen đọc sách trước khi đi ngủ."]
   };
   const exampleTemplates = [
     [
