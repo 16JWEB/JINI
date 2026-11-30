@@ -1638,6 +1638,14 @@
     });
     document.querySelector(".page-footer").hidden = showingHome || showingStudyMenu || showingStudyInfo || showingSync || showingSpeaking || showingOpicHome || showingOpic || showingToeic;
     document.querySelectorAll(".nav-item[data-page]").forEach(function (button) {
+      if (button.dataset.page === "ko-game" && button.dataset.gameMode) {
+        // Korean game children share one route; the game module owns mode selection.
+        const active = showingKoreanGame && document.getElementById("korean-game-section").dataset.gameMode === button.dataset.gameMode;
+        button.classList.toggle("active", active);
+        if (active) button.setAttribute("aria-current", "true");
+        else button.removeAttribute("aria-current");
+        return;
+      }
       button.classList.toggle("active", button.dataset.page === page ||
         (button.dataset.page === "speaking" && (showingOpicHome || showingOpic || showingToeic)) ||
         (button.dataset.page === "opic-home" && showingOpic) ||
@@ -1852,7 +1860,7 @@
       const mode = button.dataset.gameMode;
       if (mode) {
         document.querySelectorAll(".practice-menu-child").forEach(function (child) {
-          child.classList.toggle("active", child === button);
+          if (child.dataset.page !== "ko-game") child.classList.toggle("active", child === button);
         });
         if (button.dataset.page === "english-game" && typeof window.JINI_START_ENGLISH_GAME === "function") {
           window.JINI_START_ENGLISH_GAME(mode);
@@ -1861,7 +1869,7 @@
         }
       } else {
         document.querySelectorAll(".practice-menu-child").forEach(function (child) {
-          child.classList.remove("active");
+          if (child.dataset.page !== "ko-game") child.classList.remove("active");
         });
       }
     });
