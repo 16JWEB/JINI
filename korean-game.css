@@ -195,3 +195,19 @@
 .kg-dialog-choice-row .kg-choice > span:last-child { min-width: 0; overflow-wrap: anywhere; }
 .kg-dialog-explanation { margin-top: 12px; padding: 12px; border: 1px solid #00000012; border-radius: 10px; background: #ffffffb3; color: #34304f; overflow-wrap: anywhere; }
 .kg-dialog-explanation p { margin: 6px 0 0; line-height: 1.65; font-size: 14px; }
+
+/* Pronunciation playback follows the word and its example without moving the recording controls. */
+.kg-pron-audio-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; }
+.kg-pron-audio-row > span, .kg-pron-example-copy { min-width: 0; overflow-wrap: anywhere; }
+.kg-pron-listen { min-width: 80px; min-height: 44px; padding: 9px 10px; border: 1px solid #d9d4ff; border-radius: 10px; background: #fff; color: #5142b2; font: inherit; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; }
+.kg-pron-listen:hover { background: #ede9ff; }
+.kg-pron-listen:focus-visible { outline: 3px solid #9284f6; outline-offset: 2px; }
+.kg-example.kg-pron-example { margin: 10px 0 16px; padding: 12px 16px; border: 1px solid #e2def7; border-radius: 12px; background: #faf9ff; }
+.kg-pron-example .kg-example-label { margin: 0 0 4px; color: #55516b; }
+.kg-pron-example .kg-example-text { margin: 0; font-weight: 700; color: #302651; }
+.kg-pron-example .kg-example-translation { color: #55516b; }
+@media (max-width: 760px) {
+  .kg-pron-audio-row { gap: 8px; }
+  .kg-pron-listen { min-width: 66px; padding: 8px 6px; font-size: 12px; }
+  .kg-example.kg-pron-example { padding: 12px; }
+}
