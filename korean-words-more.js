@@ -310,7 +310,7 @@
     }));
   }, []);
   const rows = rowEntries.map(function (entry) { return entry.row; });
-  // Individually written Korean examples and Vietnamese translations (batch 01).
+  // Individually written Korean examples and Vietnamese translations (batches 01–02).
   const curatedExamples = {
     "사원": ["우리 회사에 새로운 사원이 들어왔어요.","Công ty chúng tôi có nhân viên mới."],
     "동료": ["점심시간에 동료와 함께 식당에 갔어요.","Giờ nghỉ trưa, tôi đi ăn ở nhà hàng cùng đồng nghiệp."],
@@ -361,7 +361,58 @@
     "후추": ["수프에 후추를 뿌리면 향이 더 좋아져요.","Rắc tiêu vào súp sẽ làm món ăn thơm hơn."],
     "식초": ["오이무침에 식초를 넣었더니 새콤해졌어요.","Tôi cho giấm vào món dưa leo trộn nên món ăn có vị chua dịu."],
     "간장": ["만두를 간장에 찍어 먹어요.","Tôi chấm bánh mandu vào nước tương để ăn."],
-    "된장": ["저녁에는 된장을 넣고 찌개를 끓였어요.","Buổi tối tôi dùng tương đậu nành để nấu món canh hầm."]
+    "된장": ["저녁에는 된장을 넣고 찌개를 끓였어요.","Buổi tối tôi dùng tương đậu nành để nấu món canh hầm."],
+    // Batch 02: cooking, household, and travel.
+    "고추장": ["비빔밥에 고추장을 조금 넣고 비벼 먹어요.","Tôi cho một ít tương ớt Hàn Quốc vào cơm trộn rồi trộn đều để ăn."],
+    "참기름": ["나물을 무칠 때 참기름을 넣으면 고소해요.","Khi trộn rau, cho thêm dầu mè sẽ có vị thơm béo."],
+    "식용유": ["튀김을 만들려고 냄비에 식용유를 부었어요.","Tôi đổ dầu ăn vào nồi để làm món chiên."],
+    "밀가루": ["밀가루에 물을 넣고 반죽을 만들어요.","Cho nước vào bột mì rồi nhào thành khối bột."],
+    "버터": ["따뜻한 빵에 버터를 발라 먹었어요.","Tôi phết bơ lên bánh mì còn ấm rồi ăn."],
+    "꿀": ["목이 아플 때는 따뜻한 물에 꿀을 타서 마셔요.","Khi đau họng, tôi pha mật ong với nước ấm để uống."],
+    "두부": ["두부를 먹기 좋은 크기로 잘라 주세요.","Hãy cắt đậu phụ thành những miếng vừa ăn."],
+    "요구르트": ["아침에 과일과 요구르트를 먹어요.","Buổi sáng tôi ăn trái cây và sữa chua."],
+    "견과류": ["출출할 때 견과류를 한 줌 먹어요.","Khi hơi đói, tôi ăn một nắm các loại hạt."],
+    "건포도": ["이 빵에는 건포도가 많이 들어 있어요.","Trong chiếc bánh mì này có nhiều nho khô."],
+    "청소기": ["주말마다 청소기로 거실 바닥을 청소해요.","Cuối tuần nào tôi cũng dùng máy hút bụi để làm sạch sàn phòng khách."],
+    "세제": ["설거지할 때 세제를 너무 많이 쓰지 마세요.","Khi rửa bát, đừng dùng quá nhiều nước rửa chén."],
+    "빨래": ["날씨가 좋아서 밀린 빨래를 했어요.","Trời đẹp nên tôi giặt hết số quần áo đã để dồn lại."],
+    "건조대": ["젖은 옷을 건조대에 널었어요.","Tôi phơi quần áo ướt lên giá phơi đồ."],
+    "수납장": ["사용하지 않는 물건은 수납장에 넣어 두었어요.","Tôi cất những món đồ không dùng đến vào tủ đựng đồ."],
+    "서랍": ["열쇠는 책상 맨 위 서랍에 있어요.","Chìa khóa ở trong ngăn kéo trên cùng của bàn."],
+    "전구": ["화장실 전구가 나가서 새것으로 바꿨어요.","Bóng đèn trong nhà vệ sinh bị hỏng nên tôi đã thay bóng mới."],
+    "콘센트": ["휴대폰을 충전할 수 있는 콘센트가 있나요?","Có ổ cắm điện nào để sạc điện thoại không?"],
+    "스위치": ["방을 나갈 때 전등 스위치를 꺼 주세요.","Khi ra khỏi phòng, vui lòng tắt công tắc đèn."],
+    "환풍기": ["샤워한 뒤에는 환풍기를 켜 두세요.","Sau khi tắm, hãy bật quạt thông gió một lúc."],
+    "수도꼭지": ["물을 다 쓰면 수도꼭지를 꼭 잠그세요.","Dùng nước xong nhớ khóa vòi nước thật kỹ."],
+    "배수구": ["머리카락 때문에 욕실 배수구가 막혔어요.","Lỗ thoát nước trong phòng tắm bị tắc vì tóc."],
+    "싱크대": ["싱크대에 컵과 접시가 쌓여 있어요.","Cốc và đĩa đang chất đống trong bồn rửa bát."],
+    "가스레인지": ["요리가 끝나면 가스레인지의 불을 꺼야 해요.","Nấu ăn xong phải tắt lửa trên bếp ga."],
+    "전자레인지": ["남은 밥을 전자레인지에 데웠어요.","Tôi hâm nóng cơm còn thừa bằng lò vi sóng."],
+    "에어컨": ["방이 너무 더우니 에어컨을 켜도 될까요?","Phòng nóng quá, tôi bật máy điều hòa được không?"],
+    "보일러": ["보일러가 고장 나서 온수가 나오지 않아요.","Nồi hơi bị hỏng nên không có nước nóng."],
+    "난방": ["겨울에는 난방을 틀어도 방이 추울 때가 있어요.","Vào mùa đông, đôi khi phòng vẫn lạnh dù đã bật hệ thống sưởi."],
+    "방충망": ["방충망에 구멍이 생겨서 모기가 들어왔어요.","Lưới chống côn trùng bị thủng nên muỗi bay vào."],
+    "커튼": ["아침에 커튼을 열면 햇빛이 들어와요.","Buổi sáng, khi mở rèm cửa, ánh nắng chiếu vào phòng."],
+    "카펫": ["카펫에 커피를 쏟아서 얼룩이 생겼어요.","Tôi làm đổ cà phê lên thảm nên để lại vết bẩn."],
+    "현관": ["현관에 신발을 가지런히 놓아 주세요.","Vui lòng xếp giày dép gọn gàng ở lối vào nhà."],
+    "베란다": ["베란다에서 작은 화분을 키우고 있어요.","Tôi đang trồng vài chậu cây nhỏ ngoài ban công."],
+    "천장": ["천장에 물이 새는 흔적이 보여요.","Tôi thấy dấu vết nước rò rỉ trên trần nhà."],
+    "벽지": ["이사하기 전에 낡은 벽지를 새로 붙였어요.","Trước khi chuyển nhà, tôi thay giấy dán tường cũ bằng giấy mới."],
+    "페인트": ["벽에 묻은 페인트가 아직 마르지 않았어요.","Lớp sơn trên tường vẫn chưa khô."],
+    "공구": ["선반을 조립하려면 어떤 공구가 필요해요?","Cần những dụng cụ nào để lắp ráp kệ?"],
+    "망치": ["액자를 걸려고 망치로 못을 박았어요.","Tôi dùng búa đóng đinh để treo khung ảnh."],
+    "드라이버": ["드라이버로 느슨해진 나사를 조였어요.","Tôi dùng tua vít siết chặt con ốc bị lỏng."],
+    "못": ["벽에서 튀어나온 못에 옷이 걸렸어요.","Áo của tôi mắc vào chiếc đinh nhô ra khỏi tường."],
+    "숙박": ["호텔 숙박 비용에 아침 식사가 포함되나요?","Chi phí lưu trú tại khách sạn có bao gồm bữa sáng không?"],
+    "숙소": ["바다가 보이는 숙소를 예약했어요.","Tôi đã đặt chỗ ở có tầm nhìn ra biển."],
+    "체크인": ["호텔 체크인은 오후 세 시부터 가능해요.","Có thể nhận phòng khách sạn từ ba giờ chiều."],
+    "체크아웃": ["체크아웃 전에 짐을 다시 확인했어요.","Tôi kiểm tra lại hành lý trước khi trả phòng."],
+    "여정": ["이번 여행은 서울에서 제주까지 이어지는 긴 여정이에요.","Chuyến đi lần này là một hành trình dài từ Seoul đến Jeju."],
+    "환승": ["서울역에서 다른 지하철 노선으로 환승해야 해요.","Tôi phải chuyển sang tuyến tàu điện ngầm khác tại ga Seoul."],
+    "승강장": ["부산행 기차는 어느 승강장에서 타나요?","Tàu đi Busan đón khách ở sân ga nào?"],
+    "정차": ["이 버스는 공항 터미널 앞에 정차해요.","Xe buýt này dừng trước nhà ga sân bay."],
+    "노선": ["버스를 타기 전에 노선도를 확인했어요.","Tôi xem sơ đồ tuyến đường trước khi lên xe buýt."],
+    "교통편": ["밤늦게 도착하면 숙소까지 갈 교통편이 있나요?","Nếu đến vào đêm muộn, có phương tiện nào để đi đến chỗ ở không?"]
   };
   const exampleTemplates = [
     [
