@@ -248,3 +248,17 @@ button.op-hub-card:hover{transform:translateY(-2px);border-color:#aaa0f4}
 .op-bank-filters select{width:100%;min-width:0;min-height:46px;padding:8px;border:1px solid #c8c0eb;border-radius:10px;background:var(--card);color:var(--ink);font:inherit}
 .om-study-link{min-height:48px;max-width:100%;white-space:normal;margin-top:12px}
 @media(max-width:400px){.op-bank-filters{gap:8px}.op-bank-filters select{font-size:14px}.om-study-link{width:100%}}
+
+/* Continuous OPIc learning flow: example -> hints -> target answer. */
+.op-example-hint{margin-top:20px;padding:16px;border:1px solid #ded8f6;border-radius:12px;background:#f6f3ff;color:#302653}
+.op-example-hint h3,.op-inline-expanded h3{font-size:16px;line-height:1.45;margin:0;color:#49368d}
+.op-example-hint h4{font-size:13px;margin:12px 0 6px;color:#49368d}
+.op-example-hint .op-hint-guide{margin:8px 0;line-height:1.7;color:#302653}
+.op-example-hint ul{padding-left:20px;margin:6px 0 0}
+.op-example-hint li{line-height:1.75;overflow-wrap:anywhere}
+.op-inline-expanded{margin-top:16px;padding:17px;border:1px solid #d6ccef;border-radius:12px;background:#faf8ff;color:#25233d}
+.op-inline-expanded .op-card-heading{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px}
+.op-inline-expanded .op-expanded-text{font-size:17px;line-height:1.85;overflow-wrap:anywhere;white-space:pre-wrap;color:#27233d;margin:12px 0}
+.op-inline-expanded .op-sample-translation{border-top:1px solid #e3dcf2;padding-top:12px;color:#545168!important}
+.op-inline-expanded .op-btn{min-height:44px}
+@media(max-width:480px){.op-example-hint,.op-inline-expanded{padding:12px}.op-inline-expanded .op-expanded-text{font-size:16px}.op-inline-expanded .op-card-heading{align-items:flex-start}.op-inline-expanded .op-btn{min-height:46px}}
