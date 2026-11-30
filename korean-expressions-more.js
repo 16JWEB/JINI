@@ -675,7 +675,28 @@ QR 코드를 다시 스캔해 주세요.|Vui lòng quét lại mã QR.
     "세금 납부 확인서를 발급해 주세요.": ["은행에 제출할 서류가 필요합니다. 세금 납부 확인서를 발급해 주세요.","Tôi cần giấy tờ để nộp cho ngân hàng. Vui lòng cấp giấy xác nhận đã nộp thuế."],
     "도서관 회원증을 재발급받고 싶어요.": ["이사하는 동안 회원증을 잃어버렸어요. 도서관 회원증을 재발급받고 싶어요.","Tôi làm mất thẻ thành viên trong lúc chuyển nhà. Tôi muốn xin cấp lại thẻ thư viện."],
     "반납 기한을 일주일 연장해 주실래요?": ["아직 빌린 책을 다 읽지 못했어요. 반납 기한을 일주일 연장해 주실래요?","Tôi vẫn chưa đọc xong cuốn sách đã mượn. Anh chị có thể gia hạn ngày trả thêm một tuần không?"],
-    "체육관 강좌에 대기 신청을 할 수 있나요?": ["저녁 요가 수업은 이미 정원이 찼다고 들었어요. 체육관 강좌에 대기 신청을 할 수 있나요?","Tôi nghe nói lớp yoga buổi tối đã đủ số học viên. Tôi có thể đăng ký vào danh sách chờ của lớp ở nhà thi đấu không?"]
+    "체육관 강좌에 대기 신청을 할 수 있나요?": ["저녁 요가 수업은 이미 정원이 찼다고 들었어요. 체육관 강좌에 대기 신청을 할 수 있나요?","Tôi nghe nói lớp yoga buổi tối đã đủ số học viên. Tôi có thể đăng ký vào danh sách chờ của lớp ở nhà thi đấu không?"],
+    // Batch 12: final public service examples.
+    "공원에서 자전거를 타도 되나요?": ["아이와 함께 자전거를 타러 왔어요. 공원에서 자전거를 타도 되나요?","Tôi đến đây để đi xe đạp cùng con. Tôi có được đi xe đạp trong công viên không?"],
+    "쓰레기 배출 날짜를 다시 알려 주세요.": ["다음 주에 공휴일이 있어서 헷갈려요. 쓰레기 배출 날짜를 다시 알려 주세요.","Tuần sau có ngày lễ nên tôi hơi nhầm lẫn. Vui lòng cho tôi biết lại ngày đổ rác."],
+    "대형 폐기물 신고를 온라인으로 할 수 있어요?": ["이사하면서 오래된 책상을 버리려고 해요. 대형 폐기물 신고를 온라인으로 할 수 있어요?","Tôi định bỏ chiếc bàn cũ khi chuyển nhà. Tôi có thể đăng ký thải bỏ đồ cồng kềnh qua mạng không?"],
+    "이 구역에 주차하면 과태료가 부과되나요?": ["주차 금지 표지판이 잘 보이지 않아서요. 이 구역에 주차하면 과태료가 부과되나요?","Tôi không nhìn rõ biển cấm đỗ xe. Nếu đỗ xe ở khu vực này thì có bị phạt hành chính không?"],
+    "도로 공사는 언제 끝나나요?": ["요즘 공사 때문에 출근길에 차가 많이 막혀요. 도로 공사는 언제 끝나나요?","Dạo này đường đi làm rất hay tắc vì công trình thi công. Khi nào công trình đường bộ hoàn thành?"],
+    "분실한 지갑이 접수됐는지 확인해 주세요.": ["어제 도서관에서 갈색 지갑을 잃어버렸어요. 분실한 지갑이 접수됐는지 확인해 주세요.","Hôm qua tôi làm mất chiếc ví màu nâu ở thư viện. Vui lòng kiểm tra xem có ai đã nộp lại chiếc ví bị mất không."],
+    "민원 처리 결과를 문자로 받고 싶어요.": ["근무 중에는 전화를 받기 어려워요. 민원 처리 결과를 문자로 받고 싶어요.","Tôi khó nghe điện thoại trong giờ làm việc. Tôi muốn nhận kết quả xử lý phản ánh qua tin nhắn."],
+    "통역 지원을 요청할 수 있을까요?": ["한국어로 복잡한 행정 절차를 이해하기 어려워요. 통역 지원을 요청할 수 있을까요?","Tôi gặp khó khăn khi tìm hiểu các thủ tục hành chính phức tạp bằng tiếng Hàn. Tôi có thể yêu cầu hỗ trợ phiên dịch không?"],
+    "장애인 주차 구역은 어디에 있나요?": ["장애인 주차 표지가 있는 차량으로 방문했어요. 장애인 주차 구역은 어디에 있나요?","Tôi đến bằng xe có thẻ đỗ xe dành cho người khuyết tật. Khu vực đỗ xe dành cho người khuyết tật ở đâu?"],
+    "공공시설 예약을 취소하고 싶어요.": ["모임 날짜가 변경돼서 공공시설 예약을 취소하고 싶어요. 취소 방법을 알려 주시겠어요?","Ngày tổ chức buổi gặp đã thay đổi nên tôi muốn hủy đặt chỗ tại cơ sở công cộng. Anh chị có thể hướng dẫn cách hủy không?"],
+    "접수 번호를 잊어버렸어요.": ["신청 결과를 확인하고 싶은데 접수 번호를 잊어버렸어요. 다른 방법으로 확인할 수 있나요?","Tôi muốn kiểm tra kết quả đăng ký nhưng đã quên số tiếp nhận hồ sơ. Có thể kiểm tra bằng cách khác không?"],
+    "담당 부서로 연결해 주세요.": ["가로등이 고장 나서 문의하려고 전화했어요. 담당 부서로 연결해 주세요.","Tôi gọi để hỏi về một đèn đường bị hỏng. Vui lòng chuyển máy cho bộ phận phụ trách."],
+    "안내문을 베트남어로 받을 수 있나요?": ["내용을 정확하게 이해하고 싶어요. 안내문을 베트남어로 받을 수 있나요?","Tôi muốn hiểu chính xác nội dung. Tôi có thể nhận tài liệu hướng dẫn bằng tiếng Việt không?"],
+    "이 서류에 서명하는 곳을 알려 주세요.": ["신청서 작성은 마쳤는데 서명란을 못 찾겠어요. 이 서류에 서명하는 곳을 알려 주세요.","Tôi đã điền xong đơn nhưng không tìm thấy ô chữ ký. Vui lòng chỉ cho tôi chỗ ký trên giấy tờ này."],
+    "야간에도 이용할 수 있는 창구가 있나요?": ["낮에는 회사에서 나오기 어려워요. 야간에도 이용할 수 있는 창구가 있나요?","Ban ngày tôi khó rời công ty. Có quầy tiếp nhận nào hoạt động vào buổi tối không?"],
+    "주민 설명회에 참석 신청을 했어요.": ["동네에 새 공원이 생긴다고 해서 주민 설명회에 참석 신청을 했어요.","Nghe nói khu phố sẽ có công viên mới nên tôi đã đăng ký tham dự buổi họp cung cấp thông tin cho cư dân."],
+    "공사 소음 신고는 어디에 하면 되나요?": ["이른 아침부터 공사 소리가 너무 커요. 공사 소음 신고는 어디에 하면 되나요?","Tiếng ồn thi công rất lớn từ sáng sớm. Tôi có thể phản ánh tiếng ồn thi công ở đâu?"],
+    "어린이 놀이터 이용 규칙을 확인해 주세요.": ["아이들이 안전하게 놀 수 있도록 어린이 놀이터 이용 규칙을 확인해 주세요.","Vui lòng kiểm tra các quy định sử dụng sân chơi trẻ em để các bé có thể vui chơi an toàn."],
+    "반려동물 등록 정보를 수정하고 싶어요.": ["연락처와 주소가 바뀌었어요. 반려동물 등록 정보를 수정하고 싶어요.","Thông tin liên lạc và địa chỉ của tôi đã thay đổi. Tôi muốn cập nhật thông tin đăng ký thú cưng."],
+    "공공 와이파이 비밀번호를 어디서 받나요?": ["도서관에서 노트북으로 자료를 검색하려고 해요. 공공 와이파이 비밀번호를 어디서 받나요?","Tôi muốn dùng máy tính xách tay để tìm tài liệu trong thư viện. Tôi lấy mật khẩu Wi-Fi công cộng ở đâu?"]
   };
 
   Object.keys(categories).forEach(function (category) {
