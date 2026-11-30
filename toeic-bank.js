@@ -2067,6 +2067,969 @@ window.JINI_TOEIC_BANK = {
           "한 가지 장점은 비용과 영양을 모두 더 잘 조절할 수 있다는 거예요. 반복해서 배달비를 내는 대신 같은 재료로 여러 끼를 계획할 수 있어요. 집에서 요리하면 취향에 맞게 양과 간도 조절할 수 있어요."
         ]
       }
+    },
+    {
+      "id": 73,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-conference-1",
+      "groupId": "info-conference",
+      "groupOrder": 1,
+      "category": "컨퍼런스 일정",
+      "scenario": "Imagine you work at a conference information desk. A participant calls to ask about the program.",
+      "scenarioTranslation": "컨퍼런스 안내 데스크 직원으로서 참가자의 프로그램 문의에 답한다고 가정하세요.",
+      "info": "Green Business Conference · Friday, May 16\n9:00 a.m. — Opening Remarks | Hall A\n10:00 a.m. — Sustainable Packaging | Hall B\n11:00 a.m. — Networking Break | Lobby\n1:00 p.m. — Clean Energy | Hall A\n2:30 p.m. — Recycling Panel | Hall B\n4:00 p.m. — Closing Remarks | Hall A",
+      "question": "When and where will the opening remarks take place?",
+      "translation": "개회 인사는 언제 어디에서 진행되나요?",
+      "guide": "첫 일정의 시간과 장소를 함께 확인하세요.",
+      "expressions": [
+        "opening remarks — 개회 인사",
+        "take place — 열리다",
+        "Hall A — A홀"
+      ],
+      "answers": {
+        "IL": [
+          "At nine a.m. in Hall A.",
+          "오전 9시 A홀에서 진행돼요."
+        ],
+        "IM": [
+          "The opening remarks will take place at nine a.m. in Hall A.",
+          "개회 인사는 오전 9시 A홀에서 진행될 예정이에요."
+        ],
+        "IH": [
+          "According to the program, the opening remarks are scheduled for nine a.m. in Hall A.",
+          "프로그램에 따르면 개회 인사는 오전 9시 A홀에서 예정되어 있어요."
+        ]
+      }
+    },
+    {
+      "id": 74,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-conference-2",
+      "groupId": "info-conference",
+      "groupOrder": 2,
+      "category": "컨퍼런스 일정",
+      "scenario": "Imagine you work at a conference information desk. A participant calls to ask about the program.",
+      "scenarioTranslation": "컨퍼런스 안내 데스크 직원으로서 참가자의 프로그램 문의에 답한다고 가정하세요.",
+      "info": "Green Business Conference · Friday, May 16\n9:00 a.m. — Opening Remarks | Hall A\n10:00 a.m. — Sustainable Packaging | Hall B\n11:00 a.m. — Networking Break | Lobby\n1:00 p.m. — Clean Energy | Hall A\n2:30 p.m. — Recycling Panel | Hall B\n4:00 p.m. — Closing Remarks | Hall A",
+      "question": "I heard the sustainable packaging session is in Hall A. Is that correct?",
+      "translation": "지속 가능한 포장 세션이 A홀에서 열린다고 들었는데 맞나요?",
+      "guide": "틀린 장소를 정정하고 실제 장소를 알려 주세요.",
+      "expressions": [
+        "actually — 사실은",
+        "be held in — ~에서 열리다",
+        "sustainable packaging — 지속 가능한 포장"
+      ],
+      "answers": {
+        "IL": [
+          "No. It is in Hall B.",
+          "아니요. B홀에서 열려요."
+        ],
+        "IM": [
+          "No, actually, the sustainable packaging session will be held in Hall B at ten a.m.",
+          "아니요, 사실 지속 가능한 포장 세션은 오전 10시 B홀에서 열려요."
+        ],
+        "IH": [
+          "I'm afraid that's incorrect. The sustainable packaging session is scheduled for ten a.m. in Hall B.",
+          "죄송하지만 그렇지 않아요. 지속 가능한 포장 세션은 오전 10시 B홀에서 예정되어 있어요."
+        ]
+      }
+    },
+    {
+      "id": 75,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-conference-3",
+      "groupId": "info-conference",
+      "groupOrder": 3,
+      "category": "컨퍼런스 일정",
+      "scenario": "Imagine you work at a conference information desk. A participant calls to ask about the program.",
+      "scenarioTranslation": "컨퍼런스 안내 데스크 직원으로서 참가자의 프로그램 문의에 답한다고 가정하세요.",
+      "info": "Green Business Conference · Friday, May 16\n9:00 a.m. — Opening Remarks | Hall A\n10:00 a.m. — Sustainable Packaging | Hall B\n11:00 a.m. — Networking Break | Lobby\n1:00 p.m. — Clean Energy | Hall A\n2:30 p.m. — Recycling Panel | Hall B\n4:00 p.m. — Closing Remarks | Hall A",
+      "question": "Which sessions begin between noon and three p.m., and where are they held?",
+      "translation": "정오부터 오후 3시 사이에 시작하는 세션은 무엇이며 어디에서 열리나요?",
+      "guide": "해당 시간 범위에 시작하는 두 세션의 시각과 장소를 답하세요.",
+      "expressions": [
+        "between noon and three — 정오부터 3시 사이",
+        "clean energy — 청정에너지",
+        "recycling panel — 재활용 패널 토론"
+      ],
+      "answers": {
+        "IL": [
+          "Clean Energy is at one p.m. in Hall A. The Recycling Panel is at two thirty p.m. in Hall B.",
+          "청정에너지 세션은 오후 1시 A홀이에요. 재활용 패널 토론은 오후 2시 30분 B홀이에요."
+        ],
+        "IM": [
+          "You can attend the Clean Energy session at one p.m. in Hall A and the Recycling Panel at two thirty p.m. in Hall B.",
+          "오후 1시 A홀의 청정에너지 세션과 오후 2시 30분 B홀의 재활용 패널 토론에 참석할 수 있어요."
+        ],
+        "IH": [
+          "There are two sessions starting in that time window. Clean Energy starts at one p.m. in Hall A, followed by the Recycling Panel at two thirty p.m. in Hall B.",
+          "그 시간대에 시작하는 세션은 두 개예요. 청정에너지 세션은 오후 1시 A홀에서 시작하고, 이어 오후 2시 30분 B홀에서 재활용 패널 토론이 열려요."
+        ]
+      }
+    },
+    {
+      "id": 76,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-hotel-1",
+      "groupId": "info-hotel",
+      "groupOrder": 1,
+      "category": "호텔 예약 확인서",
+      "scenario": "Imagine you are a hotel receptionist answering a guest's questions about their reservation.",
+      "scenarioTranslation": "호텔 프런트 직원으로서 고객의 예약 문의에 답한다고 가정하세요.",
+      "info": "Harbor Hotel · Reservation Confirmation\nGuest: Jamie Lee | Confirmation: H4821\nCheck-in: July 18, from 3:00 p.m.\nCheck-out: July 21, by 11:00 a.m.\nRoom: Deluxe Twin | 2 guests\nRate: $140 per night | Breakfast included\nAirport shuttle: $20 per person | Advance booking required",
+      "question": "What type of room have I reserved?",
+      "translation": "제가 어떤 객실을 예약했나요?",
+      "guide": "Room 항목에서 객실 유형을 확인하세요.",
+      "expressions": [
+        "reserve a room — 객실을 예약하다",
+        "deluxe twin — 디럭스 트윈",
+        "two guests — 투숙객 두 명"
+      ],
+      "answers": {
+        "IL": [
+          "You reserved a Deluxe Twin room.",
+          "디럭스 트윈 객실을 예약하셨어요."
+        ],
+        "IM": [
+          "You've reserved a Deluxe Twin room for two guests.",
+          "두 분이 이용할 디럭스 트윈 객실을 예약하셨어요."
+        ],
+        "IH": [
+          "Your confirmation shows a Deluxe Twin room reserved for two guests.",
+          "예약 확인서에는 두 분이 이용할 디럭스 트윈 객실이 예약되어 있다고 나와 있어요."
+        ]
+      }
+    },
+    {
+      "id": 77,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-hotel-2",
+      "groupId": "info-hotel",
+      "groupOrder": 2,
+      "category": "호텔 예약 확인서",
+      "scenario": "Imagine you are a hotel receptionist answering a guest's questions about their reservation.",
+      "scenarioTranslation": "호텔 프런트 직원으로서 고객의 예약 문의에 답한다고 가정하세요.",
+      "info": "Harbor Hotel · Reservation Confirmation\nGuest: Jamie Lee | Confirmation: H4821\nCheck-in: July 18, from 3:00 p.m.\nCheck-out: July 21, by 11:00 a.m.\nRoom: Deluxe Twin | 2 guests\nRate: $140 per night | Breakfast included\nAirport shuttle: $20 per person | Advance booking required",
+      "question": "Is breakfast an additional charge?",
+      "translation": "조식은 별도 요금인가요?",
+      "guide": "포함 여부를 정확히 답하세요.",
+      "expressions": [
+        "be included — 포함되다",
+        "additional charge — 추가 요금",
+        "per night — 1박당"
+      ],
+      "answers": {
+        "IL": [
+          "No. Breakfast is included.",
+          "아니요. 조식이 포함되어 있어요."
+        ],
+        "IM": [
+          "No, breakfast is included in the room rate of a hundred forty dollars per night.",
+          "아니요, 조식은 1박당 140달러인 객실 요금에 포함되어 있어요."
+        ],
+        "IH": [
+          "There's no extra charge for breakfast; it's already included in your nightly rate of a hundred forty dollars.",
+          "조식에는 추가 요금이 없어요. 1박 요금 140달러에 이미 포함되어 있어요."
+        ]
+      }
+    },
+    {
+      "id": 78,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-hotel-3",
+      "groupId": "info-hotel",
+      "groupOrder": 3,
+      "category": "호텔 예약 확인서",
+      "scenario": "Imagine you are a hotel receptionist answering a guest's questions about their reservation.",
+      "scenarioTranslation": "호텔 프런트 직원으로서 고객의 예약 문의에 답한다고 가정하세요.",
+      "info": "Harbor Hotel · Reservation Confirmation\nGuest: Jamie Lee | Confirmation: H4821\nCheck-in: July 18, from 3:00 p.m.\nCheck-out: July 21, by 11:00 a.m.\nRoom: Deluxe Twin | 2 guests\nRate: $140 per night | Breakfast included\nAirport shuttle: $20 per person | Advance booking required",
+      "question": "Could you confirm my check-in and check-out dates and times?",
+      "translation": "체크인과 체크아웃 날짜 및 시간을 확인해 주시겠어요?",
+      "guide": "두 날짜와 시간의 from/by 차이를 반영하세요.",
+      "expressions": [
+        "check in from — ~시부터 체크인하다",
+        "check out by — ~시까지 체크아웃하다",
+        "no later than — 늦어도 ~까지"
+      ],
+      "answers": {
+        "IL": [
+          "You can check in from three p.m. on July eighteenth. Please check out by eleven a.m. on July twenty-first.",
+          "7월 18일 오후 3시부터 체크인할 수 있어요. 7월 21일 오전 11시까지 체크아웃해 주세요."
+        ],
+        "IM": [
+          "Your check-in date is July eighteenth, and your room is available from three p.m. Check-out is on July twenty-first, by eleven a.m.",
+          "체크인 날짜는 7월 18일이며 오후 3시부터 객실을 이용할 수 있어요. 체크아웃은 7월 21일 오전 11시까지예요."
+        ],
+        "IH": [
+          "Certainly. You're scheduled to arrive on July eighteenth, with check-in available from three p.m. Your departure is on July twenty-first, and you'll need to check out no later than eleven a.m.",
+          "물론이죠. 7월 18일 도착 예정이며 오후 3시부터 체크인할 수 있어요. 퇴실은 7월 21일이고 늦어도 오전 11시까지 체크아웃하셔야 해요."
+        ]
+      }
+    },
+    {
+      "id": 79,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-train-1",
+      "groupId": "info-train",
+      "groupOrder": 1,
+      "category": "열차 시간표",
+      "scenario": "Imagine you work at a railway station. A traveler is asking about train services.",
+      "scenarioTranslation": "기차역 직원으로서 여행객의 열차 문의에 답한다고 가정하세요.",
+      "info": "Eastport Station → Lake City · Monday\nTrain | Departure | Arrival | Platform | Fare\nE101 | 8:10 a.m. | 9:20 a.m. | 2 | $24\nE203 | 10:00 a.m. | 11:15 a.m. | 4 | $18\nE305 | 12:30 p.m. | 1:40 p.m. | 2 | $24\nE407 | 3:00 p.m. | 4:20 p.m. | 5 | $18\nE509 | 6:15 p.m. | 7:25 p.m. | 3 | $24",
+      "question": "What time does the first train to Lake City leave?",
+      "translation": "레이크시티행 첫 열차는 몇 시에 출발하나요?",
+      "guide": "가장 이른 출발 시각을 확인하세요.",
+      "expressions": [
+        "first train — 첫 열차",
+        "depart at — ~시에 출발하다",
+        "platform — 승강장"
+      ],
+      "answers": {
+        "IL": [
+          "It leaves at eight ten a.m.",
+          "오전 8시 10분에 출발해요."
+        ],
+        "IM": [
+          "The first train, E one oh one, leaves at eight ten a.m.",
+          "첫 열차 E101편은 오전 8시 10분에 출발해요."
+        ],
+        "IH": [
+          "The earliest service is train E one oh one, departing at eight ten a.m. from platform two.",
+          "가장 이른 열차는 E101편이며 오전 8시 10분 2번 승강장에서 출발해요."
+        ]
+      }
+    },
+    {
+      "id": 80,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-train-2",
+      "groupId": "info-train",
+      "groupOrder": 2,
+      "category": "열차 시간표",
+      "scenario": "Imagine you work at a railway station. A traveler is asking about train services.",
+      "scenarioTranslation": "기차역 직원으로서 여행객의 열차 문의에 답한다고 가정하세요.",
+      "info": "Eastport Station → Lake City · Monday\nTrain | Departure | Arrival | Platform | Fare\nE101 | 8:10 a.m. | 9:20 a.m. | 2 | $24\nE203 | 10:00 a.m. | 11:15 a.m. | 4 | $18\nE305 | 12:30 p.m. | 1:40 p.m. | 2 | $24\nE407 | 3:00 p.m. | 4:20 p.m. | 5 | $18\nE509 | 6:15 p.m. | 7:25 p.m. | 3 | $24",
+      "question": "Does train E305 leave from platform four?",
+      "translation": "E305 열차는 4번 승강장에서 출발하나요?",
+      "guide": "E305 행의 승강장 번호를 정정하세요.",
+      "expressions": [
+        "platform two — 2번 승강장",
+        "departure — 출발",
+        "not platform four — 4번 승강장이 아닌"
+      ],
+      "answers": {
+        "IL": [
+          "No. It leaves from platform two.",
+          "아니요. 2번 승강장에서 출발해요."
+        ],
+        "IM": [
+          "No, train E three oh five departs from platform two at twelve thirty p.m.",
+          "아니요, E305편은 오후 12시 30분 2번 승강장에서 출발해요."
+        ],
+        "IH": [
+          "Actually, E three oh five uses platform two, not platform four. Its departure is at twelve thirty p.m.",
+          "사실 E305편은 4번이 아니라 2번 승강장을 이용해요. 출발은 오후 12시 30분이에요."
+        ]
+      }
+    },
+    {
+      "id": 81,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-train-3",
+      "groupId": "info-train",
+      "groupOrder": 3,
+      "category": "열차 시간표",
+      "scenario": "Imagine you work at a railway station. A traveler is asking about train services.",
+      "scenarioTranslation": "기차역 직원으로서 여행객의 열차 문의에 답한다고 가정하세요.",
+      "info": "Eastport Station → Lake City · Monday\nTrain | Departure | Arrival | Platform | Fare\nE101 | 8:10 a.m. | 9:20 a.m. | 2 | $24\nE203 | 10:00 a.m. | 11:15 a.m. | 4 | $18\nE305 | 12:30 p.m. | 1:40 p.m. | 2 | $24\nE407 | 3:00 p.m. | 4:20 p.m. | 5 | $18\nE509 | 6:15 p.m. | 7:25 p.m. | 3 | $24",
+      "question": "Which trains cost less than twenty dollars? Please tell me their departure and arrival times.",
+      "translation": "20달러 미만인 열차는 무엇인가요? 출발 시간과 도착 시간을 알려 주세요.",
+      "guide": "18달러인 두 열차의 출발·도착 시각을 모두 답하세요.",
+      "expressions": [
+        "less than — ~미만",
+        "arrive at — ~시에 도착하다",
+        "fare — 운임"
+      ],
+      "answers": {
+        "IL": [
+          "E two oh three leaves at ten a.m. and arrives at eleven fifteen a.m. E four oh seven leaves at three p.m. and arrives at four twenty p.m.",
+          "E203편은 오전 10시 출발, 오전 11시 15분 도착이에요. E407편은 오후 3시 출발, 오후 4시 20분 도착이에요."
+        ],
+        "IM": [
+          "There are two eighteen-dollar trains. E two oh three departs at ten a.m. and arrives at eleven fifteen a.m. E four oh seven departs at three p.m. and arrives at four twenty p.m.",
+          "18달러인 열차는 두 편이에요. E203편은 오전 10시 출발, 오전 11시 15분 도착이에요. E407편은 오후 3시 출발, 오후 4시 20분 도착이에요."
+        ],
+        "IH": [
+          "The two services under twenty dollars are E two oh three and E four oh seven. The former runs from ten to eleven fifteen a.m., and the latter runs from three to four twenty p.m. Each costs eighteen dollars.",
+          "20달러 미만인 열차는 E203편과 E407편이에요. 전자는 오전 10시부터 11시 15분까지, 후자는 오후 3시부터 4시 20분까지 운행해요. 각각 18달러예요."
+        ]
+      }
+    },
+    {
+      "id": 82,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-classes-1",
+      "groupId": "info-classes",
+      "groupOrder": 1,
+      "category": "문화센터 강좌",
+      "scenario": "Imagine you work at a community center. A caller wants information about available classes.",
+      "scenarioTranslation": "문화센터 직원으로서 수강 가능한 강좌 문의에 답한다고 가정하세요.",
+      "info": "Westside Community Center · Autumn Classes\nClass | Day | Time | Fee\nYoga | Monday | 6–7 p.m. | $40\nWatercolor | Tuesday | 10 a.m.–noon | $55\nCooking Basics | Wednesday | 6–8 p.m. | $65\nDigital Photography | Thursday | 7–8 p.m. | $50\nBeginner Spanish | Saturday | 10–11 a.m. | $45\nRegistration closes September 5.",
+      "question": "When does registration close?",
+      "translation": "수강 등록은 언제 마감되나요?",
+      "guide": "마지막 줄의 등록 마감일을 확인하세요.",
+      "expressions": [
+        "registration — 등록",
+        "close on — ~일에 마감하다",
+        "deadline — 마감일"
+      ],
+      "answers": {
+        "IL": [
+          "It closes on September fifth.",
+          "9월 5일에 마감돼요."
+        ],
+        "IM": [
+          "Registration for the autumn classes closes on September fifth.",
+          "가을 강좌 등록은 9월 5일에 마감돼요."
+        ],
+        "IH": [
+          "The registration deadline for all the listed autumn classes is September fifth.",
+          "안내된 모든 가을 강좌의 등록 마감일은 9월 5일이에요."
+        ]
+      }
+    },
+    {
+      "id": 83,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-classes-2",
+      "groupId": "info-classes",
+      "groupOrder": 2,
+      "category": "문화센터 강좌",
+      "scenario": "Imagine you work at a community center. A caller wants information about available classes.",
+      "scenarioTranslation": "문화센터 직원으로서 수강 가능한 강좌 문의에 답한다고 가정하세요.",
+      "info": "Westside Community Center · Autumn Classes\nClass | Day | Time | Fee\nYoga | Monday | 6–7 p.m. | $40\nWatercolor | Tuesday | 10 a.m.–noon | $55\nCooking Basics | Wednesday | 6–8 p.m. | $65\nDigital Photography | Thursday | 7–8 p.m. | $50\nBeginner Spanish | Saturday | 10–11 a.m. | $45\nRegistration closes September 5.",
+      "question": "How much does the watercolor class cost?",
+      "translation": "수채화 수업 비용은 얼마인가요?",
+      "guide": "Watercolor 행에서 요금을 확인하세요.",
+      "expressions": [
+        "watercolor — 수채화",
+        "class fee — 수업료",
+        "cost — 비용이 들다"
+      ],
+      "answers": {
+        "IL": [
+          "It costs fifty-five dollars.",
+          "55달러예요."
+        ],
+        "IM": [
+          "The watercolor class costs fifty-five dollars and meets on Tuesdays.",
+          "수채화 수업료는 55달러이고 화요일에 진행돼요."
+        ],
+        "IH": [
+          "The fee for watercolor is fifty-five dollars. Classes are on Tuesdays from ten a.m. to noon.",
+          "수채화 수업료는 55달러예요. 수업은 화요일 오전 10시부터 정오까지 진행돼요."
+        ]
+      }
+    },
+    {
+      "id": 84,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-classes-3",
+      "groupId": "info-classes",
+      "groupOrder": 3,
+      "category": "문화센터 강좌",
+      "scenario": "Imagine you work at a community center. A caller wants information about available classes.",
+      "scenarioTranslation": "문화센터 직원으로서 수강 가능한 강좌 문의에 답한다고 가정하세요.",
+      "info": "Westside Community Center · Autumn Classes\nClass | Day | Time | Fee\nYoga | Monday | 6–7 p.m. | $40\nWatercolor | Tuesday | 10 a.m.–noon | $55\nCooking Basics | Wednesday | 6–8 p.m. | $65\nDigital Photography | Thursday | 7–8 p.m. | $50\nBeginner Spanish | Saturday | 10–11 a.m. | $45\nRegistration closes September 5.",
+      "question": "I am looking for weekday evening classes that cost fifty dollars or less. What are my options?",
+      "translation": "평일 저녁에 열리는 50달러 이하 강좌를 찾고 있어요. 어떤 선택지가 있나요?",
+      "guide": "요일·저녁 시간·가격 조건을 모두 충족하는 두 강좌를 답하세요.",
+      "expressions": [
+        "weekday evening — 평일 저녁",
+        "fifty dollars or less — 50달러 이하",
+        "digital photography — 디지털 사진 촬영"
+      ],
+      "answers": {
+        "IL": [
+          "Yoga is on Monday from six to seven p.m. It costs forty dollars. Digital Photography is on Thursday from seven to eight p.m. It costs fifty dollars.",
+          "요가는 월요일 오후 6~7시이고 40달러예요. 디지털 사진 촬영은 목요일 오후 7~8시이고 50달러예요."
+        ],
+        "IM": [
+          "You have two options: Yoga on Monday from six to seven p.m. for forty dollars, and Digital Photography on Thursday from seven to eight p.m. for fifty dollars.",
+          "두 가지 선택지가 있어요. 월요일 오후 6~7시 요가는 40달러이고 목요일 오후 7~8시 디지털 사진 촬영은 50달러예요."
+        ],
+        "IH": [
+          "Two classes meet your requirements. Yoga costs forty dollars and runs on Monday from six to seven p.m. Digital Photography costs fifty dollars and runs on Thursday from seven to eight p.m.",
+          "두 강좌가 조건을 만족해요. 요가는 40달러이며 월요일 오후 6~7시, 디지털 사진 촬영은 50달러이며 목요일 오후 7~8시에 진행돼요."
+        ]
+      }
+    },
+    {
+      "id": 85,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-interviews-1",
+      "groupId": "info-interviews",
+      "groupOrder": 1,
+      "category": "채용 면접 일정",
+      "scenario": "Imagine you are an administrative assistant coordinating job interviews. A manager calls about the schedule.",
+      "scenarioTranslation": "채용 면접을 조율하는 행정 담당자로서 관리자의 일정 문의에 답한다고 가정하세요.",
+      "info": "Brightline Design · Interview Schedule · October 8\n9:00–9:30 a.m. | Alex Kim | Graphic Designer | Room 101\n9:45–10:15 a.m. | Morgan Chen | Marketing Assistant | Room 102\n10:30–11:00 a.m. | Taylor Park | Graphic Designer | Room 101\n1:00–1:30 p.m. | Jordan Reed | Sales Associate | Room 103\n2:00–2:30 p.m. | Casey Brown | Marketing Assistant | Room 102",
+      "question": "Who is being interviewed at one p.m., and for which position?",
+      "translation": "오후 1시에 누가 어떤 직무의 면접을 보나요?",
+      "guide": "지원자 이름과 직무를 함께 답하세요.",
+      "expressions": [
+        "be interviewed — 면접을 보다",
+        "position — 직무",
+        "sales associate — 판매 담당자"
+      ],
+      "answers": {
+        "IL": [
+          "Jordan Reed, for the Sales Associate position.",
+          "조던 리드가 판매 담당자 직무로 면접을 봐요."
+        ],
+        "IM": [
+          "Jordan Reed is being interviewed for the Sales Associate position at one p.m.",
+          "조던 리드는 오후 1시에 판매 담당자 직무 면접을 봐요."
+        ],
+        "IH": [
+          "At one p.m., Jordan Reed is scheduled to interview for the Sales Associate position in Room 103.",
+          "오후 1시에 조던 리드가 103호에서 판매 담당자 직무 면접을 볼 예정이에요."
+        ]
+      }
+    },
+    {
+      "id": 86,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-interviews-2",
+      "groupId": "info-interviews",
+      "groupOrder": 2,
+      "category": "채용 면접 일정",
+      "scenario": "Imagine you are an administrative assistant coordinating job interviews. A manager calls about the schedule.",
+      "scenarioTranslation": "채용 면접을 조율하는 행정 담당자로서 관리자의 일정 문의에 답한다고 가정하세요.",
+      "info": "Brightline Design · Interview Schedule · October 8\n9:00–9:30 a.m. | Alex Kim | Graphic Designer | Room 101\n9:45–10:15 a.m. | Morgan Chen | Marketing Assistant | Room 102\n10:30–11:00 a.m. | Taylor Park | Graphic Designer | Room 101\n1:00–1:30 p.m. | Jordan Reed | Sales Associate | Room 103\n2:00–2:30 p.m. | Casey Brown | Marketing Assistant | Room 102",
+      "question": "Is Morgan Chen's interview at ten thirty?",
+      "translation": "모건 첸의 면접은 10시 30분인가요?",
+      "guide": "정확한 시작 시간을 확인해 정정하세요.",
+      "expressions": [
+        "be scheduled for — ~에 예정되다",
+        "nine forty-five — 9시 45분",
+        "interview — 면접"
+      ],
+      "answers": {
+        "IL": [
+          "No. It is at nine forty-five a.m.",
+          "아니요. 오전 9시 45분이에요."
+        ],
+        "IM": [
+          "No, Morgan Chen's interview starts at nine forty-five a.m. in Room 102.",
+          "아니요, 모건 첸의 면접은 오전 9시 45분 102호에서 시작해요."
+        ],
+        "IH": [
+          "Actually, Morgan Chen is scheduled from nine forty-five to ten fifteen a.m. in Room 102.",
+          "사실 모건 첸은 오전 9시 45분부터 10시 15분까지 102호에서 예정되어 있어요."
+        ]
+      }
+    },
+    {
+      "id": 87,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-interviews-3",
+      "groupId": "info-interviews",
+      "groupOrder": 3,
+      "category": "채용 면접 일정",
+      "scenario": "Imagine you are an administrative assistant coordinating job interviews. A manager calls about the schedule.",
+      "scenarioTranslation": "채용 면접을 조율하는 행정 담당자로서 관리자의 일정 문의에 답한다고 가정하세요.",
+      "info": "Brightline Design · Interview Schedule · October 8\n9:00–9:30 a.m. | Alex Kim | Graphic Designer | Room 101\n9:45–10:15 a.m. | Morgan Chen | Marketing Assistant | Room 102\n10:30–11:00 a.m. | Taylor Park | Graphic Designer | Room 101\n1:00–1:30 p.m. | Jordan Reed | Sales Associate | Room 103\n2:00–2:30 p.m. | Casey Brown | Marketing Assistant | Room 102",
+      "question": "Please give me the names and interview times of both Graphic Designer candidates.",
+      "translation": "그래픽 디자이너 지원자 두 사람의 이름과 면접 시간을 알려 주세요.",
+      "guide": "Graphic Designer인 두 행의 이름과 시작·종료 시간을 답하세요.",
+      "expressions": [
+        "candidate — 지원자",
+        "graphic designer — 그래픽 디자이너",
+        "from ... to ... — ~부터 ~까지"
+      ],
+      "answers": {
+        "IL": [
+          "Alex Kim is from nine to nine thirty a.m. Taylor Park is from ten thirty to eleven a.m.",
+          "알렉스 김은 오전 9~9시 30분이에요. 테일러 박은 오전 10시 30분~11시예요."
+        ],
+        "IM": [
+          "Alex Kim has an interview from nine to nine thirty a.m. Taylor Park's interview is from ten thirty to eleven a.m. Both are in Room 101.",
+          "알렉스 김은 오전 9~9시 30분 면접을 봐요. 테일러 박은 오전 10시 30분~11시 면접이에요. 두 면접 모두 101호에서 열려요."
+        ],
+        "IH": [
+          "The two Graphic Designer candidates are Alex Kim and Taylor Park. Alex is scheduled from nine to nine thirty a.m., and Taylor from ten thirty to eleven a.m. Both interviews take place in Room 101.",
+          "그래픽 디자이너 지원자는 알렉스 김과 테일러 박이에요. 알렉스는 오전 9~9시 30분, 테일러는 오전 10시 30분~11시에 예정되어 있어요. 두 면접 모두 101호에서 진행돼요."
+        ]
+      }
+    },
+    {
+      "id": 88,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-tour-1",
+      "groupId": "info-tour",
+      "groupOrder": 1,
+      "category": "관광 투어 안내",
+      "scenario": "Imagine you work for a tour company. A customer calls to ask about available tours.",
+      "scenarioTranslation": "관광 회사 직원으로서 고객의 투어 문의에 답한다고 가정하세요.",
+      "info": "Seaside Tours · Summer Program\nHarbor Cruise | Daily | 9 a.m. | 90 min | $35\nOld Town Walk | Mon, Wed, Fri | 11 a.m. | 2 hr | $20\nIsland Kayaking | Tue, Thu, Sat | 10 a.m. | 3 hr | $60\nSunset Boat Tour | Daily | 6 p.m. | 2 hr | $45\nMuseum Tour | Sat, Sun | 2 p.m. | 1 hr | $15\nAll tours start at the visitor center.",
+      "question": "Where do all the tours start?",
+      "translation": "모든 투어는 어디에서 시작하나요?",
+      "guide": "마지막 줄에서 공통 출발 장소를 확인하세요.",
+      "expressions": [
+        "visitor center — 방문객 안내 센터",
+        "start at — ~에서 시작하다",
+        "meeting point — 집결 장소"
+      ],
+      "answers": {
+        "IL": [
+          "At the visitor center.",
+          "방문객 안내 센터에서요."
+        ],
+        "IM": [
+          "All the tours start at the visitor center.",
+          "모든 투어는 방문객 안내 센터에서 시작해요."
+        ],
+        "IH": [
+          "The visitor center is the designated meeting and departure point for all tours.",
+          "방문객 안내 센터는 모든 투어의 지정 집결 및 출발 장소예요."
+        ]
+      }
+    },
+    {
+      "id": 89,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-tour-2",
+      "groupId": "info-tour",
+      "groupOrder": 2,
+      "category": "관광 투어 안내",
+      "scenario": "Imagine you work for a tour company. A customer calls to ask about available tours.",
+      "scenarioTranslation": "관광 회사 직원으로서 고객의 투어 문의에 답한다고 가정하세요.",
+      "info": "Seaside Tours · Summer Program\nHarbor Cruise | Daily | 9 a.m. | 90 min | $35\nOld Town Walk | Mon, Wed, Fri | 11 a.m. | 2 hr | $20\nIsland Kayaking | Tue, Thu, Sat | 10 a.m. | 3 hr | $60\nSunset Boat Tour | Daily | 6 p.m. | 2 hr | $45\nMuseum Tour | Sat, Sun | 2 p.m. | 1 hr | $15\nAll tours start at the visitor center.",
+      "question": "Is the island kayaking tour available on Fridays?",
+      "translation": "섬 카약 투어는 금요일에 이용할 수 있나요?",
+      "guide": "운영 요일을 확인하고 불가능하다고 설명하세요.",
+      "expressions": [
+        "be available on — ~요일에 이용 가능하다",
+        "kayaking — 카약 타기",
+        "run on — ~요일에 운영되다"
+      ],
+      "answers": {
+        "IL": [
+          "No. It runs on Tuesdays, Thursdays, and Saturdays.",
+          "아니요. 화요일, 목요일, 토요일에 운영돼요."
+        ],
+        "IM": [
+          "No, the Island Kayaking tour is available on Tuesdays, Thursdays, and Saturdays at ten a.m.",
+          "아니요, 섬 카약 투어는 화요일, 목요일, 토요일 오전 10시에 이용할 수 있어요."
+        ],
+        "IH": [
+          "Unfortunately, it doesn't operate on Fridays. Island Kayaking runs at ten a.m. on Tuesdays, Thursdays, and Saturdays.",
+          "아쉽지만 금요일에는 운영하지 않아요. 섬 카약 투어는 화요일, 목요일, 토요일 오전 10시에 운영돼요."
+        ]
+      }
+    },
+    {
+      "id": 90,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-tour-3",
+      "groupId": "info-tour",
+      "groupOrder": 3,
+      "category": "관광 투어 안내",
+      "scenario": "Imagine you work for a tour company. A customer calls to ask about available tours.",
+      "scenarioTranslation": "관광 회사 직원으로서 고객의 투어 문의에 답한다고 가정하세요.",
+      "info": "Seaside Tours · Summer Program\nHarbor Cruise | Daily | 9 a.m. | 90 min | $35\nOld Town Walk | Mon, Wed, Fri | 11 a.m. | 2 hr | $20\nIsland Kayaking | Tue, Thu, Sat | 10 a.m. | 3 hr | $60\nSunset Boat Tour | Daily | 6 p.m. | 2 hr | $45\nMuseum Tour | Sat, Sun | 2 p.m. | 1 hr | $15\nAll tours start at the visitor center.",
+      "question": "I'm visiting on Sunday and want a tour that costs no more than thirty-five dollars. Which tours can I choose, and when do they start?",
+      "translation": "일요일에 방문하며 35달러 이하의 투어를 원해요. 어떤 투어를 선택할 수 있고 언제 시작하나요?",
+      "guide": "일요일 운영 여부와 가격 상한을 확인해 두 투어를 답하세요.",
+      "expressions": [
+        "no more than — ~이하",
+        "harbor cruise — 항구 유람선 투어",
+        "museum tour — 박물관 투어"
+      ],
+      "answers": {
+        "IL": [
+          "You can take the Harbor Cruise at nine a.m. for thirty-five dollars. The Museum Tour is at two p.m. for fifteen dollars.",
+          "오전 9시 35달러인 항구 유람선 투어를 이용할 수 있어요. 박물관 투어는 오후 2시 15달러예요."
+        ],
+        "IM": [
+          "On Sunday, the Harbor Cruise starts at nine a.m. and costs thirty-five dollars. The Museum Tour starts at two p.m. and costs fifteen dollars. Both are within your budget.",
+          "일요일 항구 유람선 투어는 오전 9시 시작하며 35달러예요. 박물관 투어는 오후 2시 시작하며 15달러예요. 둘 다 예산 범위 안이에요."
+        ],
+        "IH": [
+          "There are two tours that meet your requirements. The daily Harbor Cruise departs at nine a.m. for thirty-five dollars, and the Sunday Museum Tour starts at two p.m. for fifteen dollars. Both depart from the visitor center.",
+          "조건에 맞는 투어는 두 가지예요. 매일 운영하는 항구 유람선 투어는 오전 9시에 35달러로 출발하고 일요일 박물관 투어는 오후 2시에 15달러로 시작해요. 둘 다 방문객 안내 센터에서 출발해요."
+        ]
+      }
+    },
+    {
+      "id": 91,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-rental-1",
+      "groupId": "info-rental",
+      "groupOrder": 1,
+      "category": "렌터카 예약",
+      "scenario": "Imagine you are helping a customer confirm a car rental reservation.",
+      "scenarioTranslation": "렌터카 예약을 확인해 주는 직원이라고 가정하세요.",
+      "info": "CityDrive Rental · Confirmation R716\nVehicle: Compact SUV | Automatic\nPick-up: August 12, 10 a.m. | Airport Branch\nReturn: August 15, 10 a.m. | Downtown Branch\nDaily rate: $55 | Unlimited mileage\nOne-way fee: $25 | Child seat: $8 per day (optional)\nFuel policy: Return with a full tank.",
+      "question": "Where should I pick up the car?",
+      "translation": "어디에서 차량을 인수해야 하나요?",
+      "guide": "Pick-up 항목의 지점을 확인하세요.",
+      "expressions": [
+        "pick up — 인수하다",
+        "airport branch — 공항 지점",
+        "rental vehicle — 렌터카 차량"
+      ],
+      "answers": {
+        "IL": [
+          "At the Airport Branch.",
+          "공항 지점에서요."
+        ],
+        "IM": [
+          "You should pick up the car at the Airport Branch on August twelfth.",
+          "8월 12일 공항 지점에서 차량을 인수하시면 돼요."
+        ],
+        "IH": [
+          "Your rental vehicle is scheduled for pick-up at the Airport Branch at ten a.m. on August twelfth.",
+          "렌터카는 8월 12일 오전 10시에 공항 지점에서 인수할 예정이에요."
+        ]
+      }
+    },
+    {
+      "id": 92,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-rental-2",
+      "groupId": "info-rental",
+      "groupOrder": 2,
+      "category": "렌터카 예약",
+      "scenario": "Imagine you are helping a customer confirm a car rental reservation.",
+      "scenarioTranslation": "렌터카 예약을 확인해 주는 직원이라고 가정하세요.",
+      "info": "CityDrive Rental · Confirmation R716\nVehicle: Compact SUV | Automatic\nPick-up: August 12, 10 a.m. | Airport Branch\nReturn: August 15, 10 a.m. | Downtown Branch\nDaily rate: $55 | Unlimited mileage\nOne-way fee: $25 | Child seat: $8 per day (optional)\nFuel policy: Return with a full tank.",
+      "question": "Do I need to return the car with a full tank of fuel?",
+      "translation": "연료를 가득 채워 차량을 반납해야 하나요?",
+      "guide": "Fuel policy의 조건을 안내하세요.",
+      "expressions": [
+        "full tank — 가득 찬 연료 탱크",
+        "fuel policy — 연료 정책",
+        "return the car — 차량을 반납하다"
+      ],
+      "answers": {
+        "IL": [
+          "Yes. Please return it with a full tank.",
+          "네. 연료를 가득 채워 반납해 주세요."
+        ],
+        "IM": [
+          "Yes, the fuel policy requires you to return the car with a full tank.",
+          "네, 연료 정책에 따라 연료를 가득 채워 차량을 반납해야 해요."
+        ],
+        "IH": [
+          "Yes. Under our fuel policy, the vehicle must have a full tank when you return it.",
+          "네. 연료 정책상 차량을 반납할 때 연료가 가득 차 있어야 해요."
+        ]
+      }
+    },
+    {
+      "id": 93,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-rental-3",
+      "groupId": "info-rental",
+      "groupOrder": 3,
+      "category": "렌터카 예약",
+      "scenario": "Imagine you are helping a customer confirm a car rental reservation.",
+      "scenarioTranslation": "렌터카 예약을 확인해 주는 직원이라고 가정하세요.",
+      "info": "CityDrive Rental · Confirmation R716\nVehicle: Compact SUV | Automatic\nPick-up: August 12, 10 a.m. | Airport Branch\nReturn: August 15, 10 a.m. | Downtown Branch\nDaily rate: $55 | Unlimited mileage\nOne-way fee: $25 | Child seat: $8 per day (optional)\nFuel policy: Return with a full tank.",
+      "question": "What is the daily rate, and what additional fees apply if I rent a child seat and return the car downtown?",
+      "translation": "하루 대여 요금은 얼마이며 카시트를 빌리고 시내 지점에 반납하면 어떤 추가 요금이 적용되나요?",
+      "guide": "하루 대여료, 카시트 일일 요금, 편도 요금을 각각 답하세요.",
+      "expressions": [
+        "daily rate — 일일 요금",
+        "child seat — 어린이용 카시트",
+        "one-way fee — 편도 요금"
+      ],
+      "answers": {
+        "IL": [
+          "The car is fifty-five dollars per day. A child seat is eight dollars per day. The one-way fee is twenty-five dollars.",
+          "차량은 하루 55달러예요. 카시트는 하루 8달러예요. 편도 요금은 25달러예요."
+        ],
+        "IM": [
+          "Your daily rental rate is fifty-five dollars. If you add a child seat, it costs eight dollars per day. Returning the car downtown also incurs a twenty-five-dollar one-way fee.",
+          "일일 대여료는 55달러예요. 카시트를 추가하면 하루 8달러예요. 시내 반납에는 25달러의 편도 요금도 발생해요."
+        ],
+        "IH": [
+          "The base rate is fifty-five dollars per day. An optional child seat adds eight dollars per day, and because your return location differs from your pick-up location, there is also a one-time twenty-five-dollar one-way fee.",
+          "기본 요금은 하루 55달러예요. 선택 사항인 카시트는 하루 8달러가 추가되고, 반납 장소가 인수 장소와 다르므로 25달러의 일회성 편도 요금도 발생해요."
+        ]
+      }
+    },
+    {
+      "id": 94,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-exhibition-1",
+      "groupId": "info-exhibition",
+      "groupOrder": 1,
+      "category": "전시회 행사 안내",
+      "scenario": "Imagine you work at an art gallery. A visitor wants to know about special events.",
+      "scenarioTranslation": "미술관 직원으로서 특별 행사에 대한 방문객 문의에 답한다고 가정하세요.",
+      "info": "Oak Gallery · Art Weekend · June 14–15\nSaturday\n10 a.m. — Sculpture Tour | Gallery 1 | Free\n1 p.m. — Clay Workshop | Studio | $25\n3 p.m. — Artist Talk | Auditorium | Free\nSunday\n11 a.m. — Landscape Tour | Gallery 2 | Free\n2 p.m. — Drawing Workshop | Studio | $20\n4 p.m. — Closing Concert | Courtyard | $10\nWorkshops require advance registration.",
+      "question": "How much does the Sunday drawing workshop cost?",
+      "translation": "일요일 드로잉 워크숍 비용은 얼마인가요?",
+      "guide": "일요일 Drawing Workshop의 요금을 확인하세요.",
+      "expressions": [
+        "drawing workshop — 드로잉 워크숍",
+        "fee — 요금",
+        "cost twenty dollars — 20달러이다"
+      ],
+      "answers": {
+        "IL": [
+          "It costs twenty dollars.",
+          "20달러예요."
+        ],
+        "IM": [
+          "The Sunday Drawing Workshop costs twenty dollars and starts at two p.m.",
+          "일요일 드로잉 워크숍은 20달러이고 오후 2시에 시작해요."
+        ],
+        "IH": [
+          "The fee for Sunday's Drawing Workshop is twenty dollars, and advance registration is required.",
+          "일요일 드로잉 워크숍 요금은 20달러이며 사전 등록이 필요해요."
+        ]
+      }
+    },
+    {
+      "id": 95,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-exhibition-2",
+      "groupId": "info-exhibition",
+      "groupOrder": 2,
+      "category": "전시회 행사 안내",
+      "scenario": "Imagine you work at an art gallery. A visitor wants to know about special events.",
+      "scenarioTranslation": "미술관 직원으로서 특별 행사에 대한 방문객 문의에 답한다고 가정하세요.",
+      "info": "Oak Gallery · Art Weekend · June 14–15\nSaturday\n10 a.m. — Sculpture Tour | Gallery 1 | Free\n1 p.m. — Clay Workshop | Studio | $25\n3 p.m. — Artist Talk | Auditorium | Free\nSunday\n11 a.m. — Landscape Tour | Gallery 2 | Free\n2 p.m. — Drawing Workshop | Studio | $20\n4 p.m. — Closing Concert | Courtyard | $10\nWorkshops require advance registration.",
+      "question": "Can I attend a workshop without registering in advance?",
+      "translation": "사전 등록 없이 워크숍에 참석할 수 있나요?",
+      "guide": "워크숍 공통 조건을 확인하고 불가능하다고 답하세요.",
+      "expressions": [
+        "advance registration — 사전 등록",
+        "be required — 필수이다",
+        "register beforehand — 미리 등록하다"
+      ],
+      "answers": {
+        "IL": [
+          "No. You must register in advance.",
+          "아니요. 사전 등록해야 해요."
+        ],
+        "IM": [
+          "No, advance registration is required for all workshops.",
+          "아니요, 모든 워크숍은 사전 등록이 필요해요."
+        ],
+        "IH": [
+          "Unfortunately, you need to register beforehand for either workshop, as advance registration is required.",
+          "아쉽지만 두 워크숍 모두 사전 등록이 필수이므로 미리 등록하셔야 해요."
+        ]
+      }
+    },
+    {
+      "id": 96,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-exhibition-3",
+      "groupId": "info-exhibition",
+      "groupOrder": 3,
+      "category": "전시회 행사 안내",
+      "scenario": "Imagine you work at an art gallery. A visitor wants to know about special events.",
+      "scenarioTranslation": "미술관 직원으로서 특별 행사에 대한 방문객 문의에 답한다고 가정하세요.",
+      "info": "Oak Gallery · Art Weekend · June 14–15\nSaturday\n10 a.m. — Sculpture Tour | Gallery 1 | Free\n1 p.m. — Clay Workshop | Studio | $25\n3 p.m. — Artist Talk | Auditorium | Free\nSunday\n11 a.m. — Landscape Tour | Gallery 2 | Free\n2 p.m. — Drawing Workshop | Studio | $20\n4 p.m. — Closing Concert | Courtyard | $10\nWorkshops require advance registration.",
+      "question": "I'm coming on Saturday and only want to attend free events. What can I see, and where are the events held?",
+      "translation": "토요일에 방문하고 무료 행사에만 참석하려고 해요. 어떤 행사를 볼 수 있고 어디에서 열리나요?",
+      "guide": "토요일의 무료 행사 두 개를 찾아 이름과 장소를 안내하세요.",
+      "expressions": [
+        "free event — 무료 행사",
+        "sculpture tour — 조각 작품 투어",
+        "auditorium — 강당"
+      ],
+      "answers": {
+        "IL": [
+          "The Sculpture Tour is at ten a.m. in Gallery 1. The Artist Talk is at three p.m. in the Auditorium.",
+          "조각 작품 투어는 오전 10시 1전시실에서 열려요. 작가와의 대화는 오후 3시 강당에서 열려요."
+        ],
+        "IM": [
+          "On Saturday, you can attend the free Sculpture Tour at ten a.m. in Gallery 1 and the Artist Talk at three p.m. in the Auditorium.",
+          "토요일에는 오전 10시 1전시실의 무료 조각 작품 투어와 오후 3시 강당의 작가와의 대화에 참석할 수 있어요."
+        ],
+        "IH": [
+          "There are two free events on Saturday. The Sculpture Tour begins at ten a.m. in Gallery 1, and the Artist Talk takes place at three p.m. in the Auditorium. Neither requires an admission fee.",
+          "토요일에는 무료 행사가 두 가지예요. 조각 작품 투어는 오전 10시 1전시실에서 시작하고 작가와의 대화는 오후 3시 강당에서 열려요. 둘 다 입장료가 없어요."
+        ]
+      }
+    },
+    {
+      "id": 97,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "infoPrep": 45,
+      "bankId": "toeic-info-delivery-1",
+      "groupId": "info-delivery",
+      "groupOrder": 1,
+      "category": "가구 배송 일정",
+      "scenario": "Imagine you work for a furniture store. A customer calls about an order and delivery arrangements.",
+      "scenarioTranslation": "가구점 직원으로서 고객의 주문 및 배송 일정 문의에 답한다고 가정하세요.",
+      "info": "HomeCraft Furniture · Order HC392\nCustomer: Sam Wilson\nItem | Delivery date | Window | Assembly\nDining table | March 4 | 9 a.m.–noon | Included\nBookshelf | March 4 | 9 a.m.–noon | $30 optional\nSofa | March 6 | 1–4 p.m. | Not required\nDesk chair | March 8 | 10 a.m.–1 p.m. | Included\nDelivery fee: $45 for the entire order\nChanges must be requested 48 hours before delivery.",
+      "question": "How much is the delivery fee for my entire order?",
+      "translation": "전체 주문의 배송비는 얼마인가요?",
+      "guide": "전체 주문에 적용되는 배송비를 확인하세요.",
+      "expressions": [
+        "delivery fee — 배송비",
+        "entire order — 전체 주문",
+        "flat fee — 정액 요금"
+      ],
+      "answers": {
+        "IL": [
+          "It is forty-five dollars.",
+          "45달러예요."
+        ],
+        "IM": [
+          "The delivery fee for your entire order is forty-five dollars.",
+          "전체 주문의 배송비는 45달러예요."
+        ],
+        "IH": [
+          "There's a single forty-five-dollar delivery fee covering your entire order.",
+          "전체 주문에 대해 배송비 45달러가 한 번 부과돼요."
+        ]
+      }
+    },
+    {
+      "id": 98,
+      "type": 3,
+      "prep": 3,
+      "time": 15,
+      "bankId": "toeic-info-delivery-2",
+      "groupId": "info-delivery",
+      "groupOrder": 2,
+      "category": "가구 배송 일정",
+      "scenario": "Imagine you work for a furniture store. A customer calls about an order and delivery arrangements.",
+      "scenarioTranslation": "가구점 직원으로서 고객의 주문 및 배송 일정 문의에 답한다고 가정하세요.",
+      "info": "HomeCraft Furniture · Order HC392\nCustomer: Sam Wilson\nItem | Delivery date | Window | Assembly\nDining table | March 4 | 9 a.m.–noon | Included\nBookshelf | March 4 | 9 a.m.–noon | $30 optional\nSofa | March 6 | 1–4 p.m. | Not required\nDesk chair | March 8 | 10 a.m.–1 p.m. | Included\nDelivery fee: $45 for the entire order\nChanges must be requested 48 hours before delivery.",
+      "question": "Is assembly included for the bookshelf?",
+      "translation": "책장 조립 서비스도 포함되어 있나요?",
+      "guide": "책장 조립은 유료 선택 사항임을 설명하세요.",
+      "expressions": [
+        "assembly — 조립",
+        "optional — 선택 사항",
+        "additional fee — 추가 요금"
+      ],
+      "answers": {
+        "IL": [
+          "No. It costs thirty dollars extra.",
+          "아니요. 30달러가 추가돼요."
+        ],
+        "IM": [
+          "No, bookshelf assembly is optional and costs an additional thirty dollars.",
+          "아니요, 책장 조립은 선택 사항이고 30달러가 추가돼요."
+        ],
+        "IH": [
+          "Assembly isn't included for the bookshelf. You can add it for an additional thirty-dollar fee.",
+          "책장 조립은 포함되어 있지 않아요. 추가 요금 30달러를 내고 신청할 수 있어요."
+        ]
+      }
+    },
+    {
+      "id": 99,
+      "type": 3,
+      "prep": 3,
+      "time": 30,
+      "repeat": 2,
+      "bankId": "toeic-info-delivery-3",
+      "groupId": "info-delivery",
+      "groupOrder": 3,
+      "category": "가구 배송 일정",
+      "scenario": "Imagine you work for a furniture store. A customer calls about an order and delivery arrangements.",
+      "scenarioTranslation": "가구점 직원으로서 고객의 주문 및 배송 일정 문의에 답한다고 가정하세요.",
+      "info": "HomeCraft Furniture · Order HC392\nCustomer: Sam Wilson\nItem | Delivery date | Window | Assembly\nDining table | March 4 | 9 a.m.–noon | Included\nBookshelf | March 4 | 9 a.m.–noon | $30 optional\nSofa | March 6 | 1–4 p.m. | Not required\nDesk chair | March 8 | 10 a.m.–1 p.m. | Included\nDelivery fee: $45 for the entire order\nChanges must be requested 48 hours before delivery.",
+      "question": "Which items are arriving on March fourth, and what is the delivery window?",
+      "translation": "3월 4일에 어떤 상품이 도착하며 배송 시간대는 언제인가요?",
+      "guide": "동일한 날짜의 두 상품과 공통 배송 시간대를 답하세요.",
+      "expressions": [
+        "arrive on — ~일에 도착하다",
+        "delivery window — 배송 예정 시간대",
+        "between nine and noon — 오전 9시부터 정오 사이"
+      ],
+      "answers": {
+        "IL": [
+          "The dining table and bookshelf will arrive on March fourth between nine a.m. and noon.",
+          "식탁과 책장은 3월 4일 오전 9시부터 정오 사이에 도착할 거예요."
+        ],
+        "IM": [
+          "Both the dining table and the bookshelf are scheduled for delivery on March fourth. The delivery window for both items is nine a.m. to noon.",
+          "식탁과 책장은 모두 3월 4일 배송 예정이에요. 두 상품의 배송 시간대는 오전 9시부터 정오까지예요."
+        ],
+        "IH": [
+          "Two items are scheduled to arrive on March fourth: your dining table and bookshelf. They share the same delivery window, from nine a.m. to noon. Assembly is included for the dining table, but optional for the bookshelf.",
+          "3월 4일에는 식탁과 책장 두 상품이 도착할 예정이에요. 둘 다 오전 9시부터 정오까지 같은 시간대에 배송돼요. 식탁 조립은 포함되지만 책장 조립은 선택 사항이에요."
+        ]
+      }
     }
   ],
   "initialExamIds": [
