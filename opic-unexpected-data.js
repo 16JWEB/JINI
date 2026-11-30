@@ -951,5 +951,141 @@ window.JINI_OPIC_UNEXPECTED_GROUPS = [
         "전통은 사람들이 억지로 반복해야 한다고 느낄 때가 아니라 그 안에서 개인적인 의미를 찾을 때 이어진다고 생각해요. 중요한 풍습을 유지하면서 다양한 가족 상황을 고려하는 것이 다음 세대에 전통을 전하는 합리적인 방식 같아요."
       ]
     ]
+  ],
+  [
+    "food-dining",
+    "음식·외식",
+    [
+      [
+        "묘사",
+        "I'd like to hear about a food market in your area. Describe the kinds of food people can find there and what the market is like when it is busy.",
+        "사는 지역의 식품 시장에 대해 듣고 싶습니다. 어떤 음식을 찾을 수 있고 시장이 붐빌 때 어떤 모습인지 묘사하세요.",
+        "판매하는 음식, 가게의 배치, 소리와 냄새 등 분위기를 설명하세요.",
+        "food stall: 음식 판매대|fresh produce: 신선한 농산물|lively atmosphere: 활기찬 분위기",
+        "There is a traditional market near my home. It has food stalls selling vegetables, fruit, and snacks. On weekends, the market is busy and lively.",
+        "집 근처에 전통시장이 있어요. 채소, 과일, 간식을 파는 판매대가 있어요. 주말에는 시장이 붐비고 활기차요.",
+        "I often smell freshly made pancakes as I walk through the market. Shopkeepers call out to customers, and people stop at small tables to have a quick snack.",
+        "시장 안을 걸으면 갓 만든 전 냄새가 자주 나요. 상인들은 손님을 부르고 사람들은 작은 테이블에 들러 간단한 간식을 먹어요.",
+        "What makes the market different from a supermarket is its lively atmosphere. I enjoy being able to see fresh produce up close and talk directly with the sellers, even if shopping there takes a little longer.",
+        "시장을 슈퍼마켓과 다르게 만드는 것은 활기찬 분위기예요. 장보는 데 조금 더 오래 걸리더라도 신선한 농산물을 가까이서 보고 상인과 직접 이야기할 수 있는 점이 좋아요."
+      ],
+      [
+        "일상",
+        "When you eat out with other people, how do you decide what everyone will order? Describe how you usually choose a place and a meal together.",
+        "다른 사람들과 외식할 때 모두가 무엇을 주문할지 어떻게 결정하나요? 평소 함께 장소와 음식을 고르는 방법을 설명하세요.",
+        "일행의 취향, 예산, 메뉴를 확인하고 선택하는 과정을 말하세요.",
+        "food preferences: 음식 취향|agree on: ~에 합의하다|share several dishes: 음식 여러 가지를 나눠 먹다",
+        "I usually ask my friends what they want to eat. We look at the menu and agree on a restaurant. Sometimes we order several dishes to share.",
+        "보통 친구들에게 무엇을 먹고 싶은지 물어요. 메뉴를 보고 식당을 정해요. 가끔 여러 음식을 주문해 나눠 먹어요.",
+        "I also check whether anyone has dietary restrictions or wants to spend less money. If we cannot agree on one dish, we choose a place with a wide range of options.",
+        "식사 제한이 있거나 돈을 적게 쓰고 싶은 사람이 있는지도 확인해요. 한 가지 음식에 합의할 수 없으면 선택지가 다양한 곳을 골라요.",
+        "I've found that asking people about their needs before suggesting a restaurant avoids a lot of confusion. It also makes the meal more enjoyable because everyone has something they feel comfortable eating.",
+        "식당을 제안하기 전에 사람들의 필요를 물어보면 많은 혼란을 피할 수 있다는 걸 알았어요. 모두 편하게 먹을 음식이 있기 때문에 식사도 더 즐거워져요."
+      ],
+      [
+        "과거 경험",
+        "Tell me about the first time you tried a dish that was completely new to you. What did you expect it to taste like, and what was your actual experience?",
+        "완전히 새로운 음식을 처음 먹어 본 경험을 이야기하세요. 어떤 맛일 것으로 예상했고 실제 경험은 어땠나요?",
+        "처음 접한 음식, 예상한 맛, 실제 맛과 이후 생각을 설명하세요.",
+        "try something new: 새로운 것을 시도하다|texture: 식감|to my surprise: 놀랍게도",
+        "A friend took me to a Thai restaurant. I tried green curry for the first time. I expected it to be very spicy, but I liked its creamy taste.",
+        "친구가 저를 태국 음식점에 데려갔어요. 그린카레를 처음 먹었어요. 아주 매울 것으로 예상했지만 부드럽고 진한 맛이 좋았어요.",
+        "The dish had an interesting smell, and the vegetables had a different texture from what I was used to. To my surprise, the combination of herbs and coconut milk was really pleasant.",
+        "음식에서 독특한 향이 났고 채소의 식감도 익숙한 것과 달랐어요. 놀랍게도 허브와 코코넛 밀크의 조합이 정말 좋았어요.",
+        "Before that meal, I tended to order familiar dishes whenever I went out. Trying something unexpected made me more curious about other food cultures, and now I occasionally ask friends to recommend dishes I've never tasted before.",
+        "그 식사 전에는 외식할 때마다 익숙한 음식을 주문하는 편이었어요. 예상하지 못한 음식을 시도하면서 다른 음식 문화에 더 관심이 생겼고 이제는 가끔 친구들에게 먹어 본 적 없는 음식을 추천해 달라고 해요."
+      ],
+      [
+        "문제 해결",
+        "Suppose you are planning a meal with a friend who has a food allergy, but the restaurant menu does not provide clear ingredient information. How would you help your friend choose a safe option?",
+        "음식 알레르기가 있는 친구와 식사를 계획하고 있는데 식당 메뉴에 재료 정보가 명확하지 않다고 가정하세요. 친구가 안전한 메뉴를 선택하도록 어떻게 돕겠나요?",
+        "친구의 요구 확인, 직원에게 재료와 교차접촉 문의, 확실하지 않으면 다른 식당 선택 순으로 말하세요.",
+        "food allergy: 음식 알레르기|check the ingredients: 재료를 확인하다|cross-contact: 알레르기 유발 식품의 교차접촉",
+        "I would ask my friend what they need to avoid. Then we would ask the restaurant staff about the ingredients. If the staff could not confirm a safe option, we would eat somewhere else.",
+        "친구에게 무엇을 피해야 하는지 물을 거예요. 그런 다음 식당 직원에게 재료에 대해 문의할 거예요. 직원이 안전한 메뉴를 확인해 줄 수 없다면 다른 곳에서 식사할 거예요.",
+        "I would also ask whether the kitchen could prevent cross-contact with the food my friend was allergic to. I would let my friend decide whether they felt comfortable eating there rather than guessing for them.",
+        "주방에서 친구가 알레르기가 있는 식품과의 교차접촉을 방지할 수 있는지도 물을 거예요. 친구 대신 추측하기보다 그곳에서 편하게 먹을 수 있을지 친구가 결정하도록 할 거예요.",
+        "For me, choosing a different restaurant would be a small inconvenience compared with the risk of getting the ingredients wrong. I would rather check ahead of time and suggest a place that can answer our questions clearly.",
+        "저에게는 재료를 잘못 확인할 위험에 비하면 다른 식당을 고르는 것이 작은 불편일 뿐이에요. 미리 확인하고 질문에 명확히 답할 수 있는 곳을 제안하는 편이 좋겠어요."
+      ],
+      [
+        "변화",
+        "Have you noticed any changes in the kinds of food available in your neighborhood over the years? Describe the differences and how they have affected your choices.",
+        "시간이 지나면서 동네에서 구할 수 있는 음식의 종류가 달라졌다고 느끼나요? 차이점과 자신의 선택에 미친 영향을 설명하세요.",
+        "과거 음식점 종류, 새롭게 생긴 선택지, 본인의 식사 습관 변화를 비교하세요.",
+        "local restaurants: 동네 음식점|a wider variety of: 더 다양한|international cuisine: 세계 여러 나라의 요리",
+        "When I was younger, most restaurants near my home served familiar Korean food. Now there are many different kinds of restaurants. I have more choices when I eat out.",
+        "어렸을 때 집 근처 대부분의 식당은 익숙한 한국 음식을 제공했어요. 지금은 여러 종류의 식당이 있어요. 외식할 때 선택지가 더 많아요.",
+        "Recently, a few places serving Vietnamese and Mexican food opened in my neighborhood. I sometimes visit them with friends instead of going to the same restaurant every weekend.",
+        "최근 동네에 베트남 음식과 멕시코 음식을 제공하는 곳 몇 군데가 생겼어요. 주말마다 같은 식당에 가는 대신 가끔 친구들과 그곳을 방문해요.",
+        "Having access to a wider variety of international cuisine has made eating out feel like a way to discover something new. At the same time, I hope the smaller restaurants that have served the neighborhood for years can continue to thrive.",
+        "더 다양한 나라의 요리를 접할 수 있게 되면서 외식이 새로운 것을 발견하는 방법처럼 느껴져요. 동시에 오랫동안 동네에 자리 잡았던 작은 식당들도 계속 번창할 수 있으면 좋겠어요."
+      ],
+      [
+        "비교",
+        "Compare eating alone at a restaurant with eating there as part of a group. What differences do you notice in the experience, and when do you enjoy each?",
+        "식당에서 혼자 먹는 것과 여러 사람과 함께 먹는 것을 비교하세요. 경험에서 어떤 차이를 느끼고 각각 언제 즐기나요?",
+        "시간, 주문 방식, 대화와 분위기를 비교하고 상황별 선호를 말하세요.",
+        "eat at my own pace: 내 속도로 먹다|split the bill: 계산을 나누다|enjoy the company: 함께 있는 것을 즐기다",
+        "I like eating alone when I am busy. I can order whatever I want and eat at my own pace. Eating with friends is more fun when I have free time.",
+        "바쁠 때는 혼자 먹는 것을 좋아해요. 원하는 음식을 주문하고 제 속도로 먹을 수 있어요. 여유가 있을 때는 친구들과 먹는 것이 더 재미있어요.",
+        "In a group, we can try more dishes by sharing food, and we usually split the bill. I enjoy the conversation, especially when I haven't seen my friends for a while.",
+        "여러 사람이 모이면 음식을 나눠 더 많은 메뉴를 먹어 볼 수 있고 보통 계산을 나눠요. 특히 친구들을 한동안 보지 못했을 때 대화가 즐거워요.",
+        "I used to feel a little uncomfortable about entering a restaurant alone, but now I see it as an ordinary part of daily life. I appreciate both the independence of a quiet meal and the social experience of a long dinner with good friends.",
+        "예전에는 혼자 식당에 들어가는 것이 조금 불편했지만 이제는 일상의 평범한 일부로 생각해요. 조용한 식사의 자유로움과 좋은 친구들과 오랫동안 저녁을 먹는 사교적인 경험을 모두 좋아해요."
+      ],
+      [
+        "일상",
+        "What kinds of things do you pay attention to when you visit a restaurant for the first time? Describe how you decide whether you would go back.",
+        "처음 방문하는 식당에서 어떤 점을 눈여겨보나요? 다시 방문할지 어떻게 결정하는지 설명하세요.",
+        "음식 맛뿐 아니라 청결, 가격, 직원 응대, 대기 시간을 구체적으로 설명하세요.",
+        "value for money: 가격 대비 만족도|friendly service: 친절한 서비스|be worth another visit: 다시 방문할 가치가 있다",
+        "I pay attention to the taste of the food and the cleanliness of the restaurant. I also check the prices. Friendly service makes me want to come back.",
+        "음식의 맛과 식당의 청결에 신경 써요. 가격도 확인해요. 친절한 서비스는 다시 방문하고 싶게 만들어요.",
+        "I don't mind waiting a little if the staff explains the situation. After the meal, I think about the value for money rather than judging the place by its appearance alone.",
+        "직원이 상황을 설명해 주면 조금 기다리는 것은 괜찮아요. 식사 후에는 외관만으로 판단하기보다 가격 대비 만족도를 생각해요.",
+        "A restaurant doesn't have to be fancy to be worth another visit. Some of my favorite places are small and simple, but they consistently serve good food and treat customers with care. That kind of reliability is important to me.",
+        "다시 방문할 가치가 있으려면 식당이 화려해야 하는 것은 아니에요. 제가 좋아하는 곳 중 일부는 작고 소박하지만 꾸준히 좋은 음식을 제공하고 손님을 세심하게 대하세요. 그런 신뢰성이 저에게 중요해요."
+      ],
+      [
+        "과거 경험",
+        "Tell me about a meal that someone prepared especially for you. Who made it, what was served, and why do you still remember it?",
+        "누군가 당신을 위해 특별히 준비한 식사에 대해 말하세요. 누가 만들었고 어떤 음식이 나왔으며 왜 아직도 기억하나요?",
+        "만든 사람, 특별한 상황, 음식의 구체적인 특징과 감정을 이야기하세요.",
+        "home-cooked meal: 집에서 만든 식사|make something from scratch: 처음부터 직접 만들다|thoughtful gesture: 세심한 배려",
+        "My friend made dinner for me on my birthday. She cooked pasta and prepared a small cake. I was happy because she remembered what I liked.",
+        "친구가 생일에 저녁을 만들어 줬어요. 파스타를 요리하고 작은 케이크를 준비했어요. 제가 좋아하는 것을 기억해 줘서 기뻤어요.",
+        "She had made the pasta sauce from scratch and decorated the table with a few candles. We spent hours talking, and I didn't feel the need to go to an expensive restaurant.",
+        "친구는 파스타 소스를 처음부터 직접 만들고 촛불 몇 개로 식탁을 꾸몄어요. 몇 시간 동안 이야기를 나눴고 비싼 식당에 갈 필요를 느끼지 못했어요.",
+        "What stayed with me was the effort she had put into a simple evening. A home-cooked meal can feel more personal than a luxurious gift when it reflects how well someone knows you. I still remember that thoughtful gesture whenever my birthday comes around.",
+        "기억에 남은 것은 소박한 저녁을 위해 친구가 들인 노력이었어요. 누군가 나를 얼마나 잘 아는지가 드러나면 집에서 만든 식사가 호화로운 선물보다 더 개인적으로 느껴질 수 있어요. 생일이 돌아올 때마다 그 세심한 배려가 아직도 기억나요."
+      ],
+      [
+        "상황 설명",
+        "A visitor to your country wants to try a Korean meal for the first time but is unfamiliar with the way food is served. How would you introduce the meal and explain what to expect?",
+        "한국을 방문한 사람이 처음으로 한식을 먹어 보고 싶은데 음식이 제공되는 방식에 익숙하지 않습니다. 어떻게 식사를 소개하고 무엇을 기대할 수 있는지 설명하겠나요?",
+        "밥, 국, 반찬의 구성과 음식 나누는 방법을 쉽게 설명하세요.",
+        "side dishes: 반찬|main dish: 주메뉴|serving utensils: 덜어 먹는 도구",
+        "I would explain that a Korean meal often includes rice, soup, and several side dishes. I would show my visitor how the dishes are arranged. I would recommend starting with a mild dish.",
+        "한식에는 밥, 국, 여러 반찬이 포함되는 경우가 많다고 설명할 거예요. 방문객에게 음식이 어떻게 차려지는지 보여 줄 거예요. 맵지 않은 음식부터 먹어 보라고 추천할 거예요.",
+        "I would explain that some dishes may be shared, depending on the restaurant. We could use serving utensils or separate plates if available, and I would ask whether my visitor had any food preferences.",
+        "식당에 따라 일부 음식은 함께 나눠 먹을 수도 있다고 설명할 거예요. 가능하다면 덜어 먹는 도구나 개인 접시를 사용할 수 있고 방문객에게 음식 취향이 있는지 물을 거예요.",
+        "Rather than overwhelming my visitor with a long list of unfamiliar dishes, I'd introduce one or two at a time and explain their flavors and textures. I'd also make it clear that they don't have to try everything to enjoy the experience.",
+        "낯선 음식 목록을 길게 설명해 방문객에게 부담을 주기보다 한두 가지씩 소개하고 맛과 식감을 설명할 거예요. 경험을 즐기기 위해 모든 음식을 먹어 볼 필요는 없다는 것도 분명히 말할 거예요."
+      ],
+      [
+        "의견",
+        "Some restaurants offer very large portions, while others serve smaller portions at lower prices. Which approach do you think is more useful for customers, and why?",
+        "일부 식당은 양이 매우 많고 다른 식당은 낮은 가격에 적은 양을 제공합니다. 어떤 방식이 고객에게 더 유용하다고 생각하며 왜 그런가요?",
+        "식사량 차이, 가격, 음식 낭비를 고려해 의견과 대안을 제시하세요.",
+        "portion size: 음식 제공량|order an extra dish: 음식을 추가로 주문하다|reduce food waste: 음식물 낭비를 줄이다",
+        "I prefer having a choice of portion sizes. I don't always want a large meal. Smaller portions can be useful when I'm not very hungry.",
+        "음식 제공량을 선택할 수 있는 것을 선호해요. 항상 많은 식사를 원하는 것은 아니에요. 별로 배고프지 않을 때 적은 양이 유용할 수 있어요.",
+        "For example, a restaurant could offer small and regular sizes at different prices. Customers who are still hungry could order an extra dish, while others wouldn't have to leave so much food behind.",
+        "예를 들어 식당에서 소량과 보통 크기를 다른 가격으로 제공할 수 있어요. 여전히 배고픈 고객은 음식을 추가로 주문할 수 있고 다른 사람들은 음식을 많이 남기지 않아도 돼요.",
+        "I understand that offering multiple sizes might make kitchen operations more complicated. Still, even a few flexible menu options could help customers get better value and potentially reduce food waste without requiring every dish to be available in several sizes.",
+        "여러 크기를 제공하면 주방 운영이 더 복잡해질 수 있다는 것을 이해해요. 그래도 모든 메뉴를 여러 크기로 제공하지 않고도 몇 가지 유연한 메뉴 선택지를 통해 고객의 만족도를 높이고 음식물 낭비를 줄일 가능성이 있어요."
+      ]
+    ]
   ]
 ];
