@@ -310,7 +310,7 @@
     }));
   }, []);
   const rows = rowEntries.map(function (entry) { return entry.row; });
-  // Individually written Korean examples and Vietnamese translations (batches 01–02).
+  // Individually written Korean examples and Vietnamese translations (batches 01–03).
   const curatedExamples = {
     "사원": ["우리 회사에 새로운 사원이 들어왔어요.","Công ty chúng tôi có nhân viên mới."],
     "동료": ["점심시간에 동료와 함께 식당에 갔어요.","Giờ nghỉ trưa, tôi đi ăn ở nhà hàng cùng đồng nghiệp."],
@@ -412,7 +412,58 @@
     "승강장": ["부산행 기차는 어느 승강장에서 타나요?","Tàu đi Busan đón khách ở sân ga nào?"],
     "정차": ["이 버스는 공항 터미널 앞에 정차해요.","Xe buýt này dừng trước nhà ga sân bay."],
     "노선": ["버스를 타기 전에 노선도를 확인했어요.","Tôi xem sơ đồ tuyến đường trước khi lên xe buýt."],
-    "교통편": ["밤늦게 도착하면 숙소까지 갈 교통편이 있나요?","Nếu đến vào đêm muộn, có phương tiện nào để đi đến chỗ ở không?"]
+    "교통편": ["밤늦게 도착하면 숙소까지 갈 교통편이 있나요?","Nếu đến vào đêm muộn, có phương tiện nào để đi đến chỗ ở không?"],
+    // Batch 03: transportation, travel, nature and weather.
+    "편도": ["서울에서 부산까지 편도 표 한 장 주세요.","Cho tôi một vé một chiều từ Seoul đến Busan."],
+    "왕복": ["제주도 왕복 항공권을 미리 예약했어요.","Tôi đã đặt trước vé máy bay khứ hồi đi Jeju."],
+    "통근": ["매일 지하철로 통근하는 데 한 시간 정도 걸려요.","Mỗi ngày tôi mất khoảng một tiếng đi làm bằng tàu điện ngầm."],
+    "정체": ["출근 시간에는 도로 정체가 심해요.","Vào giờ đi làm buổi sáng, đường sá ùn tắc nghiêm trọng."],
+    "주행": ["고속도로에서 주행할 때는 안전거리를 유지하세요.","Khi lái xe trên đường cao tốc, hãy giữ khoảng cách an toàn."],
+    "운전면허": ["한국에서 운전하려면 어떤 운전면허가 필요해요?","Cần loại bằng lái xe nào để lái xe ở Hàn Quốc?"],
+    "주유소": ["기름이 거의 떨어져서 가까운 주유소에 들렀어요.","Xe gần hết xăng nên tôi ghé vào trạm xăng gần đó."],
+    "주차": ["건물 뒤편에 무료로 주차할 수 있어요.","Có thể đỗ xe miễn phí phía sau tòa nhà."],
+    "주차료": ["이곳은 한 시간에 주차료가 얼마예요?","Phí đỗ xe ở đây là bao nhiêu tiền một giờ?"],
+    "렌터카": ["섬을 편하게 둘러보려고 렌터카를 빌렸어요.","Tôi thuê xe để thuận tiện tham quan quanh đảo."],
+    "항공권": ["휴가 날짜가 정해지면 항공권부터 살 거예요.","Khi chốt được ngày nghỉ, tôi sẽ mua vé máy bay trước."],
+    "탑승권": ["비행기에 타기 전에 여권과 탑승권을 보여 주세요.","Vui lòng xuất trình hộ chiếu và thẻ lên máy bay trước khi lên máy bay."],
+    "탑승구": ["전광판을 보니 탑승구가 바뀌었어요.","Tôi nhìn bảng điện tử và thấy cửa lên máy bay đã thay đổi."],
+    "수하물": ["수하물을 맡기기 전에 무게를 확인했어요.","Tôi kiểm tra cân nặng của hành lý trước khi ký gửi."],
+    "기내": ["기내에서는 휴대폰을 비행기 모드로 설정해 주세요.","Trên máy bay, vui lòng chuyển điện thoại sang chế độ máy bay."],
+    "비자": ["한국에 가기 위해 관광 비자를 신청했어요.","Tôi đã xin thị thực du lịch để đến Hàn Quốc."],
+    "국경": ["버스를 타고 두 나라의 국경을 넘었어요.","Tôi đi xe buýt qua biên giới giữa hai nước."],
+    "여행자보험": ["해외여행을 떠나기 전에 여행자보험에 가입했어요.","Tôi mua bảo hiểm du lịch trước khi đi nước ngoài."],
+    "여행가방": ["여행가방에 옷과 세면도구를 챙겨 넣었어요.","Tôi xếp quần áo và đồ vệ sinh cá nhân vào va li du lịch."],
+    "승객": ["버스가 완전히 멈춘 뒤에 승객들이 내렸어요.","Sau khi xe buýt dừng hẳn, hành khách mới xuống xe."],
+    "폭풍": ["밤사이 폭풍이 몰아쳐서 나뭇가지가 부러졌어요.","Một trận bão ập đến trong đêm làm gãy cành cây."],
+    "태풍": ["태풍이 다가오고 있어서 배 운항이 취소됐어요.","Do bão nhiệt đới đang đến gần nên các chuyến tàu bị hủy."],
+    "장마": ["장마가 시작되면 우산을 자주 챙겨야 해요.","Khi mùa mưa bắt đầu, cần thường xuyên mang theo ô."],
+    "가뭄": ["오랫동안 가뭄이 계속되어 농작물이 말라 가고 있어요.","Hạn hán kéo dài khiến cây trồng dần khô héo."],
+    "홍수": ["폭우로 홍수가 나서 마을의 도로가 물에 잠겼어요.","Mưa lớn gây lũ lụt khiến các con đường trong làng bị ngập."],
+    "눈보라": ["눈보라 때문에 앞이 잘 보이지 않았어요.","Vì bão tuyết nên tôi không nhìn rõ phía trước."],
+    "우박": ["갑자기 우박이 쏟아져서 건물 안으로 들어갔어요.","Mưa đá bất ngờ trút xuống nên tôi chạy vào trong tòa nhà."],
+    "천둥": ["멀리서 천둥소리가 들리기 시작했어요.","Tôi bắt đầu nghe thấy tiếng sấm từ xa."],
+    "번개": ["창밖에서 번개가 번쩍였어요.","Tia chớp lóe lên bên ngoài cửa sổ."],
+    "이슬": ["아침에 풀잎마다 이슬이 맺혀 있었어요.","Buổi sáng, những giọt sương đọng trên từng ngọn cỏ."],
+    "서리": ["추운 날 아침에는 자동차 유리에 서리가 내려요.","Vào những buổi sáng lạnh, sương giá đọng trên kính ô tô."],
+    "기온": ["오늘은 어제보다 기온이 많이 떨어졌어요.","Hôm nay nhiệt độ không khí giảm nhiều so với hôm qua."],
+    "습도": ["비가 온 뒤에는 실내 습도가 높아졌어요.","Sau cơn mưa, độ ẩm trong nhà tăng lên."],
+    "기압": ["기압이 낮아지면서 날씨가 흐려졌어요.","Khi áp suất khí quyển giảm, trời trở nên nhiều mây."],
+    "일기예보": ["외출하기 전에 일기예보를 확인하는 습관이 있어요.","Tôi có thói quen xem dự báo thời tiết trước khi ra ngoài."],
+    "일출": ["새벽에 산에 올라 일출을 봤어요.","Tôi leo núi lúc rạng sáng để ngắm mặt trời mọc."],
+    "일몰": ["해변에서 친구와 함께 일몰을 감상했어요.","Tôi ngắm hoàng hôn cùng bạn trên bãi biển."],
+    "파도": ["바람이 강해서 파도가 높게 일었어요.","Gió mạnh khiến sóng dâng cao."],
+    "해안": ["우리는 해안을 따라 천천히 걸었어요.","Chúng tôi thong thả đi bộ dọc theo bờ biển."],
+    "절벽": ["안전을 위해 절벽 가장자리에는 가까이 가지 마세요.","Để đảm bảo an toàn, đừng đến gần mép vách đá."],
+    "계곡": ["더운 여름에 가족과 함께 계곡으로 놀러 갔어요.","Vào mùa hè nóng nực, tôi cùng gia đình đi chơi ở thung lũng có suối."],
+    "폭포": ["폭포 근처에 가니 물소리가 크게 들렸어요.","Khi đến gần thác nước, tôi nghe tiếng nước chảy rất lớn."],
+    "연못": ["공원 연못에서 오리들이 헤엄치고 있어요.","Những con vịt đang bơi trong ao ở công viên."],
+    "호수": ["잔잔한 호수에 산의 모습이 비쳤어요.","Hình ảnh ngọn núi phản chiếu trên mặt hồ phẳng lặng."],
+    "사막": ["사막은 낮과 밤의 기온 차가 큰 곳이 많아요.","Nhiều nơi trong sa mạc có chênh lệch nhiệt độ ngày đêm lớn."],
+    "초원": ["넓은 초원에서 양들이 풀을 뜯고 있었어요.","Đàn cừu đang gặm cỏ trên đồng cỏ rộng lớn."],
+    "화산": ["이 섬에는 오래전에 활동했던 화산이 있어요.","Trên hòn đảo này có một ngọn núi lửa từng hoạt động từ lâu."],
+    "지진": ["지진으로 건물이 흔들려서 사람들이 놀랐어요.","Tòa nhà rung chuyển do động đất khiến mọi người hoảng sợ."],
+    "산사태": ["며칠 동안 비가 내려 산사태가 발생했어요.","Mưa kéo dài nhiều ngày đã gây ra sạt lở đất."],
+    "산불": ["건조한 날씨에는 작은 불씨도 큰 산불로 이어질 수 있어요.","Khi thời tiết khô hanh, ngay cả một tia lửa nhỏ cũng có thể dẫn đến cháy rừng lớn."]
   };
   const exampleTemplates = [
     [
