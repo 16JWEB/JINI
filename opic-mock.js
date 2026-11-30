@@ -259,7 +259,7 @@
   const surveyGroups = [["여가 활동",2,["영화 보기","공연 보기","콘서트 보기","공원 가기","캠핑","해변 가기","카페 가기","쇼핑","TV 시청","게임","드라이브","박물관"]],["취미·관심사",1,["음악 감상","요리","독서","사진 촬영","악기 연주","글쓰기"]],["운동",1,["걷기","조깅","등산","자전거","수영","헬스","운동하지 않음"]],["휴가·출장",1,["국내 여행","해외 여행","집에서 보내는 휴가","국내 출장","해외 출장"]]];
   function surveyMarkup() {
     const radio = (name, label, items) => '<fieldset><legend>'+label+'</legend>'+items.map(v=>'<label class="om-survey-option"><input required type="radio" name="'+name+'" value="'+escape(v)+'"> '+escape(v)+'</label>').join("")+'</fieldset>';
-    return '<form id="om-survey"><h3>Background Survey · 사전 설문</h3>'+radio("work","1. 직업",["직장인","자영업","일 경험 없음","기타"])+radio("student","2. 학생 여부",["학생","학생 아님"])+radio("home","3. 거주 형태",["혼자 거주","가족과 거주","친구와 거주","기숙사","기타"])+surveyGroups.map((g,i)=>'<fieldset><legend>'+(i+4)+'. '+g[0]+' (최소 '+g[1]+'개)</legend><div class="om-survey-grid">'+g[2].map(v=>'<label class="om-survey-option"><input type="checkbox" name="topic'+i+'" value="'+escape(v)+'"> '+escape(v)+'</label>').join("")+'</div></fieldset>').join("")+'<p id="om-survey-count" role="status">선택 0 / 최소 12개</p><p class="om-note">이 설문은 JINI 연습용이며 실제 시험의 전체 선택지를 그대로 복제한 것은 아닙니다. 현재 맞춤 출제 지원 주제: 영화 보기, 카페 가기, 음악 감상, 요리, 걷기, 국내 여행, 집에서 보내는 휴가. 그 외 선택지는 공통 문제로 보완해요.</p><fieldset><legend>Self Assessment · 최초 난이도</legend><select id="om-difficulty-initial" aria-label="최초 난이도">'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'" '+(n===3?'selected':'')+'>'+n+'단계 · '+["단어 중심","짧은 문장","일상 설명","경험 설명","상세한 비교","복잡한 의견"][n-1]+'</option>').join("")+'</select></fieldset></form>';
+    return '<form id="om-survey"><div id="om-survey-step"><p class="om-step-label">STEP 1 / 2</p><h3 tabindex="-1" id="om-survey-title">Background Survey · 사전 설문</h3>'+radio("work","1. 직업",["직장인","자영업","일 경험 없음","기타"])+radio("student","2. 학생 여부",["학생","학생 아님"])+radio("home","3. 거주 형태",["혼자 거주","가족과 거주","친구와 거주","기숙사","기타"])+surveyGroups.map((g,i)=>'<fieldset><legend>'+(i+4)+'. '+g[0]+' (최소 '+g[1]+'개)</legend><div class="om-survey-grid">'+g[2].map(v=>'<label class="om-survey-option"><input type="checkbox" name="topic'+i+'" value="'+escape(v)+'"> '+escape(v)+'</label>').join("")+'</div></fieldset>').join("")+'<p id="om-survey-count" role="status">선택 0 / 최소 12개</p><p class="om-note">이 설문은 JINI 연습용이며 실제 시험의 전체 선택지를 그대로 복제한 것은 아닙니다. 현재 맞춤 출제 지원 주제: 영화 보기, 카페 가기, 음악 감상, 요리, 걷기, 국내 여행, 집에서 보내는 휴가. 그 외 선택지는 공통 문제로 보완해요.</p><button type="button" class="om-button om-primary om-step-button" data-mock="survey-next">다음 · 자기평가 →</button></div><div id="om-assessment-step" hidden><p class="om-step-label">STEP 2 / 2</p><h3 tabindex="-1" id="om-assessment-title">Self Assessment · 자기평가</h3><p class="om-note">현재 말하기 실력에 맞는 난이도를 선택하세요. 목표 등급과는 별개예요.</p><fieldset><legend>최초 난이도</legend><select id="om-difficulty-initial" aria-label="최초 난이도">'+[1,2,3,4,5,6].map(n=>'<option value="'+n+'" '+(n===3?'selected':'')+'>'+n+'단계 · '+["단어 중심","짧은 문장","일상 설명","경험 설명","상세한 비교","복잡한 의견"][n-1]+'</option>').join("")+'</select></fieldset><p id="om-survey-summary" class="om-note"></p></div></form>';
   }
   function readSurvey() {
     const form=root.querySelector("#om-survey");
@@ -267,15 +267,15 @@
     const data=new FormData(form);
     const topics=surveyGroups.map((g,i)=>data.getAll("topic"+i));
     if(topics.some((a,i)=>a.length<surveyGroups[i][1]) || topics.flat().length<12) {
-      root.querySelector("#om-survey-count").textContent="각 분류 최소 선택 수와 전체 12개 이상을 충족해 주세요."; return null;
+      root.querySelector("#om-survey-count").textContent="각 분류 최소 선택 수와 전체 12개 이상을 충족해 주세요."; root.querySelector("#om-survey-count").scrollIntoView({block:"center"}); return null;
     }
     if(topics[2].includes("운동하지 않음") && topics[2].length>1) {
-      root.querySelector("#om-survey-count").textContent="운동하지 않음과 다른 운동은 함께 선택할 수 없어요.";return null;
+      root.querySelector("#om-survey-count").textContent="운동하지 않음과 다른 운동은 함께 선택할 수 없어요.";root.querySelector("#om-survey-count").scrollIntoView({block:"center"});return null;
     }
     return {work:data.get("work"),student:data.get("student"),home:data.get("home"),topics:topics.flat(),difficulty:Number(root.querySelector("#om-difficulty-initial").value)};
   }
   function renderSetup() {
-    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">JINI MOCK INTERVIEW</span><h2>실제 오픽 흐름에 맞춘 15문제 연습</h2><p>먼저 질문을 듣고 답해 보세요. 답변을 마친 뒤 IL·IH 수준의 예시 답변과 한국어 해석을 확인할 수 있어요.</p><div class="om-features"><span>15문제</span><span>40분 제한</span><span>영어 질문 듣기 2회</span><span>음성 녹음(지원 기기)</span><span>끝난 뒤 전체 복습</span></div>' + surveyMarkup() + '<label class="om-goal-label" for="om-goal">목표 수준</label><select id="om-goal"><option value="il"' + (state.level === "il" ? " selected" : "") + '>IL 목표</option><option value="ih"' + (state.level === "ih" ? " selected" : "") + '>IH 목표</option></select><p class="om-note">질문 7번을 마친 후 두 번째 세션의 연습 난이도를 선택할 수 있어요. 질문은 실제 시험 기출이 아닌 JINI 창작 문제예요.</p><p class="om-note">녹음 파일은 브라우저에만 임시로 보관되고 새로고침하면 사라져요. 문항 진행과 글로 적은 답변은 이 브라우저에 저장돼요. 공식 등급 채점은 제공하지 않아요.</p><button type="button" class="om-button om-primary" data-mock="start">실전 모의시험 시작 →</button></div>';
+    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">JINI MOCK INTERVIEW</span><h2>실제 오픽 흐름에 맞춘 15문제 연습</h2><p>먼저 질문을 듣고 답해 보세요. 답변을 마친 뒤 IL·IH 수준의 예시 답변과 한국어 해석을 확인할 수 있어요.</p><div class="om-features"><span>15문제</span><span>40분 제한</span><span>영어 질문 듣기 2회</span><span>음성 녹음(지원 기기)</span><span>끝난 뒤 전체 복습</span></div>' + surveyMarkup() + '<div id="om-assessment-actions" hidden><label class="om-goal-label" for="om-goal">목표 수준</label><select id="om-goal"><option value="il"' + (state.level === "il" ? " selected" : "") + '>IL 목표</option><option value="ih"' + (state.level === "ih" ? " selected" : "") + '>IH 목표</option></select><p class="om-note">질문 7번을 마친 후 두 번째 세션의 연습 난이도를 선택할 수 있어요. 질문은 실제 시험 기출이 아닌 JINI 창작 문제예요.</p><p class="om-note">녹음 파일은 브라우저에만 임시로 보관되고 새로고침하면 사라져요. 문항 진행과 글로 적은 답변은 이 브라우저에 저장돼요. 공식 등급 채점은 제공하지 않아요.</p><div class="om-controls"><button type="button" class="om-button" data-mock="survey-back">← 설문 수정</button><button type="button" class="om-button om-primary" data-mock="start">실전 모의시험 시작 →</button></div></div></div>';
     const previous = state.survey;
     if(previous && Array.isArray(previous.topics)){
       root.querySelectorAll("#om-survey input").forEach(input=>{
@@ -285,6 +285,14 @@
       if(d && Number(previous.difficulty)>=1 && Number(previous.difficulty)<=6) d.value=String(previous.difficulty);
       root.querySelector("#om-survey-count").textContent="선택 "+root.querySelectorAll("#om-survey input[type=checkbox]:checked").length+" / 최소 12개";
     }
+  }
+  function showSetupStep(assessment) {
+    root.querySelector("#om-survey-step").hidden=assessment;
+    root.querySelector("#om-assessment-step").hidden=!assessment;
+    root.querySelector("#om-assessment-actions").hidden=!assessment;
+    const heading=root.querySelector(assessment?"#om-assessment-title":"#om-survey-title");
+    heading.focus({preventScroll:true});
+    heading.scrollIntoView({block:"start"});
   }
   function renderBreak() {
     root.innerHTML = header() + '<article class="om-panel om-break"><span class="om-pill">SESSION 2</span><h3>1차 세션을 마쳤어요</h3><p>실제 오픽처럼 두 번째 세션에 앞서 연습 난이도를 고를 수 있어요. 이 선택은 최초 난이도를 기준으로 한 단계 낮추거나 높여 두 번째 세션의 질문 표현에 반영해요. 공식 난이도 조정과 동일하지는 않아요.</p><div class="om-difficulty"><button type="button" data-mock="difficulty" data-value="easy">더 쉽게</button><button type="button" data-mock="difficulty" data-value="same">비슷하게</button><button type="button" data-mock="difficulty" data-value="hard">더 어렵게</button></div><p class="om-note" id="om-status" role="status">40분 타이머는 계속 진행돼요.</p></article>';
@@ -396,7 +404,13 @@
     const button = event.target.closest("button[data-mock]");
     if (!button || button.disabled) return;
     const action = button.dataset.mock;
-    if (action === "start") { start(); return; }
+    if (action === "survey-next" && state.phase === "setup") {
+      const survey=readSurvey(); if(!survey) return;
+      root.querySelector("#om-survey-summary").textContent="선택한 주제 "+survey.topics.length+"개 · "+survey.topics.join(", ");
+      showSetupStep(true); return;
+    }
+    if (action === "survey-back" && state.phase === "setup") { showSetupStep(false); return; }
+    if (action === "start" && state.phase === "setup") { start(); return; }
     if (action === "restart") { if(state.unavailableExam && !window.confirm("기존 시험 기록을 새 시험으로 바꿀까요?")) return; restart(); return; }
     if (state.unavailableExam) return;
     if (action === "difficulty") {
