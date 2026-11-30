@@ -49,10 +49,12 @@
   const recordings = new Map();
   let displayLevel = null;
 
+  const LEVELS = ["il", "im", "ih"];
+  const normalizeLevel = v => LEVELS.includes(v) ? v : v === "intermediate" ? "im" : "il";
   function goalFromBasic() {
     try {
       const saved = JSON.parse(localStorage.getItem(BASIC_KEY) || "null");
-      return saved && saved.level === "ih" ? "ih" : "il";
+      return normalizeLevel(saved && saved.level);
     } catch (_) { return "il"; }
   }
   function emptyState() {
@@ -72,7 +74,7 @@
         blank.questionIds = old.questionIds;
         blank.unavailableExam = true;
       }
-      blank.level = old.level === "ih" ? "ih" : "il";
+      blank.level = normalizeLevel(old.level);
       blank.index = Math.max(0, Math.min(14, Number.isInteger(old.index) ? old.index : 0));
       blank.startAt = typeof old.startAt === "number" ? old.startAt : null;
       blank.endAt = typeof old.endAt === "number" ? old.endAt : null;
@@ -275,7 +277,7 @@
     return {work:data.get("work"),student:data.get("student"),home:data.get("home"),topics:topics.flat(),difficulty:Number(root.querySelector("#om-difficulty-initial").value)};
   }
   function renderSetup() {
-    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">JINI MOCK INTERVIEW</span><h2>실제 오픽 흐름에 맞춘 15문제 연습</h2><p>먼저 질문을 듣고 답해 보세요. 답변을 마친 뒤 IL·IH 수준의 예시 답변과 한국어 해석을 확인할 수 있어요.</p><div class="om-features"><span>15문제</span><span>40분 제한</span><span>영어 질문 듣기 2회</span><span>음성 녹음(지원 기기)</span><span>끝난 뒤 전체 복습</span></div>' + surveyMarkup() + '<div id="om-assessment-actions" hidden><label class="om-goal-label" for="om-goal">목표 수준</label><select id="om-goal"><option value="il"' + (state.level === "il" ? " selected" : "") + '>IL 목표</option><option value="ih"' + (state.level === "ih" ? " selected" : "") + '>IH 목표</option></select><p class="om-note">질문 7번을 마친 후 두 번째 세션의 연습 난이도를 선택할 수 있어요. 질문은 실제 시험 기출이 아닌 JINI 창작 문제예요.</p><p class="om-note">녹음 파일은 브라우저에만 임시로 보관되고 새로고침하면 사라져요. 문항 진행과 글로 적은 답변은 이 브라우저에 저장돼요. 공식 등급 채점은 제공하지 않아요.</p><div class="om-controls"><button type="button" class="om-button" data-mock="survey-back">← 설문 수정</button><button type="button" class="om-button om-primary" data-mock="start">실전 모의시험 시작 →</button></div></div></div>';
+    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">JINI MOCK INTERVIEW</span><h2>실제 오픽 흐름에 맞춘 15문제 연습</h2><p>먼저 질문을 듣고 답해 보세요. 답변을 마친 뒤 IL·IM·IH 수준의 예시 답변과 한국어 해석을 확인할 수 있어요.</p><div class="om-features"><span>15문제</span><span>40분 제한</span><span>영어 질문 듣기 2회</span><span>음성 녹음(지원 기기)</span><span>끝난 뒤 전체 복습</span></div>' + surveyMarkup() + '<div id="om-assessment-actions" hidden><label class="om-goal-label" for="om-goal">목표 수준</label><select id="om-goal"><option value="il"' + (state.level === "il" ? " selected" : "") + '>IL 목표</option><option value="im"' + (state.level === "im" ? " selected" : "") + '>IM 목표</option><option value="ih"' + (state.level === "ih" ? " selected" : "") + '>IH 목표</option></select><p class="om-note">질문 7번을 마친 후 두 번째 세션의 연습 난이도를 선택할 수 있어요. 질문은 실제 시험 기출이 아닌 JINI 창작 문제예요.</p><p class="om-note">녹음 파일은 브라우저에만 임시로 보관되고 새로고침하면 사라져요. 문항 진행과 글로 적은 답변은 이 브라우저에 저장돼요. 공식 등급 채점은 제공하지 않아요.</p><div class="om-controls"><button type="button" class="om-button" data-mock="survey-back">← 설문 수정</button><button type="button" class="om-button om-primary" data-mock="start">실전 모의시험 시작 →</button></div></div></div>';
     const previous = state.survey;
     if(previous && Array.isArray(previous.topics)){
       root.querySelectorAll("#om-survey input").forEach(input=>{
@@ -298,8 +300,8 @@
     root.innerHTML = header() + '<article class="om-panel om-break"><span class="om-pill">SESSION 2</span><h3>1차 세션을 마쳤어요</h3><p>실제 오픽처럼 두 번째 세션에 앞서 연습 난이도를 고를 수 있어요. 이 선택은 최초 난이도를 기준으로 한 단계 낮추거나 높여 두 번째 세션의 질문 표현에 반영해요. 공식 난이도 조정과 동일하지는 않아요.</p><div class="om-difficulty"><button type="button" data-mock="difficulty" data-value="easy">더 쉽게</button><button type="button" data-mock="difficulty" data-value="same">비슷하게</button><button type="button" data-mock="difficulty" data-value="hard">더 어렵게</button></div><p class="om-note" id="om-status" role="status">40분 타이머는 계속 진행돼요.</p></article>';
   }
   function example(question, level) {
-    const answer = question[level];
-    return '<div class="om-example"><div class="om-example-heading"><strong>' + level.toUpperCase() + ' 예시 답변</strong><button type="button" class="om-button om-small" data-mock="model-audio">🔊 예시 듣기</button></div><p lang="en" class="om-example-en">' + escape(answer.text) + '</p><p class="om-example-ko">' + escape(answer.ko) + '</p><p class="om-note">실제 점수나 등급을 보장하지 않는 학습용 답변이에요. 자신의 이야기로 바꿔 말해 보세요.</p><button type="button" class="om-link-button" data-mock="alternate">다른 수준(' + (level === "il" ? "IH" : "IL") + ') 답변도 보기</button></div>';
+    const answer = question[level] || question.il;
+    return '<div class="om-example"><div class="om-example-heading"><strong>' + level.toUpperCase() + ' 예시 답변</strong><button type="button" class="om-button om-small" data-mock="model-audio">🔊 예시 듣기</button></div><p lang="en" class="om-example-en">' + escape(answer.text) + '</p><p class="om-example-ko">' + escape(answer.ko) + '</p><p class="om-note">실제 점수나 등급을 보장하지 않는 학습용 답변이에요. 자신의 이야기로 바꿔 말해 보세요.</p><div class="om-level-options" role="group" aria-label="예시 답변 수준">' + LEVELS.map(v => '<button type="button" class="om-button om-level-choice' + (v===level?' is-selected':'') + '" data-mock="alternate" data-value="'+v+'" aria-pressed="'+(v===level)+'">'+v.toUpperCase()+(v==="il"?" 기본":v==="im"?" 중급":" 참고")+'</button>').join("") + '</div></div>';
   }
   function renderQuestion() {
     if (state.phase !== "active") return render();
@@ -320,11 +322,11 @@
     const attempted = state.answered.filter(Boolean).length;
     const elapsed = state.startAt ? Math.min(EXAM_MS, Math.max(0, (state.finishAt || Date.now()) - state.startAt)) : 0;
     const minutes = Math.floor(elapsed / 60000);
-    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">PRACTICE COMPLETE</span><h2>모의시험을 마쳤어요</h2><p>' + (state.finishReason === "timeout" ? "40분이 종료됐어요. " : "") + '15문제 중 ' + attempted + '문제를 연습 완료로 표시했어요. 연습 시간 약 ' + minutes + '분.</p><p class="om-note">공식 점수나 IL/IH 등급을 자동 산정하지 않아요. 아래에서 질문, 내 메모, 예시 답변을 비교해 보세요. 녹음은 이 탭에서만 재생 가능하며 새로고침하면 사라져요.</p><button type="button" class="om-button om-primary" data-mock="restart">새 모의시험 시작하기</button></div><div class="om-review-list">' +
+    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">PRACTICE COMPLETE</span><h2>모의시험을 마쳤어요</h2><p>' + (state.finishReason === "timeout" ? "40분이 종료됐어요. " : "") + '15문제 중 ' + attempted + '문제를 연습 완료로 표시했어요. 연습 시간 약 ' + minutes + '분.</p><p class="om-note">공식 점수나 IL·IM·IH 등급을 자동 산정하지 않아요. 아래에서 질문, 내 메모, 예시 답변을 비교해 보세요. 녹음은 이 탭에서만 재생 가능하며 새로고침하면 사라져요.</p><button type="button" class="om-button om-primary" data-mock="restart">새 모의시험 시작하기</button></div><div class="om-review-list">' +
       questions.map((q, i) => '<details class="om-review"><summary><span>' + String(i + 1).padStart(2, "0") + ' · ' + escape(q.topic) + '</span><strong>' + (state.answered[i] ? "연습 완료" : "건너뜀") + '</strong></summary><p lang="en" class="om-review-q">' + escape(questionText(q,i)[0]) + '</p><p class="om-note">' + escape(questionText(q,i)[1]) + '</p>' +
         (state.notes[i] ? '<div class="om-review-notes"><strong>내 답변 메모</strong><p>' + escape(state.notes[i]) + '</p></div>' : '') +
         (recordings.has(i) ? '<div class="om-audio"><strong>내 녹음</strong><audio controls preload="none" src="' + recordings.get(i) + '"></audio></div>' : '') +
-        '<div class="om-review-examples"><strong>IL 예시</strong><p lang="en">' + escape(q.il.text) + '</p><p class="om-note">' + escape(q.il.ko) + '</p><strong>IH 예시</strong><p lang="en">' + escape(q.ih.text) + '</p><p class="om-note">' + escape(q.ih.ko) + '</p></div></details>').join("") + '</div>';
+        '<div class="om-review-examples"><strong>IL 예시</strong><p lang="en">' + escape(q.il.text) + '</p><p class="om-note">' + escape(q.il.ko) + '</p><strong>IM 예시</strong><p lang="en">' + escape(q.im.text) + '</p><p class="om-note">' + escape(q.im.ko) + '</p><strong>IH 예시</strong><p lang="en">' + escape(q.ih.text) + '</p><p class="om-note">' + escape(q.ih.ko) + '</p></div></details>').join("") + '</div>';
   }
   function render() {
     stopSpeech();
@@ -365,7 +367,7 @@
   }
   function start() {
     const choice = root.querySelector("#om-goal");
-    const level = choice && choice.value === "ih" ? "ih" : "il";
+    const level = normalizeLevel(choice && choice.value);
     const survey = readSurvey();
     if (!survey) return;
     state = emptyState();
@@ -439,12 +441,14 @@
       return;
     }
     if (action === "alternate") {
-      displayLevel = displayLevel === "il" ? "ih" : "il";
+      if (!LEVELS.includes(button.dataset.value)) return;
+      stopSpeech();
+      displayLevel = button.dataset.value;
       const wrap = root.querySelector("#om-example-wrap");
-      if (wrap) wrap.innerHTML = example(q, displayLevel);
+      if (wrap) { wrap.innerHTML = example(q, displayLevel); const selected=wrap.querySelector('[data-value="' + displayLevel + '"]'); if(selected) selected.focus(); }
       return;
     }
-    if (action === "model-audio") { speak(q[displayLevel || state.level].text, false); return; }
+    if (action === "model-audio") { speak((q[displayLevel || state.level] || q.il).text, false); return; }
     if (action === "next") { await next(); return; }
     if (action === "finish") { await finish("early"); return; }
   });

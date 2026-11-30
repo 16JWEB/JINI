@@ -103,3 +103,10 @@
  #om-assessment-actions .om-button{width:100%}
 }
 @media(max-width:340px){#om-survey .om-survey-grid{grid-template-columns:1fr}}
+
+/* Three-level model answer control */
+.om-level-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.om-level-options .om-level-choice{min-height:48px;padding:8px 4px;font-size:14px;color:#403681;background:#fff;border:1px solid #c9c0ed;text-align:center}
+.om-level-options .om-level-choice.is-selected{background:#5c49bb;color:#fff;border-color:#5c49bb;font-weight:800}
+#om-goal{min-height:48px}
+@media(max-width:340px){.om-level-options{gap:4px}.om-level-options .om-level-choice{font-size:12px}}
