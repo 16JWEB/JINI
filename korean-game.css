@@ -169,3 +169,8 @@
   .kg-pron-details { padding: 12px; }
   .kg-pron-details p { font-size: 16px; }
 }
+
+/* Meanings and bilingual contrast guidance appear only after sound answers. */
+.kg-sound-choice-row .kg-sound-meaning { display: block; margin-top: 4px; color: inherit; font-size: 13px; font-weight: 500; line-height: 1.45; overflow-wrap: anywhere; }
+.kg-sound-explanation { margin-top: 10px; padding: 12px; background: #ffffffb3; border: 1px solid #00000012; border-radius: 9px; color: #34304f; overflow-wrap: anywhere; }
+.kg-sound-explanation p { margin: 6px 0 0; font-size: 14px; line-height: 1.65; }
