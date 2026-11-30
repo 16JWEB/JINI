@@ -221,3 +221,23 @@ button.op-hub-card:hover{transform:translateY(-2px);border-color:#aaa0f4}
   .speaking-choice-card{min-height:120px;padding:19px}
   .speaking-choice-icon{flex-basis:48px;width:48px;height:48px;font-size:24px}
 }
+
+/* OPIc submenus mirror the TOEIC hierarchy; English only. */
+.opic-submenu-children{display:grid;gap:3px;margin:2px 0 5px 17px;padding-left:9px;border-left:2px solid #dcd4f4}
+#english-study-menu .opic-submenu-child{min-height:34px;padding:8px 9px;font-size:11px;line-height:1.35}
+#english-study-menu .opic-submenu-child.active{background:#eeeaff;color:#4935a0;font-weight:800}
+.op-record-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.op-record-stats>div{min-width:0;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 8px;text-align:center}
+.op-record-stats small{display:block;color:var(--ink);font-size:12px}
+.op-record-stats strong{display:block;font-size:clamp(16px,3vw,24px);margin-top:5px;color:var(--purple)}
+.op-record-item{border-top:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}
+.op-record-item summary{cursor:pointer;font-weight:700;min-height:44px;display:list-item;padding:10px 0}
+.op-record-item .op-record-answer{white-space:pre-wrap}
+#opic-records-section .op-btn{min-height:48px}
+@media(max-width:760px){
+ .opic-menu-children{max-height:calc(75vh - env(safe-area-inset-bottom));overflow-y:auto;overscroll-behavior:contain}
+ #english-study-menu .opic-submenu-child{min-height:46px;padding:9px 12px;font-size:12px}
+ .opic-submenu-children{margin-left:13px}
+ .op-record-stats>div{padding:10px 4px}
+ #opic-records-section .op-card{padding:15px}
+}
