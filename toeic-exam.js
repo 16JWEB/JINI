@@ -281,7 +281,7 @@
         (review&&s.clips[s.position]?'<div class="te-audio-box"><strong>내 녹음 듣기</strong><audio controls src="'+esc(s.clips[s.position].url)+'"></audio></div>':'')+
         '<div class="te-assist-actions">'+(free?btn("begin",s.phase==="read"?"자료 읽기 완료":"답변 시작"):review?"":btn("pause",s.paused?"타이머 계속":"일시정지"))+(review||s.phase==="answer"?btn("retry","다시 답변하기"):"")+(s.phase==="answer"?btn("review","답변 완료 · 복습"):"")+'</div>'+
         '<div class="te-mock-next"><button type="button" class="te-primary" data-te-mock="next" data-position="'+s.position+'">'+(s.position===s.questions.length-1?"시험 종료 · 결과 보기":"다음 문제 →")+'</button><small>'+(review||s.phase==="answer"?"답변을 마치고 이동해요.":"현재 문제를 건너뛰어요.")+'</small></div>':'')+
-      '<div class="te-progress"><div style="width:'+Math.round(s.position/s.questions.length*100)+'%"></div></div>'+(s.recordError?'<p class="te-status">녹음을 시작하지 못했어요. 타이머는 계속 진행돼요.</p>':'')+'<p class="te-fineprint">학습용 모의고사 · 공식 점수는 제공하지 않아요.</p>';
+      '<div class="te-progress"><div style="width:'+Math.round(s.position/s.questions.length*100)+'%"></div></div>'+(s.recordError?'<p class="te-status">녹음을 시작하지 못했어요. 타이머는 계속 진행돼요.</p>':'')+'<p class="te-fineprint">학습용 모의고사 · 공식 점수는 제공하지 않아요.</p><div class="te-bottom-stop">'+btn("stop","시험 중단",'aria-label="시험 중단 (하단)"')+'</div>';
   }
   function playText(value,times=1,done=()=>{}){
     stopSpeech();
