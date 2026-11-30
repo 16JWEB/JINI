@@ -240,8 +240,9 @@
       '<button type="button" class="kg-word-card-play" data-kg-action="listen-word" aria-label="' + esc(q.text) +
       ' 한국어 발음 3회 듣기" title="단어 발음 3회 듣기">🔊</button></div>' :
       '<div class="kg-question-word">' + esc(q.text) + '</div>';
+    const prompt = '<p class="kg-prompt">' + esc(q.prompt) + '</p>';
     let content = '<div class="kg-quiz-top"><span class="kg-pill">' + esc(q.label) + (q.scene ? ' · ' + esc(q.scene) : '') + '</span><span>' + (session.pos + 1) + ' / ' + session.queue.length + '</span></div>' +
-      '<div class="kg-track"><span style="width:' + fraction + '%"></span></div><p class="kg-prompt">' + esc(q.prompt) + '</p>' + intro;
+      '<div class="kg-track"><span style="width:' + fraction + '%"></span></div>' + (q.type === "dialog" ? "" : prompt) + intro;
     if (q.type === "pron") {
       content += '<div class="kg-sound-actions">' + button("▶ 표준 음성 듣기", "listen", "kg-outline") + button("🔎 발음 확인하기", "recognize", "kg-primary") + button("🎙 내 목소리 녹음", "record", "kg-outline") + '</div>' +
         '<div id="kg-recorder-area" class="kg-record-area" aria-live="polite"></div>' +
@@ -257,7 +258,7 @@
       const dialog = q.type === "dialog";
       const soundComparison = q.type === "sound" && Number.isInteger(q._answer);
       if (soundComparison) content += '<p class="kg-sound-compare-hint">🔊 각 보기의 듣기 버튼을 눌러 발음 차이를 비교해 보세요.</p>';
-      if (dialog) content += '<p class="kg-dialog-hint">🔊 각 보기를 들어본 뒤 답을 선택하고 <b>정답 제출</b>을 눌러 주세요.</p>';
+      if (dialog) content += '<p class="kg-dialog-hint">🔊 각 보기를 들어본 뒤 답을 선택하고 <b>정답 제출</b>을 눌러 주세요.</p>' + prompt;
       content += '<div class="kg-choices' + (dialog ? ' kg-dialog-choices' : soundComparison ? ' kg-sound-compare-choices' : '') + '">' + q.choices.map(function (option, i) {
         const chosen = session.answer;
         const pending = Number.isInteger(q._pending) ? q._pending : null;
