@@ -255,8 +255,10 @@
     } else {
       if (q.type !== "sound" && q.type !== "word") content += '<div class="kg-small-listen">' + button("🔊 한국어 듣기", "listen", "kg-outline") + '</div>';
       const dialog = q.type === "dialog";
+      const soundComparison = q.type === "sound" && Number.isInteger(q._answer);
+      if (soundComparison) content += '<p class="kg-sound-compare-hint">🔊 각 보기의 듣기 버튼을 눌러 발음 차이를 비교해 보세요.</p>';
       if (dialog) content += '<p class="kg-dialog-hint">🔊 각 보기를 들어본 뒤 답을 선택하고 <b>정답 제출</b>을 눌러 주세요.</p>';
-      content += '<div class="kg-choices' + (dialog ? ' kg-dialog-choices' : '') + '">' + q.choices.map(function (option, i) {
+      content += '<div class="kg-choices' + (dialog ? ' kg-dialog-choices' : soundComparison ? ' kg-sound-compare-choices' : '') + '">' + q.choices.map(function (option, i) {
         const chosen = session.answer;
         const pending = Number.isInteger(q._pending) ? q._pending : null;
         const style = (chosen !== null || q._typingPending) && i === q.correct ? " kg-right" : chosen === i ? " kg-wrong" :
@@ -266,6 +268,11 @@
           (dialog ? ' aria-pressed="' + (chosen === null && pending === i) + '"' : '') +
           (chosen !== null || q._typingPending ? ' disabled' : '') + '><span class="kg-choice-number">' + (i + 1) +
           '</span><span>' + esc(option) + (chosen !== null && i === q.correct ? ' ✓' : '') + '</span></button>';
+        if (soundComparison) {
+          return '<div class="kg-sound-choice-row">' + answerButton +
+            '<button type="button" class="kg-sound-listen" data-kg-action="listen-option" data-index="' + i +
+            '" aria-label="보기 ' + (i + 1) + ' ' + esc(option) + ' 발음 듣기">🔊 듣기</button></div>';
+        }
         if (!dialog) return answerButton;
         return '<div class="kg-dialog-choice-row">' + answerButton +
           '<button type="button" class="kg-dialog-listen" data-kg-action="listen-option" data-index="' + i +
@@ -752,8 +759,9 @@
     else if (action === "listen-option" && session) {
       const q = session.queue[session.pos];
       const index = Number(b.dataset.index);
-      if (q && q.type === "dialog" && Number.isInteger(index) && index >= 0 && index < q.choices.length) {
-        speak(q.choices[index]);
+      if (q && Array.isArray(q.choices) && Number.isInteger(index) && index >= 0 && index < q.choices.length) {
+        if (q.type === "dialog") speak(q.choices[index]);
+        else if (q.type === "sound" && Number.isInteger(q._answer)) speakKoreanRepeated(q.choices[index], 1);
       }
     }
     else if (action === "next") advance();
