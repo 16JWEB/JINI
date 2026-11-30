@@ -110,7 +110,8 @@
     renderResults();
   });
 
-  let session=null, lastSession=null, tick=null, deadline=0, busy=false;
+  let session=null, lastSession=null, tick=null, deadline=0, busy=false, speechEpoch=0;
+  function stopSpeech(){speechEpoch++;if(window.speechSynthesis)try{window.speechSynthesis.cancel();}catch(_){}}
   function clearTick(){if(tick){clearInterval(tick);tick=null;}}
   function safeStopStream(stream){if(stream)stream.getTracks().forEach(track=>{try{track.stop();}catch(_){} });}
   function cleanUrls(s){if(s&&s.clips)s.clips.forEach(clip=>{if(clip&&clip.url)URL.revokeObjectURL(clip.url);});}
@@ -120,20 +121,21 @@
     safeStopStream(s.stream);s.stream=null;
   }
   function abortMock() {
-    clearTick();busy=false;
+    clearTick();stopSpeech();busy=false;
     if(session){session.cancelled=true;stopMedia(session);cleanUrls(session);session=null;}
     renderMock();
   }
   function countdown(seconds,next) {
     clearTick();
     deadline=Date.now()+seconds*1000;
+    const owner=session, token=++owner.phaseToken;
     let advancing=false;
     function step(){
-      if(!session||session.cancelled)return clearTick();
+      if(session!==owner||owner.cancelled||owner.phaseToken!==token)return;
       const node=mockRoot.querySelector("#te-seconds");
       const remain=Math.max(0,Math.ceil((deadline-Date.now())/1000));
       if(node)node.textContent=String(Math.floor(remain/60)).padStart(2,"0")+":"+String(remain%60).padStart(2,"0");
-      if(remain===0&&!advancing){advancing=true;clearTick();Promise.resolve().then(next);}
+      if(remain===0&&!advancing){advancing=true;clearTick();Promise.resolve().then(()=>{if(session===owner&&!owner.cancelled&&owner.phaseToken===token&&!owner.transitioning)return next();});}
     }
     tick=setInterval(step,200);step();
   }
@@ -164,6 +166,30 @@
       rec.start();
     }catch(_){s.recordError=true;}
   }
+  async function advanceQuestion(s,position){
+    if(session!==s||s.cancelled||s.transitioning||s.position!==position)return;
+    s.transitioning=true;
+    s.phaseToken++;
+    clearTick();stopSpeech();
+    const button=mockRoot.querySelector('[data-te-mock="next"]');
+    if(button)button.disabled=true;
+    try{
+      if(s.phase==="answer"){
+        await stopAnswerRecord(s);
+        if(session!==s||s.cancelled)return;
+        s.completed++;
+      }else{
+        s.skipped++;
+        // Yield so repeated clicks on the same control cannot skip two questions.
+        await Promise.resolve();
+        if(session!==s||s.cancelled)return;
+      }
+      s.recorder=null;
+      s.position++;
+      s.transitioning=false;
+      if(s.position<Q.length)runQuestion();else finishMock();
+    }finally{s.transitioning=false;}
+  }
   function runQuestion(){
     const s=session;if(!s||s.cancelled)return;
     const q=Q[s.position];
@@ -173,13 +199,8 @@
         if(session!==s||s.cancelled)return;
         s.phase="answer";s.seconds=q.time;renderMock();
         startAnswerRecord(s,q);
-        countdown(q.time,async()=>{
-          if(session!==s||s.cancelled)return;
-          await stopAnswerRecord(s);
-          if(session!==s||s.cancelled)return;
-          s.position+=1;
-          if(s.position<Q.length)runQuestion();else finishMock();
-        });
+        const position=s.position;
+        countdown(q.time,()=>advanceQuestion(s,position));
       });
     };
     if(q.infoPrep&&!s.infoViewed){
@@ -200,15 +221,15 @@
     }
     if(mockSection.hidden){safeStopStream(stream);busy=false;return;}
     if(lastSession){cleanUrls(lastSession);lastSession=null;}
-    session={position:0,phase:"",record:useMic,stream,recorder:null,clips:Array(Q.length).fill(null),startedAt:Date.now(),cancelled:false,infoViewed:false,recordError:false};
+    session={position:0,phase:"",record:useMic,stream,recorder:null,clips:Array(Q.length).fill(null),startedAt:Date.now(),cancelled:false,infoViewed:false,recordError:false,phaseToken:0,transitioning:false,completed:0,skipped:0};
     busy=false;runQuestion();
   }
   function finishMock() {
     const s=session;if(!s)return;
-    clearTick();stopMedia(s);session=null;
+    clearTick();stopSpeech();stopMedia(s);session=null;
     lastSession=s;
     const recorded=s.clips.filter(Boolean).length;
-    record.history.unshift({date:Date.now(),finished:Q.length,recorded:recorded});
+    record.history.unshift({date:Date.now(),finished:s.completed,skipped:s.skipped,recorded:recorded});
     record.history=record.history.slice(0,12);persist();
     renderMock();renderResults();
     const nav=document.querySelector('.nav-item[data-page="toeic-results"]');
@@ -217,7 +238,7 @@
   function renderMock() {
     if(!session){
       mockRoot.innerHTML='<div class="te-heading"><h2>실전 모의고사 · 11문항</h2><p>실제 토익스피킹의 문항 순서와 준비·답변 시간을 따르는 무료 연습이에요. 약 20분 시험의 안내·전환 시간까지 완전히 동일하지는 않아요.</p></div>' +
-        '<div class="te-start-info"><strong>시작 전 확인</strong><ul><li>모의고사 중에는 한국어 해석과 IL·IM·IH 예시답변이 숨겨져요.</li><li>녹음 모드는 HTTPS와 마이크 권한이 필요하며 서버로 업로드하지 않아요.</li><li>마이크가 없다면 타이머 전용 모드로 연습할 수 있어요.</li><li>녹음 파일은 이 탭에서만 일시적으로 유지돼요. 시험 후 필요한 파일을 다운로드하세요.</li></ul>' +
+        '<div class="te-start-info"><strong>시작 전 확인</strong><ul><li>모의고사 중에는 한국어 해석과 IL·IM·IH 예시답변이 숨겨져요.</li><li>녹음 모드는 HTTPS와 마이크 권한이 필요하며 서버로 업로드하지 않아요.</li><li>마이크가 없다면 타이머 전용 모드로 연습할 수 있어요.</li><li>시간이 끝나면 자동으로 진행돼요. 원하면 다음 문제 버튼으로 먼저 이동할 수 있어요.</li><li>녹음 파일은 이 탭에서만 일시적으로 유지돼요. 시험 후 필요한 파일을 다운로드하세요.</li></ul>' +
         '<div class="te-start-actions"><button type="button" class="te-primary" data-te-mock="record">🎤 녹음하며 시험 시작</button><button type="button" class="te-secondary" data-te-mock="timer">⏱ 타이머만 시작</button></div>' +
         '<p id="te-message" class="te-status" role="status"></p></div>';
       return;
@@ -228,6 +249,7 @@
       subject(q) +
       '<div class="te-exam-note"><span>'+(q.id===10?"문제 10번은 실제 시험에서 두 번 들려줘요. 이 연습 화면에서는 듣기 버튼으로 두 번 재생할 수 있어요.":"질문 음성은 브라우저의 읽어주기 기능으로 들을 수 있어요.")+'</span>' +
       '<button type="button" class="te-secondary" data-te-mock="speak">🔊 질문 듣기'+(q.repeat?" × 2":"")+'</button></div>' +
+      '<div class="te-mock-next"><button type="button" class="te-primary" data-te-mock="next" data-position="'+s.position+'">'+(s.position===Q.length-1?"시험 종료 · 결과 보기":s.phase==="answer"?"답변 완료 · 다음 문제 →":"다음 문제 →")+'</button><small>'+(s.phase==="answer"?"현재 답변을 마치고 이동해요.":"현재 문제의 답변을 건너뛰어요.")+'</small></div>' +
       '<div class="te-progress"><div style="width:'+Math.round((s.position/11)*100)+'%"></div></div>' +
       (s.recordError?'<p class="te-status">이 문항의 녹음이 시작되지 않았어요. 타이머는 계속 진행돼요.</p>':'') +
       '<p class="te-fineprint">실제 시험과 달리 문항 안내 음성 및 전환 시간이 간소화된 학습 모의고사입니다.</p>';
@@ -235,21 +257,23 @@
   function speak(q){
     if(!("speechSynthesis" in window)||!("SpeechSynthesisUtterance" in window))return;
     try{
-      window.speechSynthesis.cancel();
+      stopSpeech();
+      const epoch=speechEpoch;
       let spoken=0;const times=q.repeat||1;
-      function next(){if(spoken>=times)return;spoken++;const u=new SpeechSynthesisUtterance(q.question);u.lang="en-US";u.rate=.95;u.onend=next;window.speechSynthesis.speak(u);}
+      function next(){if(epoch!==speechEpoch||spoken>=times)return;spoken++;const u=new SpeechSynthesisUtterance(q.question);u.lang="en-US";u.rate=.95;u.onend=next;window.speechSynthesis.speak(u);}
       next();
     }catch(_){}
   }
   mockRoot.addEventListener("click",event=>{
-    const button=event.target.closest("[data-te-mock]");if(!button)return;
+    const button=event.target.closest("[data-te-mock]");if(!button||button.disabled)return;
     switch(button.dataset.teMock){
       case "record":startMock(true);break;
       case "timer":startMock(false);break;
       case "stop":
         if(window.confirm("모의고사를 중단할까요? 현재 시험의 녹음은 사라져요."))abortMock();
         break;
-      case "speak":if(session)speak(Q[session.position]);break;
+      case "next":if(session&&Number(button.dataset.position)===session.position)advanceQuestion(session,session.position);break;
+      case "speak":if(session&&!session.transitioning)speak(Q[session.position]);break;
     }
   });
   new MutationObserver(()=>{
@@ -265,7 +289,7 @@
     const last=lastSession;
     resultsRoot.innerHTML='<div class="te-heading"><h2>시험 결과·복습</h2><p>공식 점수 대신 시험 완료 여부와 내 녹음, 유형별 연습 상태를 확인할 수 있어요.</p></div>' +
       '<div class="te-result-summary"><div><strong>'+record.done.length+' / 11</strong><span>유형별 학습 완료</span></div><div><strong>'+(latest?latest.finished+" / 11":"—")+'</strong><span>최근 모의고사 완료 문항</span></div><div><strong>'+(latest?latest.recorded+"개":"—")+'</strong><span>최근 시험 녹음 수</span></div></div>' +
-      (latest?'<p class="te-result-date">최근 완료: '+new Date(latest.date).toLocaleString("ko-KR")+'</p>':'<p class="te-result-date">아직 완료한 모의고사가 없어요.</p>') +
+      (latest?'<p class="te-result-date">최근 완료: '+new Date(latest.date).toLocaleString("ko-KR")+(Number.isInteger(latest.skipped)?' · 건너뛴 문항 '+latest.skipped+'개':'')+'</p>':'<p class="te-result-date">아직 완료한 모의고사가 없어요.</p>') +
       '<div class="te-result-review"><h3>문제별 녹음·답변 복습</h3><div class="te-question-list">' + Q.map(item => '<button type="button" data-te-result="'+item.id+'" class="'+(resultId===item.id?"is-active":"")+'">Q'+item.id+'</button>').join("")+'</div>' +
       '<div class="te-type-card">'+subject(q)+'<p class="te-translation">'+esc(q.translation)+'</p>' +
       (last&&last.clips[q.id-1]?'<div class="te-audio-box"><strong>내 녹음</strong><audio controls preload="none" src="'+esc(last.clips[q.id-1].url)+'"></audio><a download="JINI-TOEIC-Q'+q.id+'.'+last.clips[q.id-1].extension+'" href="'+esc(last.clips[q.id-1].url)+'">녹음 파일 저장</a></div>':
