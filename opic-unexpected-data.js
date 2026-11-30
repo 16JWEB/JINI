@@ -543,5 +543,141 @@ window.JINI_OPIC_UNEXPECTED_GROUPS = [
         "물론 응급 진료가 필요한 환자가 있을 수 있어 병원이 지연을 항상 예측할 수는 없어요. 그래도 예상치 못한 변경 사항을 계속 알려 주면 답답함을 줄일 수 있어요. 솔직한 소통은 대기 공간의 물리적인 개선만큼 중요하다고 생각해요."
       ]
     ]
+  ],
+  [
+    "environment",
+    "재활용·환경",
+    [
+      [
+        "묘사",
+        "I'd like to ask you about recycling in your neighborhood. Describe the place where residents take their recyclable materials. What facilities are available there?",
+        "동네의 재활용에 대해 묻고 싶습니다. 주민들이 재활용품을 가져가는 장소를 묘사하세요. 어떤 시설이 마련되어 있나요?",
+        "장소의 위치, 분리수거함 종류, 이용 방법을 설명하세요.",
+        "recycling bins: 재활용 수거함|labeled containers: 표시가 붙은 수거함|keep the area clean: 주변을 깨끗하게 유지하다",
+        "There is a recycling area behind my apartment building. It has separate bins for paper, plastic, and glass. The bins have clear signs.",
+        "아파트 건물 뒤에 분리수거 장소가 있어요. 종이, 플라스틱, 유리 수거함이 따로 있어요. 수거함에는 명확한 표시가 있어요.",
+        "Residents can easily find the right labeled containers. There is also a large space for cardboard boxes, so people can flatten their boxes before leaving them there.",
+        "주민들은 표시가 붙은 알맞은 수거함을 쉽게 찾을 수 있어요. 골판지 상자를 위한 넓은 공간도 있어서 상자를 납작하게 접어서 놓을 수 있어요.",
+        "I appreciate the fact that the area is covered, which makes it convenient even when it rains. Most residents try to keep the area clean, and the building manager puts up reminders whenever there is a change in the collection schedule.",
+        "지붕이 있어서 비가 올 때도 편리한 점이 좋아요. 대부분의 주민은 주변을 깨끗하게 유지하려고 하고, 건물 관리자는 수거 일정이 변경될 때마다 안내문을 붙여요."
+      ],
+      [
+        "일상",
+        "Walk me through what you normally do with recyclable items at home. How do you prepare them before taking them out?",
+        "집에서 평소 재활용품을 어떻게 처리하는지 순서대로 말해 주세요. 밖에 내놓기 전에 어떻게 준비하나요?",
+        "내용물 비우기, 세척, 종류별 분리 및 배출 순서로 답하세요.",
+        "empty the containers: 용기의 내용물을 비우다|rinse out: 헹구다|separate by material: 재질별로 분리하다",
+        "I empty the containers and rinse out dirty bottles. Then I separate paper, plastic, and cans. I take them to the recycling area once a week.",
+        "용기의 내용물을 비우고 더러운 병을 헹궈요. 그런 다음 종이, 플라스틱, 캔을 분리해요. 일주일에 한 번 분리수거 장소에 가져가요.",
+        "I keep separate bags near the kitchen so I can sort things as I use them. If I am not sure about an item, I check the instructions posted by my building.",
+        "주방 근처에 별도의 봉투를 두어서 물건을 사용할 때마다 분류할 수 있어요. 어떤 물건을 어떻게 처리할지 모르겠으면 건물에 붙은 안내를 확인해요.",
+        "I used to leave everything in one large bag and sort it just before going outside. Separating items by material throughout the week has made the process much easier, and I no longer have to spend a long time dealing with a pile of waste on collection day.",
+        "예전에는 모든 것을 큰 봉투 하나에 넣어 두고 밖에 나가기 직전에 분류했어요. 일주일 동안 재질별로 분리하는 방식으로 바꾸면서 훨씬 쉬워졌고, 수거일에 쌓인 쓰레기를 처리하느라 오래 시간을 쓰지 않아도 돼요."
+      ],
+      [
+        "과거 경험",
+        "Tell me about a time when you learned that an item needed a special recycling collection point. How did you find out, and what did you change?",
+        "어떤 물건을 특별한 재활용 수거 장소에 배출해야 한다는 사실을 알게 된 경험을 말하세요. 어떻게 알았고 무엇을 바꿨나요?",
+        "잘못 알고 있던 물건, 알게 된 계기, 이후 습관을 과거형으로 말하세요.",
+        "collection point: 수거 장소|used batteries: 다 쓴 건전지|find out: 알게 되다",
+        "I used to put old batteries in a drawer. One day, I found out that my community center had a battery collection point. I took my used batteries there.",
+        "예전에는 오래된 건전지를 서랍에 넣어 뒀어요. 어느 날 주민센터에 건전지 수거 장소가 있다는 것을 알았어요. 다 쓴 건전지를 그곳에 가져갔어요.",
+        "I saw a sign about the collection point when I visited the center. After that, I started keeping used batteries in a separate small box until I could take them there.",
+        "주민센터에 갔을 때 수거 장소 안내문을 봤어요. 그 후에는 수거 장소에 가져갈 때까지 다 쓴 건전지를 별도의 작은 상자에 보관하기 시작했어요.",
+        "The experience made me realize that convenient collection locations can make a real difference to people's habits. I now check local disposal guidance when I have something unusual to get rid of instead of assuming that it belongs in the ordinary trash.",
+        "그 경험을 통해 편리한 수거 장소가 사람들의 습관에 실질적인 변화를 가져올 수 있다는 것을 깨달았어요. 이제는 특이한 물건을 버릴 때 일반 쓰레기라고 단정하지 않고 지역 배출 안내를 확인해요."
+      ],
+      [
+        "문제 해결",
+        "Suppose you move into a new apartment and discover that its recycling rules are different from those at your old home. What would you do to learn the new system?",
+        "새 아파트로 이사했는데 분리수거 규칙이 예전 집과 다르다는 것을 알았다고 가정하세요. 새로운 방식을 어떻게 알아보겠나요?",
+        "안내문 확인, 관리사무소 문의, 헷갈리는 품목의 처리 방법을 설명하세요.",
+        "collection schedule: 수거 일정|building management office: 관리사무소|follow the local rules: 지역 규칙을 따르다",
+        "I would check the recycling signs in the building. I would ask the building management office about the collection schedule. Then I would follow the new rules.",
+        "건물의 분리수거 안내문을 확인할 거예요. 관리사무소에 수거 일정을 물어볼 거예요. 그런 다음 새 규칙을 따를 거예요.",
+        "I would also check where I should put items such as large boxes or broken household goods. If I received a guide when I moved in, I would keep it near the kitchen.",
+        "큰 상자나 고장 난 생활용품 같은 물건을 어디에 놓아야 하는지도 확인할 거예요. 입주할 때 안내문을 받았다면 주방 근처에 둘 거예요.",
+        "Rather than copying what other residents happen to do, I would make sure that I understood the actual local requirements. A short checklist on my phone would help me remember the new procedure until it became part of my weekly routine.",
+        "다른 주민들이 우연히 하는 행동을 그대로 따라 하기보다 실제 지역 기준을 제대로 이해했는지 확인할 거예요. 휴대전화에 짧은 체크리스트를 만들어 새 절차가 매주 하는 일상의 일부가 될 때까지 기억하는 데 활용할 거예요."
+      ],
+      [
+        "변화",
+        "Think about the packaging you saw in stores when you were younger. How has packaging changed over time, and what differences have you noticed recently?",
+        "어렸을 때 매장에서 보았던 포장재를 떠올려 보세요. 시간이 지나면서 포장 방식이 어떻게 바뀌었고 최근 어떤 차이를 느꼈나요?",
+        "예전 포장과 최근 관찰한 변화, 장단점을 개인 경험으로 비교하세요.",
+        "plastic packaging: 플라스틱 포장재|paper bags: 종이봉투|less packaging: 더 적은 포장재",
+        "I remember seeing a lot of plastic packaging when I was younger. These days, some stores use paper bags or less packaging. I notice the difference when I shop.",
+        "어렸을 때 플라스틱 포장재를 많이 봤던 기억이 있어요. 요즘은 일부 가게에서 종이봉투를 쓰거나 포장재를 줄여요. 쇼핑할 때 그 차이를 느껴요.",
+        "For example, a shop near my home now sells some vegetables without individual plastic wrapping. I like being able to choose only the amount I need.",
+        "예를 들어 집 근처 가게는 이제 일부 채소를 개별 비닐 포장 없이 판매해요. 필요한 양만 고를 수 있는 점이 좋아요.",
+        "Not every change has made shopping more convenient. Some paper packaging is difficult to use in wet weather, and online orders can still arrive with several layers of wrapping. I think the most useful changes are those that reduce unnecessary material without making products harder to carry or protect.",
+        "모든 변화가 쇼핑을 더 편리하게 만든 것은 아니에요. 일부 종이 포장재는 비 오는 날 쓰기 어렵고, 온라인 주문품은 여전히 여러 겹으로 포장되어 도착할 수 있어요. 제품을 운반하거나 보호하기 어렵게 만들지 않으면서 불필요한 재료를 줄이는 변화가 가장 유용하다고 생각해요."
+      ],
+      [
+        "비교",
+        "Compare using a reusable shopping bag with getting a new bag each time you shop. What differences have you experienced, and which do you prefer?",
+        "재사용 쇼핑백을 쓰는 것과 쇼핑할 때마다 새 봉투를 받는 것을 비교하세요. 어떤 차이를 경험했고 어느 쪽을 선호하나요?",
+        "내구성, 준비의 번거로움, 실제 사용 경험을 비교하세요.",
+        "reusable bag: 재사용 가방|fold it up: 접어 두다|carry groceries: 장 본 물건을 나르다",
+        "I prefer using a reusable bag because it is strong. I can carry groceries in the same bag many times. A new bag is useful when I forget mine.",
+        "튼튼하기 때문에 재사용 가방을 더 좋아해요. 같은 가방으로 장 본 물건을 여러 번 나를 수 있어요. 가방을 잊었을 때는 새 봉투가 유용해요.",
+        "I fold it up and keep it in my backpack so that I have it whenever I stop at a store. It also saves me from collecting lots of extra bags at home.",
+        "가방을 접어서 배낭에 넣어 두기 때문에 가게에 들를 때마다 사용할 수 있어요. 집에 여분의 봉투가 많이 쌓이는 것도 막을 수 있어요.",
+        "For me, the key is actually reusing the bags I already own. Buying a new reusable bag every time I forget one would defeat the purpose, so I try to keep one in the place where I usually leave my keys.",
+        "저에게 중요한 것은 이미 가지고 있는 가방을 실제로 반복해서 쓰는 거예요. 가방을 잊을 때마다 새 재사용 가방을 산다면 취지에 어긋날 테니 평소 열쇠를 두는 곳에 가방 하나를 놓으려고 해요."
+      ],
+      [
+        "일상",
+        "What do you do to avoid wasting food at home? Describe how you shop for food and how you use what you have already bought.",
+        "집에서 음식 낭비를 줄이기 위해 무엇을 하나요? 식료품을 구입하는 방법과 이미 산 음식을 활용하는 방법을 설명하세요.",
+        "냉장고 확인, 필요한 양 구매, 남은 재료 활용 순서로 말하세요.",
+        "check the fridge: 냉장고를 확인하다|shopping list: 장보기 목록|use up leftovers: 남은 음식을 다 먹다",
+        "I check the fridge before I go shopping. I make a shopping list and buy only what I need. I try to use up leftovers.",
+        "장을 보러 가기 전에 냉장고를 확인해요. 장보기 목록을 만들어 필요한 것만 사요. 남은 음식도 다 먹으려고 해요.",
+        "I often plan two meals that use similar ingredients. For example, I can use the vegetables left over from dinner in a simple soup the next day if they have been stored safely.",
+        "비슷한 재료를 쓰는 식사 두 끼를 계획할 때가 많아요. 예를 들어 저녁에 남은 채소를 안전하게 보관했다면 다음 날 간단한 국에 넣을 수 있어요.",
+        "My biggest problem used to be buying too much simply because something was on sale. I've learned that a larger package is not a good bargain if half of it ends up going to waste, so I pay more attention to the amount I can realistically use.",
+        "예전에는 할인한다는 이유만으로 너무 많이 사는 것이 가장 큰 문제였어요. 절반을 결국 버리게 된다면 대용량 제품도 좋은 구매가 아니라는 걸 배워서 실제로 사용할 수 있는 양에 더 신경 써요."
+      ],
+      [
+        "과거 경험",
+        "Have you ever joined an activity to clean up a public space? Describe what you did, who was there, and how you felt afterward.",
+        "공공장소를 청소하는 활동에 참여한 적이 있나요? 무엇을 했고 누가 함께했으며 이후 어떤 느낌이었는지 설명하세요.",
+        "활동 장소, 함께한 사람, 구체적인 활동과 소감을 말하세요.",
+        "pick up litter: 버려진 쓰레기를 줍다|protective gloves: 보호 장갑|make a difference: 변화를 만들다",
+        "Last spring, I joined a cleanup event in a park. I wore protective gloves and picked up litter with my neighbors. The park looked much cleaner afterward.",
+        "지난봄 공원 청소 행사에 참여했어요. 보호 장갑을 끼고 이웃들과 쓰레기를 주웠어요. 활동 후 공원이 훨씬 깨끗해 보였어요.",
+        "We divided the park into smaller sections and worked for about an hour. I was surprised by how many empty drink containers we found near the benches.",
+        "공원을 작은 구역으로 나누고 한 시간 정도 활동했어요. 벤치 근처에서 빈 음료 용기를 얼마나 많이 발견했는지 놀랐어요.",
+        "The most rewarding part was seeing how a group of ordinary residents could make a difference in a short amount of time. I also became more aware of how easily litter can accumulate in places that look clean from a distance.",
+        "가장 보람 있었던 점은 평범한 주민들이 함께 짧은 시간 안에 변화를 만들 수 있다는 것을 본 거예요. 멀리서는 깨끗해 보이는 장소에도 쓰레기가 얼마나 쉽게 쌓일 수 있는지 더 잘 알게 됐어요."
+      ],
+      [
+        "문제 해결",
+        "Imagine you have an old desk that you no longer need, but it is too large to put in your usual trash bin. How would you deal with it responsibly?",
+        "더 이상 필요 없는 오래된 책상이 있는데 일반 쓰레기통에 넣기에는 너무 크다고 상상해 보세요. 책임 있게 어떻게 처리하겠나요?",
+        "재사용 가능 여부 확인, 나눔 또는 지역 대형폐기물 절차 확인을 설명하세요.",
+        "still in good condition: 여전히 상태가 좋은|give it away: 무료로 나누어 주다|bulky waste: 대형폐기물",
+        "First, I would check if the desk was still in good condition. If someone needed it, I would give it away. Otherwise, I would check the bulky waste rules in my area.",
+        "먼저 책상이 아직 좋은 상태인지 확인할 거예요. 필요한 사람이 있으면 무료로 나눠 줄 거예요. 그렇지 않으면 지역의 대형폐기물 배출 규칙을 확인할 거예요.",
+        "I could take a few pictures and offer it to someone nearby. If nobody wanted it, I would ask the local waste collection service how to arrange a proper pickup.",
+        "사진을 몇 장 찍어 근처 사람에게 나눔할 수도 있어요. 원하는 사람이 없다면 지역 폐기물 수거 서비스에 적절한 수거 신청 방법을 물어볼 거예요.",
+        "I wouldn't simply leave the desk beside the building without permission because it might block the walkway. Depending on the local procedure, I would arrange the required collection and put it outside only at the designated time and place.",
+        "허락 없이 책상을 건물 옆에 그냥 두지는 않을 거예요. 보행로를 막을 수 있기 때문이에요. 지역 절차에 따라 필요한 수거 신청을 하고 정해진 시간과 장소에만 내놓을 거예요."
+      ],
+      [
+        "의견",
+        "What could local communities do to encourage people to recycle more regularly? Give practical suggestions and explain why you think they would help.",
+        "지역사회에서 사람들이 더 규칙적으로 재활용하도록 무엇을 할 수 있을까요? 실용적인 제안과 도움이 될 것이라고 생각하는 이유를 설명하세요.",
+        "쉬운 안내, 접근하기 좋은 수거 장소, 주민 참여 방안을 구체적으로 제시하세요.",
+        "clear instructions: 명확한 안내|easy to access: 접근하기 쉬운|encourage participation: 참여를 장려하다",
+        "I think communities should provide clear instructions. Recycling bins should be easy to access. People are more likely to recycle when the process is simple.",
+        "지역사회는 명확한 안내를 제공해야 한다고 생각해요. 재활용 수거함은 접근하기 쉬워야 해요. 과정이 간단하면 사람들이 재활용할 가능성이 더 높아요.",
+        "For example, signs with pictures could help residents understand which bin to use. A covered collection area could also make recycling easier on rainy days.",
+        "예를 들어 사진이 있는 표지판은 주민들이 어떤 수거함을 이용할지 이해하는 데 도움이 될 수 있어요. 지붕이 있는 수거 장소도 비 오는 날 분리수거를 더 쉽게 할 수 있어요.",
+        "Rather than relying entirely on campaigns telling people to do better, I would focus on removing the everyday barriers that make recycling inconvenient. Collecting feedback from residents could help a community improve its system and encourage more consistent participation.",
+        "사람들에게 더 잘하라고 말하는 캠페인에만 의존하기보다 재활용을 불편하게 만드는 일상적인 장애물을 없애는 데 집중하겠어요. 주민 의견을 수집하면 지역사회가 시스템을 개선하고 더 꾸준한 참여를 장려하는 데 도움이 될 수 있어요."
+      ]
+    ]
   ]
 ];
