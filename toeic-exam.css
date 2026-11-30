@@ -91,3 +91,6 @@
   #english-study-menu .toeic-submenu-child{min-height:42px;padding:9px 12px;font-size:12px}
   .toeic-submenu-children{margin-left:13px}
 }
+
+/* Manual mock navigation remains visible and easy to tap on mobile. */
+.te-mock-next{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:20px 0 14px}.te-mock-next .te-primary{min-height:52px;font-size:16px;font-weight:800;padding:12px 22px}.te-mock-next small{color:var(--ink);font-size:13px;line-height:1.5}.te-mock-next button:disabled{opacity:.55;cursor:default}@media(max-width:760px){.te-mock-next .te-primary{width:100%;min-height:54px}.te-mock-next small{width:100%;text-align:center}}
