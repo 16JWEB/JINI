@@ -1,4 +1,4 @@
-/* JINI original comparison/deep prompts. Each row has a complete IL core plus individually authored IM/IH continuations and matching translations. */
+/* Original comparison questions. IL core, IM continuation, IH continuation; each bilingual. */
 window.JINI_OPIC_COMPARISON_GROUPS = [
   [
     "movies",
@@ -287,6 +287,296 @@ window.JINI_OPIC_COMPARISON_GROUPS = [
         "은행 앱에서 매달 얼마를 쓰는지 볼 수 있어요. 현금은 지갑에서 돈이 나가는 게 보여 지출을 줄이는 데 도움이 돼요.",
         "Contactless payment is so quick that small purchases can add up without me noticing. To keep that convenience without losing control, I check my transaction history regularly and set a monthly budget.",
         "비접촉 결제는 너무 빨라 작은 지출이 모르는 사이 쌓일 수 있어요. 편리함을 유지하면서 통제력을 잃지 않기 위해 거래 내역을 정기적으로 확인하고 월 예산을 정해요."
+      ]
+    ]
+  ],
+  [
+    "food",
+    "음식",
+    [
+      [
+        "묘사 비교",
+        "Compare eating at home with eating at a restaurant. What do you like about each?",
+        "집에서 식사하는 것과 외식하는 것을 비교하세요. 각각 어떤 점이 좋나요?",
+        "비용과 편리함, 선호 이유를 말하세요.",
+        "eat out: 외식하다|save money: 돈을 아끼다|wash the dishes: 설거지하다",
+        "Cooking at home is cheaper. Eating out is easier when I'm tired.",
+        "집에서 요리하면 더 저렴해요. 피곤할 때는 외식이 더 편해요.",
+        "I cook simple meals on weekdays. On weekends, I enjoy trying dishes that I can't make myself.",
+        "평일에는 간단한 음식을 요리해요. 주말에는 직접 만들기 어려운 음식을 먹어 봐요.",
+        "I also find that eating at home gives me more control over the ingredients. A restaurant is more enjoyable when I'm celebrating something or meeting friends.",
+        "집에서 먹으면 재료를 더 잘 조절할 수 있어요. 축하할 일이 있거나 친구를 만날 때는 식당이 더 즐거워요."
+      ],
+      [
+        "변화",
+        "How have your eating habits changed since you were younger? Tell me what you ate then and what you eat now.",
+        "어렸을 때와 비교해 식습관은 어떻게 변했나요? 과거와 현재 먹는 것을 말하세요.",
+        "과거 음식과 현재 선택 이유를 연결하세요.",
+        "used to eat: 먹곤 했다|balanced meals: 균형 잡힌 식사|cut down on: 줄이다",
+        "I used to eat instant noodles often. Now I try to eat more vegetables.",
+        "예전에는 라면을 자주 먹었어요. 지금은 채소를 더 먹으려고 해요.",
+        "I also prepare lunch at home because it helps me avoid buying snacks. I feel less tired in the afternoon.",
+        "간식을 사 먹지 않도록 집에서 점심도 준비해요. 오후에 덜 피곤해요.",
+        "The biggest change is that I think about how a meal will make me feel later, rather than choosing food only because it tastes good.",
+        "가장 큰 변화는 단지 맛있다는 이유로 음식을 고르기보다 식사 후 기분이 어떨지 생각한다는 거예요."
+      ],
+      [
+        "선호 비교",
+        "Compare a quick meal with a meal that takes a long time to prepare. When do you choose each?",
+        "간단한 식사와 준비 시간이 긴 식사를 비교하고 각각 언제 선택하나요?",
+        "바쁜 날과 여유로운 날의 차이를 설명하세요.",
+        "from scratch: 처음부터 직접|quick meal: 간단한 식사|make time for: 시간을 내다",
+        "I make quick meals when I'm busy. On Sundays, I enjoy cooking something special.",
+        "바쁠 때는 간단한 음식을 만들어요. 일요일에는 특별한 요리를 즐겨요.",
+        "For example, I make sandwiches after work, but I sometimes spend an hour making soup on the weekend.",
+        "예를 들어 퇴근 후 샌드위치를 만들지만 주말에는 가끔 한 시간 동안 국을 끓여요.",
+        "Preparing a meal from scratch can be relaxing when I'm not watching the clock. On workdays, however, convenience matters more than trying a complicated recipe.",
+        "시간에 쫓기지 않을 때 처음부터 요리하는 것은 편안해요. 근무일에는 복잡한 요리법을 시도하기보다 편리함이 더 중요해요."
+      ],
+      [
+        "의견",
+        "Do you think food delivery makes people's lives better? Discuss both the convenience and a disadvantage.",
+        "음식 배달이 사람들의 삶을 개선한다고 생각하나요? 편리함과 단점을 이야기하세요.",
+        "장점과 단점, 균형 잡힌 의견을 제시하세요.",
+        "delivery fee: 배달비|packaging waste: 포장 폐기물|rely on: 의존하다",
+        "Food delivery is convenient. But it can cost more than cooking.",
+        "음식 배달은 편리해요. 하지만 요리하는 것보다 비용이 더 들 수 있어요.",
+        "I order food when I get home late. I try not to do it every day because the delivery fees add up.",
+        "늦게 귀가할 때 음식을 주문해요. 배달비가 쌓이기 때문에 매일 주문하지는 않으려 해요.",
+        "Another concern is the amount of packaging thrown away after a single meal. I think delivery is useful, but picking up food nearby is sometimes a better choice.",
+        "또 다른 걱정은 한 끼 식사 후 버려지는 포장재의 양이에요. 배달은 유용하지만 가끔 근처에서 포장해 오는 편이 더 좋아요."
+      ]
+    ]
+  ],
+  [
+    "exercise",
+    "운동",
+    [
+      [
+        "묘사 비교",
+        "Compare exercising outdoors with working out at a gym. Which environment works better for you?",
+        "야외 운동과 헬스장 운동을 비교하세요. 어느 환경이 더 잘 맞나요?",
+        "날씨·시설·개인 선호",
+        "fresh air: 신선한 공기|exercise equipment: 운동 기구|regardless of the weather: 날씨와 상관없이",
+        "I like walking outside because I enjoy fresh air. A gym is useful on rainy days.",
+        "신선한 공기를 즐겨 밖에서 걷는 걸 좋아해요. 헬스장은 비 오는 날 유용해요.",
+        "At a gym, I can use equipment and follow a regular workout. Outside, I enjoy changing my route.",
+        "헬스장에서는 기구를 쓰고 규칙적으로 운동할 수 있어요. 밖에서는 경로를 바꾸는 재미가 있어요.",
+        "My preference depends on what I want to achieve. For building strength I need equipment, but a walk outdoors often does more to clear my mind.",
+        "선호는 목표에 따라 달라져요. 근력 운동에는 기구가 필요하지만 머리를 식히는 데에는 야외 산책이 더 도움이 될 때가 많아요."
+      ],
+      [
+        "변화",
+        "How has your attitude toward exercise changed over the years? Describe what motivated the change.",
+        "시간이 지나면서 운동에 대한 태도가 어떻게 변했나요? 변화 계기를 설명하세요.",
+        "과거 습관, 계기, 현재 목표",
+        "stay consistent: 꾸준히 하다|set a goal: 목표를 세우다|build a habit: 습관을 만들다",
+        "I didn't exercise much before. Now I walk several times a week.",
+        "예전에는 운동을 많이 하지 않았어요. 지금은 일주일에 몇 번 걸어요.",
+        "I started because I felt tired after sitting all day. Walking became a habit, and now I look forward to it.",
+        "하루 종일 앉아 있으면 피곤해서 시작했어요. 걷기가 습관이 되었고 이제는 기대돼요.",
+        "I used to focus on immediate results and gave up when I didn't see them. Now I care more about consistency and feeling better in everyday life.",
+        "예전에는 즉각적인 결과에 집중해 변화가 없으면 포기했어요. 지금은 꾸준함과 일상에서 더 좋은 컨디션을 중요하게 생각해요."
+      ],
+      [
+        "선호 비교",
+        "Compare exercising alone with exercising with a partner. What are the benefits of each?",
+        "혼자 운동하기와 동반자와 운동하기를 비교하세요. 각각의 장점은 무엇인가요?",
+        "시간 조절과 동기 부여를 비교하세요.",
+        "at my own pace: 내 속도로|encourage each other: 서로 격려하다|accountability: 책임감",
+        "I can exercise whenever I want when I'm alone. A partner makes exercise more fun.",
+        "혼자면 원할 때 운동할 수 있어요. 동반자가 있으면 운동이 더 재미있어요.",
+        "My friend encourages me when I feel lazy. However, our schedules don't always match, so I also exercise by myself.",
+        "친구는 제가 게으름을 피울 때 격려해 줘요. 하지만 일정이 항상 맞지는 않아 혼자 운동도 해요.",
+        "I think a partner is especially helpful when learning a new activity, while exercising alone gives me the flexibility to adapt the workout to how I feel that day.",
+        "새 활동을 배울 때 동반자가 특히 도움이 되고 혼자 운동하면 그날 컨디션에 맞춰 운동을 조절할 수 있어요."
+      ],
+      [
+        "의견",
+        "Is a short daily workout better than a long workout once a week? Explain your opinion.",
+        "매일 짧게 운동하는 것과 일주일에 한 번 길게 운동하는 것 중 무엇이 더 좋다고 생각하나요?",
+        "지속 가능성과 생활 패턴을 설명하세요.",
+        "fit into my schedule: 일정에 맞추다|overdo it: 무리하다|regularly: 규칙적으로",
+        "I prefer short workouts every day. They are easier to fit into my schedule.",
+        "매일 짧게 운동하는 것을 선호해요. 일정에 맞추기 더 쉬워요.",
+        "I usually walk for twenty minutes after dinner. When I try to exercise for a long time on Sunday, I sometimes feel too tired.",
+        "보통 저녁 식사 후 20분 걸어요. 일요일에 오래 운동하려 하면 가끔 너무 피곤해요.",
+        "For me, the best routine is one I can maintain for months. I still enjoy longer activities occasionally, but I don't want them to replace my everyday habits.",
+        "제게 최고의 운동은 몇 달간 유지할 수 있는 습관이에요. 가끔 긴 운동도 즐기지만 일상적인 습관을 대신하게 하고 싶지는 않아요."
+      ]
+    ]
+  ],
+  [
+    "friends",
+    "친구",
+    [
+      [
+        "변화",
+        "How has the way you keep in touch with friends changed since you were in school?",
+        "학생 때와 비교해 친구들과 연락하는 방식이 어떻게 바뀌었나요?",
+        "연락 방법·만남 빈도·이유",
+        "keep in touch: 연락을 유지하다|group chat: 단체 채팅|make plans: 약속을 잡다",
+        "At school, I saw my friends every day. Now we mostly text each other.",
+        "학교에서는 친구를 매일 봤어요. 지금은 주로 문자해요.",
+        "We have a group chat and arrange dinner when everyone is free. It's harder to meet because we all work.",
+        "단체 채팅방에서 모두 시간이 될 때 저녁 약속을 잡아요. 모두 일해서 만나기 더 어려워요.",
+        "Although we meet less often, I think our conversations have become more meaningful because we make a conscious effort to stay connected.",
+        "만남은 줄었지만 의식적으로 연락을 유지하려 노력해서 대화가 더 의미 있어졌다고 생각해요."
+      ],
+      [
+        "선호 비교",
+        "Compare meeting a friend in person with talking by video call. When is each more useful?",
+        "친구와 직접 만나는 것과 영상 통화하는 것을 비교하세요. 각각 언제 유용한가요?",
+        "거리·시간·대화의 질",
+        "face to face: 직접 대면하여|long-distance: 장거리의|catch up: 근황을 나누다",
+        "Meeting in person feels more natural. Video calls are convenient when my friend lives far away.",
+        "직접 만나는 게 더 자연스러워요. 친구가 멀리 살 때 영상 통화는 편리해요.",
+        "I use video calls with friends who live in another city. When we have something important to discuss, I prefer to meet over coffee.",
+        "다른 도시에 사는 친구와 영상 통화를 해요. 중요한 이야기가 있을 때는 커피를 마시며 만나고 싶어요.",
+        "Technology helps me maintain relationships that might otherwise fade, but it doesn't fully replace sharing an activity or noticing someone's body language in person.",
+        "기술은 그렇지 않았다면 소원해질 관계를 유지해 주지만 함께 활동하거나 직접 몸짓을 알아차리는 것을 완전히 대신하지는 못해요."
+      ],
+      [
+        "묘사 비교",
+        "Compare a small gathering with a large party. What do you enjoy about each kind of event?",
+        "소규모 모임과 큰 파티를 비교하세요. 각각 어떤 점을 즐기나요?",
+        "분위기·대화·선호",
+        "small gathering: 소규모 모임|meet new people: 새로운 사람을 만나다|lively atmosphere: 활기찬 분위기",
+        "Small gatherings are quiet and comfortable. Large parties are exciting.",
+        "작은 모임은 조용하고 편해요. 큰 파티는 신나요.",
+        "At a small gathering, I can talk with everyone. At a big party, I enjoy meeting new people, but it can be noisy.",
+        "작은 모임에서는 모두와 이야기할 수 있어요. 큰 파티에서는 새 사람을 만나지만 시끄러울 수 있어요.",
+        "I tend to choose a small dinner when I want to reconnect with old friends. For special occasions, a larger event creates a sense of celebration that a quiet meeting cannot offer.",
+        "오랜 친구와 다시 가까워지고 싶으면 작은 저녁 모임을 선택해요. 특별한 날에는 큰 행사가 조용한 만남에서는 얻기 어려운 축제 분위기를 만들어 줘요."
+      ],
+      [
+        "의견",
+        "Do you think it is more important to have many friends or a few close friends? Give reasons and an example.",
+        "친구가 많은 것과 친한 친구가 몇 명 있는 것 중 무엇이 더 중요하다고 생각하나요? 이유와 사례를 말하세요.",
+        "관계의 깊이와 넓이를 설명하세요.",
+        "count on: 의지하다|close friendship: 친밀한 우정|share interests: 관심사를 공유하다",
+        "I prefer having a few close friends. I can talk to them about my problems.",
+        "친한 친구 몇 명이 있는 것을 선호해요. 고민을 이야기할 수 있어요.",
+        "When I had a difficult week, a close friend called me and listened. I think that kind of support is more important than knowing many people.",
+        "힘든 한 주를 보냈을 때 친한 친구가 전화해 들어 줬어요. 그런 지원이 많은 사람을 아는 것보다 중요해요.",
+        "At the same time, meeting new people can broaden my perspective and introduce me to different interests. I value close friendships most, but I still try to be open to new connections.",
+        "동시에 새로운 사람을 만나면 관점이 넓어지고 다른 관심사를 접할 수 있어요. 친밀한 우정을 가장 중요하게 생각하지만 새 관계에도 마음을 열려고 해요."
+      ]
+    ]
+  ],
+  [
+    "work",
+    "직장",
+    [
+      [
+        "묘사 비교",
+        "Compare working from home with working in an office. What are the advantages and disadvantages of each?",
+        "재택근무와 사무실 근무를 비교하세요. 각각의 장단점은 무엇인가요?",
+        "통근·협업·집중 환경",
+        "commute: 출퇴근하다|work remotely: 원격으로 근무하다|face-to-face discussion: 대면 대화",
+        "Working at home saves time. In an office, I can talk to my coworkers easily.",
+        "재택근무는 시간을 아껴요. 사무실에서는 동료와 쉽게 이야기할 수 있어요.",
+        "I can concentrate on writing at home, but I prefer the office when I need to discuss a project with my team.",
+        "집에서는 글쓰기에 집중할 수 있지만 팀과 프로젝트를 논의할 때는 사무실을 선호해요.",
+        "A mixture of the two arrangements would suit me best. The main challenge is making sure everyone receives the same information, regardless of where they are working.",
+        "두 방식을 섞는 것이 제게 가장 잘 맞아요. 핵심 어려움은 어디에서 일하든 모두 같은 정보를 받도록 하는 것이에요."
+      ],
+      [
+        "변화",
+        "How has the use of technology at work changed in recent years? Give an example of a task that is different now.",
+        "최근 직장에서 기술 사용이 어떻게 변했나요? 달라진 업무 사례를 들어 주세요.",
+        "과거 업무 방식과 현재 도구 비교",
+        "paperwork: 서류 작업|shared document: 공유 문서|automate repetitive tasks: 반복 작업을 자동화하다",
+        "We used to print many documents. Now we share files online.",
+        "예전에는 많은 문서를 인쇄했어요. 지금은 온라인으로 파일을 공유해요.",
+        "My team can edit the same document and leave comments. It saves time because we don't need to send many emails.",
+        "팀이 같은 문서를 편집하고 댓글을 남길 수 있어요. 이메일을 많이 보내지 않아도 돼 시간을 아껴요.",
+        "One difficulty is that people sometimes miss important updates among many notifications. We've started using clear file names and keeping decisions in one place to reduce confusion.",
+        "한 가지 어려움은 많은 알림 속에서 중요한 업데이트를 놓칠 수 있다는 거예요. 혼란을 줄이기 위해 명확한 파일명을 쓰고 결정을 한 곳에 정리하기 시작했어요."
+      ],
+      [
+        "선호 비교",
+        "Compare working on a task independently with working as part of a team. Which do you prefer for different tasks?",
+        "혼자 업무하기와 팀으로 업무하기를 비교하세요. 업무에 따라 어떤 방식을 선호하나요?",
+        "집중 작업과 협업의 차이",
+        "work independently: 독립적으로 일하다|brainstorm: 아이디어를 모으다|divide tasks: 업무를 나누다",
+        "I like working alone when I need to focus. A team helps when a project is big.",
+        "집중해야 할 때 혼자 일하는 걸 좋아해요. 큰 프로젝트는 팀이 도움이 돼요.",
+        "For reports, I prefer to write a first draft by myself. Then I ask coworkers for feedback and improve it.",
+        "보고서는 초안을 혼자 쓰고 싶어요. 그다음 동료에게 의견을 받아 개선해요.",
+        "A team can produce more creative ideas, provided people have clearly defined responsibilities. Without that structure, meetings can consume more time than the actual work.",
+        "책임이 명확하면 팀은 더 창의적인 아이디어를 낼 수 있어요. 그런 구조가 없으면 회의가 실제 업무보다 더 많은 시간을 잡아먹을 수 있어요."
+      ],
+      [
+        "의견",
+        "What matters more in a job: a high salary or a good work-life balance? Explain your opinion.",
+        "직장에서 높은 급여와 좋은 일과 삶의 균형 중 무엇이 더 중요한가요? 의견을 설명하세요.",
+        "현재 기준과 구체적 이유",
+        "work-life balance: 일과 삶의 균형|financial security: 경제적 안정|free time: 여유 시간",
+        "A good salary is important, but I also need free time. I prefer a balanced life.",
+        "좋은 급여도 중요하지만 여유 시간도 필요해요. 균형 잡힌 삶을 선호해요.",
+        "If I work late every day, I don't have time to exercise or see friends. I want enough money to live comfortably without losing all my evenings.",
+        "매일 늦게 일하면 운동하거나 친구를 만날 시간이 없어요. 저녁 시간을 모두 잃지 않고 편하게 살 정도의 돈을 원해요.",
+        "My priorities could change if I had a specific financial goal, but over the long term, I believe a sustainable workload helps people perform better and enjoy life outside work.",
+        "특정 경제적 목표가 있다면 우선순위가 바뀔 수 있지만 장기적으로 지속 가능한 업무량이 업무 성과와 직장 밖 삶을 즐기는 데 도움이 된다고 생각해요."
+      ]
+    ]
+  ],
+  [
+    "vacation",
+    "집에서 보내는 휴가",
+    [
+      [
+        "묘사 비교",
+        "Compare spending your vacation at home with traveling somewhere. What do you enjoy about each?",
+        "집에서 휴가 보내기와 여행 가기를 비교하세요. 각각 어떤 점을 즐기나요?",
+        "휴식·비용·새로운 경험",
+        "staycation: 집에서 보내는 휴가|explore new places: 새로운 곳을 탐험하다|avoid crowds: 인파를 피하다",
+        "At home, I can sleep and relax. Traveling is fun because I see new places.",
+        "집에서는 잠을 자고 쉴 수 있어요. 여행은 새 장소를 봐서 재미있어요.",
+        "I stay home when I'm tired from work. When I have several days off, I like going to another city and trying local food.",
+        "업무로 지쳤을 때는 집에 있어요. 며칠 쉴 때는 다른 도시에 가서 지역 음식을 먹는 것을 좋아해요.",
+        "I sometimes combine both approaches by taking a short trip and leaving the final day for resting at home. That way I don't return to work feeling exhausted.",
+        "가끔 짧은 여행 후 마지막 날은 집에서 쉬는 두 방식을 결합해요. 그러면 지친 채 출근하지 않아요."
+      ],
+      [
+        "변화",
+        "How has the way you spend your days off changed as you have grown older?",
+        "나이가 들면서 쉬는 날을 보내는 방식은 어떻게 달라졌나요?",
+        "예전 활동과 현재 휴식 비교",
+        "packed schedule: 빡빡한 일정|slow down: 속도를 늦추다|recharge: 재충전하다",
+        "I used to go out all day on my days off. Now I enjoy staying home more.",
+        "예전에는 쉬는 날 하루 종일 밖에 나갔어요. 지금은 집에 있는 걸 더 즐겨요.",
+        "I still meet friends, but I leave some time to read or take a walk. A quiet day helps me prepare for work.",
+        "여전히 친구를 만나지만 독서나 산책할 시간도 남겨 둬요. 조용한 하루는 업무 준비에 도움이 돼요.",
+        "I used to feel that an unplanned day was wasted. I've come to appreciate that genuine rest can be just as valuable as filling my calendar with activities.",
+        "예전에는 계획 없는 날을 낭비라고 생각했어요. 진짜 휴식도 일정표를 활동으로 채우는 것만큼 가치 있다는 걸 알게 됐어요."
+      ],
+      [
+        "선호 비교",
+        "Compare spending a day off alone with spending it with friends or family. Which do you choose in different situations?",
+        "쉬는 날 혼자 보내는 것과 친구 또는 가족과 보내는 것을 비교하세요. 상황에 따라 무엇을 선택하나요?",
+        "혼자만의 시간과 교류의 장점",
+        "have time to myself: 혼자만의 시간을 갖다|spend quality time: 좋은 시간을 보내다|feel refreshed: 상쾌하다",
+        "I like being alone when I'm tired. I meet family when I have more energy.",
+        "피곤할 때 혼자 있는 걸 좋아해요. 기운이 더 있을 때 가족을 만나요.",
+        "When I'm alone, I can wake up late and do whatever I want. Spending time with my family makes me feel connected.",
+        "혼자라면 늦게 일어나 원하는 일을 할 수 있어요. 가족과 보내면 유대감을 느껴요.",
+        "After a busy week of interacting with people at work, I often need a quiet morning to recharge. Later in the day, I enjoy sharing a meal with someone close to me.",
+        "직장에서 사람들과 소통하는 바쁜 한 주 뒤에는 재충전할 조용한 아침이 필요할 때가 많아요. 오후에는 가까운 사람과 식사를 즐겨요."
+      ],
+      [
+        "의견",
+        "Do you think people should plan activities for every day of a vacation? Explain your view.",
+        "휴가의 매일 활동을 계획해야 한다고 생각하나요? 의견을 설명하세요.",
+        "계획의 장점과 여유의 필요성",
+        "leave time open: 시간을 비워 두다|feel rushed: 쫓기는 기분이 들다|make the most of: 최대한 활용하다",
+        "I don't think every day needs a plan. I like having free time on vacation.",
+        "매일 계획이 필요하다고 생각하지 않아요. 휴가에는 자유 시간을 좋아해요.",
+        "I plan one activity and decide the rest later. That way, I don't feel rushed when I wake up late or change my mind.",
+        "활동 하나를 계획하고 나머지는 나중에 결정해요. 늦잠을 자거나 마음이 바뀌어도 쫓기는 기분이 들지 않아요.",
+        "Planning can be useful for popular attractions that require reservations, but leaving open time allows unexpected experiences. For me, that balance makes a vacation feel like a real break.",
+        "예약이 필요한 인기 명소에는 계획이 유용하지만 여유 시간을 남기면 예상치 못한 경험을 할 수 있어요. 제게 그 균형은 휴가를 진정한 휴식으로 만들어 줘요."
       ]
     ]
   ]
