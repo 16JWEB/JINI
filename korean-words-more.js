@@ -310,7 +310,7 @@
     }));
   }, []);
   const rows = rowEntries.map(function (entry) { return entry.row; });
-  // Individually written Korean examples and Vietnamese translations (batches 01–05).
+  // Individually written Korean examples and Vietnamese translations (batches 01–06).
   const curatedExamples = {
     "사원": ["우리 회사에 새로운 사원이 들어왔어요.","Công ty chúng tôi có nhân viên mới."],
     "동료": ["점심시간에 동료와 함께 식당에 갔어요.","Giờ nghỉ trưa, tôi đi ăn ở nhà hàng cùng đồng nghiệp."],
@@ -565,7 +565,58 @@
     "스캐너": ["종이로 된 계약서를 스캐너로 읽어 파일로 저장했어요.","Tôi dùng máy quét để số hóa bản hợp đồng giấy rồi lưu thành tệp."],
     "파일": ["중요한 파일을 실수로 삭제하지 않도록 조심하세요.","Hãy cẩn thận để không vô tình xóa những tệp quan trọng."],
     "폴더": ["여행 사진을 날짜별로 폴더에 정리했어요.","Tôi sắp xếp ảnh du lịch vào các thư mục theo ngày."],
-    "첨부파일": ["이메일을 보내기 전에 첨부파일이 맞는지 확인했어요.","Trước khi gửi email, tôi kiểm tra xem tệp đính kèm có đúng không."]
+    "첨부파일": ["이메일을 보내기 전에 첨부파일이 맞는지 확인했어요.","Trước khi gửi email, tôi kiểm tra xem tệp đính kèm có đúng không."],
+    // Batch 06: digital services and community life.
+    "계정": ["새 휴대폰에서 기존 계정으로 로그인했어요.","Tôi đã đăng nhập bằng tài khoản cũ trên điện thoại mới."],
+    "사용자명": ["로그인 화면에 사용자명과 비밀번호를 입력하세요.","Hãy nhập tên người dùng và mật khẩu trên màn hình đăng nhập."],
+    "인증": ["본인 인증을 위해 문자로 받은 번호를 입력했어요.","Tôi nhập mã nhận được qua tin nhắn để xác thực danh tính."],
+    "알림": ["수업 중에는 휴대폰 알림을 꺼 두는 편이에요.","Trong giờ học, tôi thường tắt thông báo trên điện thoại."],
+    "앱": ["버스 도착 시간을 알려 주는 앱을 설치했어요.","Tôi đã cài ứng dụng thông báo giờ xe buýt đến."],
+    "소프트웨어": ["사진을 편집할 수 있는 무료 소프트웨어를 찾고 있어요.","Tôi đang tìm phần mềm miễn phí để chỉnh sửa ảnh."],
+    "업데이트": ["업데이트가 끝나면 컴퓨터를 다시 시작해 주세요.","Vui lòng khởi động lại máy tính sau khi cập nhật xong."],
+    "다운로드": ["인터넷이 느려서 파일을 다운로드하는 데 오래 걸렸어요.","Mạng chậm nên tôi mất nhiều thời gian để tải tệp xuống."],
+    "업로드": ["여행 사진을 가족과 공유하려고 업로드했어요.","Tôi đã tải ảnh du lịch lên để chia sẻ với gia đình."],
+    "연결": ["블루투스 연결이 끊겨서 이어폰에서 소리가 나지 않아요.","Kết nối Bluetooth bị ngắt nên tai nghe không phát ra âm thanh."],
+    "와이파이": ["이 카페에서는 와이파이를 무료로 사용할 수 있어요.","Ở quán cà phê này, bạn có thể sử dụng Wi-Fi miễn phí."],
+    "데이터": ["휴대폰을 바꾸기 전에 중요한 데이터를 백업했어요.","Tôi đã sao lưu dữ liệu quan trọng trước khi đổi điện thoại."],
+    "저장공간": ["사진이 너무 많아서 휴대폰의 저장공간이 부족해요.","Điện thoại có quá nhiều ảnh nên không đủ dung lượng lưu trữ."],
+    "검색어": ["원하는 정보가 나오지 않으면 검색어를 바꿔 보세요.","Nếu không tìm được thông tin mong muốn, hãy thử đổi từ khóa tìm kiếm."],
+    "웹사이트": ["자세한 신청 방법은 학교 웹사이트에서 확인할 수 있어요.","Bạn có thể xem cách đăng ký chi tiết trên trang web của trường."],
+    "댓글": ["친구가 올린 사진에 축하 댓글을 남겼어요.","Tôi để lại bình luận chúc mừng dưới bức ảnh bạn mình đăng."],
+    "게시물": ["이 게시물은 친구들에게만 공개하고 싶어요.","Tôi chỉ muốn cho bạn bè xem bài đăng này."],
+    "구독": ["한국어를 배우려고 교육 채널을 구독했어요.","Tôi đã đăng ký theo dõi một kênh giáo dục để học tiếng Hàn."],
+    "방송": ["오늘 저녁에 축구 경기 생방송을 볼 거예요.","Tối nay tôi sẽ xem chương trình truyền hình trực tiếp trận bóng đá."],
+    "영상": ["이 영상에는 한국어 자막이 있어요.","Video này có phụ đề tiếng Hàn."],
+    "주민": ["아파트 주민들이 함께 주변을 청소했어요.","Các cư dân chung cư đã cùng nhau dọn dẹp khu vực xung quanh."],
+    "이웃": ["옆집에 새로 이사 온 이웃에게 인사를 했어요.","Tôi đã chào người hàng xóm mới chuyển đến nhà bên cạnh."],
+    "시민": ["많은 시민이 주말에 시내 공원을 찾았어요.","Nhiều người dân đến công viên trong thành phố vào cuối tuần."],
+    "지역": ["이 지역은 대중교통이 편리하고 식당도 많아요.","Khu vực này có giao thông công cộng thuận tiện và nhiều nhà hàng."],
+    "동네": ["퇴근하고 동네를 한 바퀴 산책했어요.","Sau khi tan làm, tôi đi dạo một vòng quanh khu phố."],
+    "행정": ["외국인에게 필요한 행정 절차를 안내해 주는 곳이 있어요.","Có nơi hướng dẫn các thủ tục hành chính cần thiết cho người nước ngoài."],
+    "민원": ["밤마다 소음이 심해서 구청에 민원을 넣었어요.","Vì tiếng ồn lớn mỗi đêm nên tôi đã gửi phản ánh đến văn phòng quận."],
+    "구청": ["여권을 신청하러 가까운 구청에 갔어요.","Tôi đến văn phòng quận gần nhà để xin cấp hộ chiếu."],
+    "시청": ["시청 앞 광장에서 지역 축제가 열렸어요.","Lễ hội địa phương được tổ chức tại quảng trường trước tòa thị chính."],
+    "주민센터": ["이사한 뒤 전입신고를 하러 주민센터에 갔어요.","Sau khi chuyển nhà, tôi đến trung tâm hành chính phường để khai báo nơi ở mới."],
+    "복지": ["이 기관은 노인 복지 프로그램을 운영하고 있어요.","Cơ quan này đang triển khai chương trình phúc lợi dành cho người cao tuổi."],
+    "지원금": ["지원금을 신청하려면 어떤 서류가 필요한지 알아봤어요.","Tôi tìm hiểu xem cần những giấy tờ gì để xin tiền trợ cấp."],
+    "보험": ["병원에 가기 전에 보험 적용 여부를 확인했어요.","Trước khi đến bệnh viện, tôi kiểm tra xem bảo hiểm có chi trả hay không."],
+    "세금": ["물건을 살 때 가격에 세금이 포함되어 있는지 확인하세요.","Khi mua hàng, hãy kiểm tra xem giá đã bao gồm thuế chưa."],
+    "법률": ["계약 문제로 전문가에게 법률 상담을 받았어요.","Tôi đã được chuyên gia tư vấn pháp luật về vấn đề hợp đồng."],
+    "규칙": ["도서관에서는 조용히 해야 한다는 규칙이 있어요.","Thư viện có quy định phải giữ yên lặng."],
+    "안전": ["공사장에서는 안전을 위해 헬멧을 써야 해요.","Ở công trường, phải đội mũ bảo hộ để đảm bảo an toàn."],
+    "위험": ["비가 많이 오는 날에는 미끄러질 위험이 있어요.","Vào những ngày mưa lớn, có nguy cơ bị trượt ngã."],
+    "사고": ["앞에서 교통사고가 나서 버스가 늦게 도착했어요.","Vì có tai nạn giao thông ở phía trước nên xe buýt đến muộn."],
+    "신고": ["길에서 지갑을 주워 경찰에 신고했어요.","Tôi nhặt được ví trên đường và trình báo với cảnh sát."],
+    "구조": ["구조 대원들이 물에 빠진 사람을 구했어요.","Các nhân viên cứu hộ đã cứu người bị rơi xuống nước."],
+    "대피": ["화재 경보가 울리자 사람들이 건물 밖으로 대피했어요.","Khi chuông báo cháy vang lên, mọi người sơ tán ra ngoài tòa nhà."],
+    "소방": ["학교에서 소방 안전 교육을 받았어요.","Tôi đã được học về an toàn phòng cháy chữa cháy tại trường."],
+    "접수": ["병원에 도착하면 먼저 접수를 하세요.","Khi đến bệnh viện, hãy đăng ký khám trước."],
+    "안내": ["직원이 처음 방문한 손님에게 이용 방법을 안내했어요.","Nhân viên hướng dẫn cách sử dụng dịch vụ cho khách lần đầu đến."],
+    "문의": ["예약을 변경할 수 있는지 호텔에 문의했어요.","Tôi hỏi khách sạn xem có thể đổi lịch đặt phòng không."],
+    "운영": ["이 수영장은 주말에도 정상적으로 운영돼요.","Hồ bơi này vẫn hoạt động bình thường vào cuối tuần."],
+    "영업시간": ["가게에 가기 전에 영업시간을 확인했어요.","Tôi kiểm tra giờ mở cửa trước khi đến cửa hàng."],
+    "시설": ["이 공원에는 어린이들이 놀 수 있는 시설이 잘 갖춰져 있어요.","Công viên này có đầy đủ cơ sở vui chơi cho trẻ em."],
+    "분실물": ["지하철에서 가방을 잃어버려 분실물 센터에 연락했어요.","Tôi làm mất túi trên tàu điện ngầm nên đã liên hệ với trung tâm đồ thất lạc."]
   };
   const exampleTemplates = [
     [
