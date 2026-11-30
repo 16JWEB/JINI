@@ -815,5 +815,141 @@ window.JINI_OPIC_UNEXPECTED_GROUPS = [
         "업무를 더 빠르게 만들어 주는 디지털 서비스를 지지하지만 기업이 필요한 기기를 이용할 수 없는 사람들도 고려해야 해요. 대안을 제공하는 것이 기술을 거부한다는 뜻은 아니에요. 더 다양한 고객이 이용할 수 있는 서비스를 설계한다는 뜻이에요."
       ]
     ]
+  ],
+  [
+    "holidays",
+    "명절",
+    [
+      [
+        "묘사",
+        "I'd like to ask you about a traditional holiday in your country. When is it celebrated, and what do people usually do on that day?",
+        "당신의 나라에 있는 전통 명절에 대해 묻고 싶습니다. 언제 기념하며 사람들은 보통 그날 무엇을 하나요?",
+        "명절 이름과 시기, 대표적인 활동과 의미를 설명하세요.",
+        "Lunar New Year: 음력 설날|bow to elders: 어른께 절하다|rice cake soup: 떡국",
+        "In Korea, we celebrate Seollal, the Lunar New Year. Many families get together and eat rice cake soup. Children often bow to their elders.",
+        "한국에서는 음력 새해인 설날을 기념해요. 많은 가족이 모여 떡국을 먹어요. 아이들은 흔히 어른께 세배를 해요.",
+        "In my family, we usually visit my grandparents and wish them a happy new year. We also spend some time talking about our plans for the coming year.",
+        "우리 가족은 보통 조부모님을 찾아뵙고 새해 인사를 드려요. 다가오는 해의 계획에 대해 이야기도 나눠요.",
+        "The exact customs vary from family to family, but for me, Seollal is an opportunity to reconnect with relatives I rarely see. It feels like a fresh start, especially when everyone shares their hopes for the year ahead.",
+        "구체적인 풍습은 가족마다 다르지만 저에게 설날은 자주 만나지 못하는 친척들과 다시 가까워질 기회예요. 특히 모두가 새해의 소망을 나눌 때 새로운 시작처럼 느껴져요."
+      ],
+      [
+        "일상",
+        "Tell me how your family usually prepares for Chuseok or another major holiday. What do you do before the celebration begins?",
+        "가족이 추석이나 다른 큰 명절을 보통 어떻게 준비하는지 말해 주세요. 명절 행사가 시작되기 전에 무엇을 하나요?",
+        "명절 전 장보기, 집 정리, 음식 준비와 역할 분담을 순서대로 설명하세요.",
+        "buy ingredients: 식재료를 사다|prepare food: 음식을 준비하다|divide up the work: 일을 나누다",
+        "Before Chuseok, my family buys ingredients and cleans the house. I help prepare food with my parents. We get most things ready the day before.",
+        "추석 전에는 가족이 식재료를 사고 집을 청소해요. 부모님과 음식 준비를 도와요. 대부분의 일을 전날에 마쳐요.",
+        "We make a list of the dishes we need so that we don't buy too much. My brother sets the table while I help wash vegetables and put things away.",
+        "너무 많이 사지 않도록 필요한 음식 목록을 만들어요. 형제는 식탁을 차리고 저는 채소를 씻고 물건을 정리하는 일을 도와요.",
+        "In the past, one person used to handle most of the preparation, which could be tiring. These days, we try to divide up the work more evenly so that everyone can enjoy the holiday instead of spending the entire day in the kitchen.",
+        "예전에는 한 사람이 준비 대부분을 맡아서 힘들 수 있었어요. 요즘에는 모두가 하루 종일 주방에서 보내지 않고 명절을 즐기도록 일을 더 고르게 나누려고 해요."
+      ],
+      [
+        "과거 경험",
+        "Think back to a holiday celebration you remember especially well from your childhood. Where did you spend it, and what made it special?",
+        "어린 시절 특히 잘 기억나는 명절을 떠올려 보세요. 어디에서 보냈고 무엇이 특별했나요?",
+        "장소, 함께한 사람, 구체적인 놀이와 기억에 남는 이유를 말하세요.",
+        "relatives: 친척들|play traditional games: 전통 놀이를 하다|look back on: ~을 돌이켜보다",
+        "When I was a child, I spent Seollal at my grandparents' house. My cousins and I played traditional games. I was happy because we could spend the whole day together.",
+        "어렸을 때 할머니 댁에서 설날을 보냈어요. 사촌들과 전통 놀이를 했어요. 하루 종일 함께할 수 있어서 기뻤어요.",
+        "I remember playing yutnori on the living room floor while the adults watched and laughed. We were so excited that we forgot about the snacks waiting on the table.",
+        "어른들이 보고 웃는 동안 거실 바닥에서 윷놀이를 했던 기억이 나요. 너무 신나서 식탁에 놓인 간식도 잊었어요.",
+        "When I look back on that day, what stands out isn't the game itself but the feeling of having everyone in the same room. We live farther apart now, which makes those simple childhood memories especially meaningful to me.",
+        "그날을 돌이켜보면 놀이 자체보다 모두가 같은 공간에 있던 느낌이 인상 깊어요. 이제는 서로 더 멀리 살기 때문에 어린 시절의 소박한 기억이 특히 의미 있게 느껴져요."
+      ],
+      [
+        "묘사",
+        "Many holidays are associated with special foods. Choose one traditional holiday dish, describe it, and explain why people eat it on that occasion.",
+        "많은 명절에는 특별한 음식이 있습니다. 전통 명절 음식 하나를 골라 묘사하고 그날 사람들이 왜 먹는지 설명하세요.",
+        "음식의 모양, 재료, 맛과 명절에서의 의미를 말하세요.",
+        "half-moon shape: 반달 모양|rice dough: 쌀 반죽|sweet filling: 달콤한 소",
+        "We often eat songpyeon during Chuseok. It is a small rice cake with a half-moon shape. It can have a sweet filling, and people share it as a traditional holiday food.",
+        "추석에는 송편을 자주 먹어요. 반달 모양의 작은 떡이에요. 달콤한 소가 들어갈 수 있고 사람들은 전통 명절 음식으로 나눠 먹어요.",
+        "My favorite kind has a sesame filling. The rice dough is soft and a little chewy, and I like eating it with my family after a meal.",
+        "제가 가장 좋아하는 것은 깨소가 들어간 송편이에요. 쌀 반죽은 부드럽고 조금 쫄깃하며 가족과 식사 후 함께 먹는 것을 좋아해요.",
+        "Chuseok is associated with giving thanks for the harvest, and songpyeon is one of its best-known foods. Even when we buy it from a store rather than making it ourselves, having it on the table gives the meal a festive feeling.",
+        "추석은 수확에 대한 감사와 관련된 명절이고 송편은 가장 잘 알려진 음식 중 하나예요. 직접 만들지 않고 가게에서 사더라도 식탁에 송편이 있으면 명절 분위기가 나요."
+      ],
+      [
+        "변화",
+        "How have your family's holiday traditions changed over the years? Compare the way you celebrated in the past with the way you celebrate now.",
+        "시간이 지나면서 가족의 명절 풍습은 어떻게 바뀌었나요? 예전과 지금의 명절 보내는 방식을 비교하세요.",
+        "과거와 현재의 모임 규모, 음식 준비, 변화 이유를 설명하세요.",
+        "get together: 모이다|keep things simple: 간소하게 하다|carry on a tradition: 전통을 이어가다",
+        "We used to get together with many relatives for several days. Now we usually meet in a smaller group. We keep things simple because everyone is busy.",
+        "예전에는 많은 친척과 며칠 동안 모였어요. 지금은 보통 더 작은 규모로 만나요. 모두 바쁘기 때문에 간소하게 보내요.",
+        "We used to make almost all the food at home, but now we sometimes buy prepared dishes and share the cost. That gives us more time to talk and relax together.",
+        "예전에는 거의 모든 음식을 집에서 만들었지만 이제는 가끔 완성된 음식을 사서 비용을 나눠요. 덕분에 함께 이야기하고 쉴 시간이 더 생겨요.",
+        "Although the celebration looks different now, I don't feel that we have lost its main purpose. We can carry on a tradition without repeating every detail, as long as we still make an effort to spend meaningful time with one another.",
+        "지금은 명절의 모습이 달라졌지만 본래의 목적을 잃었다고 생각하지 않아요. 서로 의미 있는 시간을 보내려고 노력한다면 모든 세부 풍습을 그대로 반복하지 않고도 전통을 이어갈 수 있어요."
+      ],
+      [
+        "비교",
+        "Compare spending a major holiday with a large extended family and celebrating it with just a few close family members. What do you enjoy about each?",
+        "큰 명절을 많은 친척과 보내는 것과 가까운 가족 몇 명과 보내는 것을 비교하세요. 각각 어떤 점을 즐기나요?",
+        "모임 분위기, 대화, 준비 부담과 선호를 비교하세요.",
+        "extended family: 확대 가족·친척들|catch up with: ~와 근황을 나누다|less pressure: 부담이 덜함",
+        "A large family gathering is lively, and I can meet many relatives. A small celebration is quieter and easier to prepare. I enjoy both in different ways.",
+        "큰 가족 모임은 활기차고 많은 친척을 만날 수 있어요. 작은 모임은 더 조용하고 준비하기 쉬워요. 둘 다 서로 다른 방식으로 즐겨요.",
+        "At a big gathering, I can catch up with cousins I haven't seen for months. With a smaller group, I have more time for longer conversations and feel less pressure to help with a large meal.",
+        "큰 모임에서는 몇 달 동안 못 본 사촌들과 근황을 나눌 수 있어요. 작은 모임에서는 오래 대화할 시간이 더 많고 많은 음식 준비를 도와야 한다는 부담이 덜해요.",
+        "For me, the best size depends on how much time everyone has and how far they need to travel. I would rather have a relaxed gathering that people genuinely enjoy than a large event that leaves the hosts exhausted.",
+        "저에게 가장 좋은 모임 규모는 모두가 얼마나 시간이 있고 얼마나 멀리 이동해야 하는지에 따라 달라져요. 주최자가 지치는 큰 행사보다는 사람들이 진정으로 즐기는 편안한 모임이 좋아요."
+      ],
+      [
+        "문제 해결",
+        "Imagine that holiday traffic is much heavier than you expected and you will arrive late for a family meal. How would you handle the situation?",
+        "명절 교통량이 예상보다 훨씬 많아 가족 식사에 늦게 도착할 것이라고 상상해 보세요. 어떻게 대처하겠나요?",
+        "안전한 상황에서 연락하고 도착 예상 시각과 식사 대안을 설명하세요.",
+        "heavy traffic: 심한 교통 체증|let my family know: 가족에게 알리다|arrive later than expected: 예상보다 늦게 도착하다",
+        "I would let my family know when it was safe to contact them. I would explain that there was heavy traffic and ask them to start eating without me.",
+        "안전하게 연락할 수 있을 때 가족에게 알릴 거예요. 교통 체증이 심하다고 설명하고 저 없이 먼저 식사하라고 할 거예요.",
+        "I would check my estimated arrival time during a safe stop and send an update. If I was going to be very late, I would suggest meeting everyone after the meal.",
+        "안전하게 정차한 동안 예상 도착 시간을 확인하고 변경된 상황을 알려 줄 거예요. 많이 늦을 것 같다면 식사 후에 모두를 만나는 것을 제안할 거예요.",
+        "I wouldn't try to make up for lost time by driving faster. The important thing would be to arrive safely and keep my family informed. For the next holiday, I would consider leaving earlier or traveling outside the busiest period.",
+        "늦어진 시간을 만회하려고 더 빨리 운전하지는 않을 거예요. 중요한 건 안전하게 도착하고 가족에게 상황을 계속 알리는 거예요. 다음 명절에는 더 일찍 출발하거나 가장 붐비는 시간대를 피해 이동하는 것을 고려할 거예요."
+      ],
+      [
+        "과거 경험",
+        "Tell me about a holiday when you did something different from your usual tradition. What did you decide to do, and how did you feel about the change?",
+        "평소 명절 풍습과 다르게 보냈던 명절을 말하세요. 무엇을 하기로 했고 그 변화에 대해 어떻게 느꼈나요?",
+        "기존 방식, 새로운 활동, 바뀐 이유와 결과를 과거형으로 말하세요.",
+        "instead of: ~하는 대신|take a short trip: 짧은 여행을 가다|a change of scenery: 새로운 환경에서 기분 전환",
+        "One Chuseok, my family took a short trip instead of having a big gathering at home. We stayed near the sea and ate dinner together. It was a nice change.",
+        "어느 추석에는 집에서 큰 모임을 하는 대신 가족과 짧은 여행을 갔어요. 바다 근처에 머물며 함께 저녁을 먹었어요. 기분 좋은 변화였어요.",
+        "My parents had been busy for several months, so they wanted a break from preparing a large holiday meal. We went for a walk by the water and took plenty of family photos.",
+        "부모님이 몇 달 동안 바쁘셨기 때문에 큰 명절 음식 준비에서 벗어나 쉬고 싶어 하셨어요. 물가에서 산책하고 가족사진을 많이 찍었어요.",
+        "At first, I wondered whether the holiday would feel incomplete without our usual routine. In the end, the change of scenery helped us relax, and I realized that sharing time together mattered more to me than following a fixed schedule.",
+        "처음에는 평소 일과가 없으면 명절이 허전하게 느껴지지 않을까 생각했어요. 결국 새로운 환경에서 기분 전환을 하며 편하게 쉴 수 있었고, 정해진 일정을 따르는 것보다 함께 시간을 보내는 것이 더 중요하다는 것을 깨달았어요."
+      ],
+      [
+        "상황 설명",
+        "Suppose a friend from another country is visiting Korea during Seollal for the first time. How would you explain the holiday and introduce your friend to its customs?",
+        "다른 나라 친구가 설날에 처음 한국을 방문한다고 가정하세요. 명절을 어떻게 설명하고 친구에게 풍습을 소개하겠나요?",
+        "명절의 의미, 새해 인사, 전통 음식과 놀이를 쉽게 설명하세요.",
+        "wish someone a happy new year: 새해 인사를 전하다|traditional custom: 전통 풍습|show someone how to: ~하는 방법을 보여 주다",
+        "I would tell my friend that Seollal is the Lunar New Year. I would explain how we wish people a happy new year. I would invite my friend to try rice cake soup.",
+        "친구에게 설날이 음력 새해라고 말할 거예요. 어떻게 새해 인사를 하는지 설명할 거예요. 떡국을 먹어 보도록 초대할 거예요.",
+        "If my family agreed, I would invite my friend to join our meal. I could also show them how to play yutnori and explain the meaning of bowing to elders.",
+        "가족이 동의한다면 친구를 식사에 초대할 거예요. 윷놀이 방법을 보여 주고 어른께 세배하는 의미도 설명할 수 있어요.",
+        "Rather than presenting every custom as something all Korean families follow, I would explain that traditions differ from household to household. I'd encourage my friend to ask questions and take part only in the activities they felt comfortable trying.",
+        "모든 풍습을 한국의 모든 가족이 따르는 것처럼 설명하지 않고 가정마다 전통이 다르다고 말할 거예요. 친구가 질문하고 편하게 시도할 수 있는 활동에만 참여하도록 권할 거예요."
+      ],
+      [
+        "의견",
+        "Some people believe traditional holidays should be celebrated exactly as they were in the past, while others prefer to adapt them to modern life. What is your opinion?",
+        "어떤 사람들은 전통 명절을 과거와 똑같이 지켜야 한다고 생각하고 다른 사람들은 현대 생활에 맞게 바꾸는 것을 선호합니다. 어떻게 생각하나요?",
+        "핵심 가치 유지, 현실적인 변화, 본인의 경험을 연결하세요.",
+        "preserve traditions: 전통을 보존하다|adapt to modern life: 현대 생활에 맞추다|share responsibilities: 책임을 나누다",
+        "I think we should preserve important traditions, but we can change some details. Families are busy today, so simple celebrations can be better for everyone.",
+        "중요한 전통은 보존해야 하지만 일부 세부 사항은 바꿀 수 있다고 생각해요. 요즘 가족들은 바쁘므로 간소한 명절이 모두에게 더 좋을 수 있어요.",
+        "For example, my family sometimes buys a few holiday dishes instead of cooking everything from scratch. We share responsibilities and still enjoy the meal together.",
+        "예를 들어 우리 가족은 모든 음식을 처음부터 요리하는 대신 가끔 명절 음식 몇 가지를 사요. 일을 나누면서도 함께 식사를 즐겨요.",
+        "I believe traditions survive when people find personal meaning in them, not when they feel forced to repeat them. Keeping important customs while making room for different family situations seems like a reasonable way to pass them on to the next generation.",
+        "전통은 사람들이 억지로 반복해야 한다고 느낄 때가 아니라 그 안에서 개인적인 의미를 찾을 때 이어진다고 생각해요. 중요한 풍습을 유지하면서 다양한 가족 상황을 고려하는 것이 다음 세대에 전통을 전하는 합리적인 방식 같아요."
+      ]
+    ]
   ]
 ];
