@@ -1087,5 +1087,141 @@ window.JINI_OPIC_UNEXPECTED_GROUPS = [
         "여러 크기를 제공하면 주방 운영이 더 복잡해질 수 있다는 것을 이해해요. 그래도 모든 메뉴를 여러 크기로 제공하지 않고도 몇 가지 유연한 메뉴 선택지를 통해 고객의 만족도를 높이고 음식물 낭비를 줄일 가능성이 있어요."
       ]
     ]
+  ],
+  [
+    "accommodation",
+    "숙박",
+    [
+      [
+        "묘사",
+        "Think of a place where you stayed overnight during a trip. Describe its location, the room you stayed in, and the atmosphere of the place.",
+        "여행 중 하룻밤 묵었던 장소를 떠올려 보세요. 위치와 묵었던 객실, 숙소의 분위기를 묘사하세요.",
+        "숙소 위치, 객실 내부, 분위기와 인상적인 특징을 설명하세요.",
+        "overlook the sea: 바다가 내려다보이다|spacious room: 넓은 객실|natural light: 자연광",
+        "I stayed at a small hotel near the sea. My room had a large bed and a window overlooking the water. It was quiet and comfortable.",
+        "바다 근처의 작은 호텔에 묵었어요. 방에는 큰 침대와 바다가 내려다보이는 창문이 있었어요. 조용하고 편안했어요.",
+        "The room wasn't particularly spacious, but it had plenty of natural light. There was a small balcony where I could sit and listen to the waves in the morning.",
+        "객실이 특별히 넓지는 않았지만 자연광이 충분했어요. 아침에 앉아서 파도 소리를 들을 수 있는 작은 발코니가 있었어요.",
+        "Unlike the busy hotels I've stayed in near city centers, this place had a relaxed atmosphere that suited the surroundings. The simple furniture and peaceful view made the room feel welcoming, even though it didn't have many luxury features.",
+        "도심 근처에서 묵었던 붐비는 호텔과 달리 이곳은 주변 환경에 어울리는 편안한 분위기였어요. 고급 시설이 많지 않았지만 소박한 가구와 평화로운 전망 덕분에 객실이 아늑하게 느껴졌어요."
+      ],
+      [
+        "일상",
+        "When you arrive at a hotel after a long journey, what do you normally do before you settle in? Walk me through your usual routine.",
+        "오랜 이동 끝에 호텔에 도착하면 자리를 잡기 전에 보통 무엇을 하나요? 평소 과정을 순서대로 설명하세요.",
+        "체크인, 객실 확인, 짐 정리, 휴식 순서로 말하세요.",
+        "check in: 체크인하다|unpack: 짐을 풀다|settle in: 자리를 잡다",
+        "First, I check in and go to my room. I check the bathroom and put my bags down. Then I unpack my clothes and take a shower.",
+        "먼저 체크인하고 객실로 가요. 욕실을 확인하고 가방을 내려놓아요. 그런 다음 옷을 꺼내 정리하고 샤워해요.",
+        "I usually find a place to charge my phone and check the Wi-Fi information. If I have plans for the evening, I look at a map to see what is nearby.",
+        "보통 휴대전화를 충전할 장소를 찾고 와이파이 정보를 확인해요. 저녁 일정이 있으면 지도를 보고 근처에 무엇이 있는지 살펴봐요.",
+        "I like to settle in before rushing out to explore the area. Taking a few minutes to organize my belongings helps me relax and means I won't have to search through my luggage when I return late at night.",
+        "서둘러 밖에 나가 주변을 둘러보기 전에 자리를 잡는 것을 좋아해요. 소지품을 몇 분간 정리하면 마음이 편해지고 밤늦게 돌아왔을 때 짐을 뒤질 필요가 없어요."
+      ],
+      [
+        "과거 경험",
+        "Tell me about a time when a hotel employee did something especially helpful during your stay. What happened, and why do you remember the experience?",
+        "숙박 중 호텔 직원이 특별히 도움이 되는 행동을 했던 경험을 이야기하세요. 무슨 일이 있었고 왜 기억에 남나요?",
+        "필요했던 도움, 직원의 구체적인 행동, 결과와 감정을 말하세요.",
+        "front desk: 프런트 데스크|recommend a place: 장소를 추천하다|go out of one's way: 특별히 애쓰다",
+        "Last year, I asked the hotel front desk where I could eat dinner. An employee recommended a small local restaurant and showed me how to get there. The food was wonderful.",
+        "작년에 호텔 프런트 데스크에 저녁을 어디서 먹을 수 있는지 물었어요. 직원이 작은 동네 식당을 추천하고 가는 방법을 알려 줬어요. 음식이 훌륭했어요.",
+        "She marked the restaurant on a paper map and explained which streets were easiest to walk along. I appreciated her help because I didn't know the area very well.",
+        "직원은 종이 지도에 식당을 표시하고 어느 길로 걷는 것이 가장 쉬운지 설명했어요. 그 지역을 잘 몰랐기 때문에 도움이 고마웠어요.",
+        "She had gone out of her way to give me advice based on what I was looking for, rather than simply suggesting the nearest restaurant. That small act of kindness made the trip more enjoyable and left me with a positive impression of the hotel.",
+        "직원은 단순히 가장 가까운 식당을 추천하기보다 제가 찾는 것에 맞춰 안내하려고 특별히 애썼어요. 그 작은 친절 덕분에 여행이 더 즐거웠고 호텔에 좋은 인상이 남았어요."
+      ],
+      [
+        "문제 해결",
+        "Imagine you have checked out of a hotel and later realize you left your charger in the room. What would you do to get it back?",
+        "호텔에서 체크아웃한 뒤 객실에 충전기를 놓고 왔다는 사실을 알아차렸다고 상상해 보세요. 어떻게 되찾겠나요?",
+        "객실과 물건 정보 확인, 호텔 분실물 문의, 방문 또는 배송 방법을 설명하세요.",
+        "leave something behind: 물건을 두고 오다|room number: 객실 번호|arrange delivery: 배송을 마련하다",
+        "I would call the hotel and give them my room number. I would describe the charger and ask if they had found it. If they had it, I would ask how to get it back.",
+        "호텔에 전화해 객실 번호를 알려 줄 거예요. 충전기를 설명하고 찾았는지 물을 거예요. 호텔에 있다면 어떻게 돌려받을 수 있는지 물을 거예요.",
+        "If I was still nearby, I would return to the hotel to collect it. If I had already gone home, I would ask whether they could arrange delivery and how much it would cost.",
+        "아직 근처에 있다면 호텔로 돌아가 찾을 거예요. 이미 집에 왔다면 배송을 마련할 수 있는지와 비용이 얼마인지 물을 거예요.",
+        "I would make sure the hotel had my correct contact information and confirm any arrangements before paying for delivery. The experience would remind me to check the bedside table, bathroom, and power outlets whenever I leave a room.",
+        "호텔에 제 연락처가 정확히 전달됐는지 확인하고 배송비를 내기 전에 배송 방법을 확정할 거예요. 그 경험은 객실을 떠날 때마다 침대 옆 탁자, 욕실, 콘센트를 확인해야 한다는 것을 상기시켜 줄 거예요."
+      ],
+      [
+        "변화",
+        "How has the way you choose a place to stay changed since you first started traveling? Explain what you cared about before and what you look for now.",
+        "처음 여행을 시작했을 때와 비교해 숙소를 고르는 방식이 어떻게 변했나요? 예전에 중요하게 생각했던 점과 지금 찾는 조건을 설명하세요.",
+        "과거 선택 기준, 현재 중요 조건, 변화 이유를 구체적으로 비교하세요.",
+        "within my budget: 내 예산 범위 안에서|read recent reviews: 최근 후기를 읽다|location matters: 위치가 중요하다",
+        "I used to choose the cheapest hotel within my budget. Now I care more about cleanliness and location. I read recent reviews before booking.",
+        "예전에는 예산 범위 안에서 가장 저렴한 호텔을 골랐어요. 지금은 청결과 위치를 더 중요하게 생각해요. 예약 전에 최근 후기를 읽어요.",
+        "I once stayed far from the places I wanted to visit and spent too much time on buses. Since then, I've been willing to pay a little more for a convenient location.",
+        "한 번은 가고 싶은 장소에서 먼 곳에 묵어서 버스에서 너무 많은 시간을 보냈어요. 그 이후로 편리한 위치라면 조금 더 지불할 의향이 생겼어요.",
+        "I've learned to consider the total experience rather than the room rate alone. A cheaper place may be less attractive if it requires additional transportation or makes it difficult to rest well. My priorities now depend on the purpose and length of the trip.",
+        "객실 요금만이 아니라 전체 경험을 고려해야 한다는 것을 배웠어요. 더 저렴한 곳도 추가 교통편이 필요하거나 잘 쉬기 어렵다면 매력이 떨어질 수 있어요. 이제 우선순위는 여행 목적과 기간에 따라 달라져요."
+      ],
+      [
+        "비교",
+        "Compare staying in a hotel with renting an apartment for a trip. How do the facilities and daily routines differ, and when would you choose each?",
+        "여행 중 호텔에 묵는 것과 아파트를 빌리는 것을 비교하세요. 시설과 일상이 어떻게 다르며 각각 언제 선택하겠나요?",
+        "객실 관리, 주방·세탁 시설, 여행 기간에 따른 선호를 설명하세요.",
+        "housekeeping: 객실 청소 서비스|fully equipped kitchen: 시설이 갖춰진 주방|longer stays: 장기 숙박",
+        "A hotel is convenient because I don't have to clean the room myself. A rental apartment often has a kitchen. I prefer a hotel for a short trip and an apartment for a longer stay.",
+        "호텔은 객실을 직접 청소하지 않아도 돼서 편리해요. 임대 아파트에는 주방이 있는 경우가 많아요. 짧은 여행에는 호텔을, 긴 여행에는 아파트를 선호해요.",
+        "When I stay in an apartment, I can buy groceries and prepare breakfast at my own pace. At a hotel, housekeeping and reception services can save me time.",
+        "아파트에 묵으면 식료품을 사서 제 속도로 아침을 준비할 수 있어요. 호텔에서는 객실 청소와 프런트 서비스가 시간을 아껴 줄 수 있어요.",
+        "For a week-long family trip, having a fully equipped kitchen and extra space can make everyday life more comfortable. On a short business trip, however, I'd rather have predictable services and spend less time managing household tasks.",
+        "일주일간의 가족 여행에는 시설이 갖춰진 주방과 여유 공간이 일상을 더 편안하게 만들 수 있어요. 하지만 짧은 출장에는 예측 가능한 서비스를 받고 집안일에 시간을 덜 쓰는 편이 좋아요."
+      ],
+      [
+        "일상",
+        "What do you usually pack for an overnight stay away from home? Explain how you decide what to bring and how you organize your luggage.",
+        "집을 떠나 하룻밤 묵을 때 보통 무엇을 챙기나요? 가져갈 물건을 정하고 짐을 정리하는 방법을 설명하세요.",
+        "여행 기간과 날씨, 필수품, 짐 정리 방식과 확인 과정을 말하세요.",
+        "toiletries: 세면도구|packing list: 짐 목록|pack light: 짐을 가볍게 꾸리다",
+        "I pack a change of clothes, toiletries, and a phone charger. I check the weather before choosing my clothes. I try to pack light for short trips.",
+        "갈아입을 옷과 세면도구, 휴대전화 충전기를 챙겨요. 옷을 고르기 전에 날씨를 확인해요. 짧은 여행에는 짐을 가볍게 꾸리려고 해요.",
+        "I keep small items in a separate pouch so they are easy to find. Before I close my bag, I check my packing list to make sure I haven't forgotten anything important.",
+        "작은 물건은 찾기 쉽도록 별도의 파우치에 넣어요. 가방을 닫기 전에 짐 목록을 확인해서 중요한 것을 잊지 않았는지 살펴봐요.",
+        "I used to bring several extra outfits just in case, but most of them stayed in my bag. Now I choose clothes that can be worn in different combinations and check what the accommodation provides before packing things I may not need.",
+        "예전에는 혹시 몰라 여분의 옷을 여러 벌 가져갔지만 대부분 가방에 그대로 있었어요. 이제는 여러 조합으로 입을 수 있는 옷을 고르고 필요 없을 수 있는 물건을 챙기기 전에 숙소에서 무엇을 제공하는지 확인해요."
+      ],
+      [
+        "과거 경험",
+        "Describe a memorable breakfast you had while staying somewhere on a trip. Where did you eat, what was served, and what made the meal memorable?",
+        "여행 중 숙소에 머물면서 먹었던 기억에 남는 아침 식사를 묘사하세요. 어디에서 먹었고 어떤 음식이 나왔으며 무엇이 기억에 남았나요?",
+        "숙박 장소, 아침 메뉴, 특별한 분위기나 경험을 과거형으로 이야기하세요.",
+        "breakfast buffet: 조식 뷔페|freshly baked bread: 갓 구운 빵|take my time: 여유롭게 시간을 보내다",
+        "I had breakfast at a small hotel during a trip. They served eggs, fruit, and freshly baked bread. I ate by a window with a beautiful mountain view.",
+        "여행 중 작은 호텔에서 아침을 먹었어요. 달걀, 과일, 갓 구운 빵이 나왔어요. 아름다운 산 전망이 보이는 창가에서 먹었어요.",
+        "It wasn't a large breakfast buffet, but everything tasted fresh. I had a second cup of coffee and took my time because I didn't have any early plans.",
+        "큰 조식 뷔페는 아니었지만 모든 음식이 신선한 맛이었어요. 이른 일정이 없어서 커피를 한 잔 더 마시고 여유롭게 시간을 보냈어요.",
+        "What made it special was the contrast with my usual hurried breakfasts at home. Sitting quietly and enjoying the view gave me a sense of being on vacation that I hadn't felt during the journey the day before.",
+        "특별했던 이유는 집에서 보통 서둘러 먹는 아침과 대조적이었기 때문이에요. 조용히 앉아 전망을 즐기니 전날 이동 중에는 느끼지 못했던 휴가의 기분이 들었어요."
+      ],
+      [
+        "상황 설명",
+        "A friend has never stayed at a hotel alone before and feels unsure about what to do. How would you explain the basic steps of checking in and checking out?",
+        "친구가 혼자 호텔에 묵어 본 적이 없어 무엇을 해야 할지 잘 모르겠다고 합니다. 체크인과 체크아웃의 기본 절차를 어떻게 설명하겠나요?",
+        "예약 확인, 신분증 등 필요한 준비물, 객실 이용 안내, 체크아웃 절차를 말하세요.",
+        "booking confirmation: 예약 확인서|room key: 객실 열쇠|check-out time: 체크아웃 시간",
+        "I would tell my friend to go to the front desk with the booking confirmation and any required ID. The staff would give them a room key. I would remind them to check the check-out time.",
+        "친구에게 예약 확인서와 필요한 신분증을 가지고 프런트 데스크에 가라고 할 거예요. 직원이 객실 열쇠를 줄 거예요. 체크아웃 시간을 확인하라고 알려 줄 거예요.",
+        "I would also suggest asking about breakfast, Wi-Fi, and whether there are any extra charges. Before leaving, my friend should check the room for personal belongings and follow the hotel's check-out instructions.",
+        "조식, 와이파이, 추가 요금이 있는지도 물어보라고 제안할 거예요. 떠나기 전에는 개인 소지품이 남아 있는지 객실을 확인하고 호텔 체크아웃 안내를 따르면 돼요.",
+        "Since procedures vary from one hotel to another, I'd encourage my friend to ask questions instead of assuming there is a single correct process. I'd explain that reception staff are used to helping first-time guests and that there is no need to feel embarrassed about asking for assistance.",
+        "호텔마다 절차가 다르므로 단 하나의 올바른 과정이 있다고 생각하기보다 질문하도록 권할 거예요. 프런트 직원들은 처음 방문하는 손님을 돕는 데 익숙하고 도움을 요청하는 것을 부끄러워할 필요가 없다고 설명할 거예요."
+      ],
+      [
+        "의견",
+        "What do you think makes an overnight stay truly comfortable? Explain which features matter most to you, even if the accommodation is not expensive.",
+        "숙박을 정말 편안하게 만드는 요소는 무엇이라고 생각하나요? 숙소가 비싸지 않더라도 어떤 특징을 가장 중요하게 생각하는지 설명하세요.",
+        "수면 환경, 청결, 편리한 시설 중 중요 요소와 이유를 제시하세요.",
+        "comfortable bed: 편안한 침대|good night's sleep: 숙면|basic facilities: 기본 시설",
+        "I think a clean room and a comfortable bed are the most important things. I also want a quiet place where I can get a good night's sleep. Luxury is not necessary for me.",
+        "깨끗한 객실과 편안한 침대가 가장 중요하다고 생각해요. 숙면할 수 있는 조용한 곳도 원해요. 저에게 고급스러움은 필수가 아니에요.",
+        "I appreciate useful basic facilities such as a reliable shower, convenient power outlets, and curtains that block out light. These small details can affect how rested I feel the next morning.",
+        "안정적으로 사용할 수 있는 샤워 시설, 편리한 콘센트, 빛을 차단하는 커튼 같은 유용한 기본 시설을 좋아해요. 이런 작은 요소가 다음 날 아침 얼마나 잘 쉬었는지에 영향을 줄 수 있어요.",
+        "For me, a well-designed modest room can be more comfortable than an expensive room that overlooks practical needs. I would rather spend money on activities during the trip than on decorative features that don't improve my actual stay.",
+        "저에게는 실용적인 필요를 놓친 비싼 객실보다 잘 설계된 소박한 객실이 더 편안할 수 있어요. 실제 숙박 경험을 개선하지 않는 장식적인 요소보다는 여행 중 활동에 돈을 쓰는 편이 좋아요."
+      ]
+    ]
   ]
 ];
