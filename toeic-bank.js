@@ -3030,6 +3030,440 @@ window.JINI_TOEIC_BANK = {
           "3월 4일에는 식탁과 책장 두 상품이 도착할 예정이에요. 둘 다 오전 9시부터 정오까지 같은 시간대에 배송돼요. 식탁 조립은 포함되지만 책장 조립은 선택 사항이에요."
         ]
       }
+    },
+    {
+      "id": 100,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-team-projects",
+      "groupId": null,
+      "category": "교육·협업",
+      "question": "Do you agree or disagree that schools should give students more group projects? Give reasons and examples to support your opinion.",
+      "translation": "학교가 학생들에게 더 많은 그룹 과제를 내주어야 한다는 의견에 동의하나요? 이유와 예를 들어 설명하세요.",
+      "guide": "찬반 → 협업 능력 → 구체적인 과제 사례 → 마무리 순서로 답하세요.",
+      "expressions": [
+        "share responsibilities — 역할을 나누다",
+        "solve problems together — 함께 문제를 해결하다",
+        "learn from each other — 서로에게 배우다"
+      ],
+      "answers": {
+        "IL": [
+          "I agree that schools should give students more group projects. Students can learn how to work with other people. For example, when they make a presentation together, they can share ideas and help each other. These skills are useful at work, too.",
+          "학교가 그룹 과제를 더 많이 내주어야 한다는 데 동의해요. 학생들은 다른 사람과 일하는 법을 배울 수 있어요. 예를 들어 발표를 함께 준비할 때 아이디어를 나누고 서로 도울 수 있어요. 이런 능력은 직장에서도 유용해요."
+        ],
+        "IM": [
+          "I think group projects are valuable because students learn skills that individual assignments cannot teach as easily. They have to divide responsibilities, listen to different opinions, and meet a shared deadline. For example, during a science project, one student might collect information while another prepares the slides. By working together, they can also learn from each other's strengths. These experiences prepare them for future jobs.",
+          "개인 과제만으로는 쉽게 가르치기 어려운 능력을 학생들이 배울 수 있어서 그룹 과제가 가치 있다고 생각해요. 역할을 나누고 다른 의견을 듣고 공동 마감일을 지켜야 해요. 예를 들어 과학 프로젝트에서 한 학생은 정보를 모으고 다른 학생은 슬라이드를 준비할 수 있어요. 함께 일하면서 서로의 강점도 배울 수 있어요. 이런 경험은 미래의 직장생활에 도움이 돼요."
+        ],
+        "IH": [
+          "I support giving students more group projects, provided that teachers also assess individual contributions. Collaborative assignments teach negotiation, planning, and accountability. Imagine a class developing a recycling campaign: students would need to agree on a message, assign tasks, and present their findings together. That process develops communication skills in a meaningful context. However, a group grade alone may reward students who contribute very little. Combining individual assessment with a shared goal would make group projects both fairer and more educational.",
+          "교사가 개인별 기여도도 평가한다는 조건이라면 그룹 과제를 늘리는 데 찬성해요. 협업 과제는 협상, 계획, 책임감을 가르쳐 줘요. 한 학급이 재활용 캠페인을 만든다고 생각해 보세요. 학생들은 메시지에 합의하고 일을 나누고 결과를 함께 발표해야 해요. 그 과정에서 의미 있는 상황 속 의사소통 능력이 길러져요. 다만 그룹 점수만 부여하면 거의 기여하지 않은 학생도 보상을 받을 수 있어요. 개인 평가와 공동 목표를 결합하면 그룹 과제가 더 공정하고 교육적일 거예요."
+        ]
+      }
+    },
+    {
+      "id": 101,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-local-transport",
+      "groupId": null,
+      "category": "지역사회·교통",
+      "question": "Which should a city prioritize: improving public transportation or building more parking lots? Explain your choice.",
+      "translation": "도시는 대중교통 개선과 주차장 확충 중 무엇을 우선해야 할까요? 선택한 이유를 설명하세요.",
+      "guide": "한 정책을 고르고 시민 편의와 교통 문제에 미치는 영향을 설명하세요.",
+      "expressions": [
+        "reduce traffic congestion — 교통 혼잡을 줄이다",
+        "public transportation — 대중교통",
+        "accessible — 접근하기 쉬운"
+      ],
+      "answers": {
+        "IL": [
+          "I think cities should improve public transportation first. More people can travel without cars if buses and trains are convenient. For example, if buses come more often, people can get to work easily. This can also reduce traffic on busy roads.",
+          "도시는 대중교통을 먼저 개선해야 한다고 생각해요. 버스와 열차가 편리하면 더 많은 사람이 차 없이 이동할 수 있어요. 예를 들어 버스가 더 자주 오면 출근하기 쉬워요. 혼잡한 도로의 교통량도 줄일 수 있어요."
+        ],
+        "IM": [
+          "I would prioritize public transportation because it benefits people who cannot or do not want to drive. Reliable bus routes would make it easier for students and older residents to reach schools, shops, and hospitals. Better service could also encourage some drivers to leave their cars at home. Although parking is necessary in certain areas, investing in transit can help more people in the long run.",
+          "운전할 수 없거나 운전하고 싶지 않은 사람들에게도 혜택을 주기 때문에 대중교통을 우선하겠어요. 안정적인 버스 노선은 학생과 고령 주민이 학교, 상점, 병원에 가기 쉽게 해 줘요. 더 좋은 서비스는 일부 운전자에게 집에 차를 두고 나오도록 유도할 수 있어요. 특정 지역에는 주차장이 필요하지만 장기적으로 대중교통 투자가 더 많은 사람에게 도움이 될 수 있어요."
+        ],
+        "IH": [
+          "I would put public transportation ahead of additional parking in most densely populated areas. A well-connected network makes jobs and essential services more accessible, particularly to residents who do not own vehicles. For instance, frequent bus service linking residential neighborhoods with a train station could reduce the need for individual car trips. Building parking lots may relieve a local shortage, but it does little to provide mobility for non-drivers. Cities should therefore improve transit first while addressing specific parking needs where alternatives are limited.",
+          "인구 밀도가 높은 대부분 지역에서는 주차장 추가보다 대중교통을 우선하겠어요. 잘 연결된 교통망은 특히 차량이 없는 주민이 일자리와 필수 서비스에 접근하기 쉽게 해 줘요. 예를 들어 주거 지역과 기차역을 연결하는 잦은 버스 운행은 개인 차량 이동의 필요성을 줄일 수 있어요. 주차장 건설은 지역적인 부족 문제를 완화할 수 있지만 비운전자의 이동에는 별 도움이 되지 않아요. 따라서 대중교통부터 개선하되 대안이 제한적인 곳의 주차 수요도 해결해야 해요."
+        ]
+      }
+    },
+    {
+      "id": 102,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-online-classes",
+      "groupId": null,
+      "category": "교육·학습",
+      "question": "Some people prefer online classes, while others prefer attending classes in person. Which do you prefer, and why?",
+      "translation": "온라인 수업을 선호하는 사람도 있고 대면 수업을 선호하는 사람도 있어요. 어느 쪽을 선호하며 왜 그런가요?",
+      "guide": "개인 선호 → 학습 환경 → 실제 학습 예시로 답하세요.",
+      "expressions": [
+        "face-to-face interaction — 대면 상호작용",
+        "ask questions immediately — 즉시 질문하다",
+        "stay focused — 집중을 유지하다"
+      ],
+      "answers": {
+        "IL": [
+          "I prefer attending classes in person. I can ask the teacher questions easily. I also study better when other students are around me. For example, in an English class, I can practice speaking with a partner. It helps me learn more actively.",
+          "대면 수업을 선호해요. 선생님께 쉽게 질문할 수 있어요. 다른 학생들이 주변에 있을 때 공부도 더 잘돼요. 예를 들어 영어 수업에서 짝과 말하기 연습을 할 수 있어요. 더 적극적으로 배우는 데 도움이 돼요."
+        ],
+        "IM": [
+          "For me, in-person classes are more effective because I can interact directly with teachers and classmates. When I do not understand something, I can ask a question immediately and get feedback. This is especially helpful in language classes, where practicing conversations is important. Online classes are convenient, but I sometimes get distracted at home. Being in a classroom helps me stay focused and follow a regular study routine.",
+          "저는 교사 및 반 친구들과 직접 소통할 수 있어서 대면 수업이 더 효과적이에요. 이해하지 못한 부분이 있으면 즉시 질문하고 피드백을 받을 수 있어요. 대화 연습이 중요한 언어 수업에서 특히 유용해요. 온라인 수업은 편리하지만 집에서는 가끔 집중이 흐트러져요. 교실에 있으면 집중하고 규칙적인 공부 습관을 유지하는 데 도움이 돼요."
+        ],
+        "IH": [
+          "I prefer face-to-face instruction, particularly for subjects that involve practical interaction. Immediate feedback helps me notice mistakes before they become habits, and conversations with classmates expose me to different perspectives. In an English speaking class, for example, a live discussion forces me to respond spontaneously rather than simply replay a recorded lesson. Online learning certainly offers flexibility, especially for people with busy schedules. For my learning style, however, the structure and accountability of attending class in person outweigh that convenience.",
+          "특히 실질적인 상호작용이 필요한 과목에서는 대면 수업을 선호해요. 즉각적인 피드백 덕분에 실수가 습관이 되기 전에 알아차릴 수 있고, 반 친구들과의 대화는 다양한 관점을 접하게 해 줘요. 예를 들어 영어 말하기 수업의 실시간 토론은 녹화 수업을 반복 재생하는 대신 즉흥적으로 답하게 해요. 온라인 학습은 특히 일정이 바쁜 사람에게 유연성을 제공하죠. 하지만 제 학습 방식에는 대면 수업의 체계성과 책임감이 그 편리함보다 중요해요."
+        ]
+      }
+    },
+    {
+      "id": 103,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-local-stores",
+      "groupId": null,
+      "category": "소비·지역경제",
+      "question": "Do you think people should try to shop at local businesses rather than large chain stores? Give reasons and examples.",
+      "translation": "사람들이 대형 체인점보다 지역 상점을 이용하려고 노력해야 한다고 생각하나요? 이유와 예를 들어 설명하세요.",
+      "guide": "찬반을 밝히고 지역 상점의 구체적인 장점과 이용 예를 들어 보세요.",
+      "expressions": [
+        "support local businesses — 지역 상점을 지원하다",
+        "personal service — 개인 맞춤형 서비스",
+        "keep money in the community — 지역 내에서 돈이 순환하도록 하다"
+      ],
+      "answers": {
+        "IL": [
+          "Yes, I think people should support local shops. Small stores often provide friendly service. For example, the owner of a neighborhood bakery may remember what customers like. Shopping there can also help local business owners. I try to visit nearby shops when I can.",
+          "네, 지역 상점을 지원해야 한다고 생각해요. 작은 가게는 종종 친절한 서비스를 제공해요. 예를 들어 동네 빵집 주인은 고객의 취향을 기억할 수 있어요. 그곳에서 쇼핑하면 지역 사업주에게도 도움이 돼요. 저는 가능할 때 가까운 상점을 이용하려고 해요."
+        ],
+        "IM": [
+          "I believe it is worth supporting local businesses whenever possible. Many small shops offer products or services that are different from those at chain stores. At a neighborhood bookstore, for example, the owner may recommend a book based on my interests. Spending money locally can also help independent shops remain open. Large chains may sometimes offer lower prices, so I would try to balance convenience and cost with supporting my community.",
+          "가능한 경우 지역 상점을 지원할 가치가 있다고 생각해요. 많은 작은 가게가 체인점과 다른 상품이나 서비스를 제공해요. 예를 들어 동네 서점에서 주인이 제 관심사에 맞는 책을 추천할 수 있어요. 지역에서 돈을 쓰면 독립 상점이 영업을 유지하는 데도 도움이 될 수 있어요. 대형 체인점의 가격이 더 낮을 때도 있으므로 편의성과 비용, 지역사회 지원 사이에서 균형을 잡겠어요."
+        ],
+        "IH": [
+          "I favor making an effort to shop locally, although I would not expect every purchase to come from an independent business. Neighborhood stores can strengthen the character of a community and often offer specialized knowledge. A small bicycle shop, for instance, may provide advice tailored to a customer's needs, along with ongoing repair services. Local spending can help sustain those services and nearby jobs. Affordability still matters, particularly for households on tight budgets, so I would encourage people to choose local options when the price and quality are reasonable.",
+          "모든 구매를 독립 상점에서 해야 한다고 생각하지는 않지만 지역 쇼핑을 위해 노력하는 데 찬성해요. 동네 가게는 지역의 특색을 강화하고 전문 지식을 제공하는 경우가 많아요. 예를 들어 작은 자전거 가게는 고객에게 맞는 조언과 지속적인 수리 서비스를 제공할 수 있어요. 지역 소비는 그런 서비스와 근처 일자리를 유지하는 데 도움이 될 수 있어요. 특히 예산이 빠듯한 가정에는 가격도 중요하므로 가격과 품질이 합리적일 때 지역 상점을 선택하도록 권하겠어요."
+        ]
+      }
+    },
+    {
+      "id": 104,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-short-breaks",
+      "groupId": null,
+      "category": "직장·업무 환경",
+      "question": "Do you agree or disagree that employees should be encouraged to take short breaks during the workday? Give reasons and examples.",
+      "translation": "직원들이 업무 중 짧은 휴식을 취하도록 권장해야 한다는 의견에 동의하나요? 이유와 예를 들어 설명하세요.",
+      "guide": "휴식의 효과와 실제 업무 사례를 연결하고 업무 지장을 줄이는 방법도 생각해 보세요.",
+      "expressions": [
+        "take a short break — 짧은 휴식을 취하다",
+        "maintain concentration — 집중력을 유지하다",
+        "avoid mistakes — 실수를 피하다"
+      ],
+      "answers": {
+        "IL": [
+          "I agree that employees should take short breaks. It is hard to focus for many hours without stopping. For example, after working at a computer for a long time, I can walk for five minutes. I feel refreshed and can work better when I return.",
+          "직원들이 짧은 휴식을 취해야 한다는 데 동의해요. 멈추지 않고 여러 시간 집중하기는 어려워요. 예를 들어 컴퓨터로 오래 일한 뒤 5분 동안 걸을 수 있어요. 돌아오면 상쾌하고 더 잘 일할 수 있어요."
+        ],
+        "IM": [
+          "I support encouraging short breaks because employees can become less productive when they work continuously for too long. A brief walk or a chance to stretch can help them return to their tasks with better concentration. For example, someone checking a long report may notice errors more easily after stepping away for a few minutes. As long as employees coordinate their breaks with colleagues, this can improve the quality of their work.",
+          "직원들이 너무 오래 계속 일하면 생산성이 낮아질 수 있어서 짧은 휴식을 권장하는 데 찬성해요. 잠깐 걷거나 스트레칭하면 더 잘 집중하며 업무로 돌아오는 데 도움이 될 수 있어요. 예를 들어 긴 보고서를 검토하는 사람은 몇 분 자리를 비운 뒤 오류를 더 쉽게 발견할 수도 있어요. 동료들과 휴식 시간을 조율한다면 업무 품질을 높일 수 있어요."
+        ],
+        "IH": [
+          "I believe short breaks should be considered part of a productive work routine rather than a sign of poor commitment. Sustained attention can be difficult, especially during repetitive or demanding tasks. An employee reviewing financial records, for example, might benefit from a few minutes away from the screen before checking the next set of figures. Breaks should be organized so customer service and essential operations continue smoothly. With sensible coordination, employers can support concentration and employee well-being without disrupting the workflow.",
+          "짧은 휴식은 책임감 부족의 표시가 아니라 생산적인 업무 일과의 일부로 여겨져야 한다고 생각해요. 특히 반복적이거나 어려운 업무에서 계속 집중하기는 힘들 수 있어요. 예를 들어 재무 기록을 검토하는 직원은 다음 수치를 확인하기 전에 화면에서 몇 분 떨어져 있는 것이 도움이 될 수 있어요. 고객 서비스와 필수 업무가 원활하게 계속되도록 휴식을 조율해야 해요. 합리적으로 조율하면 업무 흐름을 방해하지 않고 집중력과 직원의 건강을 지원할 수 있어요."
+        ]
+      }
+    },
+    {
+      "id": 105,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-learning-skills",
+      "groupId": null,
+      "category": "자기계발",
+      "question": "Which is more important when learning a new skill: practicing regularly or finding an excellent instructor? Explain your opinion.",
+      "translation": "새로운 기술을 배울 때 규칙적으로 연습하는 것과 훌륭한 강사를 찾는 것 중 무엇이 더 중요한가요? 의견을 설명하세요.",
+      "guide": "한 요소를 선택하고 배우고 싶은 기술을 예로 들어 꾸준함 또는 지도 효과를 설명하세요.",
+      "expressions": [
+        "practice consistently — 꾸준히 연습하다",
+        "build confidence — 자신감을 키우다",
+        "put advice into practice — 조언을 실천에 옮기다"
+      ],
+      "answers": {
+        "IL": [
+          "I think practicing regularly is more important. A good teacher can show me what to do, but I need to practice by myself. For example, if I want to speak English well, I should speak a little every day. That helps me improve.",
+          "규칙적인 연습이 더 중요하다고 생각해요. 좋은 선생님은 무엇을 해야 할지 알려 줄 수 있지만 스스로 연습해야 해요. 예를 들어 영어를 잘하고 싶다면 매일 조금씩 말해야 해요. 그게 실력을 높이는 데 도움이 돼요."
+        ],
+        "IM": [
+          "I would put regular practice first because improvement takes repeated effort. Even an excellent instructor cannot make me fluent in a language if I only study during class. For example, spending fifteen minutes every day answering simple English questions helps me remember useful expressions and speak more confidently. An instructor's feedback is important, but students still need to put that advice into practice consistently.",
+          "실력 향상에는 반복적인 노력이 필요하기 때문에 규칙적인 연습을 우선하겠어요. 훌륭한 강사라도 수업 시간에만 공부하면 언어를 유창하게 만들어 줄 수 없어요. 예를 들어 매일 15분씩 간단한 영어 질문에 답하면 유용한 표현을 기억하고 더 자신 있게 말하는 데 도움이 돼요. 강사의 피드백도 중요하지만 학생은 그 조언을 꾸준히 실천해야 해요."
+        ],
+        "IH": [
+          "Although high-quality instruction can prevent wasted effort, I consider consistent practice the more fundamental requirement for learning a skill. Progress depends on applying what we know until it becomes easier to perform. A piano student might understand a teacher's explanation of rhythm immediately but still need weeks of practice to play a piece smoothly. Regular practice also reveals specific weaknesses that an instructor can address. Ideally, the two complement each other, but without consistent effort, even excellent guidance has limited value.",
+          "양질의 지도가 헛된 노력을 막을 수 있지만 기술을 배우는 더 근본적인 요건은 꾸준한 연습이라고 생각해요. 발전은 알고 있는 것을 더 쉽게 수행할 수 있을 때까지 적용하는 데 달려 있어요. 피아노 학생은 선생님의 리듬 설명을 즉시 이해해도 곡을 매끄럽게 연주하려면 몇 주간 연습이 필요할 수 있어요. 규칙적인 연습은 강사가 해결해 줄 구체적인 약점도 드러내요. 이상적으로 둘은 서로 보완하지만 꾸준한 노력 없이는 훌륭한 지도도 가치가 제한적이에요."
+        ]
+      }
+    },
+    {
+      "id": 106,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-parks",
+      "groupId": null,
+      "category": "지역사회·환경",
+      "question": "Should local governments spend more money on public parks? Give reasons and examples to support your answer.",
+      "translation": "지방자치단체가 공공 공원에 더 많은 예산을 써야 할까요? 이유와 예를 들어 답하세요.",
+      "guide": "의견 → 무료 여가 공간 → 이용 사례 → 예산의 효과 순으로 설명하세요.",
+      "expressions": [
+        "public space — 공공 공간",
+        "maintain walking paths — 산책로를 관리하다",
+        "outdoor activities — 야외 활동"
+      ],
+      "answers": {
+        "IL": [
+          "Yes, I think local governments should spend more money on parks. Parks give people a place to exercise and relax for free. For example, families can walk together or have a picnic on weekends. Clean and safe parks are good for the whole community.",
+          "네, 지방자치단체는 공원에 더 많은 돈을 써야 한다고 생각해요. 공원은 사람들이 무료로 운동하고 쉴 장소를 제공해요. 예를 들어 가족들은 주말에 함께 걷거나 소풍을 갈 수 있어요. 깨끗하고 안전한 공원은 지역사회 전체에 좋아요."
+        ],
+        "IM": [
+          "I think investing in public parks is worthwhile because they provide affordable opportunities for recreation. Not everyone can pay for a gym or other leisure facilities, but most people can enjoy a neighborhood park. For example, improving walking paths and adding benches can make a park more useful for both younger and older residents. I would focus on maintaining existing parks before spending money on new ones.",
+          "공공 공원에 투자하는 것은 부담 없이 여가를 즐길 기회를 제공하기 때문에 가치 있다고 생각해요. 모든 사람이 헬스장이나 다른 여가 시설 비용을 낼 수 있는 것은 아니지만 대부분은 동네 공원을 즐길 수 있어요. 예를 들어 산책로를 개선하고 벤치를 추가하면 젊은 주민과 고령 주민 모두에게 더 유용해질 수 있어요. 새로운 공원에 돈을 쓰기 전에 기존 공원 관리에 집중하겠어요."
+        ],
+        "IH": [
+          "I support additional funding for public parks when it addresses clear community needs. Parks offer spaces for exercise, social interaction, and a break from crowded urban environments. For instance, repairing uneven paths and improving lighting could make an existing park more comfortable for residents who currently avoid it. However, simply constructing expensive new facilities does not guarantee that people will use them. Local governments should consult residents and prioritize accessibility, routine maintenance, and practical improvements so that public spending produces lasting benefits.",
+          "명확한 지역사회 수요를 해결할 때 공공 공원 추가 예산을 지지해요. 공원은 운동과 사회적 교류, 혼잡한 도시 환경에서 잠시 벗어날 공간을 제공해요. 예를 들어 울퉁불퉁한 길을 수리하고 조명을 개선하면 현재 공원 이용을 꺼리는 주민에게 기존 공원이 더 편안해질 수 있어요. 하지만 값비싼 새 시설을 건설한다고 이용이 보장되는 것은 아니에요. 지방자치단체는 주민 의견을 듣고 접근성, 정기 관리, 실용적 개선을 우선해 공공 지출이 지속적인 혜택을 주도록 해야 해요."
+        ]
+      }
+    },
+    {
+      "id": 107,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-reviews",
+      "groupId": null,
+      "category": "소비·정보",
+      "question": "Do you agree or disagree that customer reviews are more useful than advertisements when choosing a product? Give reasons and examples.",
+      "translation": "상품을 고를 때 고객 후기가 광고보다 유용하다는 의견에 동의하나요? 이유와 예를 들어 설명하세요.",
+      "guide": "광고와 후기의 차이를 말하고 실제 구매 사례를 들어 설명하세요.",
+      "expressions": [
+        "real-life experience — 실제 사용 경험",
+        "product description — 상품 설명",
+        "compare different opinions — 다양한 의견을 비교하다"
+      ],
+      "answers": {
+        "IL": [
+          "I agree that customer reviews are usually more useful. Advertisements often show only the good things about a product. Reviews can tell me about problems, too. For example, before buying shoes, I read reviews to find out if they are comfortable and fit well.",
+          "고객 후기가 대체로 더 유용하다는 데 동의해요. 광고는 종종 상품의 좋은 점만 보여 줘요. 후기는 문제점도 알려 줄 수 있어요. 예를 들어 신발을 사기 전에 편안한지, 잘 맞는지 알아보려고 후기를 읽어요."
+        ],
+        "IM": [
+          "I prefer customer reviews because they often describe what a product is like in everyday use. An advertisement may tell me that a backpack is lightweight, but reviews can explain whether it is comfortable when it is full. That kind of detail helps me make a better decision. However, I usually read several reviews rather than relying on just one, because people have different needs and expectations.",
+          "고객 후기는 상품이 일상에서 어떤지 설명하는 경우가 많아서 더 선호해요. 광고에서는 배낭이 가볍다고 할 수 있지만 후기는 짐을 가득 채웠을 때 편안한지 알려 줄 수 있어요. 그런 세부 정보가 더 나은 결정을 내리도록 도와줘요. 다만 사람마다 필요와 기대가 다르므로 하나에만 의존하지 않고 여러 후기를 읽어요."
+        ],
+        "IH": [
+          "I generally find customer reviews more useful because they can reveal practical trade-offs that promotional material overlooks. If I am comparing headphones, for example, advertisements may emphasize sound quality, while reviewers may discuss comfort after several hours of use. Such observations help me evaluate whether the product suits my circumstances. Reviews are not automatically trustworthy, since some may be biased or misleading. I therefore look for recurring themes across independent reviews and compare them with the manufacturer's specifications before making a purchase.",
+          "홍보 자료가 간과하는 실질적인 장단점을 알려 줄 수 있어서 고객 후기가 대체로 더 유용하다고 생각해요. 예를 들어 헤드폰을 비교할 때 광고는 음질을 강조하지만 후기 작성자는 몇 시간 사용 후의 편안함을 이야기할 수 있어요. 이런 관찰은 상품이 제 상황에 맞는지 평가하는 데 도움이 돼요. 일부 후기는 편향되거나 오해를 일으킬 수 있어 무조건 믿을 수는 없어요. 그래서 구매 전에 독립적인 후기들의 공통점을 찾고 제조사 사양과 비교해요."
+        ]
+      }
+    },
+    {
+      "id": 108,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-volunteering",
+      "groupId": null,
+      "category": "지역사회·봉사",
+      "question": "Should companies give employees paid time to participate in volunteer activities? Explain your opinion with reasons and examples.",
+      "translation": "회사가 직원들에게 유급 봉사활동 시간을 제공해야 할까요? 이유와 예를 들어 의견을 설명하세요.",
+      "guide": "찬반 → 직원과 지역사회에 주는 효과 → 구체적 활동 → 현실적 운영 조건을 설명하세요.",
+      "expressions": [
+        "paid volunteer time — 유급 봉사활동 시간",
+        "give back to the community — 지역사회에 환원하다",
+        "build stronger relationships — 더 돈독한 관계를 만들다"
+      ],
+      "answers": {
+        "IL": [
+          "Yes, I think companies should give employees some paid time to volunteer. Many people want to help others but are busy with work. For example, employees could spend one afternoon cleaning a park together. This helps the community and gives coworkers a chance to work together.",
+          "네, 회사는 직원에게 어느 정도 유급 봉사 시간을 제공해야 한다고 생각해요. 많은 사람이 남을 돕고 싶지만 업무로 바빠요. 예를 들어 직원들은 오후 한나절을 함께 공원 청소에 쓸 수 있어요. 이는 지역사회에 도움이 되고 동료들이 함께 활동할 기회를 줘요."
+        ],
+        "IM": [
+          "I support paid volunteer time because it removes one barrier for employees who want to help their communities. A company could offer a few hours each year for activities such as preparing meals at a community center or collecting litter. Employees might also develop stronger relationships with colleagues outside their normal work environment. Participation should be voluntary, and teams should schedule activities so their usual responsibilities are still covered.",
+          "유급 봉사 시간은 지역사회를 돕고 싶은 직원의 장벽 하나를 없애 주기 때문에 찬성해요. 회사는 지역센터에서 식사 준비나 쓰레기 수거 같은 활동에 매년 몇 시간을 제공할 수 있어요. 직원들은 일반적인 업무 환경 밖에서 동료들과 더 돈독한 관계를 만들 수도 있어요. 참여는 자발적이어야 하고 평소 업무에 지장이 없도록 팀이 일정을 잡아야 해요."
+        ],
+        "IH": [
+          "I think a limited paid volunteering program can benefit both employers and communities if it is designed thoughtfully. Employees who cannot afford to take unpaid leave gain an opportunity to contribute, while community organizations may receive useful support. For example, a company could allow staff to help a food distribution program during scheduled volunteer shifts. However, participation should never become an informal requirement, and organizations should identify the help they actually need. A flexible program with clear coverage arrangements would be more effective than a compulsory annual event.",
+          "신중하게 설계한다면 제한적인 유급 봉사 프로그램은 고용주와 지역사회 모두에 도움이 된다고 생각해요. 무급 휴가를 낼 여유가 없는 직원은 기여할 기회를 얻고 지역 단체는 유용한 지원을 받을 수 있어요. 예를 들어 회사는 예정된 봉사 시간에 직원들이 식품 배분 프로그램을 돕도록 할 수 있어요. 다만 참여가 비공식적 의무가 되어서는 안 되고 단체는 실제 필요한 도움을 파악해야 해요. 업무 공백 대책이 명확한 유연한 프로그램이 의무적인 연례 행사보다 효과적일 거예요."
+        ]
+      }
+    },
+    {
+      "id": 109,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-paper-digital",
+      "groupId": null,
+      "category": "기술·독서",
+      "question": "Do you prefer reading printed books or electronic books? Give reasons and examples to explain your preference.",
+      "translation": "종이책과 전자책 중 어느 쪽을 선호하나요? 이유와 예를 들어 설명하세요.",
+      "guide": "선호를 말하고 휴대성, 집중, 읽기 경험 중 구체적인 이유를 제시하세요.",
+      "expressions": [
+        "printed books — 종이책",
+        "turn the pages — 책장을 넘기다",
+        "take notes in the margins — 여백에 메모하다"
+      ],
+      "answers": {
+        "IL": [
+          "I prefer printed books. I enjoy holding a book and turning the pages. I also find it easier to focus without notifications. For example, when I read before bed, I can relax with a paper book instead of looking at my phone.",
+          "종이책을 선호해요. 책을 들고 책장을 넘기는 것을 좋아해요. 알림 없이 집중하기도 더 쉬워요. 예를 들어 잠들기 전에 휴대전화를 보는 대신 종이책으로 쉴 수 있어요."
+        ],
+        "IM": [
+          "I usually choose printed books because reading on paper helps me concentrate. When I read an electronic book on my phone, I sometimes stop to check messages. With a printed book, I can focus on the story and easily mark a page that I want to revisit. For example, I keep a novel beside my bed and read a chapter every evening. Electronic books are useful for travel, but paper suits my daily reading habit.",
+          "종이로 읽으면 집중하는 데 도움이 돼서 보통 종이책을 선택해요. 휴대전화로 전자책을 읽을 때 가끔 멈춰 메시지를 확인해요. 종이책은 이야기에 집중하고 다시 읽고 싶은 쪽을 쉽게 표시할 수 있어요. 예를 들어 침대 옆에 소설을 두고 매일 저녁 한 장씩 읽어요. 전자책은 여행에 유용하지만 일상 독서 습관에는 종이책이 잘 맞아요."
+        ],
+        "IH": [
+          "I prefer printed books for sustained reading, although I appreciate the portability of electronic books. Physical pages help me remember where information appears, and I find it natural to underline passages or leave notes in the margins. When studying a difficult chapter, for instance, I can quickly flip between related pages without navigating menus. Electronic books are excellent when space is limited or adjustable text is needed. For my usual reading at home, however, a printed book offers a focused and satisfying experience.",
+          "전자책의 휴대성도 좋지만 오래 집중해서 읽을 때는 종이책을 선호해요. 실제 책장은 정보의 위치를 기억하는 데 도움이 되고 구절에 밑줄을 긋거나 여백에 메모하기도 자연스러워요. 예를 들어 어려운 장을 공부할 때 메뉴를 탐색하지 않고 관련 페이지를 빠르게 넘겨 볼 수 있어요. 공간이 제한적이거나 글자 크기 조절이 필요할 때 전자책은 훌륭해요. 하지만 집에서 평소 읽을 때는 종이책이 집중되고 만족스러운 경험을 제공해요."
+        ]
+      }
+    },
+    {
+      "id": 110,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-new-employees",
+      "groupId": null,
+      "category": "직장·교육",
+      "question": "What is the best way for a company to help new employees adjust to their jobs? Give reasons and examples.",
+      "translation": "회사가 신입 직원의 업무 적응을 돕는 가장 좋은 방법은 무엇인가요? 이유와 예를 들어 설명하세요.",
+      "guide": "구체적인 제도 하나를 선택하고 신입 직원이 겪는 문제와 연결하세요.",
+      "expressions": [
+        "assign a mentor — 멘토를 배정하다",
+        "ask for guidance — 지도를 요청하다",
+        "settle into a new role — 새로운 역할에 적응하다"
+      ],
+      "answers": {
+        "IL": [
+          "I think the best way is to give each new employee a mentor. New employees may have many questions and feel nervous. A mentor can show them how to do their work. For example, a new worker can ask for help when using a company program.",
+          "가장 좋은 방법은 신입 직원마다 멘토를 배정하는 것이라고 생각해요. 신입 직원은 질문이 많고 긴장할 수 있어요. 멘토는 업무 방법을 알려 줄 수 있어요. 예를 들어 신입 직원은 회사 프로그램을 사용할 때 도움을 요청할 수 있어요."
+        ],
+        "IM": [
+          "I would assign an experienced colleague as a mentor to each new employee. Written instructions are useful, but they cannot cover every situation that comes up at work. A mentor can explain everyday procedures, introduce team members, and answer questions without making the newcomer feel embarrassed. For instance, a new employee who is unsure how to submit a report can get immediate help. This would make the first few weeks less stressful.",
+          "신입 직원마다 경험 많은 동료를 멘토로 배정하겠어요. 문서 안내도 유용하지만 업무에서 생기는 모든 상황을 다룰 수는 없어요. 멘토는 일상 절차를 설명하고 팀원을 소개하며 신입이 창피함을 느끼지 않도록 질문에 답할 수 있어요. 예를 들어 보고서 제출 방법이 확실하지 않은 신입 직원은 즉시 도움을 받을 수 있어요. 처음 몇 주의 스트레스를 줄여 줄 거예요."
+        ],
+        "IH": [
+          "A structured mentoring program would be my first choice because adjustment involves both technical learning and social integration. A new hire needs to understand not only the formal procedures but also how the team communicates and makes decisions. For example, a mentor could review a newcomer's first assignment and explain why a particular process is followed. Regular check-ins during the initial month would help identify confusion before it becomes a recurring problem. The company should also give mentors adequate time for this responsibility rather than simply adding it to their workload.",
+          "업무 적응에는 기술 학습과 사회적 융화가 모두 필요하기 때문에 체계적인 멘토링 프로그램을 우선 선택하겠어요. 신입 직원은 공식 절차뿐 아니라 팀의 소통 및 의사 결정 방식도 이해해야 해요. 예를 들어 멘토는 신입의 첫 과제를 검토하고 특정 절차를 따르는 이유를 설명할 수 있어요. 첫 한 달 동안 정기적으로 확인하면 혼란이 반복되는 문제로 커지기 전에 발견하는 데 도움이 돼요. 회사는 멘토의 업무량에 단순히 추가하기보다 이 역할을 수행할 충분한 시간도 제공해야 해요."
+        ]
+      }
+    },
+    {
+      "id": 111,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-cook-meals",
+      "groupId": null,
+      "category": "일상·생활",
+      "question": "Do you think it is important for children to learn basic cooking skills? Give reasons and examples.",
+      "translation": "아이들이 기본적인 요리 기술을 배우는 것이 중요하다고 생각하나요? 이유와 예를 들어 설명하세요.",
+      "guide": "의견 → 독립성과 일상 생활 능력 → 안전한 활동 사례로 구성하세요.",
+      "expressions": [
+        "prepare simple meals — 간단한 식사를 준비하다",
+        "become independent — 독립적이 되다",
+        "under adult supervision — 어른의 감독하에"
+      ],
+      "answers": {
+        "IL": [
+          "Yes, I think children should learn basic cooking skills. They can become more independent as they grow up. For example, they can learn to make a sandwich or wash vegetables with their parents. It is also a good way for families to spend time together.",
+          "네, 아이들이 기본적인 요리 기술을 배워야 한다고 생각해요. 성장하면서 더 독립적으로 생활할 수 있어요. 예를 들어 부모님과 샌드위치 만들기나 채소 씻기를 배울 수 있어요. 가족이 함께 시간을 보내는 좋은 방법이기도 해요."
+        ],
+        "IM": [
+          "Learning to cook is important because it gives children a practical skill they can use throughout their lives. When they help prepare a simple meal, they learn about ingredients, portions, and cleaning up afterward. For example, a child could help assemble sandwiches for a family picnic. These small tasks can build confidence and encourage independence. Adults should provide age-appropriate guidance, especially when heat or sharp tools are involved.",
+          "요리를 배우면 아이들이 평생 사용할 수 있는 실용적 능력을 얻기 때문에 중요해요. 간단한 식사 준비를 도우면 재료, 분량, 뒷정리를 배워요. 예를 들어 가족 소풍용 샌드위치 만들기를 도울 수 있어요. 이런 작은 일은 자신감과 독립성을 기를 수 있어요. 특히 열이나 날카로운 도구가 사용될 때 어른은 나이에 맞는 지도를 제공해야 해요."
+        ],
+        "IH": [
+          "I believe basic cooking belongs among the everyday life skills that children should gradually develop. It can help them understand what goes into a meal and how planning reduces waste, rather than treating food as something that simply appears on a plate. For instance, a family could plan a simple lunch together, measure ingredients, and discuss how to use leftovers. Children would gain a sense of responsibility while participating in a shared activity. Of course, tasks must be appropriate for their age and carried out under suitable adult supervision.",
+          "기본 요리는 아이들이 점차 익혀야 할 일상생활 기술에 속한다고 생각해요. 음식을 접시에 그냥 나타나는 것으로 여기지 않고 식사에 어떤 재료가 들어가는지, 계획이 어떻게 낭비를 줄이는지 이해하는 데 도움이 될 수 있어요. 예를 들어 가족이 간단한 점심을 함께 계획하고 재료를 계량하며 남은 음식을 어떻게 활용할지 이야기할 수 있어요. 아이들은 공동 활동에 참여하며 책임감을 기를 수 있어요. 물론 과제는 나이에 맞아야 하고 적절한 어른의 감독 아래 이루어져야 해요."
+        ]
+      }
+    },
+    {
+      "id": 112,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-flexible-hours",
+      "groupId": null,
+      "category": "직장·근무제도",
+      "question": "Do you agree or disagree that employees should be able to choose their own starting and finishing times at work? Support your opinion.",
+      "translation": "직원들이 출퇴근 시각을 스스로 선택할 수 있어야 한다는 의견에 동의하나요? 의견을 뒷받침하세요.",
+      "guide": "유연 근무에 대한 입장을 밝히고 실제 일정 사례와 협업 조건을 설명하세요.",
+      "expressions": [
+        "flexible working hours — 유연 근무 시간",
+        "avoid rush hour — 혼잡 시간을 피하다",
+        "coordinate schedules — 일정을 조율하다"
+      ],
+      "answers": {
+        "IL": [
+          "I agree that employees should have flexible working hours. Some people have family responsibilities or long commutes. For example, an employee could start early and finish early to pick up a child. As long as the work is finished, this can help people manage their lives.",
+          "직원들이 유연한 근무 시간을 가져야 한다는 데 동의해요. 어떤 사람들은 가족을 돌봐야 하거나 통근 시간이 길어요. 예를 들어 직원은 아이를 데리러 가기 위해 일찍 시작하고 일찍 끝낼 수 있어요. 일을 끝낸다면 생활을 관리하는 데 도움이 될 수 있어요."
+        ],
+        "IM": [
+          "I support flexible starting and finishing times when the nature of the job allows it. Employees have different schedules and personal responsibilities, so a fixed nine-to-five routine may not suit everyone. For instance, someone could begin work earlier to avoid rush-hour traffic and arrive home in time for a family activity. Teams should still agree on common hours for meetings and ensure that customers can receive support when needed.",
+          "업무 특성이 허용한다면 유연한 출퇴근 시각을 지지해요. 직원들은 일정과 개인적 책임이 달라 오전 9시부터 오후 5시까지의 고정 근무가 모두에게 맞지는 않을 수 있어요. 예를 들어 혼잡 시간을 피하기 위해 일찍 일을 시작하고 가족 활동에 맞춰 귀가할 수 있어요. 팀은 여전히 회의를 위한 공통 시간에 합의하고 고객이 필요할 때 지원을 받을 수 있도록 해야 해요."
+        ],
+        "IH": [
+          "I favor giving employees some control over their working hours, provided that service obligations and team coordination are maintained. Flexibility allows workers to match their schedules to commuting conditions, caregiving needs, or periods when they concentrate best. For example, a project team could agree on core hours for collaboration while allowing members to choose the rest of their schedule. A completely unrestricted system, however, could create delays when colleagues need each other. Clear shared expectations would make flexible hours a practical benefit rather than a source of confusion.",
+          "서비스 의무와 팀 조율이 유지된다는 조건에서 직원에게 근무 시간을 어느 정도 통제할 권한을 주는 데 찬성해요. 유연성은 직원들이 통근 상황, 돌봄 필요, 가장 집중이 잘 되는 시간에 맞춰 일정을 잡을 수 있게 해요. 예를 들어 프로젝트 팀은 협업을 위한 핵심 시간에 합의하고 나머지 일정을 구성원이 정하게 할 수 있어요. 하지만 완전히 제한이 없는 제도는 동료가 서로 필요할 때 지연을 초래할 수 있어요. 명확한 공동 기준이 유연 근무를 혼란의 원인이 아닌 실질적인 혜택으로 만들 거예요."
+        ]
+      }
+    },
+    {
+      "id": 113,
+      "type": 4,
+      "prep": 45,
+      "time": 60,
+      "bankId": "toeic-opinion-repair-replace",
+      "groupId": null,
+      "category": "소비·환경",
+      "question": "When a household appliance stops working, is it generally better to repair it or buy a new one? Explain your opinion with reasons and examples.",
+      "translation": "가전제품이 고장 났을 때 대체로 수리하는 것과 새로 사는 것 중 무엇이 더 나을까요? 이유와 예를 들어 설명하세요.",
+      "guide": "선택 → 비용·환경 이유 → 수리 가능한 사례 → 예외 조건을 설명하세요.",
+      "expressions": [
+        "repair costs — 수리 비용",
+        "extend the life of — 수명을 연장하다",
+        "replace an appliance — 가전제품을 교체하다"
+      ],
+      "answers": {
+        "IL": [
+          "I usually think it is better to repair an appliance if the problem is small. Buying a new one can cost a lot of money. For example, if a vacuum cleaner only needs a new filter or a small part, I would repair it instead of throwing it away.",
+          "문제가 작다면 대체로 가전제품을 수리하는 것이 낫다고 생각해요. 새 제품을 사면 돈이 많이 들 수 있어요. 예를 들어 청소기에 새 필터나 작은 부품만 필요하다면 버리는 대신 수리하겠어요."
+        ],
+        "IM": [
+          "I would generally consider repairing an appliance before replacing it. A repair can cost less than a new product, and it may prevent a useful appliance from becoming waste. For example, if a washing machine has a minor problem that a qualified technician can fix at a reasonable price, I would keep using it. However, if the repair is very expensive or the machine is unsafe, replacing it would make more sense.",
+          "대체로 가전제품을 교체하기 전에 수리를 고려하겠어요. 수리는 새 제품보다 저렴할 수 있고 쓸 만한 제품이 폐기물이 되는 것을 막을 수도 있어요. 예를 들어 세탁기에 자격 있는 기술자가 합리적인 가격으로 해결할 수 있는 작은 문제가 있다면 계속 사용하겠어요. 하지만 수리비가 매우 비싸거나 제품이 안전하지 않다면 교체가 더 합리적일 거예요."
+        ],
+        "IH": [
+          "My preference is to assess repair options before deciding to buy a replacement. Keeping a serviceable appliance in use can reduce waste and avoid the immediate expense of purchasing a new one. A refrigerator with a replaceable faulty component, for instance, might still provide years of reliable service after a professional repair. Nevertheless, the decision should consider safety, the appliance's age, operating costs, and the likelihood of repeated failures. Repairing makes sense when it offers a reliable and economical solution, not simply because replacement seems wasteful.",
+          "교체품을 사기로 결정하기 전에 수리 방법을 평가하는 것을 선호해요. 수리 가능한 가전제품을 계속 사용하면 폐기물을 줄이고 새 제품을 사는 즉각적인 비용을 피할 수 있어요. 예를 들어 교체 가능한 부품에 문제가 있는 냉장고는 전문가 수리 후에도 수년간 안정적으로 작동할 수 있어요. 다만 안전, 제품의 연식, 운영 비용, 반복 고장 가능성을 고려해야 해요. 단순히 교체가 낭비처럼 보이기 때문이 아니라 수리가 믿을 만하고 경제적인 해결책일 때 합리적이에요."
+        ]
+      }
     }
   ],
   "initialExamIds": [
