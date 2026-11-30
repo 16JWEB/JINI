@@ -2218,8 +2218,26 @@
     const q=records.find(r=>r.examId===id);
     if(q){q.roleplaySet="museum";q.roleplayType=i===0?"정보 문의":"문제 해결";}
   });
-  const studyQuestions=records.map(q=>({id:q.studyId,examId:q.examId,category:q.category,type:q.type,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,topic:q.topic,en:interviewPrompts[q.studyId]?.[0] || q.en,ko:interviewPrompts[q.studyId]?.[1] || q.ko,hint:q.hint,expressions:q.expressions,foundation:q.foundation,answers:{basic:q.foundation.text,ilExpanded:q.answers.il.text,intermediate:q.answers.im.text,ih:q.answers.ih.text},answerTranslations:{il:q.answers.il.ko,im:q.answers.im.ko,ih:q.answers.ih.ko}}));
-  const examQuestions=records.map(q=>({id:q.examId,studyId:q.studyId,topic:q.topic,category:q.category,type:q.type,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,prompt:q.en,meaning:q.ko,...q.answers}));
+  // Store complete answers for each level, not isolated continuation fragments.
+  const comparisonIds=[];
+  for(const [groupId,category,items] of (window.JINI_OPIC_COMPARISON_GROUPS || [])){
+    items.forEach((row,i)=>{
+      const [type,en,ko,hint,expressions,il,ilKo,im,imKo,ih,ihKo]=row;
+      const examId="cmp-"+groupId+"-"+(i+1);
+      const basic={text:il,ko:ilKo};
+      const intermediate={text:il+" "+im,ko:ilKo+" "+imKo};
+      const advanced={text:intermediate.text+" "+ih,ko:intermediate.ko+" "+ihKo};
+      records.push({id:examId,studyId:examId,examId,source:"comparison",topic:category+" · "+type,category,type,practiceGroup:"comparison",foundation:basic,en,ko,hint,expressions:expressions.split("|"),answers:{il:basic,im:intermediate,ih:advanced}});
+      comparisonIds.push(examId);
+    });
+  }
+  // Retain previously authored comparison questions and their saved IDs.
+  for(const id of ["travel-change","comparison","unexpected"]){
+    const q=records.find(r=>r.examId===id);
+    if(q){q.practiceGroup="comparison";comparisonIds.push(id);}
+  }
+  const studyQuestions=records.map(q=>({id:q.studyId,examId:q.examId,category:q.category,type:q.type,practiceGroup:q.practiceGroup,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,topic:q.topic,en:interviewPrompts[q.studyId]?.[0] || q.en,ko:interviewPrompts[q.studyId]?.[1] || q.ko,hint:q.hint,expressions:q.expressions,foundation:q.foundation,answers:{basic:q.foundation.text,ilExpanded:q.answers.il.text,intermediate:q.answers.im.text,ih:q.answers.ih.text},answerTranslations:{il:q.answers.il.ko,im:q.answers.im.ko,ih:q.answers.ih.ko}}));
+  const examQuestions=records.map(q=>({id:q.examId,studyId:q.studyId,topic:q.topic,category:q.category,type:q.type,practiceGroup:q.practiceGroup,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,prompt:q.en,meaning:q.ko,...q.answers}));
   const examById=new Map(examQuestions.map(q=>[q.id,q]));
-  window.JINI_OPIC_BANK={records,studyQuestions,examQuestions,legacyIds,surveyPacks,examById,roleplaySets};
+  window.JINI_OPIC_BANK={records,studyQuestions,examQuestions,legacyIds,surveyPacks,examById,roleplaySets,comparisonIds};
 }());

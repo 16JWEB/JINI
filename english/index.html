@@ -26,7 +26,7 @@
   <link rel="stylesheet" href="jini-address-bar.css?v=20261018-standalone-address-v1">
   <link rel="stylesheet" href="admin-preview.css?v=20261021-admin-footer-v2">
   <link rel="stylesheet" href="english-expressions.css?v=20261021-page-bottom-spacing-v1">
-  <link rel="stylesheet" href="opic.css?v=20261130-roleplay-v1">
+  <link rel="stylesheet" href="opic.css?v=20261130-comparison-v1">
   <link rel="stylesheet" href="opic-mock.css?v=20261130-end-button-v1">
   <link rel="stylesheet" href="toeic-speaking.css?v=20261114-contrast-v3">
   <link rel="stylesheet" href="toeic-exam.css?v=20261114-menus-exam-v1">
@@ -113,6 +113,7 @@
                 <button class="nav-item opic-menu-child opic-submenu-child" data-page="opic-basic" type="button"><span>기초 답변 훈련</span></button>
                 <button class="nav-item opic-menu-child opic-submenu-child" data-page="opic" type="button"><span>주제별 답변 연습</span></button>
                 <button class="nav-item opic-menu-child opic-submenu-child" data-page="opic-roleplay" type="button"><span>롤플레이 연습</span></button>
+                <button class="nav-item opic-menu-child opic-submenu-child" data-page="opic-comparison" type="button"><span>비교·심화 질문 연습</span></button>
                 <button class="nav-item opic-menu-child opic-submenu-child" data-page="opic-mock" type="button"><span>실전 모의시험</span></button>
                 <button class="nav-item opic-menu-child opic-submenu-child" data-page="opic-records" type="button"><span>학습 기록·복습</span></button>
               </div>
@@ -602,6 +603,10 @@
         <div id="english-game-root" aria-live="polite"></div>
       </section>
 
+      <section class="opic-section" id="opic-comparison-section" hidden>
+        <div class="player-heading"><span class="eyebrow section-eyebrow">OPIc · COMPARISON</span><h1 class="page-title">비교·심화 질문 연습</h1><p>대상 비교, 과거와 현재, 선호와 의견을 연습하세요.</p></div>
+        <div id="opic-comparison-root"></div>
+      </section>
       <section class="opic-section" id="opic-roleplay-section" hidden>
         <div class="player-heading"><span class="eyebrow section-eyebrow">OPIc · ROLE-PLAY</span><h1 class="page-title">롤플레이 연습</h1><p>상황을 골라 세 문항씩 실전처럼 연습하세요.</p></div>
         <div id="opic-roleplay-root"></div>
@@ -852,10 +857,10 @@
   <dialog id="jini-character-dialog" aria-labelledby="jini-character-title"></dialog>
   <dialog id="jini-reward-dialog" aria-labelledby="jini-reward-title"></dialog>
   <div id="jini-level-up-toast" role="status" aria-live="polite" hidden></div>
-  <script src="study-time.js?v=20261130-roleplay-v1"></script>
+  <script src="study-time.js?v=20261130-comparison-v1"></script>
   <!-- Learning data is fetched only when entering a study/detail screen. -->
-  <script id="jini-study-script-manifest" type="application/json">["words-elementary-extra.js?v=20261017-final-review","words-middle-extra.js?v=20261017-final-review","words-high-extra.js?v=20261017-final-review","words.js?v=20261017-sentence-choices","korean-words.js?v=20261017-final-review","korean-words-extra.js?v=20261017-final-review","korean-words-more.js?v=20261017-final-review","korean-words-essential.js?v=20261018-essential-korean","korean-words-daily.js?v=20261018-everyday-100-v1","korean-expressions.js?v=20261017-final-review","korean-expressions-extra.js?v=20261017-final-review","korean-expressions-more.js?v=20261017-final-review","korean-expressions-daily-100.js?v=20261018-daily-100-v1","content-review.js?v=20261017-final-review","content-review-part2.js?v=20261017-final-review","content-curated.js?v=20261017-final-review","words-everyday-reviewed-01.js?v=20261017-life-reviewed-1","words-everyday-reviewed-02.js?v=20261017-life-reviewed-1","words-everyday-reviewed-03.js?v=20261017-life-reviewed-1","words-everyday-reviewed-04.js?v=20261017-life-reviewed-2","words-everyday-reviewed-05.js?v=20261017-life-reviewed-2","words-everyday-reviewed-06.js?v=20261017-life-reviewed-2","words-everyday-reviewed-07.js?v=20261017-life-reviewed-2","words-everyday-reviewed-08.js?v=20261017-life-reviewed-2","words-everyday-reviewed-09.js?v=20261017-life-reviewed-2","words-everyday-reviewed-10.js?v=20261017-life-reviewed-2","words-everyday-reviewed-11.js?v=20261020-vocab-60-fixed-v2","words-everyday-reviewed-12.js?v=20261020-daily-common-100-fixed-v2","words-everyday-reviewed-13.js?v=20261020-daily-common-100-batch13-v1","words-everyday-reviewed-14.js?v=20261020-essential-100-merged-v3","korean-learning-order-data.js?v=20261021-korean-curriculum-v1","english-learning-order-data.js?v=20261020-500-expressions-merge-v1","app.js?v=20261130-roleplay-v1","english-expressions-extra.js?v=20261018-extra-100-v1","english-expressions-extra-50.js?v=20261020-extra-50-v1","english-expressions-extra-50-part2.js?v=20261020-extra-100-v1","english-expressions-extra-100.js?v=20261020-expressions-500-v1","english-expressions.js?v=20261021-study-consistency-v1","korean-game.js?v=20261021-compact-game-menu-v3","english-game.js?v=20261021-compact-game-menu-v3","opic-roleplay-data.js?v=20261130-roleplay-v1","opic-bank.js?v=20261130-roleplay-v1","opic.js?v=20261130-roleplay-v1","opic-mock.js?v=20261130-roleplay-v1","toeic-speaking.js?v=20261114-beginner-v1","toeic-exam.js?v=20261114-menus-exam-v1"]</script>
-  <script src="jini-mode.js?v=20261130-roleplay-v1"></script>
+  <script id="jini-study-script-manifest" type="application/json">["words-elementary-extra.js?v=20261017-final-review","words-middle-extra.js?v=20261017-final-review","words-high-extra.js?v=20261017-final-review","words.js?v=20261017-sentence-choices","korean-words.js?v=20261017-final-review","korean-words-extra.js?v=20261017-final-review","korean-words-more.js?v=20261017-final-review","korean-words-essential.js?v=20261018-essential-korean","korean-words-daily.js?v=20261018-everyday-100-v1","korean-expressions.js?v=20261017-final-review","korean-expressions-extra.js?v=20261017-final-review","korean-expressions-more.js?v=20261017-final-review","korean-expressions-daily-100.js?v=20261018-daily-100-v1","content-review.js?v=20261017-final-review","content-review-part2.js?v=20261017-final-review","content-curated.js?v=20261017-final-review","words-everyday-reviewed-01.js?v=20261017-life-reviewed-1","words-everyday-reviewed-02.js?v=20261017-life-reviewed-1","words-everyday-reviewed-03.js?v=20261017-life-reviewed-1","words-everyday-reviewed-04.js?v=20261017-life-reviewed-2","words-everyday-reviewed-05.js?v=20261017-life-reviewed-2","words-everyday-reviewed-06.js?v=20261017-life-reviewed-2","words-everyday-reviewed-07.js?v=20261017-life-reviewed-2","words-everyday-reviewed-08.js?v=20261017-life-reviewed-2","words-everyday-reviewed-09.js?v=20261017-life-reviewed-2","words-everyday-reviewed-10.js?v=20261017-life-reviewed-2","words-everyday-reviewed-11.js?v=20261020-vocab-60-fixed-v2","words-everyday-reviewed-12.js?v=20261020-daily-common-100-fixed-v2","words-everyday-reviewed-13.js?v=20261020-daily-common-100-batch13-v1","words-everyday-reviewed-14.js?v=20261020-essential-100-merged-v3","korean-learning-order-data.js?v=20261021-korean-curriculum-v1","english-learning-order-data.js?v=20261020-500-expressions-merge-v1","app.js?v=20261130-comparison-v1","english-expressions-extra.js?v=20261018-extra-100-v1","english-expressions-extra-50.js?v=20261020-extra-50-v1","english-expressions-extra-50-part2.js?v=20261020-extra-100-v1","english-expressions-extra-100.js?v=20261020-expressions-500-v1","english-expressions.js?v=20261021-study-consistency-v1","korean-game.js?v=20261021-compact-game-menu-v3","english-game.js?v=20261021-compact-game-menu-v3","opic-roleplay-data.js?v=20261130-roleplay-v1","opic-comparison-data.js?v=20261130-comparison-v1","opic-bank.js?v=20261130-comparison-v1","opic.js?v=20261130-comparison-v1","opic-mock.js?v=20261130-comparison-v1","toeic-speaking.js?v=20261114-beginner-v1","toeic-exam.js?v=20261114-menus-exam-v1"]</script>
+  <script src="jini-mode.js?v=20261130-comparison-v1"></script>
   <script src="jini-study-loader.js?v=20261021-lightweight-study-menu-v3"></script>
   <script src="network-usage.js?v=20261021-usage-breakdown-v1"></script>
   <script src="jini-chrome-launch.js?v=20261018-compact-shortcuts-v2"></script>

@@ -8,7 +8,7 @@
   const MAX_TICK_MS = 20 * 1000;
   const ENGLISH = new Set(["vocabulary", "player", "english-expressions",
     "english-expression-player", "verb-forms", "english-game",
-    "speaking", "opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay"]);
+    "speaking", "opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison"]);
   const KOREAN = new Set(["ko-vocabulary", "ko-player", "ko-expressions",
     "ko-expression-player", "ko-game"]);
   const root = document.getElementById("jini-study-time-root");

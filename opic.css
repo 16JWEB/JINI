@@ -272,3 +272,11 @@ button.op-hub-card:hover{transform:translateY(-2px);border-color:#aaa0f4}
 .op-roleplay-questions .op-topic{width:100%;min-height:60px;overflow-wrap:anywhere}
 .op-roleplay-card>.op-btn{width:100%;min-height:48px}
 @media(max-width:760px){.op-roleplay-grid{grid-template-columns:1fr;gap:12px}.op-roleplay-card{padding:15px}.op-roleplay-questions .op-topic{min-height:54px}}
+
+/* Comparison practice: responsive filters and comfortable touch targets. */
+#opic-comparison-root .op-bank-filters{grid-template-columns:repeat(3,minmax(0,1fr))}
+#opic-comparison-root .op-topic{min-height:72px;overflow-wrap:anywhere}
+#opic-comparison-root .op-topic small{line-height:1.65}
+#opic-comparison-root .op-card>.op-btn{min-height:48px}
+@media(max-width:600px){#opic-comparison-root .op-bank-filters{grid-template-columns:1fr 1fr}#opic-comparison-root .op-bank-filters label:first-child{grid-column:1/-1}#opic-comparison-root .op-card>.op-btn{width:100%}}
+@media(max-width:340px){#opic-comparison-root .op-bank-filters{grid-template-columns:1fr}}
