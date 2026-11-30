@@ -127,7 +127,7 @@
   html[data-jini-mode="korean"] #korean-game-section .kg-choice { font-size: 15px; min-height: 56px; line-height: 1.6; }
   html[data-jini-mode="korean"] #korean-game-section :is(.kg-btn, .kg-dialog-listen, .kg-word-card-play) { min-height: 44px; }
   html[data-jini-mode="korean"] #korean-game-section .kg-word-card-play { width: 44px; height: 44px; }
-  html[data-jini-mode="korean"] #korean-game-section .kg-dialog-listen { flex: 0 0 66px; min-width: 66px; }
+  html[data-jini-mode="korean"] #korean-game-section .kg-dialog-listen { flex: 0 0 66px; min-width: 66px; align-self: center; }
   html[data-jini-mode="korean"] #korean-game-section :is(.kg-example-text, .kg-example-translation) { font-size: 15px; line-height: 1.75; overflow-wrap: anywhere; }
   html[data-jini-mode="korean"] #kg-word-typing { min-width: 0; max-width: 100%; font-size: 16px; }
   html[data-jini-mode="korean"] #korean-game-section audio { width: 100%; max-width: 100%; }
