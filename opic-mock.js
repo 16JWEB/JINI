@@ -101,6 +101,7 @@
   let recordStarted = 0;
   let busy = false;
   let finishing = false;
+  let transitioning = false;
   const recordings = new Map();
   let displayLevel = null;
 
@@ -215,7 +216,7 @@
     try {
       const requestedIndex = state.index;
       const acquired = await navigator.mediaDevices.getUserMedia({ audio: true });
-      if (section.hidden || state.phase !== "active" || state.index !== requestedIndex) {
+      if (section.hidden || finishing || state.phase !== "active" || state.index !== requestedIndex) {
         acquired.getTracks().forEach(t => t.stop()); return;
       }
       stream = acquired;
@@ -413,15 +414,19 @@
     finishing = false;
   }
   async function next() {
-    if (busy) return;
-    await stopRecording();
-    stopSpeech();
-    displayLevel = null;
-    if (state.index >= 14) { await finish("completed"); return; }
-    state.index += 1;
-    save();
-    render();
-    if (!section.hidden) section.scrollIntoView({ block: "start", behavior: "smooth" });
+    if (busy || transitioning || finishing || state.phase !== "active") return;
+    transitioning=true;
+    try{
+      await stopRecording();
+      if(finishing||state.phase!=="active")return;
+      stopSpeech();
+      displayLevel = null;
+      if (state.index >= 14) { await finish("completed"); return; }
+      state.index += 1;
+      save();
+      render();
+      if (!section.hidden) section.scrollIntoView({ block: "start", behavior: "smooth" });
+    }finally{transitioning=false;}
   }
   function start() {
     const choice = root.querySelector("#om-goal");
@@ -484,7 +489,7 @@
       renderQuestion();
       return;
     }
-    if (state.phase !== "active" || finishing) return;
+    if (state.phase !== "active" || finishing || transitioning) return;
     const q = questions[state.index];
     if (action === "listen") { speak(promptFor(q), true); return; }
     if (action === "meaning") {
@@ -494,12 +499,17 @@
     }
     if (action === "record") { await startRecording(); return; }
     if (action === "answer") {
-      await stopRecording();
-      state.answered[state.index] = true;
-      state.revealed[state.index] = true;
-      displayLevel = state.level;
-      save();
-      renderQuestion();
+      if(busy)return;
+      transitioning=true;
+      try{
+        await stopRecording();
+        if(finishing||state.phase!=="active")return;
+        state.answered[state.index] = true;
+        state.revealed[state.index] = true;
+        displayLevel = state.level;
+        save();
+        renderQuestion();
+      }finally{transitioning=false;}
       return;
     }
     if (action === "alternate") {
