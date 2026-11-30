@@ -225,4 +225,158 @@
   window.JINI_OPIC_SURVEY_PACKS = topicPacks.map(([topic,id,items]) => ({topic,questions:items.map((v,i)=>({id:id+"-"+(i+1),topic,prompt:v[0],meaning:v[1],il:{text:v[2],ko:v[3]},ih:{text:v[4],ko:v[5]}}))}));
   const extra = ["unexpected-weather","돌발 · 날씨","How does the weather affect your daily plans? Tell me about a recent example.","날씨가 일상 계획에 어떤 영향을 주는지 최근 사례를 말하세요.","I check the weather every morning. Last Saturday it rained, so I stayed home.","매일 아침 날씨를 확인해요. 지난 토요일에는 비가 와서 집에 있었어요.","The weather affects how I get around and what I do after work. Last Saturday, I had planned to meet a friend at an outdoor market, but heavy rain was forecast. We switched to a nearby shopping center, and it turned out to be just as enjoyable.","날씨는 이동 방법과 퇴근 후 활동에 영향을 줘요. 지난 토요일 친구와 야외 시장에 가려고 했지만 폭우가 예보되었어요. 근처 쇼핑몰로 계획을 바꾸었고 그만큼 즐거웠어요."];
   window.JINI_OPIC_SURVEY_UNEXPECTED = {id:extra[0],topic:extra[1],prompt:extra[2],meaning:extra[3],il:{text:extra[4],ko:extra[5]},ih:{text:extra[6],ko:extra[7]}};
+
+  // Independently authored IM practice answers (not official grade guarantees).
+  const imAnswers = {
+  "intro": [
+    "Hi, I live in Seoul and work at a small office. After work, I often go for a walk to relax. On weekends, I like watching movies with my friends. I'm studying English because I want to talk to people when I travel.",
+    "안녕하세요. 저는 서울에 살고 작은 사무실에서 일해요. 퇴근 후에는 쉬려고 자주 산책해요. 주말에는 친구들과 영화를 보는 것을 좋아해요. 여행할 때 사람들과 이야기하고 싶어서 영어를 공부하고 있어요."
+  ],
+  "home": [
+    "I live in a small apartment near a subway station. It has one bedroom, a kitchen, and a living room. My favorite place is the living room because it gets a lot of sunlight. I usually sit by the window and drink coffee.",
+    "저는 지하철역 근처 작은 아파트에 살아요. 침실 하나와 주방, 거실이 있어요. 햇빛이 많이 들어오는 거실을 가장 좋아해요. 보통 창가에 앉아 커피를 마셔요."
+  ],
+  "neighborhood": [
+    "My neighborhood is quiet and convenient. There are a few cafés, a grocery store, and a park near my home. I go to the park most often because I like walking after dinner. It's a good place to relax.",
+    "저희 동네는 조용하고 편리해요. 집 근처에 카페 몇 곳과 식료품점, 공원이 있어요. 저녁 식사 후 걷는 걸 좋아해서 공원에 가장 자주 가요. 쉬기 좋은 곳이에요."
+  ],
+  "weekend": [
+    "On Saturdays, I usually get up around nine and have breakfast at home. Then I clean my apartment and meet a friend for lunch. In the evening, I watch a movie or a TV show. I enjoy Saturdays because I don't have to hurry.",
+    "토요일에는 보통 9시쯤 일어나 집에서 아침을 먹어요. 그리고 집을 청소하고 친구를 만나 점심을 먹어요. 저녁에는 영화나 TV 프로그램을 봐요. 서두르지 않아도 되어서 토요일이 좋아요."
+  ],
+  "memorable-weekend": [
+    "Last spring, I went to a lake with a friend. We rented bikes and rode around the lake because the weather was nice. After that, we had coffee at a café with a beautiful view. I felt really relaxed that day.",
+    "지난봄 친구와 호수에 갔어요. 날씨가 좋아 자전거를 빌려 호수 주변을 달렸어요. 그 후 전망이 아름다운 카페에서 커피를 마셨어요. 그날 정말 마음이 편했어요."
+  ],
+  "hobby": [
+    "These days, I enjoy cooking at home. I started last year because eating out was expensive. I usually look for easy recipes online and make dinner on Sundays. I feel proud when the food tastes good.",
+    "요즘 집에서 요리하는 것을 즐겨요. 외식비가 비싸서 작년에 시작했어요. 보통 온라인에서 쉬운 요리법을 찾아 일요일에 저녁을 만들어요. 음식이 맛있으면 뿌듯해요."
+  ],
+  "music": [
+    "I like pop music, especially songs with a strong beat. I listen to music on the bus and when I exercise. Last year, I went to a concert with a friend. Everyone sang together, and I had a great time.",
+    "저는 팝 음악, 특히 비트가 강한 노래를 좋아해요. 버스에 있을 때와 운동할 때 음악을 들어요. 작년에 친구와 콘서트에 갔어요. 모두 함께 노래했고 정말 즐거웠어요."
+  ],
+  "travel": [
+    "Last summer, I went to Busan with my family for a weekend. We stayed near the beach and took a walk there in the morning. We also visited a market and ate fresh seafood. I really enjoyed watching the sunset with my family.",
+    "지난여름 가족과 주말에 부산에 갔어요. 해변 근처에 묵고 아침에는 그곳에서 산책했어요. 시장에도 가서 신선한 해산물을 먹었어요. 가족과 일몰을 보는 것이 정말 좋았어요."
+  ],
+  "travel-change": [
+    "When I was young, my parents planned our trips and chose the hotels. Now I usually travel with friends and book everything myself. I like taking my time instead of visiting many places in one day. Traveling is more enjoyable for me now.",
+    "어렸을 때는 부모님이 여행 계획을 세우고 숙소를 골랐어요. 지금은 보통 친구들과 여행하며 직접 예약해요. 하루에 많은 장소를 방문하기보다 여유롭게 다니는 것을 좋아해요. 지금은 여행이 더 즐거워요."
+  ],
+  "travel-problem": [
+    "Last summer, I went to the wrong platform and missed my train. I was worried because I had plans for the afternoon. I asked a station worker to help me change my ticket. I took the next train and arrived a little late.",
+    "지난여름 승강장을 잘못 찾아 기차를 놓쳤어요. 오후에 일정이 있어서 걱정됐어요. 역 직원에게 표 변경을 도와 달라고 했어요. 다음 기차를 타고 조금 늦게 도착했어요."
+  ],
+  "roleplay-info": [
+    "Hello, I'm planning to visit your museum with a friend this Saturday. What time do you open on weekends? How much are tickets for two adults? Also, do we need to book online before we visit? Thank you for your help.",
+    "안녕하세요. 이번 토요일 친구와 박물관을 방문하려고 해요. 주말에는 몇 시에 문을 여나요? 성인 두 명의 입장료는 얼마인가요? 그리고 방문 전에 온라인으로 예약해야 하나요? 도와주셔서 감사합니다."
+  ],
+  "roleplay-change": [
+    "Hello, I booked two tickets for this Saturday, but my friend can't come that day. Could we change our reservation to Sunday afternoon? Please let me know if there is a fee. I have my booking number with me. Thank you.",
+    "안녕하세요. 이번 토요일 표 두 장을 예약했는데 친구가 그날 올 수 없어요. 예약을 일요일 오후로 바꿀 수 있을까요? 수수료가 있다면 알려 주세요. 예약 번호를 가지고 있어요. 감사합니다."
+  ],
+  "roleplay-solution": [
+    "Excuse me, I booked two tickets online, but you can't find my reservation. Could you check my booking number or email address again? If you still can't find it, could you give me new tickets after checking my receipt? I'd appreciate your help.",
+    "실례합니다. 온라인으로 표 두 장을 예약했는데 예약을 찾지 못하시네요. 예약 번호나 이메일 주소로 다시 확인해 주시겠어요? 그래도 찾을 수 없다면 영수증을 확인한 후 새 표를 발급해 주실 수 있을까요? 도와주시면 감사하겠습니다."
+  ],
+  "comparison": [
+    "Shopping online is convenient because I can compare prices at home. However, I prefer going to a store when I buy clothes or shoes. I can try them on and check the size before I pay. So I use both methods depending on what I need.",
+    "온라인 쇼핑은 집에서 가격을 비교할 수 있어서 편리해요. 하지만 옷이나 신발을 살 때는 매장에 가는 것을 선호해요. 결제 전에 입어 보고 사이즈를 확인할 수 있어요. 그래서 필요한 물건에 따라 두 방법을 모두 이용해요."
+  ],
+  "unexpected": [
+    "I enjoy spending time with friends because we can talk and laugh together. For example, last weekend we had dinner and talked for two hours. But after a busy week, I sometimes want to stay home alone. I think both kinds of free time are important.",
+    "친구들과 이야기하고 함께 웃을 수 있어서 같이 시간을 보내는 것을 좋아해요. 예를 들어 지난 주말에는 저녁을 먹으며 두 시간 동안 이야기했어요. 하지만 바쁜 한 주 뒤에는 가끔 혼자 집에 있고 싶어요. 두 가지 여가 시간 모두 중요하다고 생각해요."
+  ],
+  "movie-1": [
+    "I usually watch comedy movies at home on weekends. They make me laugh and help me relax after a busy week. But when a new action movie comes out, I like going to the cinema. I enjoy the big screen and loud sound.",
+    "보통 주말에 집에서 코미디 영화를 봐요. 웃게 해 주고 바쁜 한 주 뒤 긴장을 풀도록 도와줘요. 하지만 새 액션 영화가 나오면 극장에 가는 걸 좋아해요. 큰 화면과 큰 소리가 좋아요."
+  ],
+  "movie-2": [
+    "First, I check the movie times on my phone and book a seat online. I usually arrive about twenty minutes early to buy popcorn. After the movie, I sometimes have dinner with my friends. We talk about the movie together.",
+    "먼저 휴대폰으로 상영 시간을 확인하고 온라인으로 좌석을 예약해요. 보통 팝콘을 사려고 20분 정도 일찍 도착해요. 영화가 끝나면 가끔 친구들과 저녁을 먹어요. 함께 영화 이야기를 해요."
+  ],
+  "movie-3": [
+    "A friend recommended a mystery movie to me last month. I thought I knew what would happen, but the ending was very different. I was so surprised that I watched some parts again at home. My friend and I talked about the story for a long time.",
+    "지난달 친구가 미스터리 영화를 추천했어요. 어떤 일이 일어날지 안다고 생각했지만 결말이 아주 달랐어요. 너무 놀라서 집에서 일부 장면을 다시 봤어요. 친구와 오랫동안 줄거리에 대해 이야기했어요."
+  ],
+  "cafe-1": [
+    "My favorite café is on a quiet street near my home. It has wooden tables and a large window. I like sitting by the window because I can see a small garden. The coffee is good, and I can read there without much noise.",
+    "제가 좋아하는 카페는 집 근처 조용한 거리에 있어요. 나무 테이블과 큰 창문이 있어요. 작은 정원이 보여서 창가에 앉는 것을 좋아해요. 커피가 맛있고 소음이 적어서 책을 읽을 수 있어요."
+  ],
+  "cafe-2": [
+    "I usually order an iced latte and find a seat by the window. When I go alone, I read a book or listen to music. If I meet friends there, we talk about our week. I usually stay for about an hour.",
+    "보통 아이스 라테를 주문하고 창가 자리를 찾아요. 혼자 가면 책을 읽거나 음악을 들어요. 친구들을 만나면 한 주 동안 있었던 일을 이야기해요. 보통 한 시간 정도 머물러요."
+  ],
+  "cafe-3": [
+    "Last month, I ordered a decaf coffee, but I wasn't sure if I got the right drink. I showed my receipt to the staff and asked them to check it. They apologized and made me a new coffee. I was happy with the service.",
+    "지난달 디카페인 커피를 주문했지만 맞는 음료를 받았는지 확신이 없었어요. 직원에게 영수증을 보여 주고 확인해 달라고 했어요. 직원은 사과하고 새 커피를 만들어 주었어요. 서비스에 만족했어요."
+  ],
+  "music-new-1": [
+    "I mostly listen to pop music with a fast beat. I also enjoy quiet guitar music at night. Fast songs give me energy when I exercise, and slow songs help me relax. I usually choose music depending on my mood.",
+    "주로 비트가 빠른 팝 음악을 들어요. 밤에는 조용한 기타 음악도 즐겨요. 빠른 노래는 운동할 때 힘을 주고 느린 노래는 긴장을 풀어 줘요. 보통 기분에 따라 음악을 골라요."
+  ],
+  "music-new-2": [
+    "I use a music app to find new songs. When the app recommends a song I like, I add it to my playlist. I often listen to music on my way to work. It makes the trip feel much shorter.",
+    "음악 앱으로 새로운 노래를 찾아요. 앱이 마음에 드는 노래를 추천하면 재생 목록에 추가해요. 출근길에 음악을 자주 들어요. 이동 시간이 훨씬 짧게 느껴져요."
+  ],
+  "music-new-3": [
+    "A few years ago, I went on a summer trip with my friends. We played the same song many times while driving along the coast. We sang together and enjoyed the view of the sea. Whenever I hear that song, I think about that happy weekend.",
+    "몇 년 전 친구들과 여름 여행을 갔어요. 해안을 따라 운전하면서 같은 노래를 여러 번 틀었어요. 함께 노래하고 바다 풍경을 즐겼어요. 그 노래를 들을 때마다 행복했던 주말이 떠올라요."
+  ],
+  "cook-1": [
+    "I like making fried rice because it is easy and quick. My kitchen is small, but I have a good frying pan. I usually use eggs, onions, and leftover rice. I can make dinner without buying many ingredients.",
+    "쉽고 빠르게 만들 수 있어서 볶음밥 만드는 것을 좋아해요. 주방은 작지만 좋은 프라이팬이 있어요. 보통 달걀, 양파, 남은 밥을 사용해요. 재료를 많이 사지 않고 저녁을 만들 수 있어요."
+  ],
+  "cook-2": [
+    "First, I cut some vegetables and heat a little oil in a pan. I cook the vegetables, add rice, and mix everything well. Then I add an egg and a little soy sauce. It takes about fifteen minutes to make fried rice.",
+    "먼저 채소를 썰고 팬에 기름을 조금 두르고 데워요. 채소를 익히고 밥을 넣어 잘 섞어요. 그다음 달걀과 간장을 조금 넣어요. 볶음밥을 만드는 데 약 15분이 걸려요."
+  ],
+  "cook-3": [
+    "One day, I tried making soup for dinner, but I added too much salt. The soup tasted terrible at first. I added more water and vegetables, and it got better. Now I always taste my food before adding more salt.",
+    "어느 날 저녁으로 국을 끓였는데 소금을 너무 많이 넣었어요. 처음에는 맛이 형편없었어요. 물과 채소를 더 넣자 맛이 좋아졌어요. 이제는 소금을 더 넣기 전에 항상 맛을 봐요."
+  ],
+  "walk-1": [
+    "I like walking along a stream near my neighborhood. There are many trees, benches, and a small bridge. I often stop near the bridge to look at the water. The route is peaceful, especially in the evening.",
+    "동네 근처 개울을 따라 걷는 것을 좋아해요. 나무와 벤치가 많고 작은 다리도 있어요. 다리 근처에서 물을 보려고 자주 멈춰요. 특히 저녁에는 산책로가 평화로워요."
+  ],
+  "walk-2": [
+    "I try to walk about three or four times a week. I usually go outside after dinner and walk for thirty minutes. When the weather is nice, I take a longer route. Walking helps me relax and sleep better at night.",
+    "일주일에 세 번이나 네 번 정도 걸으려고 해요. 보통 저녁 식사 후 밖에 나가 30분 동안 걸어요. 날씨가 좋으면 더 긴 길로 가요. 걷기는 긴장을 풀고 밤에 더 잘 자도록 도와줘요."
+  ],
+  "walk-3": [
+    "One evening, I was walking in the park when it suddenly started raining. I didn't have an umbrella, so I waited near a convenience store. Another person offered to share their umbrella with me. I was surprised and very thankful.",
+    "어느 저녁 공원을 걷고 있는데 갑자기 비가 오기 시작했어요. 우산이 없어서 편의점 근처에서 기다렸어요. 다른 사람이 우산을 함께 쓰자고 했어요. 놀랐고 정말 고마웠어요."
+  ],
+  "domestic-1": [
+    "I enjoy visiting Jeonju because it has beautiful traditional houses and good food. I like walking around the old streets and trying local dishes. There are also many small cafés where I can take a break. It's a great place for a short weekend trip.",
+    "아름다운 전통 가옥과 맛있는 음식이 있어서 전주에 가는 것을 좋아해요. 오래된 거리를 걷고 지역 음식을 맛보는 게 좋아요. 잠시 쉴 수 있는 작은 카페도 많아요. 짧은 주말여행에 좋은 곳이에요."
+  ],
+  "domestic-2": [
+    "Before a trip, I check the weather and decide how to get there. Then I book a hotel near a bus or train station. I also look for good restaurants and places to visit. I try not to make my schedule too busy.",
+    "여행 전에 날씨를 확인하고 어떻게 갈지 결정해요. 그다음 버스나 기차역 근처 숙소를 예약해요. 맛있는 식당과 방문할 장소도 찾아요. 일정을 너무 빡빡하게 만들지 않으려고 해요."
+  ],
+  "domestic-3": [
+    "Last year, I went to the coast for a weekend. The weather was bad, so I couldn't spend much time at the beach. Instead, I found a local museum and visited it with my friend. We had a great time, even though our plans changed.",
+    "작년에 주말 동안 해안으로 여행을 갔어요. 날씨가 좋지 않아 해변에서 많은 시간을 보낼 수 없었어요. 대신 지역 박물관을 찾아 친구와 방문했어요. 계획은 바뀌었지만 즐거운 시간을 보냈어요."
+  ],
+  "staycation-1": [
+    "When I spend my vacation at home, I like sleeping late and making a nice breakfast. I watch movies, read books, and sometimes go for a walk. I don't have to follow a busy schedule. That's why I feel relaxed at home.",
+    "집에서 휴가를 보낼 때 늦게 일어나 맛있는 아침을 만드는 것을 좋아해요. 영화를 보고 책을 읽으며 가끔 산책해요. 바쁜 일정을 따를 필요가 없어요. 그래서 집에서 마음이 편해요."
+  ],
+  "staycation-2": [
+    "On a day off, I turn off work notifications and try not to do too much housework. I order something special for lunch and spend time on my hobbies. In the evening, I watch a movie without worrying about the time. It feels different from a normal workday.",
+    "쉬는 날에는 업무 알림을 끄고 집안일을 너무 많이 하지 않으려고 해요. 점심에는 특별한 음식을 주문하고 취미에 시간을 써요. 저녁에는 시간 걱정 없이 영화를 봐요. 평소 근무일과 다르게 느껴져요."
+  ],
+  "staycation-3": [
+    "Last summer, I had three days off and decided to stay home because it was very hot. I tried a new recipe, watched a TV series, and finished a book. I also took short walks in the evening. I felt refreshed after the vacation.",
+    "지난여름 사흘 휴가를 받았는데 날씨가 너무 더워 집에 있기로 했어요. 새로운 요리법을 시도하고 드라마를 보고 책 한 권을 끝냈어요. 저녁에는 짧게 산책도 했어요. 휴가 후 상쾌한 기분이 들었어요."
+  ],
+  "unexpected-weather": [
+    "I usually check the weather before I leave home because it affects my plans. Last Saturday, I planned to go to an outdoor market with a friend. It was going to rain heavily, so we went to a shopping center instead. We had lunch and enjoyed our day.",
+    "날씨가 계획에 영향을 주기 때문에 보통 집에서 나가기 전에 확인해요. 지난 토요일 친구와 야외 시장에 가려고 했어요. 비가 많이 올 예정이라 대신 쇼핑몰에 갔어요. 점심을 먹고 즐거운 하루를 보냈어요."
+  ]
+};
+  const allQuestions = [...window.JINI_OPIC_MOCK_QUESTIONS,...window.JINI_OPIC_SURVEY_PACKS.flatMap(p=>p.questions),window.JINI_OPIC_SURVEY_UNEXPECTED];
+  allQuestions.forEach(q=>{const a=imAnswers[q.id];if(a)q.im={text:a[0],ko:a[1]};});
 }());
