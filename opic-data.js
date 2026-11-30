@@ -147,4 +147,129 @@
       "I once bought sneakers that felt fine in the store but were too tight at home. The next day, I went back with the receipt. I asked if I could exchange them for a size up. The employee was helpful, and the new pair fit much better.",
       "A few months ago, I bought sneakers in a bit of a hurry. They seemed fine when I tried them on, but after wearing them around my apartment, I could feel my toes pressing against the front. I kept the box and receipt, so I went back to the store the next morning. I explained the problem and asked to try a size up. The employee brought out two sizes and let me walk around for a while. I left with a comfortable pair and learned to take my time when trying on shoes.")
   ];
+
+  // Expanded IL practice and Korean translations for the existing intermediate and IH examples.
+  const levelDetails = {
+  "intro": [
+    "I'm Jini. I live in Seoul and work at a small company. I like walking after work because it helps me relax.",
+    "저는 지니예요. 서울에 살고 작은 회사에서 일해요. 퇴근 후 산책하면 마음이 편해져서 좋아해요.",
+    "안녕하세요. 저는 지니이고 서울에 살아요. 작은 회사에서 일해요. 여가 시간에는 동네를 산책하는 걸 좋아해요. 기분을 전환하기 좋은 방법이에요.",
+    "안녕하세요. 저는 지니이고 서울에 약 3년 동안 살았어요. 작은 회사에서 일해서 평일에는 꽤 바빠요. 퇴근 후에는 보통 산책하거나 집에서 프로그램을 봐요. 요즘 요리에 관심이 생겼는데 아직 기초를 배우고 있어요. 여행할 때 더 편안하게 느끼도록 영어 실력을 키우고 싶어요."
+  ],
+  "routine": [
+    "I get up at seven and eat breakfast. Then I go to work. After dinner, I watch TV and rest.",
+    "7시에 일어나 아침을 먹어요. 그다음 출근해요. 저녁 식사 후 TV를 보고 쉬어요.",
+    "평일에는 7시쯤 일어나 간단히 아침을 먹어요. 지하철로 출근해요. 보통 저녁 7시쯤 집에 도착해요. 저녁 식사 후 프로그램을 보며 긴장을 풀어요.",
+    "평일은 꽤 일정하지만 규칙적인 생활을 좋아해요. 7시쯤 일어나 출근 전에 커피를 만들어요. 출퇴근에 약 40분 걸려서 지하철에서 음악을 들어요. 집에 도착하면 간단한 음식을 만들어요. 기운이 남아 있으면 자기 전에 짧게 산책해요."
+  ],
+  "workplace": [
+    "I work in a small office near the subway. I help customers. My coworkers are friendly, and I like working with them.",
+    "지하철 근처 작은 사무실에서 일해요. 고객을 도와줘요. 동료들이 친절해서 함께 일하는 걸 좋아해요.",
+    "사무실은 서울 도심의 지하철역 근처에 있어요. 팀에는 약 20명이 있어요. 고객의 주문을 도와줘요. 일은 바쁘지만 동료들과 이야기하기 편해요.",
+    "서울 도심의 작은 회사에서 일해요. 사무실이 화려하지는 않지만 자연광이 많이 들어와요. 주로 고객의 주문을 돕는 일을 맡아요. 사람들이 서로 기꺼이 돕는 점을 가장 좋아해요. 예를 들어 처음 입사했을 때 동료가 시스템에 익숙해질 때까지 매일 오후 옆에서 도와줬어요."
+  ],
+  "work-break": [
+    "I eat lunch with my coworkers. We go to a restaurant near the office. After lunch, we sometimes walk outside.",
+    "동료들과 점심을 먹어요. 사무실 근처 식당에 가요. 점심 후에는 가끔 밖에서 산책해요.",
+    "보통 팀원 두 명과 점심을 먹어요. 사무실 근처 작은 한식당에 가요. 날씨가 좋으면 식사 후 주변을 걸어요. 그 짧은 휴식이 재충전에 도움이 돼요.",
+    "하루 대부분을 책상에서 보내서 점심시간에는 밖에 나가려고 해요. 동료 두어 명이 보통 함께하고 돌아가며 식당을 골라요. 서비스가 빨라서 계속 가는 작은 국숫집이 있어요. 식사 후 커피를 사서 천천히 돌아와요. 간단한 일상이지만 오후를 훨씬 수월하게 만들어 줘요."
+  ],
+  "weekend": [
+    "I sleep late on Saturdays. I meet a friend for coffee in the afternoon. On Sundays, I clean my home and rest.",
+    "토요일에는 늦잠을 자요. 오후에 친구를 만나 커피를 마셔요. 일요일에는 집을 청소하고 쉬어요.",
+    "주말에는 보통 여유롭게 지내요. 토요일에는 늦잠을 자고 친구들의 근황을 들어요. 일요일 오후는 빨래와 장보기에 써요. 그러면 월요일을 준비한 느낌이 들어요.",
+    "예전에는 주말 일정을 꽉 채웠지만 요즘은 여유롭게 보내는 걸 좋아해요. 토요일에는 친구를 만나 브런치를 먹거나 새 카페에 가기도 해요. 꼭 필요하지 않으면 알람을 맞추지 않아요. 일요일은 재정비하는 날이라 빨래하고 장을 봐요. 여유 시간을 남겨 두면 주말이 더 길게 느껴져요."
+  ],
+  "last-weekend": [
+    "Last weekend, I went to a park with a friend. We ate sandwiches by the river. We talked for a long time and had fun.",
+    "지난 주말 친구와 공원에 갔어요. 강가에서 샌드위치를 먹었어요. 오랫동안 이야기하며 즐거운 시간을 보냈어요.",
+    "지난 토요일 친구와 강가 공원에 갔어요. 샌드위치를 가져가 나무 아래 자리를 잡았어요. 결국 거의 세 시간 동안 이야기했어요. 바쁜 한 주를 보낸 뒤 딱 필요한 시간이었어요.",
+    "지난 주말 오랫동안 못 만난 친구와 강가 공원에 갔어요. 자전거를 빌리려고 했지만 대여소에 줄이 길었어요. 대신 샌드위치를 사서 물가의 나무 아래 앉았어요. 이야기하다 보니 시간이 가는 줄도 몰랐어요. 날씨도 완벽했고, 솔직히 계획을 바꾼 게 예상보다 더 좋았어요."
+  ],
+  "hobby": [
+    "I like cooking in my free time. I make easy dishes like pasta. I try a new recipe on Sundays because cooking is fun.",
+    "여가 시간에 요리하는 걸 좋아해요. 파스타 같은 쉬운 음식을 만들어요. 요리가 재미있어서 일요일에 새로운 요리법을 시도해요.",
+    "요즘 요리에 빠져 있어요. 파스타와 볶음밥 같은 쉬운 음식으로 시작했어요. 이제 거의 매주 일요일 새 요리법을 시도해요. 처음부터 직접 맛있는 음식을 만들면 뿌듯해요.",
+    "요리는 조용한 저녁을 보내는 가장 좋아하는 방법이 됐어요. 포장 음식에 돈을 많이 쓰는 걸 깨닫고 시작했어요. 처음에는 요리법을 정확히 따랐지만 이제는 조금씩 바꾸는 게 편해요. 지난주 토마토소스를 처음부터 만들었는데 예상보다 잘됐어요. 음식이 잘되지 않아도 대개 다음에 활용할 것을 배워요."
+  ],
+  "music": [
+    "I like pop music. I listen to it on the subway. Fast songs make me feel happy and give me energy.",
+    "팝 음악을 좋아해요. 지하철에서 들어요. 빠른 노래는 기분을 좋게 하고 활력을 줘요.",
+    "주로 팝 음악, 특히 귀에 잘 들어오는 후렴구가 있는 노래를 들어요. 지하철에 타자마자 헤드폰을 써요. 가끔 며칠 동안 같은 노래를 반복해서 들어요. 출퇴근 시간이 짧게 느껴져요.",
+    "음악 취향은 기분에 따라 달라지지만 결국 팝으로 돌아와요. 출근길에는 잠을 깨워 주는 신나는 노래를 좋아해요. 집에서 요리할 때는 느린 곡을 틀고 따라 부르는 편이에요. 최근 친구가 재생 목록을 보내 줘서 처음 듣는 가수들을 발견했어요. 바쁠 때도 음악을 공유하면 재미있게 연락을 유지할 수 있어요."
+  ],
+  "favorite-food": [
+    "I love kimchi stew. It is hot and spicy, and I eat it with rice. I often have it on cold days.",
+    "김치찌개를 정말 좋아해요. 따뜻하고 매콤해서 밥과 함께 먹어요. 추운 날 자주 먹어요.",
+    "김치찌개는 제가 즐겨 먹는 위로 음식이에요. 매콤한 국물과 부드러운 두부가 좋아요. 추운 날 보통 밥 한 그릇과 함께 먹어요. 부모님 댁에서 먹던 저녁이 떠올라요.",
+    "위로가 되는 음식 하나를 고르라면 김치찌개를 선택할 거예요. 진한 국물과 김치의 약간 신맛이 딱 좋아요. 아버지가 주말마다 큰 냄비에 끓이셨고 부엌에는 맛있는 냄새가 가득했어요. 이제 집에서 직접 만들지만 아버지의 맛과는 조금 달라요. 힘든 날에는 한 그릇 먹으면 기분이 조금 좋아져요."
+  ],
+  "restaurant": [
+    "I like a small noodle shop near my home. I usually order noodles and dumplings. The food is good and not expensive.",
+    "집 근처 작은 국숫집을 좋아해요. 보통 국수와 만두를 주문해요. 음식은 맛있고 비싸지 않아요.",
+    "제가 가장 좋아하는 식당은 모퉁이에 있는 작은 국숫집이에요. 보통 매운 국수와 만두를 주문해요. 모든 음식이 합리적인 가격이에요. 이제 사장님은 제 주문을 기억하기도 해요.",
+    "아파트에서 약 5분 거리에 자주 가는 아주 작은 국숫집이 있어요. 테이블이 여섯 개뿐이라 저녁에는 꽉 차요. 보통 조금 일찍 가서 매운 국수와 만두를 주문해요. 사장님은 단골손님을 알아보고 항상 잠깐씩 대화하세요. 음식도 훌륭하지만 친근한 분위기 때문에 계속 가게 돼요."
+  ],
+  "travel": [
+    "Last year, I went to Busan with my family. We walked on the beach and ate seafood. I enjoyed the trip a lot.",
+    "작년에 가족과 부산에 갔어요. 해변을 걷고 해산물을 먹었어요. 여행이 정말 즐거웠어요.",
+    "정말 즐거웠던 여행 중 하나는 지난가을 부산 주말여행이에요. 가족과 해변 근처에 묵었어요. 해산물을 먹고 지역 시장을 둘러봤어요. 함께 일몰을 본 것이 가장 좋았어요.",
+    "지난가을 가족과 주말에 잠시 일상을 벗어나 부산으로 여행을 갔어요. 해변까지 걸어갈 수 있는 작은 호텔에 묵었어요. 낮에는 시장을 둘러보고 계획보다 훨씬 많은 음식을 맛봤어요. 가장 기억나는 순간은 모래 위에 앉아 하늘이 주황색으로 변하는 걸 지켜본 일이에요. 아무도 휴대폰을 보지 않고 어두워질 때까지 이야기했어요. 그런 주말을 다시 보내고 싶어요."
+  ],
+  "travel-problem": [
+    "I missed a train on a trip last summer. A station worker helped me. I changed my ticket and took the next train.",
+    "지난여름 여행 중 기차를 놓쳤어요. 역 직원이 도와줬어요. 표를 바꾸고 다음 기차를 탔어요.",
+    "지난여름 여행 중 기차를 놓쳤어요. 실수로 다른 승강장에 갔었어요. 역 직원이 표를 변경하도록 도와줬어요. 한 시간 늦게 도착했지만 나머지 여행은 잘됐어요.",
+    "지난여름 여행 중 승강장 번호를 혼동해서 기차를 놓쳤어요. 친구가 목적지에서 이미 기다리고 있어서 꽤 스트레스를 받았어요. 역 직원을 찾아 표를 바꾸는 방법을 물었어요. 다행히 한 시간 뒤 다른 기차가 있었고 좌석을 구할 수 있었어요. 친구에게 전화하고 커피를 사서 이번에는 올바른 승강장 근처에서 기다렸어요. 그 뒤로 낯선 역에서는 시간을 여유 있게 잡으려고 해요."
+  ],
+  "home": [
+    "I live in a small apartment in Seoul. My living room has a sofa by the window. I like sitting there and drinking coffee.",
+    "서울의 작은 아파트에 살아요. 거실에는 창가 소파가 있어요. 거기에 앉아 커피를 마시는 것을 좋아해요.",
+    "침실 하나가 있는 작은 아파트에 살아요. 오후에 거실에 햇빛이 많이 들어와요. 창가에 소파를 놓았어요. 그곳에서 책을 읽거나 커피를 마시는 걸 좋아해요.",
+    "아파트는 지하철에서 약 10분 떨어진 조용한 거리에 있어요. 침실 하나와 거실로 이어지는 작은 주방이 있어요. 가장 좋은 점은 오후 햇빛으로 집 전체가 아늑해진다는 거예요. 이사 왔을 때 식물 몇 개와 중고 소파를 창가에 놓았어요. 여유로운 아침에 커피를 마시는 가장 좋아하는 장소가 됐어요."
+  ],
+  "neighborhood": [
+    "My neighborhood is quiet and convenient. There is a park and a store near my home. I often walk to the park after dinner.",
+    "저희 동네는 조용하고 편리해요. 집 근처에 공원과 가게가 있어요. 저녁 식사 후 공원까지 자주 걸어요.",
+    "동네에서 가장 좋은 점은 이동하기 편하다는 거예요. 지하철역, 식료품점, 공원이 모두 걸어갈 거리에 있어요. 제가 사는 거리의 작은 빵집도 좋아해요. 매일 아침 빵이 신선해요.",
+    "저희 동네는 편리함과 조용함의 균형이 좋아요. 지하철역까지 10분 걸리지만 밤에는 제가 사는 길에 차량이 많지 않아요. 작은 공원도 있는데 개를 산책시키는 같은 사람들을 자주 봐요. 시간이 지나면서 서로 인사를 하기 시작했어요. 그런 작은 교류가 처음 이사 왔을 때 예상하지 못했던 공동체 느낌을 줘요."
+  ],
+  "friend": [
+    "My close friend is Mina. We met in college. She is kind and funny, and we talk every week.",
+    "친한 친구는 미나예요. 대학에서 만났어요. 친절하고 재미있어서 매주 이야기해요.",
+    "가장 친한 친구 중 한 명은 대학에서 만난 미나예요. 소탈하고 이야기하기 편해요. 보통 한 달에 한두 번 저녁을 함께 먹어요. 바쁠 때도 문자로 연락해요.",
+    "미나와 저는 대학에서 조별 과제를 함께 하며 친구가 됐어요. 성격은 꽤 다르지만 유머 감각이 비슷해요. 솔직한 의견이 필요할 때 연락하는 사람이에요. 제가 면접 때문에 긴장했을 때 미나는 저녁 내내 연습을 도와줬어요. 이제 자주 만나지는 못하지만 언제든 의지할 수 있다는 걸 알아요."
+  ],
+  "meet-friends": [
+    "My friends and I usually have dinner together. We try new restaurants near home. After dinner, we talk at a cafe.",
+    "친구들과 보통 저녁을 함께 먹어요. 집 근처 새 식당에 가 봐요. 저녁 후 카페에서 이야기해요.",
+    "친구들과 만나면 보통 저녁 식사부터 해요. 늘 같은 음식을 먹지 않도록 돌아가며 장소를 골라요. 이후 조용한 카페를 찾아 근황을 나눠요. 대화를 시작하면 시간 가는 줄 모를 때가 많아요.",
+    "친구들과 만나면 보통 맛있는 음식과 긴 대화가 함께해요. 모두 근무 시간이 달라 적어도 일주일 전에 저녁 약속을 잡으려고 해요. 지난번에는 친구 한 명이 아무도 가 본 적 없는 타코 식당을 골랐어요. 여러 음식을 주문해 나눠 먹고 식당이 문을 닫을 때까지 머물렀어요. 특별한 일을 하지 않아도 즐거운 시간을 보낼 수 있다는 게 좋아요."
+  ],
+  "exercise": [
+    "I walk for about thirty minutes after dinner. I usually walk near my home. It helps me feel less stressed.",
+    "저녁 식사 후 약 30분 동안 걸어요. 보통 집 근처에서 걸어요. 스트레스를 줄이는 데 도움이 돼요.",
+    "매일 저녁 동네를 걸으려고 해요. 직장에서 너무 오래 앉아 있어서 시작했어요. 속도는 신경 쓰지 않고 제 속도로 걸어요. 하루 중 편안한 시간이 됐어요.",
+    "헬스장에 자주 가는 편은 아니라 걷기가 주된 운동이에요. 몇 달 전 하루 종일 책상에 앉아 있으면 몸이 뻣뻣하다는 걸 느꼈어요. 저녁 식사 후 10분씩 걷기 시작해서 조금씩 늘렸어요. 이제는 보통 30분 정도 걷고 가끔 공원을 지나는 더 긴 길을 택해요. 가장 큰 변화는 잠을 더 잘 자고 저녁에 더 편안하다는 거예요."
+  ],
+  "exercise-memory": [
+    "Last spring, I went hiking with a friend. The hike was hard, so we took a few breaks. The view at the top was beautiful.",
+    "지난봄 친구와 등산했어요. 힘들어서 몇 번 쉬었어요. 정상의 경치가 아름다웠어요.",
+    "지난봄 친구가 짧은 등산에 초대했어요. 처음 20분이 지나니 숨이 찼어요. 몇 번 쉬고 마침내 정상에 도착했어요. 도시를 내려다보니 힘들게 오른 보람이 있었어요.",
+    "지난봄 등산이 기억에 남아요. 친구는 쉬운 길이라고 했지만 거의 바로 숨이 찼어요. 친구가 속도를 줄이고 서두를 필요 없다고 말해 줘서 마음이 편해졌어요. 물을 마시려고 몇 번 멈춘 뒤 마침내 정상에 도착했어요. 위에서 보니 도시가 작게 보였고 시원한 바람이 좋았어요. 다음 날 몸은 쑤셨지만 끝까지 해낸 것이 자랑스러웠어요."
+  ],
+  "shopping": [
+    "I buy clothes at a mall near my home. I try them on before I buy them. I like simple and comfortable clothes.",
+    "집 근처 쇼핑몰에서 옷을 사요. 사기 전에 입어 봐요. 단순하고 편한 옷을 좋아해요.",
+    "온라인으로 둘러보지만 보통 매장에서 옷을 사요. 옷이 잘 맞는지 확인하기 더 쉬워요. 집 근처 쇼핑몰에 좋아하는 브랜드가 몇 개 있어요. 출근할 때 입을 수 있는 단순한 옷을 사는 편이에요.",
+    "온라인으로 많이 둘러보지만 여전히 직접 옷을 사는 걸 선호해요. 사이즈 차이가 커서 표시만 믿지 않아요. 보통 집 근처 쇼핑몰에 가서 몇 가지를 입어 본 뒤 결정해요. 얼마 전 온라인에서 사진은 훌륭했지만 어깨가 불편한 재킷을 샀어요. 반품이 너무 번거로워서 이제는 시간을 더 들여 매장에 가요."
+  ],
+  "shopping-problem": [
+    "I bought shoes that were too small. I took the receipt to the store. The worker helped me get a bigger pair.",
+    "너무 작은 신발을 샀어요. 영수증을 가게에 가져갔어요. 직원이 더 큰 신발로 바꿀 수 있도록 도와줬어요.",
+    "매장에서는 괜찮았지만 집에서는 너무 꽉 끼는 운동화를 산 적이 있어요. 다음 날 영수증을 가지고 돌아갔어요. 한 사이즈 큰 것으로 교환할 수 있는지 물었어요. 직원이 친절했고 새 신발은 훨씬 잘 맞았어요.",
+    "몇 달 전 서둘러 운동화를 샀어요. 입어 볼 때는 괜찮아 보였지만 집 안에서 신어 보니 발가락이 앞부분에 눌렸어요. 상자와 영수증을 보관해서 다음 날 아침 매장에 돌아갔어요. 문제를 설명하고 한 사이즈 큰 신발을 신어 보고 싶다고 했어요. 직원이 두 가지 사이즈를 가져와 잠시 걸어 보게 해 줬어요. 편한 신발을 가지고 나왔고 신발을 신어 볼 때 여유를 가져야 한다는 걸 배웠어요."
+  ]
+};
+  window.JINI_OPIC_QUESTIONS.forEach(q=>{const a=levelDetails[q.id];if(a){q.answers.ilExpanded=a[0];q.answerTranslations={il:a[1],im:a[2],ih:a[3]};}});
 }());
