@@ -35,7 +35,7 @@
 .kg-pill { display: inline-block; border-radius: 100px; background: #f0edff; color: #6557de; padding: 8px 12px; font-size: 11px; font-weight: 800; }
 .kg-track { height: 7px; margin: 16px 0 25px; border-radius: 100px; background: #efedf9; overflow: hidden; }
 .kg-track span { display: block; height: 100%; border-radius: inherit; background: #7160e8; transition: width .2s; }
-.kg-prompt { margin: 0 0 17px; color: #737489; font-size: 14px; line-height: 1.8; }
+.kg-prompt { margin: 0 0 17px; padding: 13px 15px; border: 1px solid #ded8fa; border-left: 4px solid #6958e8; border-radius: 10px; background: #f3f0ff; color: #302651; font-size: 18px; font-weight: 800; line-height: 1.55; word-break: keep-all; overflow-wrap: anywhere; }
 .kg-question-word { min-height: 107px; padding: 26px 20px; border: 1px solid #f0eefc; border-radius: 13px; background: #faf9ff; text-align: center; font-size: clamp(22px, 4vw, 32px); line-height: 1.5; font-weight: 800; word-break: keep-all; }
 .kg-listen-center { display: grid; justify-items: center; gap: 16px; padding: 25px; border-radius: 13px; background: #f8f7ff; }
 .kg-listen-icon { font-size: 38px; }
