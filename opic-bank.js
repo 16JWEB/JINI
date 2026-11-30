@@ -2236,8 +2236,23 @@
     const q=records.find(r=>r.examId===id);
     if(q){q.practiceGroup="comparison";comparisonIds.push(id);}
   }
+  // Unexpected topics use the same stable record structure as comparison practice.
+  const unexpectedIds=[];
+  for(const [groupId,category,items] of (window.JINI_OPIC_UNEXPECTED_GROUPS || [])){
+    items.forEach((row,i)=>{
+      const [type,en,ko,hint,expressions,il,ilKo,im,imKo,ih,ihKo]=row;
+      const examId="unx-"+groupId+"-"+(i+1);
+      const basic={text:il,ko:ilKo};
+      const intermediate={text:il+" "+im,ko:ilKo+" "+imKo};
+      const advanced={text:intermediate.text+" "+ih,ko:intermediate.ko+" "+ihKo};
+      records.push({id:examId,studyId:examId,examId,source:"unexpected",topic:category+" · "+type,category,type,practiceGroup:"unexpected",foundation:basic,en,ko,hint,expressions:expressions.split("|"),answers:{il:basic,im:intermediate,ih:advanced}});
+      unexpectedIds.push(examId);
+    });
+  }
+  // Keep the original weather question available, with its original ID and content.
+  if(records.some(q=>q.examId==="unexpected-weather"))unexpectedIds.push("unexpected-weather");
   const studyQuestions=records.map(q=>({id:q.studyId,examId:q.examId,category:q.category,type:q.type,practiceGroup:q.practiceGroup,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,topic:q.topic,en:interviewPrompts[q.studyId]?.[0] || q.en,ko:interviewPrompts[q.studyId]?.[1] || q.ko,hint:q.hint,expressions:q.expressions,foundation:q.foundation,answers:{basic:q.foundation.text,ilExpanded:q.answers.il.text,intermediate:q.answers.im.text,ih:q.answers.ih.text},answerTranslations:{il:q.answers.il.ko,im:q.answers.im.ko,ih:q.answers.ih.ko}}));
   const examQuestions=records.map(q=>({id:q.examId,studyId:q.studyId,topic:q.topic,category:q.category,type:q.type,practiceGroup:q.practiceGroup,roleplaySet:q.roleplaySet,roleplayType:q.roleplayType,prompt:q.en,meaning:q.ko,...q.answers}));
   const examById=new Map(examQuestions.map(q=>[q.id,q]));
-  window.JINI_OPIC_BANK={records,studyQuestions,examQuestions,legacyIds,surveyPacks,examById,roleplaySets,comparisonIds};
+  window.JINI_OPIC_BANK={records,studyQuestions,examQuestions,legacyIds,surveyPacks,examById,roleplaySets,comparisonIds,unexpectedIds};
 }());
