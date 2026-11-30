@@ -174,3 +174,17 @@
 .kg-sound-choice-row .kg-sound-meaning { display: block; margin-top: 4px; color: inherit; font-size: 13px; font-weight: 500; line-height: 1.45; overflow-wrap: anywhere; }
 .kg-sound-explanation { margin-top: 10px; padding: 12px; background: #ffffffb3; border: 1px solid #00000012; border-radius: 9px; color: #34304f; overflow-wrap: anywhere; }
 .kg-sound-explanation p { margin: 6px 0 0; font-size: 14px; line-height: 1.65; }
+
+/* Keep dialogue and prompt audio alongside their respective text, on all screen sizes. */
+.kg-dialog-audio-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px; }
+.kg-dialog-audio-row > span { min-width: 0; overflow-wrap: anywhere; }
+.kg-question-word.kg-dialog-audio-row > span { text-align: center; }
+.kg-dialog-header-listen { min-width: 80px; min-height: 44px; padding: 9px 10px; border: 1px solid #d9d4ff; border-radius: 10px; background: #fff; color: #5142b2; font: inherit; font-size: 13px; font-weight: 800; white-space: nowrap; cursor: pointer; }
+.kg-dialog-header-listen:hover { background: #ede9ff; }
+.kg-dialog-header-listen:focus-visible { outline: 3px solid #9284f6; outline-offset: 2px; }
+.kg-dialog-hint + .kg-dialog-audio-row { margin-top: 12px; margin-bottom: 0; }
+.kg-dialog-audio-row + .kg-dialog-choices { margin-top: 10px; }
+@media (max-width: 760px) {
+  .kg-dialog-audio-row { gap: 8px; }
+  .kg-dialog-header-listen { min-width: 66px; padding: 8px 6px; font-size: 12px; }
+}

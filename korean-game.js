@@ -269,8 +269,14 @@
       '<span class="kg-word-text" lang="ko">' + esc(q.text) + '</span>' +
       '<button type="button" class="kg-word-card-play" data-kg-action="listen-word" aria-label="' + esc(q.text) +
       ' 한국어 발음 3회 듣기" title="단어 발음 3회 듣기">🔊</button></div>' :
+      q.type === "dialog" ?
+      '<div class="kg-question-word kg-dialog-audio-row"><span lang="ko">' + esc(q.text) + '</span>' +
+      '<button type="button" class="kg-dialog-header-listen" data-kg-action="listen" aria-label="상대방 대화 듣기">🔊 듣기</button></div>' :
       '<div class="kg-question-word">' + esc(q.text) + '</div>';
-    const prompt = '<p class="kg-prompt">' + esc(q.prompt) + '</p>';
+    const prompt = q.type === "dialog" ?
+      '<div class="kg-prompt kg-dialog-audio-row"><span lang="ko">' + esc(q.prompt) + '</span>' +
+      '<button type="button" class="kg-dialog-header-listen" data-kg-action="listen-dialog-prompt" aria-label="상황 질문 듣기">🔊 듣기</button></div>' :
+      '<p class="kg-prompt">' + esc(q.prompt) + '</p>';
     let content = '<div class="kg-quiz-top"><span class="kg-pill">' + esc(q.label) + (q.scene ? ' · ' + esc(q.scene) : '') + '</span><span>' + (session.pos + 1) + ' / ' + session.queue.length + '</span></div>' +
       '<div class="kg-track"><span style="width:' + fraction + '%"></span></div>' + (q.type === "dialog" ? "" : prompt) + intro;
     if (q.type === "pron") {
@@ -293,7 +299,7 @@
           '</strong><p>이 문제의 평가는 이미 저장됐어요. 이전·다음 문제로 이동할 수 있어요.</p></div>' :
           '<div class="kg-rating">' + button("😊 잘 발음했어요", "grade", "kg-primary", ' data-grade="yes"') + button("🔁 더 연습할래요", "grade", "kg-outline", ' data-grade="no"') + '</div>');
     } else {
-      if (q.type !== "sound" && q.type !== "word") content += '<div class="kg-small-listen">' + button("🔊 한국어 듣기", "listen", "kg-outline") + '</div>';
+      if (q.type !== "sound" && q.type !== "word" && q.type !== "dialog") content += '<div class="kg-small-listen">' + button("🔊 한국어 듣기", "listen", "kg-outline") + '</div>';
       const dialog = q.type === "dialog";
       const soundComparison = q.type === "sound" && Number.isInteger(q._answer);
       if (soundComparison) content += '<p class="kg-sound-compare-hint">🔊 각 보기의 듣기 버튼을 눌러 발음 차이를 비교해 보세요.</p>';
@@ -814,6 +820,10 @@
       const q = session.queue[session.pos];
       if (q && q.type === "sound") speakQuizWordThreeTimes();
       else if (q) speak(q.target);
+    }
+    else if (action === "listen-dialog-prompt" && session) {
+      const q = session.queue[session.pos];
+      if (q && q.type === "dialog" && q.prompt && !section.hidden) speak(q.prompt);
     }
     else if (action === "listen-pron-example" && session) {
       const q = session.queue[session.pos];
