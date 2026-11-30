@@ -106,14 +106,14 @@
     {"id":"dialog-b02-30","category":"돌발 상황·문제 해결","level":"기초","scene":"휴대전화 고장","line":"어떤 문제가 생겼어요?","lineVi":"Bạn gặp vấn đề gì vậy?","prompt":"휴대전화 전원이 켜지지 않는다고 말하려면?","promptVi":"Nếu muốn nói điện thoại không bật nguồn được?","choices":["휴대전화 화면이 깨졌어요.","인터넷 연결이 느려요.","휴대전화 소리가 너무 작아요.","휴대전화 전원이 안 켜져요."],"choicesVi":["Màn hình điện thoại bị vỡ.","Kết nối Internet chậm.","Âm thanh điện thoại quá nhỏ.","Điện thoại không bật nguồn được."],"correct":3,"note":"‘전원이 안 켜져요’는 기기의 전원을 켤 수 없는 상태를 뜻해요. 화면 파손이나 연결 문제와 구별해요.","noteVi":"전원이 안 켜져요 nghĩa là không bật được nguồn thiết bị. Phân biệt với màn hình vỡ hoặc lỗi kết nối."}
   ];
   const pronounce = [
-    { id: "p1", word: "딸", clue: "ㄸ은 공기를 강하게 뿜지 않고 혀끝을 단단하게 떼는 된소리예요.", mouth: "혀끝 → 윗잇몸", breath: "숨을 세게 터뜨리지 않기" },
-    { id: "p2", word: "탈", clue: "ㅌ은 혀끝을 떼며 숨을 세게 내보내는 거센소리예요.", mouth: "혀끝 → 윗잇몸", breath: "손바닥에 바람이 느껴지도록" },
-    { id: "p3", word: "빨리", clue: "ㅃ은 두 입술을 단단히 닫았다 떼는 된소리예요.", mouth: "두 입술을 닫았다 떼기", breath: "숨보다 입술의 긴장에 집중" },
-    { id: "p4", word: "괜찮아요", clue: "자연스럽게 이어 말할 때 [괜차나요]처럼 들려요.", mouth: "차를 말할 때 ㅊ의 숨을 느끼기", breath: "문장 전체를 한 호흡으로" },
-    { id: "p5", word: "같이 가요", clue: "'같이'는 [가치]로 발음해요. ㅌ과 ㅣ가 만나 ㅊ 소리가 돼요.", mouth: "혀 앞부분을 입천장 가까이", breath: "차와 비슷한 ㅊ 소리로" },
-    { id: "p6", word: "한국말", clue: "‘한국말’은 [한궁말]로 발음해요. ㄱ 받침이 뒤의 ㅁ을 만나 ㅇ 소리로 바뀌어요.", mouth: "혀 뒤쪽을 입천장에 닿게", breath: "받침 뒤에 '으'를 넣지 않기" },
-    { id: "p7", word: "학교", clue: "‘학교’는 [학꾜]로 발음해요. 뒤 음절의 ㄱ이 된소리로 바뀌어요.", mouth: "혀 뒤쪽의 닿는 위치 의식", breath: "단어의 리듬 유지" },
-    { id: "p8", word: "밥 먹었어요?", clue: "단어별로 끊기보다 질문 억양을 살려 자연스럽게 이어 말해 보세요.", mouth: "ㅂ에서 두 입술을 닫기", breath: "문장 끝 질문 억양 연습" },
+    { id: "p1", word: "딸", clue: "ㄸ은 공기를 강하게 뿜지 않고 혀끝을 단단하게 떼는 된소리예요.", mouth: "혀끝 → 윗잇몸", breath: "숨을 세게 터뜨리지 않기", example: "딸이 학교에 가요.", exampleVi: "Con gái tôi đi học." },
+    { id: "p2", word: "탈", clue: "ㅌ은 혀끝을 떼며 숨을 세게 내보내는 거센소리예요.", mouth: "혀끝 → 윗잇몸", breath: "손바닥에 바람이 느껴지도록", example: "축제에서 탈을 썼어요.", exampleVi: "Tôi đã đeo mặt nạ trong lễ hội." },
+    { id: "p3", word: "빨리", clue: "ㅃ은 두 입술을 단단히 닫았다 떼는 된소리예요.", mouth: "두 입술을 닫았다 떼기", breath: "숨보다 입술의 긴장에 집중", example: "빨리 준비해 주세요.", exampleVi: "Xin hãy chuẩn bị nhanh lên." },
+    { id: "p4", word: "괜찮아요", clue: "자연스럽게 이어 말할 때 [괜차나요]처럼 들려요.", mouth: "차를 말할 때 ㅊ의 숨을 느끼기", breath: "문장 전체를 한 호흡으로", example: "저는 괜찮아요. 걱정하지 마세요.", exampleVi: "Tôi không sao. Đừng lo nhé." },
+    { id: "p5", word: "같이 가요", clue: "'같이'는 [가치]로 발음해요. ㅌ과 ㅣ가 만나 ㅊ 소리가 돼요.", mouth: "혀 앞부분을 입천장 가까이", breath: "차와 비슷한 ㅊ 소리로", example: "시간이 되면 같이 가요.", exampleVi: "Nếu có thời gian thì cùng đi nhé." },
+    { id: "p6", word: "한국말", clue: "‘한국말’은 [한궁말]로 발음해요. ㄱ 받침이 뒤의 ㅁ을 만나 ㅇ 소리로 바뀌어요.", mouth: "혀 뒤쪽을 입천장에 닿게", breath: "받침 뒤에 '으'를 넣지 않기", example: "한국말을 배우고 있어요.", exampleVi: "Tôi đang học tiếng Hàn." },
+    { id: "p7", word: "학교", clue: "‘학교’는 [학꾜]로 발음해요. 뒤 음절의 ㄱ이 된소리로 바뀌어요.", mouth: "혀 뒤쪽의 닿는 위치 의식", breath: "단어의 리듬 유지", example: "학교에 다녀요.", exampleVi: "Tôi đi học." },
+    { id: "p8", word: "밥 먹었어요?", clue: "단어별로 끊기보다 질문 억양을 살려 자연스럽게 이어 말해 보세요.", mouth: "ㅂ에서 두 입술을 닫기", breath: "문장 끝 질문 억양 연습", example: "밥 먹었어요? 아직 안 먹었으면 같이 먹어요.", exampleVi: "Bạn ăn cơm chưa? Nếu chưa thì ăn cùng nhau nhé." },
     {"id":"p9","topic":"기본 자음·모음","word":"나무","reading":"나무","meaningVi":"cây","clue":"ㄴ과 ㅁ은 코로 공기가 지나가는 소리예요. ㅏ에서 ㅜ로 입 모양을 바꿔요.","mouth":"혀끝을 윗잇몸에 댄 뒤 두 입술을 닫고, ㅜ에서 둥글게 모으세요.","breath":"ㄴ과 ㅁ에서 코로 숨이 흐르게 하세요.","clueVi":"Âm ㄴ và ㅁ là âm mũi. Chuyển từ miệng mở khi nói ㅏ sang môi tròn khi nói ㅜ.","example":"공원에 나무가 많아요.","exampleVi":"Trong công viên có nhiều cây."},
     {"id":"p10","topic":"기본 자음·모음","word":"바다","reading":"바다","meaningVi":"biển","clue":"첫소리 ㅂ과 가운데 ㄷ의 위치가 달라요. 두 음절의 ㅏ는 같은 모음이에요.","mouth":"ㅂ은 두 입술, ㄷ은 혀끝과 윗잇몸으로 만들어요.","breath":"두 자음을 과하게 세게 터뜨리지 마세요.","clueVi":"Âm ㅂ được tạo bằng hai môi, còn ㄷ bằng đầu lưỡi chạm lợi trên. Giữ nguyên nguyên âm ㅏ ở cả hai âm tiết.","example":"바다가 정말 예뻐요.","exampleVi":"Biển thật đẹp."},
     {"id":"p11","topic":"기본 자음·모음","word":"가구","reading":"가구","meaningVi":"đồ nội thất","clue":"ㄱ은 혀 뒤쪽에서 만드는 소리예요. ㅏ와 ㅜ의 입 모양을 구별하세요.","mouth":"혀 뒤쪽을 연구개에 댔다 떼고, ㅜ에서는 입술을 둥글게 모으세요.","breath":"ㄱ을 지나치게 세게 터뜨리지 말고 부드럽게 이어 말하세요.","clueVi":"Tạo âm ㄱ bằng phần sau lưỡi chạm ngạc mềm. Mở miệng khi nói ㅏ và tròn môi khi nói ㅜ.","example":"새 가구를 샀어요.","exampleVi":"Tôi đã mua đồ nội thất mới."},
@@ -333,6 +333,9 @@
       '<div class="kg-question-word kg-dialog-audio-row"><span lang="ko">' + esc(q.text) +
       (session.answer !== null && q.lineVi ? '<span class="kg-dialog-translation" lang="vi">' + esc(q.lineVi) + '</span>' : '') + '</span>' +
       '<button type="button" class="kg-dialog-header-listen" data-kg-action="listen" aria-label="상대방 대화 듣기">🔊 듣기</button></div>' :
+      q.type === "pron" ?
+      '<div class="kg-question-word kg-pron-audio-row"><span lang="ko">' + esc(q.text) + '</span>' +
+      '<button type="button" class="kg-pron-listen" data-kg-action="listen" aria-label="표준 음성 듣기">🔊 듣기</button></div>' :
       '<div class="kg-question-word">' + esc(q.text) + '</div>';
     const prompt = q.type === "dialog" ?
       '<div class="kg-prompt kg-dialog-audio-row"><span lang="ko">' + esc(q.prompt) +
@@ -342,18 +345,21 @@
     let content = '<div class="kg-quiz-top"><span class="kg-pill">' + esc(q.label) + (q.scene ? ' · ' + esc(q.scene) : '') + '</span><span>' + (session.pos + 1) + ' / ' + session.queue.length + '</span></div>' +
       '<div class="kg-track"><span style="width:' + fraction + '%"></span></div>' + (q.type === "dialog" ? "" : prompt) + intro;
     if (q.type === "pron") {
+      if (q.example) {
+        content += '<div class="kg-example kg-pron-example"><div class="kg-example-label">실생활 연습 문장</div>' +
+          '<div class="kg-pron-audio-row"><div class="kg-pron-example-copy"><p class="kg-example-text" lang="ko">' + esc(q.example) + '</p>' +
+          (q.exampleVi ? '<p class="kg-example-translation" lang="vi">' + esc(q.exampleVi) + '</p>' : '') + '</div>' +
+          '<button type="button" class="kg-pron-listen" data-kg-action="listen-pron-example" aria-label="예문 듣기">🔊 듣기</button></div></div>';
+      }
       if (q.reading && q.meaningVi) {
         content += '<div class="kg-pron-details"><span class="kg-pron-topic">' + esc(q.topic) + '</span>' +
           '<p><b>발음 (장단 생략)</b> <span lang="ko">[' + esc(q.reading) + ']</span></p>' +
           '<p><b>베트남어 뜻</b> <span lang="vi">' + esc(q.meaningVi) + '</span></p></div>';
       }
-      content += '<div class="kg-sound-actions">' + button("▶ 표준 음성 듣기", "listen", "kg-outline") + button("🔎 발음 확인하기", "recognize", "kg-primary") + button("🎙 내 목소리 녹음", "record", "kg-outline") + '</div>' +
+      content += '<div class="kg-sound-actions">' + button("🔎 발음 확인하기", "recognize", "kg-primary") + button("🎙 내 목소리 녹음", "record", "kg-outline") + '</div>' +
         '<div id="kg-recorder-area" class="kg-record-area" aria-live="polite"></div>' +
         '<div class="kg-tip"><b>발음 선생님 TIP</b><p>' + esc(q.note) + '</p><div class="kg-tip-grid"><span>👄 ' + esc(q.mouth) + '</span><span>💨 ' + esc(q.breath) + '</span></div>' +
         (q.clueVi ? '<p class="kg-pron-vi" lang="vi">' + esc(q.clueVi) + '</p>' : '') + '</div>' +
-        (q.example ? '<div class="kg-example kg-pron-example"><div class="kg-example-label">실생활 연습 문장</div><p class="kg-example-text" lang="ko">' + esc(q.example) + '</p>' +
-          button("🔊 문장 듣기", "listen-pron-example", "kg-outline") +
-          '<p class="kg-example-translation" lang="vi">' + esc(q.exampleVi) + '</p></div>' : '') +
         '<p class="kg-footnote">‘발음 확인하기’를 누르고 한국어로 말하면 인식된 문구와 정답을 비교해요. 녹음은 다시 듣기 전용이며 녹음된 파일이 자동 분석되는 것은 아니에요. 글자 일치는 발음 정확도 점수가 아니에요.</p>' +
         (typeof q._grade === "boolean" ?
           '<div class="kg-feedback ' + (q._grade ? "kg-good" : "kg-bad") + '"><strong>' +
