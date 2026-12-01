@@ -92,35 +92,35 @@ stream|striːm|개울, 흐름 (명사); 흐르다 (동사)
 waterfall|ˈwɔːtərˌfɔːl|폭포
 coast|koʊst|해안
 harbor|ˈhɑːrbər|항구
-shore|ʃɔːr|물가
-shell|ʃel|조개껍데기 (명사); 껍질을 벗기다 (동사)
+shore|ʃɔːr|물가, 해안, 호숫가
+shell|ʃel|조개껍데기, 단단한 껍질 (명사); 껍질을 벗기다 (동사)
 pebble|ˈpebəl|조약돌
 rock|rɑːk|바위 (명사); 흔들다 (동사)
-soil|sɔɪl|흙
+soil|sɔɪl|흙, 토양
 mud|mʌd|진흙
 sand|sænd|모래
-stone|stoʊn|돌 (명사); 돌로 던지다 (동사)
-leaf|liːf|잎 (명사); 잎이 나다 (동사)
-branch|bræntʃ|나뭇가지 (명사); 갈라지다 (동사)
-root|ruːt|뿌리 (명사); 뿌리내리다 (동사)
-bark|bɑːrk|나무껍질 (명사); 짖다 (동사)
+stone|stoʊn|돌 (명사); 돌을 던져 공격하다 (동사)
+leaf|liːf|잎, 나뭇잎
+branch|bræntʃ|나뭇가지, 지점 (명사); 갈라지다 (동사)
+root|ruːt|뿌리, 근원 (명사); 뿌리내리다 (동사)
+bark|bɑːrk|나무껍질, 짖는 소리 (명사); 짖다 (동사)
 seed|siːd|씨앗 (명사); 씨를 뿌리다 (동사)
-stem|stem|줄기
-grass|ɡræs|풀
-bush|bʊʃ|덤불
-vine|vaɪn|덩굴
+stem|stem|줄기 (명사); ~에서 비롯되다 (동사)
+grass|ɡræs|풀, 잔디
+bush|bʊʃ|덤불, 관목
+vine|vaɪn|덩굴, 덩굴식물
 pine|paɪn|소나무
 maple|ˈmeɪpəl|단풍나무
 oak|oʊk|참나무
-palm|pɑːm|야자나무
+palm|pɑːm|야자나무, 손바닥
 cactus|ˈkæktəs|선인장
 moss|mɔːs|이끼
-fern|fɝːn|고사리
+fern|fɝːn|고사리류 식물
 petal|ˈpetəl|꽃잎
 thorn|θɔːrn|가시
-bud|bʌd|꽃봉오리 (명사); 싹트다 (동사)
-bloom|bluːm|꽃 (명사); 꽃이 피다 (동사)
-caterpillar|ˈkætərˌpɪlər|애벌레
+bud|bʌd|꽃봉오리, 싹 (명사); 싹이 트다 (동사)
+bloom|bluːm|꽃, 개화 (명사); 꽃이 피다 (동사)
+caterpillar|ˈkætərˌpɪlər|애벌레 (나비·나방의 유충)
 ladybug|ˈleɪdiˌbʌɡ|무당벌레
 dragonfly|ˈdræɡənˌflaɪ|잠자리
 grasshopper|ˈɡræsˌhɑːpər|메뚜기
@@ -128,10 +128,10 @@ mosquito|məˈskiːtoʊ|모기
 spider|ˈspaɪdər|거미
 ant|ænt|개미
 beetle|ˈbiːtəl|딱정벌레
-worm|wɝːm|벌레
+worm|wɝːm|지렁이, 몸이 길고 다리가 없는 벌레
 snail|sneɪl|달팽이
 lizard|ˈlɪzərd|도마뱀
-alligator|ˈæləˌɡeɪtər|악어
+alligator|ˈæləˌɡeɪtər|앨리게이터 (악어의 한 종류)
 dolphin|ˈdɑːlfən|돌고래
 whale|weɪl|고래
 shark|ʃɑːrk|상어

@@ -1272,6 +1272,18 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "The cherry trees bloom in early spring.": "벚나무는 이른 봄에 꽃을 피워요.",
+    "She held the coin in her palm.": "손바닥에 동전을 올려놓고 있었어요.",
+    "The problem stems from a lack of communication.": "그 문제는 소통 부족에서 비롯돼요.",
+    "My dog barks when someone rings the doorbell.": "누군가 초인종을 누르면 우리 개가 짖어요.",
+    "We need to find the root of the problem.": "문제의 근본 원인을 찾아야 해요.",
+    "The road branches off to the left.": "도로가 왼쪽으로 갈라져요.",
+    "The bank has a branch near my house.": "은행 지점이 우리 집 근처에 있어요.",
+    "I leafed through a magazine while I waited.": "기다리면서 잡지를 가볍게 훑어봤어요.",
+    "Sand the wood before you paint it.": "페인트를 칠하기 전에 나무를 사포로 문질러 주세요.",
+    "My dad loves classic rock.": "아빠는 클래식 록 음악을 좋아하세요.",
+    "We shelled the peas before dinner.": "저녁 식사 전에 완두콩을 꼬투리에서 꺼냈어요.",
+    "We coasted down the hill on our bikes.": "우리는 페달을 밟지 않고 자전거를 타고 언덕을 내려갔어요.",
     "We stream movies on our TV.": "우리는 TV로 인터넷 영화를 스트리밍해요.",
     "Tears streamed down her face.": "눈물이 얼굴을 타고 흘러내렸어요.",
     "We fenced off the garden to keep rabbits out.": "토끼가 들어오지 못하도록 정원에 울타리를 쳤어요.",
@@ -1921,6 +1933,16 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    bloom: [{"meaning":"꽃이 피다 (동사)","example":"The cherry trees bloom in early spring."}],
+    palm: [{"meaning":"손바닥","example":"She held the coin in her palm."}],
+    stem: [{"meaning":"~에서 비롯되다 (stem from)","example":"The problem stems from a lack of communication."}],
+    bark: [{"meaning":"짖다 (동사)","example":"My dog barks when someone rings the doorbell."}],
+    root: [{"meaning":"근원, 근본 원인","example":"We need to find the root of the problem."}],
+    branch: [{"meaning":"지점, 지사","example":"The bank has a branch near my house."},{"meaning":"갈라지다 (동사)","example":"The road branches off to the left."}],
+    leaf: [{"meaning":"책장을 훑어보다 (leaf through)","example":"I leafed through a magazine while I waited."}],
+    sand: [{"meaning":"사포로 문질러 매끄럽게 하다 (동사)","example":"Sand the wood before you paint it."}],
+    shell: [{"meaning":"껍질을 벗기다 (동사)","example":"We shelled the peas before dinner."}],
+    coast: [{"meaning":"관성으로 움직이다 (동사)","example":"We coasted down the hill on our bikes."}],
     stream: [{"meaning":"흐르다, 흘러내리다 (동사)","example":"Tears streamed down her face."},{"meaning":"인터넷으로 실시간 전송하다·재생하다 (동사)","example":"We stream movies on our TV."}],
     fence: [{"meaning":"울타리를 치다 (동사)","example":"We fenced off the garden to keep rabbits out."}],
     farm: [{"meaning":"농사를 짓다 (동사)","example":"They farm the land near the river."}],
@@ -2008,7 +2030,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     present: [{ meaning: "선물 (명사)", example: "I wrapped a present for my sister." }, { meaning: "제시하다, 발표하다 (동사)", example: "He will present his idea to the class." }, { meaning: "현재의", example: "Please describe the present situation." }],
     right: [{ meaning: "오른쪽, 오른편", example: "Turn right at the next street." }, { meaning: "옳은, 정답인", example: "You chose the right answer." }],
     ring: [{ meaning: "전화하다 (동사)", example: "I'll ring you when I get home." }],
-    rock: [{ meaning: "흔들다 (동사)", example: "The wind rocked the boat gently." }],
+    rock: [{ meaning: "흔들다 (동사)", example: "The wind rocked the boat gently." }, {"meaning":"록 음악","example":"My dad loves classic rock."}],
     round: [{ meaning: "한 차례, 회전", example: "The runners completed one round of the track." }],
     run: [{ meaning: "운영하다, 경영하다", example: "Her parents run a small bakery downtown." }, { meaning: "작동하다", example: "The old computer still runs well." }],
     save: [{ meaning: "저축하다", example: "She saves a little money every month." }],

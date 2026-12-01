@@ -48,3 +48,11 @@
 - 실용 다의어 19개 추가 및 개별 예문·번역 작성. 기본 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 251~300 (waterfall부터).
+
+## 6/65 — 초등 251~300 — 2026-12-01
+
+- 검토: waterfall, coast, harbor, shore, shell, pebble, rock, soil, mud, sand, stone, leaf, branch, root, bark, seed, stem, grass, bush, vine, pine, maple, oak, palm, cactus, moss, fern, petal, thorn, bud, bloom, caterpillar, ladybug, dragonfly, grasshopper, mosquito, spider, ant, beetle, worm, snail, lizard, alligator, dolphin, whale, shark, octopus, crab, lobster, seahorse.
+- 수정: waterfall, coast, shore, shell, pebble, rock, soil, sand, stone, leaf, branch, root, bark, stem, grass, bush, vine, palm, moss, fern, thorn, bud, bloom, caterpillar, grasshopper, ant, worm, alligator, crab, lobster (30개).
+- 실용 다의어 12개 추가 및 개별 예문·번역 작성. bloom의 기본 명사 분류와 예문 일치, stone의 동사 뜻 오류 수정, 동식물 명칭 정확화. 기본 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 301~350 (penguin부터).

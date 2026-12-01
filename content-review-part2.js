@@ -77,14 +77,14 @@ barn|The farmer keeps hay in the barn.|농부는 헛간에 건초를 보관해�
 fence|The dog jumped over the wooden fence.|개가 나무 울타리를 뛰어넘었어요.
 pond|There are frogs in the pond behind our house.|우리 집 뒤 연못에는 개구리들이 있어요.
 stream|We crossed the stream on a small bridge.|작은 다리를 이용해 개울을 건넜어요.
-waterfall|We could hear the waterfall before we saw it.|폭포를 보기 전부터 물소리가 들렸어요.
-coast|We drove along the coast and stopped for lunch.|해안을 따라 차를 몰다가 점심을 먹으려고 멈췄어요.
+waterfall|We could hear the waterfall before we saw it.|폭포가 눈에 보이기도 전에 폭포 소리가 들렸어요.
+coast|We drove along the coast and stopped for lunch.|해안을 따라 차를 타고 가다가 점심을 먹으러 들렀어요.
 harbor|Fishing boats returned to the harbor at dawn.|어선들이 새벽에 항구로 돌아왔어요.
-shore|We collected shells along the shore.|우리는 물가를 따라 조개껍데기를 주웠어요.
-shell|I found a small shell on the beach.|해변에서 작은 조개껍데기를 찾았어요.
-pebble|She threw a pebble into the water.|그녀가 물속으로 조약돌 하나를 던졌어요.
+shore|We collected shells along the shore.|물가를 걸으며 조개껍데기를 주웠어요.
+shell|I found a small shell on the beach.|해변에서 작은 조개껍데기 하나를 발견했어요.
+pebble|She threw a pebble into the water.|조약돌 하나를 물속에 던졌어요.
 rock|We sat on a large rock beside the river.|강가의 커다란 바위에 앉았어요.
-soil|This plant grows best in moist soil.|이 식물은 촉촉한 흙에서 가장 잘 자라요.
+soil|This plant grows best in moist soil.|이 식물은 습기가 있는 흙에서 가장 잘 자라요.
 mud|My shoes were covered in mud after the hike.|등산을 마친 뒤 신발에 진흙이 잔뜩 묻었어요.
 sand|The children built a castle out of sand.|아이들이 모래로 성을 만들었어요.
 stone|He picked up a smooth stone from the path.|그는 길에서 매끄러운 돌 하나를 주웠어요.
@@ -94,7 +94,7 @@ root|The roots of this tree are very deep.|이 나무의 뿌리는 아주 깊어
 bark|The bark of the old tree felt rough.|오래된 나무의 껍질은 거칠게 느껴졌어요.
 seed|Plant each seed about two centimeters deep.|씨앗을 각각 약 2센티미터 깊이로 심으세요.
 stem|Cut the flower stem at an angle.|꽃줄기를 비스듬히 잘라 주세요.
-grass|The grass is still wet from the morning rain.|아침에 내린 비 때문에 풀이 아직 젖어 있어요.
+grass|The grass is still wet from the morning rain.|아침에 내린 비로 잔디가 아직 젖어 있어요.
 bush|A rabbit was hiding behind the bush.|토끼 한 마리가 덤불 뒤에 숨어 있었어요.
 vine|A green vine was growing up the wall.|초록색 덩굴이 벽을 타고 자라고 있었어요.
 pine|We planted a pine tree in the backyard.|뒷마당에 소나무 한 그루를 심었어요.
@@ -102,21 +102,21 @@ maple|The maple leaves turn red in autumn.|가을에는 단풍나무 잎이 붉�
 oak|The old oak tree provides shade in summer.|오래된 참나무가 여름에 그늘을 만들어 줘요.
 palm|Palm trees grow along the beach.|해변을 따라 야자나무가 자라요.
 cactus|A cactus can survive with very little water.|선인장은 아주 적은 물로도 살아남을 수 있어요.
-moss|Soft green moss covered the stones.|부드러운 초록 이끼가 돌들을 덮고 있었어요.
+moss|Soft green moss covered the stones.|돌 위에는 부드러운 초록색 이끼가 덮여 있었어요.
 fern|Ferns grow in the cool shade behind the house.|집 뒤의 서늘한 그늘에서 고사리류 식물이 자라요.
 petal|A pink petal fell onto the table.|분홍색 꽃잎 하나가 탁자 위로 떨어졌어요.
-thorn|Be careful of the thorns on that rose bush.|저 장미 덤불의 가시를 조심하세요.
-bud|Small flower buds appeared on the rosebush after the rain.|비가 온 뒤 장미 덤불에 작은 꽃봉오리들이 돋아났어요.
-bloom|The cherry trees bloom in early spring.|벚나무는 초봄에 꽃이 피어요.
+thorn|Be careful of the thorns on that rose bush.|저 장미나무의 가시를 조심하세요.
+bud|The rosebush is covered with tiny buds.|장미나무에 작은 꽃봉오리가 가득 달려 있어요.
+bloom|The garden is full of beautiful blooms.|정원에 아름다운 꽃이 가득해요.
 caterpillar|The caterpillar slowly crawled across a leaf.|애벌레가 나뭇잎 위를 천천히 기어갔어요.
 ladybug|A ladybug landed on my hand.|무당벌레 한 마리가 제 손에 내려앉았어요.
 dragonfly|A blue dragonfly hovered above the pond.|파란 잠자리가 연못 위를 맴돌았어요.
-grasshopper|The grasshopper jumped out of the tall grass.|메뚜기가 키 큰 풀 사이에서 뛰어나왔어요.
+grasshopper|The grasshopper jumped out of the tall grass.|메뚜기가 무성한 풀 사이에서 뛰어나왔어요.
 mosquito|A mosquito bit me on the ankle.|모기 한 마리가 제 발목을 물었어요.
 spider|A spider built a web outside the window.|거미 한 마리가 창문 밖에 거미줄을 쳤어요.
-ant|An ant carried a crumb across the floor.|개미 한 마리가 부스러기를 바닥 위로 옮겼어요.
+ant|An ant carried a crumb across the floor.|개미 한 마리가 빵 부스러기를 들고 바닥을 가로질러 갔어요.
 beetle|The beetle hid under a fallen leaf.|딱정벌레가 떨어진 나뭇잎 아래에 숨었어요.
-worm|A worm came out of the soil after the rain.|비가 온 뒤 지렁이 한 마리가 흙 밖으로 나왔어요.
+worm|A worm came out of the soil after the rain.|비가 온 뒤 지렁이 한 마리가 땅속에서 나왔어요.
 snail|A snail moved slowly across the garden path.|달팽이 한 마리가 정원 길을 천천히 지나갔어요.
 lizard|We saw a small lizard on the warm rock.|따뜻한 바위 위에서 작은 도마뱀을 봤어요.
 alligator|We watched the alligator from a safe distance.|우리는 안전한 거리에서 악어를 지켜봤어요.
@@ -124,8 +124,8 @@ dolphin|A dolphin jumped out of the water beside the boat.|돌고래 한 마리�
 whale|We saw a whale swimming far out at sea.|먼바다에서 헤엄치는 고래를 봤어요.
 shark|The shark swam slowly past the coral reef.|상어가 산호초 옆을 천천히 헤엄쳐 지나갔어요.
 octopus|The octopus hid between the rocks.|문어가 바위 사이에 숨었어요.
-crab|A small crab ran sideways across the sand.|작은 게 한 마리가 모래 위를 옆으로 달렸어요.
-lobster|The restaurant serves lobster with melted butter.|그 식당은 녹인 버터를 곁들인 바닷가재 요리를 내요.
+crab|A small crab ran sideways across the sand.|작은 게 한 마리가 모래 위를 옆걸음으로 빠르게 움직였어요.
+lobster|The restaurant serves lobster with melted butter.|그 식당에서는 녹인 버터를 곁들인 바닷가재 요리를 내놓아요.
 seahorse|We saw a seahorse at the aquarium.|수족관에서 해마를 봤어요.
 penguin|The penguin slid across the ice on its belly.|펭귄이 배를 대고 얼음 위를 미끄러졌어요.
 owl|An owl was calling from a tree at night.|밤에 나무 위에서 올빼미가 울고 있었어요.
