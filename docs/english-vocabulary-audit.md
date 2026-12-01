@@ -246,3 +246,12 @@
 - content-review-part2의 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 후 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 165~214 (staff부터), 전체 1401~1450.
+
+## 29/65 — 중등 165~214 (전체 1401~1450) — 2026-12-01
+
+- 검토: staff, study group, term, worksheet, citizen, difference, election, law, leader, meeting, member, organization, president, public, rule, service, volunteer, agreement, cooperation, crime, fairness, generation, identity, justice, minority, neighborhood, population growth, rights, volunteering, arrival, border, departure, destination, fare, passport, platform, route, ticket, tour, tourist, transportation, vehicle, visa, accommodation, aisle, podium, booking, bus stop, cab, commute.
+- 원본 50개 개별 예문 저장 및 검수 표시. 기존 학습용 예문 중 18개 문장 또는 번역 개선, 뜻풀이 48개 개선.
+- 실용 다의어·구문 35개 추가. staff 집합명사, volunteer 기본 명사 예문 일치, term/public/service/border/platform/ticket/commute 등 용법 보완. aisle 묵음, accommodation 지역별 용법, rights 복수형 안내.
+- content-review-part2와 content-curated의 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 후 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 215~264 (delay부터), 전체 1451~1500.

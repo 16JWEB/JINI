@@ -4272,5 +4272,576 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit29Middle = {
+  "staff": {
+    "meaning": "직원, 교직원 등 직원 전체 (집합명사; 직원 한 명은 a staff member)",
+    "example": "A member of the school staff helped me find my lost bag.",
+    "exampleKo": "학교 직원 한 분이 잃어버린 가방을 찾도록 도와주셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "직원을 배치하다 (동사)",
+        "example": "The clinic is staffed by experienced nurses.",
+        "exampleKo": "그 진료소에는 경험 많은 간호사들이 근무하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "study group": {
+    "meaning": "스터디 모임, 함께 공부하는 모임",
+    "example": "Our study group meets after school on Wednesdays.",
+    "exampleKo": "우리 스터디 모임은 매주 수요일 방과 후에 모여요.",
+    "exampleReviewed": true
+  },
+  "term": {
+    "meaning": "용어; 학기; 임기; 조건 (복수형 terms)",
+    "example": "We learned several new scientific terms today.",
+    "exampleKo": "우리는 오늘 새로운 과학 용어 몇 개를 배웠어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학기 (명사)",
+        "example": "The new term starts next week.",
+        "exampleKo": "새 학기는 다음 주에 시작돼요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "임기 (명사)",
+        "example": "She served a four-year term as mayor.",
+        "exampleKo": "그녀는 시장으로 4년의 임기를 지냈어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "조건 (복수형 terms)",
+        "example": "Please read the terms of the agreement carefully.",
+        "exampleKo": "계약 조건을 주의 깊게 읽어 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "worksheet": {
+    "meaning": "학습지, 연습 문제지; 스프레드시트의 시트",
+    "example": "Please complete the worksheet before the bell rings.",
+    "exampleKo": "종이 울리기 전에 학습지 문제를 다 풀어 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "스프레드시트의 시트 (명사)",
+        "example": "Add a new worksheet for next month's expenses.",
+        "exampleKo": "다음 달 지출을 기록할 새 시트를 추가하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "citizen": {
+    "meaning": "시민, 국민 (국적을 가진 사람)",
+    "example": "Every citizen has a role in keeping the community clean.",
+    "exampleKo": "지역 사회를 깨끗하게 유지하는 데에는 모든 시민의 역할이 중요해요.",
+    "exampleReviewed": true
+  },
+  "difference": {
+    "meaning": "차이, 차이점; 영향",
+    "example": "Can you explain the difference between these two plans?",
+    "exampleKo": "이 두 계획의 차이를 설명해 주실 수 있나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "영향을 주다, 변화를 만들다 (make a difference)",
+        "example": "Even a small donation can make a difference.",
+        "exampleKo": "적은 기부금도 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "election": {
+    "meaning": "선거, 선출",
+    "example": "The school held an election for class president.",
+    "exampleKo": "학교에서 학급 회장 선거를 실시했어요.",
+    "exampleReviewed": true
+  },
+  "law": {
+    "meaning": "법, 법률; 법칙",
+    "example": "The new law takes effect next January.",
+    "exampleKo": "새 법은 내년 1월부터 시행돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "법칙 (명사)",
+        "example": "We learned about the laws of motion in science class.",
+        "exampleKo": "과학 수업에서 운동 법칙을 배웠어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "leader": {
+    "meaning": "지도자, 리더, 선두 주자",
+    "example": "A good leader listens to the whole team.",
+    "exampleKo": "좋은 지도자는 팀원 모두의 의견을 들어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "선두 주자 (명사)",
+        "example": "The company is a leader in renewable energy.",
+        "exampleKo": "그 회사는 재생 에너지 분야의 선두 주자예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "meeting": {
+    "meaning": "회의, 모임, 만남",
+    "example": "Our team has a meeting every Monday morning.",
+    "exampleKo": "우리 팀은 매주 월요일 아침에 회의를 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "만남 (명사)",
+        "example": "Our first meeting was at a friend's birthday party.",
+        "exampleKo": "우리가 처음 만난 곳은 친구의 생일 파티였어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "member": {
+    "meaning": "구성원, 회원, 단원",
+    "example": "My sister is a member of the school orchestra.",
+    "exampleKo": "제 여동생은 학교 오케스트라 단원이에요.",
+    "exampleReviewed": true
+  },
+  "organization": {
+    "meaning": "단체, 조직; 조직화, 준비",
+    "example": "This organization helps families find affordable housing.",
+    "exampleKo": "이 단체는 가족들이 경제적으로 부담 없는 주거지를 찾도록 도와줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "조직화, 준비 (명사)",
+        "example": "The event required careful organization.",
+        "exampleKo": "그 행사를 준비하려면 체계적인 계획이 필요했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "president": {
+    "meaning": "대통령; 회장, 사장, 총장 (기관에 따라)",
+    "example": "The club elected a new president yesterday.",
+    "exampleKo": "그 동아리는 어제 새 회장을 선출했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "대통령 (명사)",
+        "example": "The president gave a speech on television.",
+        "exampleKo": "대통령은 텔레비전에서 연설했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "기업의 사장, 기관의 장 (명사)",
+        "example": "She became president of the company last year.",
+        "exampleKo": "그녀는 지난해 그 회사의 사장이 됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "public": {
+    "meaning": "대중, 일반인 (the public); 공공의, 공개된 (형용사)",
+    "example": "This park is open to the public all year round.",
+    "exampleKo": "이 공원은 일 년 내내 일반인에게 개방돼 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공공의 (형용사)",
+        "example": "Smoking is not allowed in this public building.",
+        "exampleKo": "이 공공 건물에서는 흡연이 금지돼 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "공개적으로, 사람들 앞에서 (in public)",
+        "example": "I feel nervous speaking in public.",
+        "exampleKo": "사람들 앞에서 말하면 긴장돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "rule": {
+    "meaning": "규칙, 규정 (명사); 통치하다 (동사)",
+    "example": "Please follow the safety rules in the laboratory.",
+    "exampleKo": "실험실에서는 안전 규칙을 지켜 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통치하다 (동사)",
+        "example": "The queen ruled the country for many years.",
+        "exampleKo": "여왕은 오랫동안 그 나라를 통치했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "service": {
+    "meaning": "서비스, 봉사, 업무; 정비 (명사·동사)",
+    "example": "The restaurant provides excellent service.",
+    "exampleKo": "그 식당은 서비스가 아주 좋아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "봉사 활동 (명사)",
+        "example": "Students take part in community service.",
+        "exampleKo": "학생들은 지역 사회 봉사 활동에 참여해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "정비하다 (동사)",
+        "example": "I need to get my car serviced.",
+        "exampleKo": "차량 정비를 받아야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "volunteer": {
+    "meaning": "자원봉사자, 자원자 (명사); 자발적으로 나서다, 자원봉사하다 (동사)",
+    "example": "We need a few more volunteers for the school festival.",
+    "exampleKo": "학교 축제에 자원봉사자가 몇 명 더 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자원봉사하다 (동사)",
+        "example": "I volunteer at the local library twice a month.",
+        "exampleKo": "저는 한 달에 두 번 지역 도서관에서 자원봉사를 해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "자발적으로 나서다 (동사)",
+        "example": "She volunteered to lead the discussion.",
+        "exampleKo": "그녀는 자원해서 토론을 진행하기로 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "agreement": {
+    "meaning": "합의, 협정; 동의",
+    "example": "We reached an agreement after a long discussion.",
+    "exampleKo": "우리는 긴 논의 끝에 합의에 이르렀어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "동의, 의견 일치 (명사)",
+        "example": "She nodded in agreement.",
+        "exampleKo": "그녀는 동의한다는 뜻으로 고개를 끄덕였어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cooperation": {
+    "meaning": "협력, 협조 (불가산명사)",
+    "example": "The project succeeded because of everyone's cooperation.",
+    "exampleKo": "모두가 협력한 덕분에 프로젝트가 성공했어요.",
+    "exampleReviewed": true
+  },
+  "crime": {
+    "meaning": "범죄, 범죄 행위",
+    "example": "The police are investigating a crime that was reported last night.",
+    "exampleKo": "경찰은 어젯밤에 신고된 범죄를 수사하고 있어요.",
+    "exampleReviewed": true
+  },
+  "fairness": {
+    "meaning": "공정함, 공평함 (불가산명사)",
+    "example": "The new rules were designed to ensure fairness.",
+    "exampleKo": "새 규칙은 공정성을 보장하도록 만들어졌어요.",
+    "exampleReviewed": true
+  },
+  "generation": {
+    "meaning": "세대; 생성, 발전(發電)",
+    "example": "Each generation faces its own challenges.",
+    "exampleKo": "세대마다 각기 다른 어려움에 직면해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "생성, 발전 (명사)",
+        "example": "Solar panels are used for electricity generation.",
+        "exampleKo": "태양광 패널은 전기를 생산하는 데 사용돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "identity": {
+    "meaning": "정체성; 신원",
+    "example": "You need to prove your identity to open an account.",
+    "exampleKo": "계좌를 개설하려면 신원을 증명해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정체성 (명사)",
+        "example": "Language is an important part of cultural identity.",
+        "exampleKo": "언어는 문화적 정체성의 중요한 부분이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "justice": {
+    "meaning": "정의, 공정한 대우; 사법",
+    "example": "The victims' families continued to demand justice.",
+    "exampleKo": "피해자 가족들은 계속해서 정의가 실현되기를 요구했어요.",
+    "exampleReviewed": true
+  },
+  "minority": {
+    "meaning": "소수, 소수 집단",
+    "example": "The policy aims to protect the rights of minority groups.",
+    "exampleKo": "그 정책은 소수 집단의 권리를 보호하는 것을 목표로 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "소수 (명사)",
+        "example": "Only a small minority of students chose that option.",
+        "exampleKo": "아주 적은 수의 학생만 그 선택지를 골랐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "neighborhood": {
+    "meaning": "동네, 인근 지역 (미국식; 영국식 neighbourhood)",
+    "example": "A new grocery store opened in our neighborhood.",
+    "exampleKo": "우리 동네에 새 식료품점이 문을 열었어요.",
+    "exampleReviewed": true
+  },
+  "population growth": {
+    "meaning": "인구 증가, 인구 성장",
+    "example": "Rapid population growth has increased the need for schools.",
+    "exampleKo": "빠른 인구 증가로 학교가 더 많이 필요해졌어요.",
+    "exampleReviewed": true
+  },
+  "rights": {
+    "meaning": "권리 (right의 복수형)",
+    "example": "Everyone should know their basic rights.",
+    "exampleKo": "모든 사람은 자신의 기본적인 권리를 알아야 해요.",
+    "exampleReviewed": true
+  },
+  "volunteering": {
+    "meaning": "자원봉사 활동 (불가산명사)",
+    "example": "Volunteering helped me meet people in my community.",
+    "exampleKo": "자원봉사 덕분에 지역 주민들을 만날 수 있었어요.",
+    "exampleReviewed": true
+  },
+  "arrival": {
+    "meaning": "도착; 도착한 사람이나 물건",
+    "example": "The arrival of our train was delayed by heavy snow.",
+    "exampleKo": "폭설로 우리가 탈 열차의 도착이 늦어졌어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "새로 도착한 사람·물건 (명사)",
+        "example": "The hotel welcomed the new arrivals.",
+        "exampleKo": "호텔은 새로 도착한 손님들을 맞이했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "border": {
+    "meaning": "국경, 경계; 가장자리",
+    "example": "We showed our passports at the border.",
+    "exampleKo": "우리는 국경에서 여권을 보여 줬어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가장자리, 테두리 (명사)",
+        "example": "The garden has a border of white flowers.",
+        "exampleKo": "정원 가장자리에 하얀 꽃이 줄지어 피어 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "국경을 접하다 (동사)",
+        "example": "Canada borders the United States.",
+        "exampleKo": "캐나다는 미국과 국경을 접하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "departure": {
+    "meaning": "출발; 기존 방식에서 벗어남",
+    "example": "Check your flight's departure time before you leave home.",
+    "exampleKo": "집에서 나가기 전에 항공편 출발 시간을 확인하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기존 방식에서 벗어남 (명사)",
+        "example": "The design is a departure from our usual style.",
+        "exampleKo": "이 디자인은 우리가 평소 사용하던 스타일과 달라요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "destination": {
+    "meaning": "목적지, 여행지",
+    "example": "Our final destination is a small town near the coast.",
+    "exampleKo": "우리의 최종 목적지는 해안 근처의 작은 마을이에요.",
+    "exampleReviewed": true
+  },
+  "fare": {
+    "meaning": "교통 요금, 운임 (명사); 지내다, 성과를 내다 (동사)",
+    "example": "How much is the bus fare to the airport?",
+    "exampleKo": "공항까지 버스 요금이 얼마인가요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지내다, 성과를 내다 (동사)",
+        "example": "How did you fare in the interview?",
+        "exampleKo": "면접은 어떻게 봤어요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "passport": {
+    "example": "Make sure your passport is valid before booking a flight.",
+    "exampleKo": "항공편을 예약하기 전에 여권이 유효한지 확인하세요.",
+    "exampleReviewed": true
+  },
+  "platform": {
+    "meaning": "승강장; 단상; 온라인 플랫폼",
+    "example": "The train to Busan leaves from platform three.",
+    "exampleKo": "부산행 열차는 3번 승강장에서 출발해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "온라인 플랫폼 (명사)",
+        "example": "The school uses an online learning platform.",
+        "exampleKo": "학교는 온라인 학습 플랫폼을 사용해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "단상, 발판 (명사)",
+        "example": "The speaker stood on a raised platform.",
+        "exampleKo": "연설자는 높게 만든 단상 위에 서 있었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "route": {
+    "meaning": "경로, 노선",
+    "example": "This route takes us through the city center.",
+    "exampleKo": "이 경로를 따라가면 도심을 지나게 돼요.",
+    "exampleReviewed": true
+  },
+  "ticket": {
+    "meaning": "표, 입장권, 승차권; 교통 위반 딱지",
+    "example": "I bought a train ticket on my phone.",
+    "exampleKo": "휴대전화로 기차표를 샀어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "교통 위반 딱지 (명사)",
+        "example": "He got a parking ticket yesterday.",
+        "exampleKo": "그는 어제 주차 위반 딱지를 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "tour": {
+    "meaning": "관광, 견학, 순회 (명사); 둘러보다, 순회하다 (동사)",
+    "example": "We joined a walking tour of the old town.",
+    "exampleKo": "우리는 구시가지를 걸어서 둘러보는 관광 프로그램에 참여했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "둘러보다, 관광하다 (동사)",
+        "example": "We toured the museum in the afternoon.",
+        "exampleKo": "오후에 박물관을 둘러봤어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "tourist": {
+    "meaning": "관광객, 여행객",
+    "example": "The tourist asked me how to get to the palace.",
+    "exampleKo": "관광객이 제게 궁전으로 가는 길을 물었어요.",
+    "exampleReviewed": true
+  },
+  "transportation": {
+    "meaning": "교통, 운송, 교통수단 (주로 미국식, 불가산명사)",
+    "example": "Public transportation is convenient in this city.",
+    "exampleKo": "이 도시는 대중교통이 편리해요.",
+    "exampleReviewed": true
+  },
+  "vehicle": {
+    "meaning": "차량, 운송 수단",
+    "example": "Please do not park your vehicle in front of the gate.",
+    "exampleKo": "출입구 앞에는 차량을 주차하지 마세요.",
+    "exampleReviewed": true
+  },
+  "visa": {
+    "meaning": "비자, 사증",
+    "example": "She applied for a student visa last week.",
+    "exampleKo": "그녀는 지난주 학생 비자를 신청했어요.",
+    "exampleReviewed": true
+  },
+  "accommodation": {
+    "meaning": "숙소, 숙박 시설 (영국식 불가산 용법; 미국식 accommodations도 사용)",
+    "example": "We booked accommodation close to the station.",
+    "exampleKo": "역에서 가까운 숙소를 예약했어요.",
+    "exampleReviewed": true
+  },
+  "aisle": {
+    "meaning": "좌석·선반 사이의 통로 (s는 묵음)",
+    "example": "I'd like an aisle seat, please.",
+    "exampleKo": "통로 쪽 좌석으로 부탁드려요.",
+    "exampleReviewed": true
+  },
+  "podium": {
+    "meaning": "연단, 시상대",
+    "example": "The speaker stepped onto the podium and began her speech.",
+    "exampleKo": "연설자는 연단에 올라 연설을 시작했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시상대 (명사)",
+        "example": "The three medalists stood on the podium.",
+        "exampleKo": "메달을 받은 세 선수는 시상대에 섰어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "booking": {
+    "meaning": "예약, 예약 건",
+    "example": "I received a confirmation email for my hotel booking.",
+    "exampleKo": "호텔 예약 확인 이메일을 받았어요.",
+    "exampleReviewed": true
+  },
+  "bus stop": {
+    "example": "The bus stop is across the street from the bank.",
+    "exampleKo": "버스 정류장은 은행 건너편에 있어요.",
+    "exampleReviewed": true
+  },
+  "cab": {
+    "meaning": "택시 (주로 미국식); 차량의 운전석 공간",
+    "example": "We took a cab to the airport because it was raining.",
+    "exampleKo": "비가 와서 택시를 타고 공항에 갔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "트럭 등의 운전석 공간 (명사)",
+        "example": "The driver climbed into the cab of the truck.",
+        "exampleKo": "운전기사가 트럭 운전석에 올라탔어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "commute": {
+    "meaning": "통근, 출퇴근길 (명사); 통근하다 (동사)",
+    "example": "My daily commute to work takes about forty minutes each way.",
+    "exampleKo": "매일 출퇴근할 때 편도로 약 40분이 걸려요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통근하다 (동사)",
+        "example": "I commute to work by train.",
+        "exampleKo": "저는 기차로 출퇴근해요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit29Middle, item.word)) return;
+    const p = audit29Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
