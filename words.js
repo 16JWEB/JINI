@@ -7976,5 +7976,646 @@ derivative|The artist created a derivative work that acknowledged the original d
     if (p.removeSenses) item.otherSenses = item.otherSenses.filter(x => !p.removeSenses.includes(x.example));
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit35Middle = {
+  "download": {
+    "meaning": "내려받다, 다운로드하다 (동사); 내려받은 파일, 다운로드 (명사)",
+    "example": "You can download the map before losing your internet connection.",
+    "exampleKo": "인터넷 연결이 끊기기 전에 지도를 내려받을 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "내려받은 파일 (명사, /ˈdaʊnloʊd/)",
+        "example": "You can find the file in your recent downloads.",
+        "exampleKo": "최근 다운로드 목록에서 그 파일을 찾을 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "appreciate": {
+    "meaning": "고마워하다; 가치를 알아보다, 감상하다; 이해하다 (appreciate + 명사/동명사)",
+    "example": "I really appreciate your help with the heavy boxes.",
+    "exampleKo": "무거운 상자를 옮기는 걸 도와주셔서 정말 감사해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~해 주는 것에 감사하다 (appreciate doing)",
+        "example": "I appreciate you taking the time to explain this.",
+        "exampleKo": "시간을 내서 이것을 설명해 주셔서 감사해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "가치를 알아보다, 감상하다",
+        "example": "You don't have to be an artist to appreciate art.",
+        "exampleKo": "예술을 감상하기 위해 꼭 예술가일 필요는 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "correct": {
+    "meaning": "바로잡다, 수정하다 (동사); 맞는, 올바른 (형용사)",
+    "example": "The teacher asked us to correct the spelling mistakes.",
+    "exampleKo": "선생님은 우리에게 철자 오류를 고치라고 하셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "맞는, 올바른 (형용사)",
+        "example": "Choose the correct answer from the list.",
+        "exampleKo": "목록에서 정답을 고르세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "destroy": {
+    "meaning": "파괴하다, 완전히 망가뜨리다",
+    "example": "The storm could destroy the small wooden bridge.",
+    "exampleKo": "폭풍으로 작은 나무다리가 완전히 부서질 수도 있어요.",
+    "exampleReviewed": true
+  },
+  "browse": {
+    "meaning": "가볍게 둘러보다, 훑어보다 (웹페이지·상품·책 등)",
+    "example": "I like to browse the shelves before choosing a book.",
+    "exampleKo": "책을 고르기 전에 서가를 둘러보는 걸 좋아해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "웹페이지를 둘러보다",
+        "example": "I browsed several websites for travel ideas.",
+        "exampleKo": "여행 아이디어를 얻으려고 여러 웹사이트를 둘러봤어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "camp": {
+    "meaning": "야영하다, 캠핑하다 (동사); 야영지, 캠프 (명사)",
+    "example": "We plan to camp beside the lake this weekend.",
+    "exampleKo": "우리는 이번 주말에 호숫가에서 야영할 계획이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "캠프, 야영지 (명사)",
+        "example": "The children spent a week at summer camp.",
+        "exampleKo": "아이들은 여름 캠프에서 일주일을 보냈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "erase": {
+    "meaning": "지우다, 삭제하다",
+    "example": "Use a soft eraser to erase the pencil marks.",
+    "exampleKo": "부드러운 지우개로 연필 자국을 지우세요.",
+    "exampleReviewed": true
+  },
+  "hike": {
+    "meaning": "도보 여행을 하다, 등산하다 (동사); 도보 여행, 인상 (명사)",
+    "example": "We usually hike in the mountains when the weather is cool.",
+    "exampleKo": "날씨가 선선하면 보통 산에 등산하러 가요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "(가격 등의) 인상 (명사)",
+        "example": "The price hike surprised many customers.",
+        "exampleKo": "가격 인상에 많은 고객이 놀랐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "kneel": {
+    "meaning": "무릎을 꿇다 (k는 묵음; kneel–knelt–knelt 또는 kneeled)",
+    "example": "The gardener had to kneel to plant the flowers.",
+    "exampleKo": "정원사는 꽃을 심기 위해 무릎을 꿇어야 했어요.",
+    "exampleReviewed": true
+  },
+  "mend": {
+    "meaning": "수선하다, 고치다; 관계 등을 회복하다",
+    "example": "Grandma showed me how to mend a hole in my sock.",
+    "exampleKo": "할머니는 양말에 난 구멍을 꿰매는 법을 보여 주셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관계 등을 회복하다",
+        "example": "They tried to mend their friendship.",
+        "exampleKo": "그들은 우정이 회복되도록 노력했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "admire": {
+    "meaning": "존경하다, 감탄하다 (admire A for B)",
+    "example": "I admire people who work hard to reach their goals.",
+    "exampleKo": "목표를 이루려고 열심히 노력하는 사람들을 존경해요.",
+    "exampleReviewed": true
+  },
+  "admit": {
+    "meaning": "인정하다, 시인하다; 입장·입원 등을 허가하다",
+    "example": "He finally had to admit that he had broken the cup.",
+    "exampleKo": "그는 결국 자신이 컵을 깼다고 인정해야 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~했음을 인정하다 (admit doing)",
+        "example": "He admitted making a mistake.",
+        "exampleKo": "그는 실수를 했다고 인정했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "입원을 허가하다 (be admitted to)",
+        "example": "She was admitted to the hospital for observation.",
+        "exampleKo": "그녀는 경과 관찰을 위해 병원에 입원했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "concentrate": {
+    "meaning": "집중하다 (concentrate on); 농축하다",
+    "example": "It's hard to concentrate when the television is on.",
+    "exampleKo": "텔레비전이 켜져 있으면 집중하기 어려워요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 집중하다 (concentrate on)",
+        "example": "I need to concentrate on my homework.",
+        "exampleKo": "숙제에 집중해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cooperate": {
+    "meaning": "협력하다, 협조하다 (cooperate with 사람·단체)",
+    "example": "The students must cooperate to finish the group project.",
+    "exampleKo": "학생들은 조별 과제를 끝내려면 협력해야 해요.",
+    "exampleReviewed": true
+  },
+  "judge": {
+    "meaning": "판단하다, 평가하다 (동사); 판사, 심사위원 (명사)",
+    "example": "Don't judge someone by their clothes alone.",
+    "exampleKo": "옷차림만 보고 사람을 판단하지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "심사위원, 판사 (명사)",
+        "example": "The judges chose the best performance.",
+        "exampleKo": "심사위원들은 가장 뛰어난 공연을 선정했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "prefer": {
+    "meaning": "~을 더 좋아하다, 선호하다 (prefer A to B)",
+    "example": "I prefer walking to school to taking the bus.",
+    "exampleKo": "버스를 타는 것보다 걸어서 학교에 가는 것을 더 좋아해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 편을 더 좋아하다 (prefer to do)",
+        "example": "I prefer to work in a quiet room.",
+        "exampleKo": "조용한 방에서 일하는 편을 더 좋아해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "approve": {
+    "meaning": "승인하다 (approve + 목적어); 찬성하다, 좋게 여기다 (approve of)",
+    "example": "The principal must approve our plan for the school trip.",
+    "exampleKo": "교장 선생님이 수학여행 계획을 승인해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 좋게 여기다, 찬성하다 (approve of)",
+        "example": "My parents approve of my decision.",
+        "exampleKo": "부모님은 제 결정을 지지하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "attach": {
+    "meaning": "붙이다, 연결하다, 첨부하다 (attach A to B)",
+    "example": "Please attach a photo of the receipt to your email.",
+    "exampleKo": "이메일에 영수증 사진을 첨부해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "물리적으로 붙이다, 부착하다",
+        "example": "Attach the label to the box.",
+        "exampleKo": "상자에 라벨을 붙이세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "disappear": {
+    "meaning": "사라지다, 보이지 않게 되다 (자동사)",
+    "example": "The rainbow slowly disappeared as the clouds moved in.",
+    "exampleKo": "구름이 몰려오면서 무지개가 서서히 사라졌어요.",
+    "exampleReviewed": true
+  },
+  "earn": {
+    "meaning": "(돈을) 벌다; 노력하여 얻다",
+    "example": "She works on weekends to earn money for college.",
+    "exampleKo": "그녀는 대학에 다닐 비용을 마련하려고 주말에 일해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "노력하여 얻다",
+        "example": "She earned the trust of her teammates.",
+        "exampleKo": "그녀는 팀원들의 신뢰를 얻었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "educate": {
+    "meaning": "교육하다, 가르치다 (educate A about B)",
+    "example": "The program aims to educate children about road safety.",
+    "exampleKo": "그 프로그램은 아이들에게 교통안전 수칙을 가르치는 것을 목표로 해요.",
+    "exampleReviewed": true
+  },
+  "graduate": {
+    "meaning": "졸업하다 (graduate from 학교); 졸업생 (명사, 끝음절 /ət/)",
+    "example": "My cousin will graduate from high school next February.",
+    "exampleKo": "사촌은 내년 2월에 고등학교를 졸업할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "졸업생 (명사, /ˈɡrædʒuət/)",
+        "example": "The company is hiring recent graduates.",
+        "exampleKo": "그 회사는 최근 졸업한 사람들을 채용하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "take part": {
+    "meaning": "참여하다, 참가하다 (take part in + 활동)",
+    "example": "Would you like to take part in the school talent show?",
+    "exampleKo": "학교 장기 자랑에 참여하고 싶나요?",
+    "exampleReviewed": true
+  },
+  "mention": {
+    "meaning": "언급하다, 말하다 (mention + 명사/동명사/that절)",
+    "example": "She didn't mention the schedule change during the meeting.",
+    "exampleKo": "그녀는 회의 중에 일정 변경을 언급하지 않았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~한 것을 언급하다 (mention doing)",
+        "example": "He mentioned visiting the museum last weekend.",
+        "exampleKo": "그는 지난 주말에 박물관에 다녀왔다고 말했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "plan": {
+    "meaning": "계획하다 (plan to do); 계획 (명사)",
+    "example": "Let's plan our trip before booking the hotel.",
+    "exampleKo": "호텔을 예약하기 전에 여행을 계획해 봐요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 계획이다 (plan to do)",
+        "example": "We plan to move next year.",
+        "exampleKo": "내년에 이사할 계획이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "계획 (명사)",
+        "example": "What's your plan for the weekend?",
+        "exampleKo": "주말 계획이 어떻게 되나요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "register": {
+    "meaning": "등록하다, 신청하다; 기록하다 (동사); 등록부, 금전등록기 (명사)",
+    "example": "You need to register for the class online in advance.",
+    "exampleKo": "수업에 참여하려면 미리 온라인으로 등록해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "등록부 (명사)",
+        "example": "Please sign the visitor register.",
+        "exampleKo": "방문자 명부에 서명해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "relax": {
+    "meaning": "긴장을 풀다, 쉬다; 규칙 등을 완화하다",
+    "example": "I like to relax with a book after dinner.",
+    "exampleKo": "저녁을 먹고 책을 읽으며 쉬는 걸 좋아해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "규칙을 완화하다",
+        "example": "The school decided to relax its dress code.",
+        "exampleKo": "학교는 복장 규정을 완화하기로 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "remove": {
+    "meaning": "제거하다, 치우다; 벗다, 떼다 (remove A from B)",
+    "example": "Please remove your shoes before entering the room.",
+    "exampleKo": "방에 들어가기 전에 신발을 벗어 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에서 제거하다 (remove A from B)",
+        "example": "Remove the batteries from the remote control.",
+        "exampleKo": "리모컨에서 건전지를 빼세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "rent": {
+    "meaning": "돈을 내고 빌리다; 임대하다 (동사); 임대료 (명사)",
+    "example": "We decided to rent bicycles for the afternoon.",
+    "exampleKo": "오후에 탈 자전거를 빌리기로 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "임대료, 월세 (명사)",
+        "example": "How much do you pay in rent each month?",
+        "exampleKo": "매달 월세로 얼마를 내세요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "빌려주다, 임대하다 (rent out)",
+        "example": "They rent out their apartment during the summer.",
+        "exampleKo": "그들은 여름 동안 아파트를 임대해 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reserve": {
+    "meaning": "예약하다, 확보해 두다; 남겨 두다 (동사)",
+    "example": "I'd like to reserve a table for four at seven.",
+    "exampleKo": "7시에 네 명 자리로 예약하고 싶어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "특정 목적을 위해 남겨 두다, 확보하다",
+        "example": "These seats are reserved for guests.",
+        "exampleKo": "이 좌석들은 손님들을 위해 따로 확보해 두었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accompany": {
+    "meaning": "동행하다, 함께 가다; 수반하다; 반주하다",
+    "example": "A parent must accompany children under ten on this tour.",
+    "exampleKo": "이 투어에서는 열 살 미만 어린이에게 부모가 반드시 동행해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수반하다, 동반하다",
+        "example": "A warning message accompanied the update.",
+        "exampleKo": "업데이트와 함께 경고 메시지가 표시됐어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "반주하다",
+        "example": "She accompanied the singer on the piano.",
+        "exampleKo": "그녀는 가수에게 피아노 반주를 해 주었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "advertise": {
+    "meaning": "광고하다, 홍보하다",
+    "example": "The café will advertise its new menu on social media.",
+    "exampleKo": "카페는 새 메뉴를 소셜 미디어에 광고할 거예요.",
+    "exampleReviewed": true
+  },
+  "afford": {
+    "meaning": "~할 경제적·시간적 여유가 있다 (can/can't afford + 명사/to do)",
+    "example": "I can't afford a new laptop this month.",
+    "exampleKo": "이번 달에는 새 노트북을 살 형편이 안 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 여유가 없다 (can't afford to do)",
+        "example": "We can't afford to waste any more time.",
+        "exampleKo": "더 이상 시간을 낭비할 여유가 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assist": {
+    "meaning": "돕다, 보조하다 (assist 사람 with 일)",
+    "example": "A staff member will assist you with your luggage.",
+    "exampleKo": "직원이 짐을 옮기는 것을 도와드릴 거예요.",
+    "exampleReviewed": true
+  },
+  "attempt": {
+    "meaning": "시도하다 (attempt to do); 시도 (명사)",
+    "example": "She attempted to solve the puzzle without looking at the answer.",
+    "exampleKo": "그녀는 정답을 보지 않고 퍼즐을 풀어 보려고 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시도 (명사)",
+        "example": "It took three attempts to open the jar.",
+        "exampleKo": "병뚜껑을 여는 데 세 번의 시도가 필요했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "blame": {
+    "meaning": "탓하다, 책임을 돌리다 (blame A for B / blame B on A)",
+    "example": "It's unfair to blame her for a mistake we all made.",
+    "exampleKo": "우리 모두가 저지른 실수를 그녀 탓으로 돌리는 건 불공평해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 ~의 탓으로 돌리다 (blame B on A)",
+        "example": "Don't blame your mistakes on other people.",
+        "exampleKo": "자신의 실수를 다른 사람 탓으로 돌리지 마세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "compete": {
+    "meaning": "경쟁하다, 겨루다 (compete with/against 상대, for 목표)",
+    "example": "Our team will compete against three other schools.",
+    "exampleKo": "우리 팀은 다른 세 학교와 겨룰 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 얻기 위해 경쟁하다 (compete for)",
+        "example": "The students are competing for a scholarship.",
+        "exampleKo": "학생들이 장학금을 받기 위해 경쟁하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "compliment": {
+    "meaning": "칭찬하다 (compliment 사람 on 대상); 칭찬 (명사)",
+    "example": "I wanted to compliment the chef on the delicious soup.",
+    "exampleKo": "맛있는 수프를 만들어 준 요리사에게 칭찬의 말을 전하고 싶었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "칭찬 (명사)",
+        "example": "She gave me a lovely compliment on my outfit.",
+        "exampleKo": "그녀는 제 옷차림을 아주 좋게 칭찬해 줬어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cycle": {
+    "meaning": "자전거를 타다; 순환하다 (동사); 주기, 순환 (명사)",
+    "example": "Many people cycle along the river on sunny days.",
+    "exampleKo": "맑은 날에는 많은 사람이 강변에서 자전거를 타요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "주기, 순환 (명사)",
+        "example": "We learned about the water cycle in science class.",
+        "exampleKo": "과학 시간에 물의 순환에 대해 배웠어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "disappoint": {
+    "meaning": "실망시키다 (disappointed는 실망한 상태)",
+    "example": "I don't want to disappoint my parents by breaking my promise.",
+    "exampleKo": "약속을 어겨 부모님을 실망시키고 싶지 않아요.",
+    "exampleReviewed": true
+  },
+  "display": {
+    "meaning": "전시하다, 진열하다; 화면에 표시하다 (동사); 전시, 화면 (명사)",
+    "example": "The museum will display children's artwork this month.",
+    "exampleKo": "그 박물관은 이번 달에 어린이들의 미술 작품을 전시할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화면에 표시하다",
+        "example": "The screen displays the current temperature.",
+        "exampleKo": "화면에 현재 온도가 표시돼요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "화면, 표시 장치 (명사)",
+        "example": "The laptop has a bright display.",
+        "exampleKo": "그 노트북은 화면이 밝아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "encounter": {
+    "meaning": "우연히 마주치다; 문제 등에 부딪히다 (동사); 만남 (명사)",
+    "example": "We might encounter wild animals on the forest trail.",
+    "exampleKo": "숲길에서 야생동물을 마주칠 수도 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문제에 부딪히다",
+        "example": "We encountered several problems during the installation.",
+        "exampleKo": "설치하는 동안 몇 가지 문제에 부딪혔어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "entertain": {
+    "meaning": "즐겁게 하다; 손님을 대접하다; 생각 등을 고려하다",
+    "example": "The magician came to entertain the children at the party.",
+    "exampleKo": "마술사가 파티에서 아이들을 즐겁게 해 주려고 왔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "손님을 대접하다",
+        "example": "We often entertain guests at home.",
+        "exampleKo": "집에서 손님들을 자주 대접해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "hesitate": {
+    "meaning": "망설이다, 주저하다 (hesitate to do)",
+    "example": "Don't hesitate to ask questions if you're confused.",
+    "exampleKo": "헷갈리는 점이 있으면 주저하지 말고 질문하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잠시 망설이다",
+        "example": "She hesitated before answering the question.",
+        "exampleKo": "그녀는 질문에 답하기 전에 잠시 망설였어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "inspire": {
+    "meaning": "영감을 주다, 고무하다 (inspire 사람 to do)",
+    "example": "Her story may inspire others to try again.",
+    "exampleKo": "그녀의 이야기는 다른 사람들이 다시 도전할 용기를 북돋아 줄 수도 있어요.",
+    "exampleReviewed": true
+  },
+  "interrupt": {
+    "meaning": "말을 끊다, 끼어들다; 진행을 중단시키다",
+    "example": "Please don't interrupt your friend while she's speaking.",
+    "exampleKo": "친구가 말하는 동안 끼어들지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "진행을 중단시키다",
+        "example": "A power outage interrupted the meeting.",
+        "exampleKo": "정전으로 회의가 중단됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "locate": {
+    "meaning": "위치를 찾아내다; ~에 위치시키다 (be located in/at: ~에 위치하다)",
+    "example": "We used a map to locate the nearest pharmacy.",
+    "exampleKo": "지도를 이용해 가장 가까운 약국의 위치를 찾았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 위치하다 (be located)",
+        "example": "The library is located near the station.",
+        "exampleKo": "도서관은 역 근처에 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "marry": {
+    "meaning": "~와 결혼하다 (marry + 사람; get married to 사람)",
+    "example": "They plan to marry next spring after finishing school.",
+    "exampleKo": "그들은 학교를 마친 뒤 내년 봄에 결혼할 계획이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 결혼하다 (marry + 사람)",
+        "example": "She married her college sweetheart.",
+        "exampleKo": "그녀는 대학 시절 사귀던 사람과 결혼했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "obey": {
+    "meaning": "(명령·규칙 등을) 따르다, 복종하다",
+    "example": "Drivers must obey traffic signals even late at night.",
+    "exampleKo": "운전자는 밤늦게도 교통 신호를 따라야 해요.",
+    "exampleReviewed": true
+  },
+  "react": {
+    "meaning": "반응하다 (react to); 화학 반응을 일으키다",
+    "example": "How did you react when you heard the good news?",
+    "exampleKo": "좋은 소식을 들었을 때 어떤 반응을 보였나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화학 반응을 일으키다",
+        "example": "Some metals react with water.",
+        "exampleKo": "일부 금속은 물과 반응해요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit35Middle, item.word)) return;
+    const p = audit35Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());

@@ -300,3 +300,12 @@
 - content-curated의 48개 및 words.js의 2개 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 465~514 (download부터), 전체 1701~1750.
+
+## 35/65 — 중등 465~514 (전체 1701~1750) — 2026-12-01
+
+- 검토: download, appreciate, correct, destroy, browse, camp, erase, hike, kneel, mend, admire, admit, concentrate, cooperate, judge, prefer, approve, attach, disappear, earn, educate, graduate, take part, mention, plan, register, relax, remove, rent, reserve, accompany, advertise, afford, assist, attempt, blame, compete, compliment, cycle, disappoint, display, encounter, entertain, hesitate, inspire, interrupt, locate, marry, obey, react.
+- 50개 개별 검수 예문 원본 반영. 기존 학습용 예문 중 20개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 43개 추가. appreciate/admit/mention의 동명사, prefer A to B, approve/approve of, afford to do, marry의 직접 목적어, blame/compliment/compete 전치사 용법 보완. kneel 묵음 및 불규칙 변화, graduate/download 명사·동사 발음 구분, rent/reserve 차이 안내.
+- content-curated의 기존 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 515~564 (retire부터), 전체 1751~1800.
