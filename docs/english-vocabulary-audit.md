@@ -112,3 +112,11 @@
 - 실용 다의어·구문 42개 추가. switch 기본 뜻 수정, skip/trip/land의 일상 표현 및 bow/upload 품사별 발음 명시, 생활 예문·한국어 해석 개선. 기본 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 651~700 (happy부터).
+
+## 14/65 — 초등 651~700 — 2026-12-01
+
+- 검토: happy, sad, nice, kind, funny, easy, hard, hot, cold, warm, cool, fast, slow, clean, dirty, beautiful, pretty, strong, weak, hungry, tired, tall, low, large, little, full, empty, sleepy, sick, ill, brave, noisy, dark, light, soft, loud, sweet, sour, salty, spicy, fresh, delicious, favorite, next, last, early, late, right, wrong, messy.
+- 수정: happy, sad, nice, kind, funny, easy, hard, hot, cold, warm, cool, fast, slow, clean, dirty, beautiful, pretty, strong, weak, tired, tall, low, large, little, full, empty, sleepy, sick, ill, brave, dark, light, soft, loud, sweet, sour, fresh, favorite, next, last, early, late, right, wrong, messy (45개).
+- 실용 다의어·구문 35개 추가, right/early의 기본 형용사 예문과 추가 부사 예문 구분, hot/cold/pretty 등의 다의어 보완. 기존 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 701~750 (awake부터).

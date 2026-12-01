@@ -258,56 +258,56 @@ short|ʃɔːrt|짧은, 키가 작은
 new|nuː|새로운, 새로 생긴
 old|oʊld|오래된, 나이 든
 young|jʌŋ|어린, 젊은
-happy|ˈhæpi|행복한
-sad|sæd|슬픈
-nice|naɪs|좋은, 친절한
+happy|ˈhæpi|행복한, 기쁜
+sad|sæd|슬픈, 서운한
+nice|naɪs|좋은, 기분 좋은, 친절한
 kind|kaɪnd|친절한
-funny|ˈfʌni|재미있는
+funny|ˈfʌni|웃기는, 재미있는; 이상한
 easy|ˈiːzi|쉬운
-hard|hɑːrd|어려운, 단단한
-hot|hɑːt|더운
-cold|koʊld|추운
+hard|hɑːrd|어려운, 단단한, 딱딱한
+hot|hɑːt|더운, 뜨거운; 매운
+cold|koʊld|추운, 차가운
 warm|wɔːrm|따뜻한
-cool|kuːl|시원한
+cool|kuːl|시원한, 서늘한
 fast|fæst|빠른
 slow|sloʊ|느린
 clean|kliːn|깨끗한
-dirty|ˈdɝːti|더러운
+dirty|ˈdɝːti|더러운, 지저분한
 beautiful|ˈbjuːtəfəl|아름다운
 pretty|ˈprɪti|예쁜
-strong|strɔːŋ|강한
-weak|wiːk|약한
+strong|strɔːŋ|강한, 튼튼한
+weak|wiːk|약한, 힘이 없는
 hungry|ˈhʌŋɡri|배고픈
-tired|ˈtaɪərd|피곤한
-tall|tɔːl|키가 큰
-low|loʊ|낮은
+tired|ˈtaɪərd|피곤한, 지친
+tall|tɔːl|키가 큰, (건물 등이) 높은
+low|loʊ|낮은, 적은
 large|lɑːrdʒ|큰
-little|ˈlɪtəl|작은
-full|fʊl|가득 찬
-empty|ˈempti|빈
+little|ˈlɪtəl|작은, 어린; 거의 없는
+full|fʊl|가득 찬, 꽉 찬; 배부른
+empty|ˈempti|빈, 비어 있는
 sleepy|ˈsliːpi|졸린
-sick|sɪk|아픈
-ill|ɪl|아픈
+sick|sɪk|몸이 아픈, 병든; 메스꺼운
+ill|ɪl|몸이 아픈, 병든 (주로 서술형)
 brave|breɪv|용감한
 noisy|ˈnɔɪzi|시끄러운
 dark|dɑːrk|어두운
 light|laɪt|밝은
-soft|sɔːft|부드러운
-loud|laʊd|시끄러운
-sweet|swiːt|달콤한
-sour|ˈsaʊər|신
+soft|sɔːft|부드러운, 푹신한
+loud|laʊd|(소리가) 큰, 시끄러운
+sweet|swiːt|달콤한, 단
+sour|ˈsaʊər|신, 시큼한
 salty|ˈsɔːlti|짠
 spicy|ˈspaɪsi|매운
-fresh|freʃ|신선한
+fresh|freʃ|신선한, 갓 만든
 delicious|dɪˈlɪʃəs|맛있는
 favorite|ˈfeɪvərɪt|가장 좋아하는
 next|nekst|다음의
 last|læst|마지막의, 지난
-early|ˈɝːli|이른
-late|leɪt|늦은
-right|raɪt|맞는, 오른쪽의
-wrong|rɔːŋ|틀린
-messy|ˈmesi|어질러진
+early|ˈɝːli|이른, 예정된 시간보다 빠른
+late|leɪt|늦은, 지각한
+right|raɪt|맞는, 옳은; 오른쪽의
+wrong|rɔːŋ|틀린, 잘못된
+messy|ˈmesi|어질러진, 지저분한
 `
     },
     중등: {
@@ -1272,6 +1272,41 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "I'm happy to help you with your homework.": "숙제하는 걸 기꺼이 도와줄게요.",
+    "There's a funny smell in the kitchen.": "부엌에서 이상한 냄새가 나요.",
+    "Take it easy and get some rest.": "무리하지 말고 좀 쉬세요.",
+    "It was hard to find a parking space.": "주차할 곳을 찾기가 힘들었어요.",
+    "This sauce is too hot for me.": "이 소스는 제 입맛에는 너무 매워요.",
+    "I think I'm coming down with a cold.": "감기에 걸리려는 것 같아요.",
+    "Can you warm the milk for me?": "우유를 좀 데워 줄래요?",
+    "Let the cake cool before you cut it.": "케이크를 자르기 전에 식히세요.",
+    "Don't drive too fast.": "너무 빨리 운전하지 마세요.",
+    "Slow down near the school.": "학교 근처에서는 속도를 줄이세요.",
+    "The restaurant was pretty busy last night.": "어젯밤 그 식당은 꽤 붐볐어요.",
+    "I prefer strong coffee in the morning.": "저는 아침에 진한 커피를 더 좋아해요.",
+    "The Wi-Fi signal is weak in this room.": "이 방은 와이파이 신호가 약해요.",
+    "I'm tired of hearing the same excuse.": "똑같은 변명을 듣는 데 싫증이 났어요.",
+    "There is a tall building near the station.": "역 근처에 높은 건물이 있어요.",
+    "The store offers low prices.": "그 가게는 물건을 저렴하게 팔아요.",
+    "A large number of people came to the event.": "많은 사람들이 행사에 왔어요.",
+    "We have little time left.": "남은 시간이 거의 없어요.",
+    "Add a little milk to the coffee.": "커피에 우유를 조금 넣으세요.",
+    "I'm full, so I don't need dessert.": "배가 불러서 디저트는 괜찮아요.",
+    "Please empty the trash can.": "쓰레기통을 비워 주세요.",
+    "I felt sick on the boat.": "배를 타고 있는데 속이 메스꺼웠어요.",
+    "I'm sick of waiting in line.": "줄 서서 기다리는 데 진절머리가 났어요.",
+    "The children were afraid of the dark.": "아이들은 어둠을 무서워했어요.",
+    "She lit a candle on the table.": "그녀는 탁자 위의 초에 불을 붙였어요.",
+    "She spoke in a soft voice.": "그녀는 부드럽고 작은 목소리로 말했어요.",
+    "That was sweet of you to call.": "전화해 주다니 정말 다정하시네요.",
+    "Let's go outside for some fresh air.": "밖에 나가서 신선한 공기를 좀 마셔요.",
+    "This song is one of my favorites.": "이 노래는 제가 가장 좋아하는 곡 중 하나예요.",
+    "The pharmacy is next to the bank.": "약국은 은행 바로 옆에 있어요.",
+    "I saw her last week.": "지난주에 그녀를 만났어요.",
+    "We arrived early to get good seats.": "좋은 자리를 잡으려고 일찍 도착했어요.",
+    "I went to bed late last night.": "어젯밤에 늦게 잠자리에 들었어요.",
+    "Everyone has the right to ask questions.": "누구나 질문할 권리가 있어요.",
+    "Something went wrong with my computer.": "제 컴퓨터에 문제가 생겼어요.",
     "There are little doodles in the margin of my notebook.": "공책 여백에 작은 낙서들이 있어요.",
     "She wrapped a scarf around her neck.": "그녀는 목에 스카프를 둘렀어요.",
     "He wore a blue tie to work.": "그는 파란 넥타이를 매고 출근했어요.",
@@ -1577,8 +1612,8 @@ widespread|ˈwaɪdspred|널리 퍼진
     "I wrapped a present for my younger sister.": "여동생에게 줄 선물을 포장했어요.",
     "The mayor presented her with an award.": "시장이 그녀에게 상을 수여했어요.",
     "Please describe the present situation.": "현재 상황을 설명해 주세요.",
-    "Turn right at the next street.": "다음 거리에서 오른쪽으로 도세요.",
-    "You chose the right answer.": "정답을 골랐습니다.",
+    "Turn right at the next street.": "다음 교차로에서 우회전하세요.",
+    "My right hand is cold.": "오른손이 시려요.",
     "I'll ring you when I get home.": "집에 도착하면 전화할게요.",
     "The wind rocked the boat gently.": "바람이 배를 부드럽게 흔들었습니다.",
     "The runners completed one round of the track.": "달리기 선수들은 트랙을 한 바퀴 돌았습니다.",
@@ -1735,27 +1770,27 @@ short|The movie was short, but its ending gave us a lot to discuss.|영화는 �
 new|Our new neighbor introduced herself and invited us to her garden.|새로 이사 온 이웃이 자기소개를 하고 우리를 자신의 정원에 초대했습니다.
 old|We found an old map in a drawer at my grandfather's house.|할아버지 댁 서랍에서 오래된 지도를 발견했습니다.
 young|The young puppy stayed close to its mother in the noisy park.|어린 강아지는 시끄러운 공원에서 어미 곁에 붙어 있었습니다.
-happy|Mia was happy when her class chose her story for the school paper.|반 친구들이 학교 신문에 실을 이야기로 미아의 글을 골라 미아는 기뻤습니다.
-sad|He felt sad when the team had to cancel its trip because of the storm.|폭풍 때문에 팀 여행이 취소되자 그는 슬펐습니다.
-nice|It was nice of our neighbor to bring soup when Dad was sick.|아빠가 아프실 때 이웃이 수프를 가져다주어 고마웠습니다.
+happy|Mia was happy when her class chose her story for the school paper.|미아는 반 친구들이 자신의 글을 학교 신문에 실을 글로 선정해 기뻤습니다.
+sad|He felt sad when the team had to cancel its trip because of the storm.|폭풍 때문에 팀의 여행을 취소해야 하자 그는 슬펐습니다.
+nice|It was nice of our neighbor to bring soup when Dad was sick.|아빠가 아프셨을 때 이웃이 수프를 가져다주셔서 고마웠습니다.
 kind|The kind librarian helped the child find a book about dinosaurs.|친절한 사서가 아이가 공룡 책을 찾도록 도와주었습니다.
 funny|The comedian told a funny story that made the whole room laugh.|코미디언이 재미있는 이야기를 해서 방 안의 모든 사람이 웃었습니다.
 easy|The first question was easy, but the last one took us ten minutes.|첫 번째 문제는 쉬웠지만 마지막 문제를 푸는 데는 10분이 걸렸습니다.
 hard|The ground was hard after a week without rain.|일주일 동안 비가 오지 않아 땅이 딱딱했습니다.
 hot|The soup was too hot to eat, so we let it cool for a few minutes.|수프가 너무 뜨거워서 몇 분 동안 식혔습니다.
-cold|My hands felt cold after I forgot my gloves at home.|장갑을 집에 두고 와서 손이 추웠습니다.
+cold|My hands felt cold because I had left my gloves at home.|장갑을 집에 두고 와서 손이 시렸습니다.
 warm|A warm blanket made the chilly evening much more comfortable.|따뜻한 담요 덕분에 쌀쌀한 저녁이 훨씬 편안해졌습니다.
-cool|We sat under a tree to stay cool while the sun was high.|해가 높이 떠 있는 동안 시원하게 있으려고 나무 아래 앉았습니다.
-fast|The fast train reaches the next city in less than an hour.|급행열차는 한 시간도 안 되어 다음 도시에 도착합니다.
+cool|We sat under a tree to stay cool while the sun was high.|해가 높이 떠 있을 때 더위를 피하려고 나무 아래에 앉았습니다.
+fast|The fast train reaches the next city in less than an hour.|빠른 기차를 타면 한 시간도 안 되어 다음 도시에 도착합니다.
 slow|The slow elevator stopped at every floor on the way up.|느린 엘리베이터는 올라가는 동안 층마다 멈췄습니다.
-clean|Wash the clean jars before you fill them with homemade jam.|깨끗한 병에 직접 만든 잼을 담기 전에 병을 씻으세요.
+clean|Make sure the jars are clean before you fill them with jam.|병에 잼을 담기 전에 병이 깨끗한지 확인하세요.
 dirty|His shoes were dirty after he helped plant trees in the field.|들판에 나무 심는 일을 돕고 나서 그의 신발은 더러워졌습니다.
-beautiful|We watched a beautiful sunset from the path above the beach.|해변 위쪽 산책로에서 아름다운 해넘이를 바라봤습니다.
-pretty|A pretty blue ribbon held her hair away from her face.|예쁜 파란 리본이 그녀의 머리카락을 얼굴에서 떨어지게 묶어 주었습니다.
-strong|The strong rope held the tent in place during the windy night.|튼튼한 밧줄이 바람 부는 밤 동안 텐트를 단단히 고정했습니다.
+beautiful|We watched a beautiful sunset from the path above the beach.|해변 위쪽 산책로에서 아름다운 일몰을 감상했습니다.
+pretty|She wore a pretty blue ribbon in her hair.|그녀는 머리에 예쁜 파란색 리본을 달았습니다.
+strong|The strong rope held the tent in place during the windy night.|튼튼한 밧줄 덕분에 바람이 부는 밤에도 텐트가 제자리에 있었습니다.
 weak|After the flu, he felt too weak to carry his school bag.|독감을 앓고 난 뒤 그는 책가방을 들기도 힘들 만큼 기운이 없었습니다.
 hungry|We were hungry after practice, so we shared sandwiches on the bus.|연습 후 배가 고파 버스에서 샌드위치를 나눠 먹었습니다.
-tired|I felt tired after the long walk, but the view was worth it.|오래 걸어 피곤했지만 경치는 그럴 만한 가치가 있었습니다.
+tired|I felt tired after the long walk, but the view was worth it.|오래 걸어서 피곤했지만 그 경치를 볼 만한 가치가 있었습니다.
 `;
 
   const additionalCuratedExampleData = `
@@ -2120,6 +2155,33 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    happy: [{"meaning":"기꺼이 ~하는 (happy to)","example":"I'm happy to help you with your homework."}],
+    funny: [{"meaning":"이상한, 수상한","example":"There's a funny smell in the kitchen."}],
+    easy: [{"meaning":"무리하지 않다, 편하게 지내다 (take it easy)","example":"Take it easy and get some rest."}],
+    hot: [{"meaning":"매운 (특히 음식)","example":"This sauce is too hot for me."}],
+    cold: [{"meaning":"감기 (명사)","example":"I think I'm coming down with a cold."}],
+    warm: [{"meaning":"따뜻하게 하다, 데우다 (동사)","example":"Can you warm the milk for me?"}],
+    slow: [{"meaning":"속도를 늦추다 (slow down)","example":"Slow down near the school."}],
+    pretty: [{"meaning":"꽤, 상당히 (부사)","example":"The restaurant was pretty busy last night."}],
+    strong: [{"meaning":"(맛·향 등이) 강한, 진한","example":"I prefer strong coffee in the morning."}],
+    weak: [{"meaning":"(신호 등이) 약한","example":"The Wi-Fi signal is weak in this room."}],
+    tired: [{"meaning":"~에 싫증이 난 (tired of)","example":"I'm tired of hearing the same excuse."}],
+    tall: [{"meaning":"높은 (건물 등)","example":"There is a tall building near the station."}],
+    low: [{"meaning":"(가격·수치가) 낮은","example":"The store offers low prices."}],
+    large: [{"meaning":"(수나 양이) 많은","example":"A large number of people came to the event."}],
+    little: [{"meaning":"거의 없는 (불가산명사 앞)","example":"We have little time left."},{"meaning":"조금 (a little)","example":"Add a little milk to the coffee."}],
+    full: [{"meaning":"배부른","example":"I'm full, so I don't need dessert."}],
+    empty: [{"meaning":"비우다 (동사)","example":"Please empty the trash can."}],
+    sick: [{"meaning":"메스꺼운 (feel sick)","example":"I felt sick on the boat."},{"meaning":"~에 진절머리가 난 (sick of)","example":"I'm sick of waiting in line."}],
+    dark: [{"meaning":"어둠 (명사)","example":"The children were afraid of the dark."}],
+    soft: [{"meaning":"(소리·목소리가) 작은, 부드러운","example":"She spoke in a soft voice."}],
+    sweet: [{"meaning":"상냥한, 다정한","example":"That was sweet of you to call."}],
+    fresh: [{"meaning":"(공기 등이) 신선한, 상쾌한","example":"Let's go outside for some fresh air."}],
+    favorite: [{"meaning":"가장 좋아하는 것 (명사)","example":"This song is one of my favorites."}],
+    next: [{"meaning":"~의 바로 옆에 (next to)","example":"The pharmacy is next to the bank."}],
+    early: [{"meaning":"일찍 (부사)","example":"We arrived early to get good seats."}],
+    late: [{"meaning":"늦게 (부사)","example":"I went to bed late last night."}],
+    wrong: [{"meaning":"잘못되다 (go wrong)","example":"Something went wrong with my computer."}],
     doodle: [{"meaning":"낙서, 끄적인 그림 (명사)","example":"There are little doodles in the margin of my notebook."}],
     wrap: [{"meaning":"몸에 감다, 두르다","example":"She wrapped a scarf around her neck."}],
     tie: [{"meaning":"넥타이 (명사)","example":"He wore a blue tie to work."},{"meaning":"동점, 무승부 (명사)","example":"The game ended in a tie."}],
@@ -2327,7 +2389,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     call: [{ meaning: "~라고 부르다", example: "Everyone calls me Alex." }],
     change: [{ meaning: "잔돈, 거스름돈", example: "Keep the change, please." }],
     close: [{ meaning: "가까운 (형용사, 발음 /kloʊs/)", example: "The station is close to my house." }],
-    cool: [{ meaning: "멋진, 근사한", example: "Your new jacket looks cool." }],
+    cool: [{ meaning: "멋진, 근사한", example: "Your new jacket looks cool." }, {"meaning":"식히다, 식다 (동사)","example":"Let the cake cool before you cut it."}],
     country: [{ meaning: "시골, 전원", example: "They moved to the country last year." }],
     date: [{ meaning: "데이트하다 (동사)", example: "They have been dating for a year." }],
     deal: [{ meaning: "거래, 합의", example: "We made a deal with the local store." }],
@@ -2337,19 +2399,19 @@ derivative|The artist created a derivative work that acknowledged the original d
     house: [{ meaning: "수용하다, 담다 (동사)", example: "The building houses a small art collection." }],
     face: [{ meaning: "마주하다, 직면하다 (동사)", example: "We must face the problem together." }],
     fair: [{ meaning: "박람회, 축제", example: "Our school held a science fair." }],
-    fast: [{ meaning: "단식하다 (동사)", example: "He fasted before the medical test." }],
+    fast: [{ meaning: "단식하다 (동사)", example: "He fasted before the medical test." }, {"meaning":"빨리 (부사)","example":"Don't drive too fast."}],
     field: [{ meaning: "분야, 전공", example: "She works in the field of medicine." }, {"meaning":"경기장, 운동장","example":"The players ran onto the field."}],
     figure: [{ meaning: "수치, 숫자", example: "The latest sales figures are encouraging." }],
     fine: [{ meaning: "벌금, 과태료", example: "Drivers may pay a fine for parking here." }],
     fly: [{ meaning: "날다, 비행기로 가다 (동사)", example: "We flew to Chicago last summer." }, {"meaning":"파리 (명사)","example":"A fly landed on the kitchen table."}],
     foot: [{ meaning: "피트 (길이 단위)", example: "The room is ten feet wide." }],
-    hard: [{ meaning: "열심히 (부사)", example: "She studied hard for the exam." }],
+    hard: [{ meaning: "열심히 (부사)", example: "She studied hard for the exam." }, {"meaning":"어려운, 힘든","example":"It was hard to find a parking space."}],
     head: [{ meaning: "이끌다, 향하다 (동사)", example: "Mina will head the new project." }],
-    kind: [{ meaning: "종류, 유형", example: "What kind of music do you enjoy?" }],
-    last: [{ meaning: "지속하다 (동사)", example: "The meeting lasted for an hour." }],
+    kind: [{ meaning: "종류, 유형 (명사)", example: "What kind of music do you enjoy?" }],
+    last: [{ meaning: "지속되다, 계속되다 (동사)", example: "The meeting lasted for an hour." }, {"meaning":"지난, 바로 이전의","example":"I saw her last week."}],
     left: [{ meaning: "떠났다 (leave의 과거형)", example: "They left before the rain began." }],
     letter: [{ meaning: "문자, 글자", example: "The word 'cat' begins with the letter C." }, { meaning: "편지", example: "I received a letter from my cousin." }],
-    light: [{ meaning: "빛, 조명", example: "Please turn on the light." }, { meaning: "가벼운", example: "This bag is light enough to carry." }],
+    light: [{ meaning: "빛, 조명 (명사)", example: "Please turn on the light." }, { meaning: "가벼운", example: "This bag is light enough to carry." }, {"meaning":"불을 붙이다, 켜다 (동사)","example":"She lit a candle on the table."}],
     like: [{ meaning: "~처럼, ~와 같이 (전치사)", example: "Her voice sounds like her mother's." }],
     line: [{ meaning: "줄을 서다 (동사)", example: "We lined up outside the theater." }],
     mean: [{ meaning: "의미하다", example: "What does this sign mean?" }, { meaning: "심술궂은, 못된", example: "It was mean to laugh at his mistake." }],
@@ -2366,7 +2428,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     plant: [{ meaning: "공장, 시설", example: "The new plant makes electric cars." }, { meaning: "심다 (동사)", example: "We planted flowers along the path." }],
     point: [{ meaning: "요점, 핵심", example: "He made an important point during the discussion." }, {"meaning":"점수 (명사)","example":"Our team won by two points."}],
     present: [{ meaning: "선물 (명사 /ˈprezənt/)", example: "I wrapped a present for my younger sister." }, { meaning: "수여하다, 전달하다 (동사)", example: "The mayor presented her with an award." }, { meaning: "현재의 (형용사 /ˈprezənt/)", example: "Please describe the present situation." }],
-    right: [{ meaning: "오른쪽, 오른편", example: "Turn right at the next street." }, { meaning: "옳은, 정답인", example: "You chose the right answer." }],
+    right: [{ meaning: "오른쪽으로 (부사)", example: "Turn right at the next street." }, { meaning: "오른쪽의 (형용사)", example: "My right hand is cold." }, {"meaning":"권리 (명사)","example":"Everyone has the right to ask questions."}],
     ring: [{ meaning: "전화하다 (동사)", example: "I'll ring you when I get home." }],
     rock: [{ meaning: "흔들다 (동사)", example: "The wind rocked the boat gently." }, {"meaning":"록 음악","example":"My dad loves classic rock."}],
     round: [{ meaning: "한 차례, 회전", example: "The runners completed one round of the track." }],

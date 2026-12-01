@@ -6624,7 +6624,7 @@
     "EN",
     "tall",
     "My brother is tall enough to reach the top shelf.",
-    "내 남동생은 키가 커서 맨 위 선반에 손이 닿아요."
+    "우리 형은 키가 커서 맨 위 선반에 손이 닿아요."
   ],
   [
     "EN",
@@ -6648,7 +6648,7 @@
     "EN",
     "full",
     "The bus was full, so we waited for the next one.",
-    "버스가 가득 차서 다음 버스를 기다렸어요."
+    "버스에 사람이 꽉 차서 다음 버스를 기다렸어요."
   ],
   [
     "EN",
@@ -6660,7 +6660,7 @@
     "EN",
     "sleepy",
     "I feel sleepy after a long day at school.",
-    "학교에서 긴 하루를 보내고 나면 졸려요."
+    "학교에서 하루 종일 지내고 나면 졸려요."
   ],
   [
     "EN",
@@ -6671,14 +6671,14 @@
   [
     "EN",
     "ill",
-    "My uncle became ill during his trip and visited a doctor.",
-    "삼촌은 여행 중 병이 나서 의사를 찾아갔어요."
+    "My uncle became ill during his trip and went to see a doctor.",
+    "삼촌은 여행 중에 몸이 아파 병원에 갔어요."
   ],
   [
     "EN",
     "brave",
     "It was brave of her to tell the truth.",
-    "진실을 말한 그녀는 정말 용감했어요."
+    "그녀가 사실대로 말한 것은 용기 있는 행동이었어요."
   ],
   [
     "EN",
@@ -6695,8 +6695,8 @@
   [
     "EN",
     "light",
-    "Open the curtains so the room feels light and bright.",
-    "방이 밝아지도록 커튼을 열어 주세요."
+    "The room is light and airy because of its large windows.",
+    "창문이 커서 방이 밝고 공기가 잘 통해요."
   ],
   [
     "EN",
@@ -6720,7 +6720,7 @@
     "EN",
     "sour",
     "I made a face because the lemon was so sour.",
-    "레몬이 너무 셔서 나도 모르게 얼굴을 찡그렸어요."
+    "레몬이 너무 시어서 얼굴을 찡그렸어요."
   ],
   [
     "EN",
@@ -7607,8 +7607,8 @@
   [
     "EN",
     "early",
-    "We arrived early to get good seats.",
-    "좋은 자리를 잡으려고 일찍 도착했어요."
+    "We took an early train to avoid the crowds.",
+    "붐비는 시간을 피하려고 이른 시간의 기차를 탔어요."
   ],
   [
     "EN",
@@ -7619,14 +7619,14 @@
   [
     "EN",
     "right",
-    "Turn right at the traffic light.",
-    "신호등에서 오른쪽으로 도세요."
+    "Is this the right bus for the airport?",
+    "이 버스가 공항에 가는 버스가 맞나요?"
   ],
   [
     "EN",
     "wrong",
     "I wrote the wrong address on the package.",
-    "소포에 주소를 잘못 적었어요."
+    "소포에 잘못된 주소를 적었어요."
   ],
   [
     "EN",
