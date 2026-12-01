@@ -255,3 +255,12 @@
 - content-review-part2와 content-curated의 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 후 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 215~264 (delay부터), 전체 1451~1500.
+
+## 30/65 — 중등 215~264 (전체 1451~1500) — 2026-12-01
+
+- 검토: delay, gate, highway, hostel, intersection, itinerary, luggage, parking, reservation, transfer, way, account, article, channel, connection, device, file, message, network, password, signal, software, video, wireless, app, browser, emoji, hashtag, icon, login, online, podcast, profile, social media, update, user, artist, artwork, band, canvas, cartoon, choir, costume, exhibition, gallery, instrument, melody, performance, photography, poem.
+- 원본 50개 개별 예문 저장 및 검수 표시. 기존 학습용 예문 중 13개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 35개 추가. account/article/transfer/login/update/performance 등 용법 보완. luggage/software/parking 불가산 용법, transfer/update 명사·동사 강세 구분, login/log in 표기 구분. wireless 명사→형용사, online 명사→부사로 예문과 품사 일치시킴.
+- content-curated의 개별 예문을 기준으로 words.js에 반영. 두 품사 정정 외 기존 단어 키, 기본 IPA, 순서 및 대상 외 데이터 유지. 원본+추가 어휘 실행 및 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 265~314 (poet부터), 전체 1501~1550.

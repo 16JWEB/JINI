@@ -4843,5 +4843,575 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit30Middle = {
+  "delay": {
+    "meaning": "지연, 지체 (명사); 미루다, 지연시키다 (동사)",
+    "example": "We apologized to the customers for the delay.",
+    "exampleKo": "지연된 점에 대해 고객들에게 사과했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "미루다, 지연시키다 (동사)",
+        "example": "Heavy snow delayed our flight.",
+        "exampleKo": "폭설로 우리 항공편이 지연됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "gate": {
+    "meaning": "문, 출입구; 공항의 탑승구",
+    "example": "Passengers on our flight are now boarding at gate twelve.",
+    "exampleKo": "우리 항공편의 승객들이 지금 12번 탑승구에서 탑승하고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문, 출입구 (명사)",
+        "example": "Please close the gate behind you.",
+        "exampleKo": "들어오거나 나간 뒤 문을 닫아 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "highway": {
+    "meaning": "주요 간선도로, 고속도로 (주로 미국식; 모든 highway가 고속도로인 것은 아님)",
+    "example": "Traffic on the highway was heavy this morning.",
+    "exampleKo": "오늘 아침 고속도로에 차가 많이 막혔어요.",
+    "exampleReviewed": true
+  },
+  "hostel": {
+    "meaning": "호스텔, 저렴한 숙박 시설 (공용 객실이 흔함)",
+    "example": "We stayed at a small hostel near the old town.",
+    "exampleKo": "우리는 구시가지 근처의 작은 호스텔에 머물렀어요.",
+    "exampleReviewed": true
+  },
+  "intersection": {
+    "meaning": "교차로; 교차점",
+    "example": "Turn left at the next intersection.",
+    "exampleKo": "다음 교차로에서 좌회전하세요.",
+    "exampleReviewed": true
+  },
+  "itinerary": {
+    "meaning": "여행 일정, 일정표",
+    "example": "I shared our travel itinerary with my family.",
+    "exampleKo": "가족에게 여행 일정표를 공유했어요.",
+    "exampleReviewed": true
+  },
+  "luggage": {
+    "meaning": "짐, 수하물 (불가산명사; a piece of luggage: 짐 하나)",
+    "example": "You can leave your luggage at the hotel after checkout.",
+    "exampleKo": "체크아웃 후에도 호텔에 짐을 맡길 수 있어요.",
+    "exampleReviewed": true
+  },
+  "parking": {
+    "meaning": "주차, 주차 공간의 이용 (불가산명사)",
+    "example": "Is free parking available for hotel guests?",
+    "exampleKo": "호텔 투숙객은 무료 주차가 가능한가요?",
+    "exampleReviewed": true
+  },
+  "reservation": {
+    "meaning": "예약; 유보, 의구심 (주로 복수형 reservations)",
+    "example": "I need to change my dinner reservation to seven o'clock.",
+    "exampleKo": "저녁 식사 예약을 7시로 변경해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "의구심, 유보적인 의견 (복수형 reservations)",
+        "example": "I have some reservations about the plan.",
+        "exampleKo": "그 계획에 대해 조금 우려되는 점이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "transfer": {
+    "meaning": "환승, 이동, 이전, 송금 (명사); 옮기다, 갈아타다 (동사)",
+    "example": "We have only fifteen minutes to make the transfer.",
+    "exampleKo": "환승할 시간이 15분밖에 없어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "갈아타다, 환승하다 (동사, /trænsˈfɜːr/)",
+        "example": "Transfer to line two at the next station.",
+        "exampleKo": "다음 역에서 2호선으로 갈아타세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "송금 (명사)",
+        "example": "I paid by bank transfer.",
+        "exampleKo": "계좌이체로 결제했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "way": {
+    "meaning": "길, 방향; 방법, 방식",
+    "example": "Is there a faster way to get to the station?",
+    "exampleKo": "역까지 더 빨리 가는 방법이 있나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방식, 방법 (명사)",
+        "example": "That's a good way to remember new words.",
+        "exampleKo": "그건 새 단어를 기억하는 좋은 방법이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "가는 길에 (on the way)",
+        "example": "I'll pick up some bread on the way home.",
+        "exampleKo": "집에 가는 길에 빵을 좀 사 갈게요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "account": {
+    "meaning": "계좌, 계정; 설명, 이야기 (명사)",
+    "example": "I opened a new savings account at the bank.",
+    "exampleKo": "은행에서 새 저축 계좌를 개설했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "온라인 계정 (명사)",
+        "example": "I forgot the password for my account.",
+        "exampleKo": "계정 비밀번호를 잊어버렸어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "설명, 이야기 (명사)",
+        "example": "She gave a detailed account of what happened.",
+        "exampleKo": "그녀는 무슨 일이 있었는지 자세히 설명했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 고려하다 (take into account)",
+        "example": "We need to take the weather into account.",
+        "exampleKo": "날씨를 고려해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "article": {
+    "meaning": "기사, 글; 물품; 관사 (문법)",
+    "example": "I read an interesting article about space travel.",
+    "exampleKo": "우주여행에 관한 흥미로운 기사를 읽었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관사 (문법)",
+        "example": "The word 'a' is an indefinite article.",
+        "exampleKo": "a는 부정관사예요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "물품 (명사)",
+        "example": "Please check that you haven't left any articles of clothing behind.",
+        "exampleKo": "옷을 두고 온 것이 없는지 확인하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "channel": {
+    "meaning": "방송·영상 채널; 수로; 전달 경로",
+    "example": "Please subscribe to our school's video channel.",
+    "exampleKo": "우리 학교의 영상 채널을 구독해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수로 (명사)",
+        "example": "Boats travel through the narrow channel.",
+        "exampleKo": "배들이 좁은 수로를 지나가요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "전달 경로 (명사)",
+        "example": "Email is our main channel of communication.",
+        "exampleKo": "이메일은 우리의 주요 소통 수단이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "connection": {
+    "meaning": "연결, 접속; 관련성; 환승편",
+    "example": "My internet connection keeps dropping during meetings.",
+    "exampleKo": "회의 중에 인터넷 연결이 자꾸 끊겨요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관련성 (명사)",
+        "example": "There is a connection between sleep and memory.",
+        "exampleKo": "수면과 기억력 사이에는 관련성이 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "환승편 (명사)",
+        "example": "We missed our connection in Frankfurt.",
+        "exampleKo": "프랑크푸르트에서 환승편을 놓쳤어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "device": {
+    "meaning": "기기, 장치; 특정 목적을 위한 수단",
+    "example": "Please turn off your device during the performance.",
+    "exampleKo": "공연 중에는 기기를 꺼 주세요.",
+    "exampleReviewed": true
+  },
+  "file": {
+    "meaning": "파일, 서류철 (명사); 제출하다, 보관하다 (동사)",
+    "example": "I attached the wrong file to the email.",
+    "exampleKo": "이메일에 잘못된 파일을 첨부했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공식적으로 제출하다 (동사)",
+        "example": "She filed a complaint with the company.",
+        "exampleKo": "그녀는 회사에 정식으로 불만을 제기했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "message": {
+    "meaning": "메시지, 전달할 말; 핵심 의미 (명사); 메시지를 보내다 (동사)",
+    "example": "I sent you a message about tomorrow's meeting.",
+    "exampleKo": "내일 회의에 관해 메시지를 보냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "메시지를 보내다 (동사)",
+        "example": "Message me when you get home.",
+        "exampleKo": "집에 도착하면 메시지를 보내 줘요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "핵심 의미 (명사)",
+        "example": "The film has a powerful message about friendship.",
+        "exampleKo": "그 영화는 우정에 관한 강렬한 메시지를 담고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "network": {
+    "meaning": "네트워크, 연결망, 인맥 (명사); 인맥을 쌓다 (동사)",
+    "example": "The office network is down this morning.",
+    "exampleKo": "오늘 아침 사무실 네트워크가 먹통이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인맥, 사람들의 연결망 (명사)",
+        "example": "She has a wide network of professional contacts.",
+        "exampleKo": "그녀는 업무상 인맥이 넓어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "인맥을 쌓다 (동사)",
+        "example": "The conference is a chance to network with other designers.",
+        "exampleKo": "그 회의는 다른 디자이너들과 인맥을 쌓을 기회예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "password": {
+    "meaning": "비밀번호, 암호",
+    "example": "Choose a strong password for your account.",
+    "exampleKo": "계정에 사용할 보안성이 높은 비밀번호를 정하세요.",
+    "exampleReviewed": true
+  },
+  "signal": {
+    "meaning": "신호 (명사); 신호를 보내다, 나타내다 (동사)",
+    "example": "My phone has no signal inside the tunnel.",
+    "exampleKo": "터널 안에서는 휴대전화 신호가 잡히지 않아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신호를 보내다 (동사)",
+        "example": "The driver signaled before turning left.",
+        "exampleKo": "운전자는 좌회전하기 전에 방향지시등을 켰어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "software": {
+    "meaning": "소프트웨어, 프로그램의 총칭 (불가산명사)",
+    "example": "The software automatically saves your work.",
+    "exampleKo": "그 소프트웨어는 작업 내용을 자동으로 저장해요.",
+    "exampleReviewed": true
+  },
+  "video": {
+    "meaning": "영상, 동영상",
+    "example": "She sent me a short video from the concert.",
+    "exampleKo": "그녀는 콘서트에서 찍은 짧은 영상을 보내 줬어요.",
+    "exampleReviewed": true
+  },
+  "wireless": {
+    "meaning": "무선의, 선을 연결하지 않는 (형용사)",
+    "example": "This wireless keyboard connects to my tablet.",
+    "exampleKo": "이 무선 키보드는 제 태블릿에 연결돼요.",
+    "exampleReviewed": true,
+    "partOfSpeech": "adjective"
+  },
+  "app": {
+    "meaning": "앱, 응용 프로그램 (application의 줄임말)",
+    "example": "I use an app to track my daily spending.",
+    "exampleKo": "저는 앱으로 매일 지출을 기록해요.",
+    "exampleReviewed": true
+  },
+  "browser": {
+    "meaning": "웹 브라우저, 웹페이지를 열어 보는 프로그램",
+    "example": "Open the website in a different browser.",
+    "exampleKo": "다른 브라우저에서 그 웹사이트를 열어 보세요.",
+    "exampleReviewed": true
+  },
+  "emoji": {
+    "meaning": "이모지, 메시지에 쓰는 그림 문자",
+    "example": "He added a smiley emoji to the end of his message.",
+    "exampleKo": "그는 메시지 끝에 웃는 얼굴 이모지를 넣었어요.",
+    "exampleReviewed": true
+  },
+  "hashtag": {
+    "meaning": "해시태그 (#으로 시작하는 주제 표시)",
+    "example": "Add a hashtag so people can find your post.",
+    "exampleKo": "사람들이 게시물을 찾을 수 있도록 해시태그를 넣으세요.",
+    "exampleReviewed": true
+  },
+  "icon": {
+    "meaning": "아이콘, 그림 기호; 상징적 인물",
+    "example": "Tap the bell icon to turn on notifications.",
+    "exampleKo": "알림을 켜려면 종 모양 아이콘을 누르세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상징적인 인물 (명사)",
+        "example": "She became a fashion icon.",
+        "exampleKo": "그녀는 패션의 상징적인 인물이 됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "login": {
+    "meaning": "로그인, 로그인 정보 (명사; 동사는 log in)",
+    "example": "Enter your login details to access your account.",
+    "exampleKo": "계정에 접속하려면 로그인 정보를 입력하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "로그인하다 (log in, 두 단어로 쓰는 동사)",
+        "example": "You need to log in to view your messages.",
+        "exampleKo": "메시지를 보려면 로그인해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "online": {
+    "meaning": "온라인으로, 인터넷을 통해 (부사); 온라인의 (형용사)",
+    "example": "You can submit the application online.",
+    "exampleKo": "신청서를 온라인으로 제출할 수 있어요.",
+    "exampleReviewed": true,
+    "partOfSpeech": "adverb",
+    "addSenses": [
+      {
+        "meaning": "온라인의 (형용사)",
+        "example": "I'm taking an online English course.",
+        "exampleKo": "온라인 영어 강좌를 듣고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "podcast": {
+    "meaning": "팟캐스트, 인터넷으로 제공되는 연속적인 음성·영상 콘텐츠",
+    "example": "I listen to a history podcast on my way to work.",
+    "exampleKo": "출근길에 역사 팟캐스트를 들어요.",
+    "exampleReviewed": true
+  },
+  "profile": {
+    "meaning": "프로필, 개인 소개; 옆모습",
+    "example": "She updated her profile picture yesterday.",
+    "exampleKo": "그녀는 어제 프로필 사진을 바꿨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "옆모습 (명사)",
+        "example": "The portrait shows her in profile.",
+        "exampleKo": "그 초상화에는 그녀의 옆모습이 그려져 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "social media": {
+    "meaning": "소셜 미디어, 온라인 소통·공유 매체",
+    "example": "Many students share their artwork on social media.",
+    "exampleKo": "많은 학생이 소셜 미디어에 자신의 작품을 공유해요.",
+    "exampleReviewed": true
+  },
+  "update": {
+    "meaning": "업데이트, 최신 정보 (명사); 갱신하다, 새 정보를 알려 주다 (동사)",
+    "example": "The app needs an update before it will open.",
+    "exampleKo": "앱을 실행하려면 먼저 업데이트해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "최신 정보, 진행 상황 (명사)",
+        "example": "Can you give me an update on the project?",
+        "exampleKo": "프로젝트 진행 상황을 알려 주시겠어요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "갱신하다 (동사, /ʌpˈdeɪt/)",
+        "example": "Please update your contact information.",
+        "exampleKo": "연락처 정보를 갱신해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "user": {
+    "meaning": "사용자, 이용자",
+    "example": "Each user can change the language in the settings.",
+    "exampleKo": "사용자는 설정에서 언어를 변경할 수 있어요.",
+    "exampleReviewed": true
+  },
+  "artist": {
+    "meaning": "예술가, 화가, 공연 예술가 등",
+    "example": "The artist showed us how she mixes her paints.",
+    "exampleKo": "그 화가는 물감을 섞는 방법을 보여 줬어요.",
+    "exampleReviewed": true
+  },
+  "artwork": {
+    "meaning": "미술 작품, 삽화·디자인 등 시각 작품",
+    "example": "Students displayed their artwork in the school hallway.",
+    "exampleKo": "학생들이 학교 복도에 미술 작품을 전시했어요.",
+    "exampleReviewed": true
+  },
+  "band": {
+    "meaning": "밴드, 악단; 띠, 밴드",
+    "example": "My friend's band is playing at the festival tonight.",
+    "exampleKo": "제 친구가 속한 밴드가 오늘 밤 축제에서 공연해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "띠, 고무줄 등 (명사)",
+        "example": "She tied the papers together with a rubber band.",
+        "exampleKo": "그녀는 고무줄로 종이들을 묶었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "canvas": {
+    "meaning": "캔버스, 그림용 천; 질긴 면직물",
+    "example": "She painted a landscape on a large canvas.",
+    "exampleKo": "그녀는 큰 캔버스에 풍경화를 그렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "질긴 천 (명사)",
+        "example": "I bought a canvas bag for grocery shopping.",
+        "exampleKo": "장을 볼 때 쓸 캔버스 천 가방을 샀어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cartoon": {
+    "meaning": "만화, 만화 영화, 풍자 만화",
+    "example": "My little brother watches a cartoon after breakfast.",
+    "exampleKo": "제 남동생은 아침을 먹고 만화 영화를 봐요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "풍자 만화 (명사)",
+        "example": "The newspaper published a political cartoon.",
+        "exampleKo": "신문에 정치 풍자 만화가 실렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "choir": {
+    "meaning": "합창단, 성가대",
+    "example": "The school choir practiced for the winter concert.",
+    "exampleKo": "학교 합창단은 겨울 음악회를 위해 연습했어요.",
+    "exampleReviewed": true
+  },
+  "costume": {
+    "meaning": "의상, 분장용 옷, 무대 의상",
+    "example": "I made the costume for our school play.",
+    "exampleKo": "저는 학교 연극에 쓸 의상을 만들었어요.",
+    "exampleReviewed": true
+  },
+  "exhibition": {
+    "meaning": "전시회, 전시",
+    "example": "The photography exhibition opens next weekend.",
+    "exampleKo": "사진 전시회는 다음 주말에 열려요.",
+    "exampleReviewed": true
+  },
+  "gallery": {
+    "meaning": "미술관, 화랑; 작품·사진 모음",
+    "example": "You can see paintings by local artists at this gallery.",
+    "exampleKo": "이 미술관에서는 지역 화가들의 그림을 볼 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사진·작품 모음 (명사)",
+        "example": "Open the photo gallery on your phone.",
+        "exampleKo": "휴대전화의 사진 갤러리를 열어 보세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "instrument": {
+    "meaning": "악기; 도구, 기구, 측정 장치",
+    "example": "Which musical instrument would you like to learn?",
+    "exampleKo": "어떤 악기를 배우고 싶나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "측정 기구 (명사)",
+        "example": "A thermometer is an instrument for measuring temperature.",
+        "exampleKo": "온도계는 온도를 측정하는 기구예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "melody": {
+    "meaning": "선율, 멜로디",
+    "example": "I recognized the melody but couldn't remember the song's name.",
+    "exampleKo": "멜로디는 익숙했지만 노래 제목이 기억나지 않았어요.",
+    "exampleReviewed": true
+  },
+  "performance": {
+    "meaning": "공연, 연기; 성과, 성능",
+    "example": "The dancers received a standing ovation after their performance.",
+    "exampleKo": "무용수들은 공연이 끝난 뒤 기립 박수를 받았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "성능 (명사)",
+        "example": "The update improved the performance of my laptop.",
+        "exampleKo": "업데이트로 노트북의 성능이 좋아졌어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "성과, 수행 결과 (명사)",
+        "example": "The teacher praised her performance in class.",
+        "exampleKo": "선생님은 그녀의 수업 성과를 칭찬하셨어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "photography": {
+    "meaning": "사진 촬영, 사진술 (불가산명사)",
+    "example": "She became interested in photography during her travels.",
+    "exampleKo": "그녀는 여행하면서 사진 찍는 일에 관심을 갖게 됐어요.",
+    "exampleReviewed": true
+  },
+  "poem": {
+    "meaning": "시, 시 작품",
+    "example": "Our teacher asked us to write a short poem about spring.",
+    "exampleKo": "선생님은 봄을 주제로 짧은 시를 쓰라고 하셨어요.",
+    "exampleReviewed": true
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit30Middle, item.word)) return;
+    const p = audit30Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    if (p.partOfSpeech) item.partOfSpeech = p.partOfSpeech;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
