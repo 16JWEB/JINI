@@ -273,3 +273,12 @@
 - content-curated의 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 315~364 (dream부터), 전체 1551~1600.
+
+## 32/65 — 중등 315~364 (전체 1551~1600) — 2026-12-01
+
+- 검토: dream, fear, feeling, imagination, interest, mood, patience, peace, pleasure, pride, regret, respect, success, surprise, thought, trust, truth, anthology, autobiography, biography, brochure, caption, ceremony, charity, chorus, coastline, community center, counselor, countryside, crowd, customer service, decoration, editor, entertainment, equality, fundraiser, headline, homepage, journalist, librarian, membership, opinion poll, orchestra, orientation, package tour, poverty, recycling, referee, spectator, sponsor.
+- 원본 50개 개별 예문 저장 및 검수 표시. 기존 학습용 예문 중 20개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 34개 추가. interest의 이자·관심, regret doing/to do, respect의 측면, success 가산·불가산, mood/peace/trust 등 회화 표현 보완. autobiography/biography, spectator/viewer, homepage/website 의미 구분. counselor 지역별 철자 및 poverty/equality/recycling 불가산 용법 안내.
+- content-curated 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 365~414 (tournament부터), 전체 1601~1650.

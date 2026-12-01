@@ -5992,5 +5992,570 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit32Middle = {
+  "dream": {
+    "meaning": "꿈, 꿈속 경험; 장래의 소망 (명사); 꿈꾸다 (동사)",
+    "example": "Her dream is to become a wildlife photographer.",
+    "exampleKo": "그녀의 꿈은 야생동물 사진가가 되는 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잠잘 때 꾸는 꿈 (명사)",
+        "example": "I had a strange dream last night.",
+        "exampleKo": "어젯밤에 이상한 꿈을 꿨어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "꿈꾸다, 소망하다 (dream of)",
+        "example": "She dreams of opening her own bakery.",
+        "exampleKo": "그녀는 자신의 빵집을 여는 꿈을 꿔요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fear": {
+    "meaning": "두려움, 공포 (명사); 두려워하다 (동사)",
+    "example": "He learned to manage his fear of speaking in public.",
+    "exampleKo": "그는 사람들 앞에서 말할 때 느끼는 두려움을 조절하는 법을 배웠어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "두려워하다 (동사)",
+        "example": "Some children fear the dark.",
+        "exampleKo": "어떤 아이들은 어둠을 무서워해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "feeling": {
+    "meaning": "감정, 기분; 느낌, 감각; 예감",
+    "example": "I had a strange feeling that I had forgotten something.",
+    "exampleKo": "뭔가를 잊어버린 것 같은 이상한 느낌이 들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신체 감각 (명사)",
+        "example": "I've lost feeling in my fingertips.",
+        "exampleKo": "손끝에 감각이 없어졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "imagination": {
+    "meaning": "상상력, 상상 (명사)",
+    "example": "Reading stories can help children develop their imagination.",
+    "exampleKo": "이야기책을 읽으면 아이들이 상상력을 기르는 데 도움이 돼요.",
+    "exampleReviewed": true
+  },
+  "interest": {
+    "meaning": "관심, 흥미; 이자; 이해관계 (명사); 관심을 끌다 (동사)",
+    "example": "She developed an interest in history after visiting the museum.",
+    "exampleKo": "그녀는 박물관을 방문한 뒤 역사에 관심을 갖게 됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이자 (명사)",
+        "example": "This savings account earns interest.",
+        "exampleKo": "이 저축 계좌에는 이자가 붙어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "관심을 끌다 (동사)",
+        "example": "Does this topic interest you?",
+        "exampleKo": "이 주제에 관심이 있나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "이해관계, 이익 (명사)",
+        "example": "The decision is in the best interests of the children.",
+        "exampleKo": "그 결정은 아이들에게 가장 이로운 선택이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "mood": {
+    "meaning": "기분, 심리 상태; 분위기",
+    "example": "Listening to music often improves my mood.",
+    "exampleKo": "음악을 들으면 기분이 좋아지는 경우가 많아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하고 싶은 기분 (in the mood for)",
+        "example": "I'm in the mood for something spicy.",
+        "exampleKo": "매운 음식이 당겨요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "patience": {
+    "meaning": "인내심, 참을성 (불가산명사)",
+    "example": "Learning a new language takes time and patience.",
+    "exampleKo": "새로운 언어를 배우려면 시간과 인내심이 필요해요.",
+    "exampleReviewed": true
+  },
+  "peace": {
+    "meaning": "평화; 평온, 마음의 안정 (불가산명사)",
+    "example": "After the argument, they talked calmly and made peace.",
+    "exampleKo": "말다툼한 뒤 그들은 차분히 대화하고 화해했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "평화 (명사)",
+        "example": "Everyone hopes for lasting peace.",
+        "exampleKo": "모두가 지속적인 평화를 바라요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "평온, 조용함 (명사)",
+        "example": "I need some peace and quiet after work.",
+        "exampleKo": "퇴근 후에는 조용히 쉬고 싶어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pleasure": {
+    "meaning": "즐거움, 기쁨; 기쁜 일",
+    "example": "It was a pleasure to meet your family.",
+    "exampleKo": "가족분들을 만나서 정말 기뻤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "천만에요, 기꺼이요 (My pleasure)",
+        "example": "It was my pleasure to help.",
+        "exampleKo": "기꺼이 도와드린 거예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pride": {
+    "meaning": "자부심, 긍지; 자존심",
+    "example": "She took pride in completing the work on her own.",
+    "exampleKo": "그녀는 스스로 일을 끝낸 것을 자랑스러워했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 자랑스러워하다 (take pride in)",
+        "example": "He takes pride in his work.",
+        "exampleKo": "그는 자신의 일에 자부심을 느껴요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "regret": {
+    "meaning": "후회, 유감 (명사); 후회하다, 유감스럽게 여기다 (동사)",
+    "example": "My only regret is that I didn't visit my grandparents more often.",
+    "exampleKo": "제가 유일하게 후회하는 일은 조부모님을 더 자주 찾아뵙지 않은 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~한 것을 후회하다 (regret doing)",
+        "example": "I regret not studying harder.",
+        "exampleKo": "더 열심히 공부하지 않은 것을 후회해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~하게 되어 유감이다 (regret to do)",
+        "example": "We regret to inform you that the event has been canceled.",
+        "exampleKo": "행사가 취소되었다는 소식을 전하게 되어 유감입니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "respect": {
+    "meaning": "존중, 존경; 측면 (명사); 존중하다 (동사)",
+    "example": "The students showed respect for each other by listening carefully.",
+    "exampleKo": "학생들은 서로의 말을 귀 기울여 들으며 상대를 존중했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "존중하다 (동사)",
+        "example": "We should respect other people's opinions.",
+        "exampleKo": "다른 사람의 의견을 존중해야 해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "측면 (명사)",
+        "example": "The two phones differ in several respects.",
+        "exampleKo": "두 휴대전화는 여러 측면에서 달라요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "success": {
+    "meaning": "성공 (불가산명사); 성공한 일이나 사람 (가산명사)",
+    "example": "The event was a success thanks to the volunteers.",
+    "exampleKo": "자원봉사자들 덕분에 행사가 성공적으로 끝났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "성공한 일, 사람 (가산명사)",
+        "example": "Her first book was a huge success.",
+        "exampleKo": "그녀의 첫 책은 큰 성공을 거뒀어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "surprise": {
+    "meaning": "놀라움; 뜻밖의 일, 깜짝 선물·행사 (명사); 놀라게 하다 (동사)",
+    "example": "We planned a surprise for our teacher's birthday.",
+    "exampleKo": "선생님의 생일에 깜짝 이벤트를 준비했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "놀라게 하다 (동사)",
+        "example": "The results surprised everyone.",
+        "exampleKo": "그 결과는 모두를 놀라게 했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "놀랍게도 (to one's surprise)",
+        "example": "To my surprise, the store was still open.",
+        "exampleKo": "놀랍게도 가게가 아직 문을 열고 있었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "thought": {
+    "meaning": "생각, 의견; 사고, 숙고 (명사); think의 과거형·과거분사",
+    "example": "A sudden thought made me check whether I had locked the door.",
+    "exampleKo": "문득 문을 잠갔는지 확인해야겠다는 생각이 들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "의견 (명사, 복수형)",
+        "example": "What are your thoughts on this plan?",
+        "exampleKo": "이 계획에 대해 어떻게 생각하세요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "think의 과거형",
+        "example": "I thought you were already home.",
+        "exampleKo": "이미 집에 도착한 줄 알았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "trust": {
+    "meaning": "신뢰, 믿음 (명사); 신뢰하다, 믿다 (동사)",
+    "example": "It takes time to build trust with new teammates.",
+    "exampleKo": "새로운 팀원들과 신뢰를 쌓는 데는 시간이 걸려요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "믿다, 신뢰하다 (동사)",
+        "example": "I trust you to make the right decision.",
+        "exampleKo": "올바른 결정을 내릴 거라고 믿어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "truth": {
+    "meaning": "진실, 사실",
+    "example": "She finally told her parents the truth about the broken window.",
+    "exampleKo": "그녀는 마침내 창문이 깨진 일에 대해 부모님께 사실대로 말씀드렸어요.",
+    "exampleReviewed": true
+  },
+  "anthology": {
+    "meaning": "선집, 여러 작품을 모은 책",
+    "example": "Our class read an anthology of short stories by young writers.",
+    "exampleKo": "우리 반은 젊은 작가들의 단편소설 선집을 읽었어요.",
+    "exampleReviewed": true
+  },
+  "autobiography": {
+    "meaning": "자서전 (자신의 삶을 직접 쓴 글)",
+    "example": "In her autobiography, the singer describes her childhood.",
+    "exampleKo": "그 가수는 자서전에서 자신의 어린 시절을 이야기해요.",
+    "exampleReviewed": true
+  },
+  "biography": {
+    "meaning": "전기 (다른 사람의 생애를 기록한 글)",
+    "example": "I borrowed a biography of the scientist from the library.",
+    "exampleKo": "도서관에서 그 과학자의 전기를 빌렸어요.",
+    "exampleReviewed": true
+  },
+  "brochure": {
+    "meaning": "안내 책자, 홍보용 소책자",
+    "example": "The hotel brochure includes a map of nearby attractions.",
+    "exampleKo": "호텔 안내 책자에는 주변 명소 지도가 들어 있어요.",
+    "exampleReviewed": true
+  },
+  "caption": {
+    "meaning": "사진·그림 설명, 영상의 자막 (명사)",
+    "example": "Read the caption below the photo to learn when it was taken.",
+    "exampleKo": "사진 아래의 설명을 읽으면 촬영 시기를 알 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "영상 자막 (명사, 주로 복수형)",
+        "example": "Turn on captions if you can't hear the video clearly.",
+        "exampleKo": "영상 소리가 잘 들리지 않으면 자막을 켜세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ceremony": {
+    "meaning": "의식, 기념식, 공식 행사",
+    "example": "Parents were invited to the graduation ceremony.",
+    "exampleKo": "부모님들이 졸업식에 초대되었어요.",
+    "exampleReviewed": true
+  },
+  "charity": {
+    "meaning": "자선 단체; 자선 활동, 자선",
+    "example": "The students collected warm clothes for a local charity.",
+    "exampleKo": "학생들은 지역 자선 단체에 기부할 따뜻한 옷을 모았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자선, 기부 활동 (불가산명사)",
+        "example": "They donated part of their profits to charity.",
+        "exampleKo": "그들은 수익의 일부를 자선 활동에 기부했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "chorus": {
+    "meaning": "노래의 후렴; 합창단, 합창",
+    "example": "Everyone sang along when the chorus began.",
+    "exampleKo": "후렴이 시작되자 모두가 따라 불렀어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "합창단 (명사)",
+        "example": "She sings in the school chorus.",
+        "exampleKo": "그녀는 학교 합창단에서 노래해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "coastline": {
+    "meaning": "해안선, 해안의 윤곽",
+    "example": "We followed the coastline and stopped at a quiet beach.",
+    "exampleKo": "우리는 해안선을 따라가다가 조용한 해변에 들렀어요.",
+    "exampleReviewed": true
+  },
+  "community center": {
+    "meaning": "지역 주민을 위한 커뮤니티 시설, 주민 문화·활동 센터",
+    "example": "The community center offers free computer classes on weekends.",
+    "exampleKo": "지역 주민 센터에서는 주말에 무료 컴퓨터 수업을 운영해요.",
+    "exampleReviewed": true
+  },
+  "counselor": {
+    "meaning": "상담사, 상담 교사 (미국식; 영국식 counsellor)",
+    "example": "The school counselor helped me choose my classes for next year.",
+    "exampleKo": "학교 상담 선생님이 내년에 들을 수업을 선택하도록 도와주셨어요.",
+    "exampleReviewed": true
+  },
+  "countryside": {
+    "meaning": "시골, 농촌 지역 (보통 the countryside)",
+    "example": "My grandparents live in the countryside, far from the busy city.",
+    "exampleKo": "우리 조부모님은 번잡한 도시에서 멀리 떨어진 시골에 사세요.",
+    "exampleReviewed": true
+  },
+  "crowd": {
+    "meaning": "군중, 많은 사람들의 무리 (명사); 몰려들다 (동사)",
+    "example": "A large crowd gathered outside the concert hall.",
+    "exampleKo": "많은 사람이 공연장 밖에 모였어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "몰려들다 (동사)",
+        "example": "Fans crowded around the singer.",
+        "exampleKo": "팬들이 가수 주변으로 몰려들었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "customer service": {
+    "meaning": "고객 서비스, 고객 응대; 고객 지원 부서",
+    "example": "I contacted customer service because my order arrived damaged.",
+    "exampleKo": "주문한 물건이 파손된 채 도착해서 고객센터에 연락했어요.",
+    "exampleReviewed": true
+  },
+  "decoration": {
+    "meaning": "장식, 꾸미기; 장식품",
+    "example": "We made paper decorations for the school festival.",
+    "exampleKo": "우리는 학교 축제를 위해 종이 장식품을 만들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "꾸미기, 장식 (불가산명사)",
+        "example": "We bought flowers for decoration.",
+        "exampleKo": "장식용으로 꽃을 샀어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "editor": {
+    "meaning": "편집자; 편집 프로그램",
+    "example": "The editor suggested a clearer title for my article.",
+    "exampleKo": "편집자는 제 기사에 더 명확한 제목을 붙이자고 제안했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "편집 프로그램 (명사)",
+        "example": "I opened the image in a photo editor.",
+        "exampleKo": "사진 편집 프로그램에서 이미지를 열었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "entertainment": {
+    "meaning": "오락, 즐길 거리, 공연 등 (일반적으로 불가산명사)",
+    "example": "The festival provides free entertainment for families.",
+    "exampleKo": "그 축제에서는 가족들이 무료로 즐길 수 있는 공연과 즐길 거리를 제공해요.",
+    "exampleReviewed": true
+  },
+  "equality": {
+    "meaning": "평등, 동등함 (불가산명사)",
+    "example": "The students discussed why equality in education matters.",
+    "exampleKo": "학생들은 교육에서 평등이 왜 중요한지 토론했어요.",
+    "exampleReviewed": true
+  },
+  "fundraiser": {
+    "meaning": "모금 행사; 모금 활동을 하는 사람",
+    "example": "Our class held a fundraiser to buy books for the library.",
+    "exampleKo": "우리 반은 도서관에 책을 사 주기 위한 모금 행사를 열었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "모금 담당자 (명사)",
+        "example": "She works as a fundraiser for a charity.",
+        "exampleKo": "그녀는 자선 단체의 모금 담당자로 일해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "headline": {
+    "meaning": "신문·뉴스 기사의 제목, 표제",
+    "example": "The newspaper headline caught my attention immediately.",
+    "exampleKo": "신문 기사의 제목이 단번에 제 눈길을 끌었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "주요 뉴스가 되다 (make headlines)",
+        "example": "The discovery made headlines around the world.",
+        "exampleKo": "그 발견은 전 세계에서 주요 뉴스가 됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "homepage": {
+    "meaning": "홈페이지, 웹사이트의 첫 화면 (home page도 사용)",
+    "example": "You can find the opening hours on the museum's homepage.",
+    "exampleKo": "박물관 홈페이지에서 운영 시간을 확인할 수 있어요.",
+    "exampleReviewed": true
+  },
+  "journalist": {
+    "meaning": "기자, 언론인",
+    "example": "The journalist interviewed people who had witnessed the storm.",
+    "exampleKo": "기자는 폭풍을 직접 겪은 사람들을 인터뷰했어요.",
+    "exampleReviewed": true
+  },
+  "librarian": {
+    "meaning": "사서, 도서관 전문 직원",
+    "example": "Ask the librarian if you can't find the book you need.",
+    "exampleKo": "필요한 책을 찾지 못하면 사서에게 물어보세요.",
+    "exampleReviewed": true
+  },
+  "membership": {
+    "meaning": "회원 자격, 회원권; 회원 전체",
+    "example": "My gym membership expires at the end of this month.",
+    "exampleKo": "제 헬스장 회원권은 이번 달 말에 만료돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "회원 전체, 회원 수 (명사)",
+        "example": "The club has a membership of about two hundred.",
+        "exampleKo": "그 동아리의 회원은 약 200명이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "opinion poll": {
+    "meaning": "의견 조사, 여론 조사",
+    "example": "An opinion poll showed that most students wanted a longer lunch break.",
+    "exampleKo": "의견 조사 결과 대부분의 학생이 점심시간이 더 길어지기를 원했어요.",
+    "exampleReviewed": true
+  },
+  "orchestra": {
+    "meaning": "오케스트라, 관현악단",
+    "example": "The school orchestra practiced for the winter concert.",
+    "exampleKo": "학교 관현악단은 겨울 음악회를 위해 연습했어요.",
+    "exampleReviewed": true
+  },
+  "orientation": {
+    "meaning": "오리엔테이션, 신입 대상 안내 교육; 방향, 성향",
+    "example": "New students will attend an orientation on Monday.",
+    "exampleKo": "신입생들은 월요일에 오리엔테이션에 참석할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방향, 배치 (명사)",
+        "example": "Change the page orientation to landscape.",
+        "exampleKo": "페이지 방향을 가로로 바꾸세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "package tour": {
+    "meaning": "교통편·숙박 등이 묶인 패키지여행",
+    "example": "We chose a package tour because it included a guide and transportation.",
+    "exampleKo": "가이드와 교통편이 포함되어 있어서 패키지여행을 선택했어요.",
+    "exampleReviewed": true
+  },
+  "poverty": {
+    "meaning": "가난, 빈곤 (불가산명사)",
+    "example": "The organization works to reduce poverty in rural communities.",
+    "exampleKo": "그 단체는 농촌 지역의 빈곤을 줄이기 위해 활동해요.",
+    "exampleReviewed": true
+  },
+  "recycling": {
+    "meaning": "재활용 (불가산명사)",
+    "example": "Our school has separate bins for recycling paper and plastic.",
+    "exampleKo": "우리 학교에는 종이와 플라스틱을 재활용하기 위한 분리수거함이 있어요.",
+    "exampleReviewed": true
+  },
+  "referee": {
+    "meaning": "경기 심판 (명사); 심판을 맡다 (동사)",
+    "example": "The referee stopped the match after a player was injured.",
+    "exampleKo": "선수가 다치자 심판은 경기를 중단시켰어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "심판을 맡다 (동사)",
+        "example": "She refereed the final match.",
+        "exampleKo": "그녀는 결승전 심판을 맡았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "spectator": {
+    "meaning": "관중, 구경하는 사람 (특히 현장에서 보는 사람)",
+    "example": "The spectators stood up to applaud the winning team.",
+    "exampleKo": "관중들이 일어나 승리한 팀에 박수를 보냈어요.",
+    "exampleReviewed": true
+  },
+  "sponsor": {
+    "meaning": "후원자, 후원 기업 (명사); 후원하다 (동사)",
+    "example": "A local business agreed to be the main sponsor of the event.",
+    "exampleKo": "지역 업체 한 곳이 그 행사의 주요 후원사가 되기로 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "후원하다 (동사)",
+        "example": "Several local companies sponsored the festival.",
+        "exampleKo": "여러 지역 기업이 축제를 후원했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit32Middle, item.word)) return;
+    const p = audit32Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
