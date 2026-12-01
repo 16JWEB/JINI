@@ -1383,8 +1383,8 @@ friend|My friend saved me a seat, so we could work on the project together.|친�
 family|My family takes turns cooking dinner when everyone is home.|우리 가족은 모두 집에 있을 때 돌아가며 저녁을 준비합니다.
 mother|My mother showed me how to make soup with the vegetables from our garden.|어머니는 정원에서 딴 채소로 수프를 만드는 법을 알려 주셨습니다.
 father|My father checks the tire pressure before we leave on a long drive.|아버지는 장거리 운전을 떠나기 전에 타이어 공기압을 확인하십니다.
-sister|My sister lent me her umbrella when it started raining after school.|방과 후 비가 내리기 시작하자 자매가 우산을 빌려 주었습니다.
-brother|My brother is saving up for a used guitar.|제 남자 형제는 중고 기타를 사려고 돈을 모으고 있습니다.
+sister|My older sister lent me her umbrella when it started raining after school.|방과 후 비가 내리기 시작하자 누나가 우산을 빌려 주었습니다.
+brother|My younger brother is saving up for a used guitar.|제 남동생은 중고 기타를 사려고 돈을 모으고 있습니다.
 house|The old house has a blue door and a small garden in the back.|그 오래된 집에는 파란 문과 뒤편의 작은 정원이 있습니다.
 room|Please leave your shoes by the door so the room stays clean.|방을 깨끗하게 유지할 수 있도록 신발은 문 옆에 두세요.
 door|Someone knocked on the door just as we sat down to eat.|우리가 막 식탁에 앉았을 때 누군가 문을 두드렸습니다.
@@ -1396,7 +1396,7 @@ water|Bring a bottle of water because the trail has no drinking fountain.|산책
 milk|She poured milk into the bowl before adding the cereal.|그녀는 시리얼을 넣기 전에 그릇에 우유를 부었습니다.
 bread|We toasted the bread and topped it with eggs for breakfast.|아침으로 빵을 구워 달걀을 얹어 먹었습니다.
 rice|Dad added a little water to the rice before turning on the rice cooker.|아빠는 밥솥을 켜기 전에 쌀에 물을 조금 더 넣으셨습니다.
-egg|I cracked an egg into the pan and cooked it for breakfast.|아침 식사로 프라이팬에 달걀을 하나 깨뜨려 넣고 익혔습니다.
+egg|I cracked an egg into the pan and cooked it for breakfast.|아침으로 프라이팬에 달걀을 하나 깨 넣어 익혔습니다.
 food|The food at the market smelled so good that we stopped for lunch.|시장 음식 냄새가 너무 좋아서 점심을 먹으러 들렀습니다.
 cat|Our cat sits by the window whenever it hears birds outside.|우리 고양이는 밖에서 새소리가 들릴 때마다 창가에 앉습니다.
 dog|The dog carried its ball back to Leo and wagged its tail.|개는 공을 레오에게 물어다 주고 꼬리를 흔들었습니다.
@@ -1407,7 +1407,7 @@ tree|We rested in the shade of a tree while we ate our lunch.|점심을 먹으�
 flower|A yellow flower bloomed beside the fence after the rain.|비가 온 뒤 울타리 옆에 노란 꽃이 피었습니다.
 sun|The sun came out, and the wet playground began to dry.|해가 나자 젖었던 운동장이 마르기 시작했습니다.
 moon|The moon looked bright above the lake, even though it was cloudy.|구름이 꼈는데도 호수 위의 달은 밝아 보였습니다.
-star|We used a star chart to find the North Star.|별자리지도를 이용해 북극성을 찾았습니다.
+star|We used a star chart to find the North Star.|별자리 지도를 이용해 북극성을 찾았습니다.
 sky|The sky turned orange as the sun went down behind the hills.|해가 언덕 너머로 지면서 하늘이 주황빛으로 변했습니다.
 rain|The rain filled our rain barrel, and we used the water for the plants.|빗물통에 비가 가득 차서 그 물을 식물에 주었습니다.
 snow|Fresh snow covered the path, and our footprints showed where we had walked.|새로 내린 눈이 길을 덮어 우리가 걸어간 자리에 발자국이 남았습니다.
