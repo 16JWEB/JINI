@@ -318,3 +318,12 @@
 - content-curated 기존 개별 예문을 기준으로 words.js에 반영. doubtful 품사 정정 외 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 565~614 (pause부터), 전체 1801~1850.
+
+## 37/65 — 중등 565~614 (전체 1801~1850) — 2026-12-01
+
+- 검토: pause, permit, punish, recycle, repair, ask for, break down, bring up, call back, call off, carry on, check in, check out, come across, come along, come up with, count on, drop off, fill out, find out, get along, get back, get in, get off, get on, get out, get over, get together, give away, give back, give up, go ahead, go away, go on, grow up, hang out, keep on, leave out, look after, look around, look for, look forward to, look into, look out, look up, make up, pick up, put away, put off, put on.
+- 50개 개별 검수 예문 원본 반영. 기존 학습용 예문 중 18개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 66개 추가. 구동사 45개 집중 검수: 분리 가능한 구동사의 대명사 위치(call it off/pick me up/look it up), look after/for의 목적어 위치, look forward to + 동명사, get in/out of와 get on/off, go on doing/to do, drop off/make up/pick up 등의 의미 구분. permit 명사·동사 강세 구분 및 recycle 예문 정확성 개선.
+- content-curated 기존 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 615~664 (put out부터), 전체 1851~1900.

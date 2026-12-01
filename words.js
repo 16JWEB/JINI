@@ -9292,5 +9292,794 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit37Middle = {
+  "pause": {
+    "meaning": "잠시 멈추다, 일시 정지하다 (동사); 잠깐의 중단 (명사)",
+    "example": "Could you pause the video while I take notes?",
+    "exampleKo": "제가 메모하는 동안 영상을 잠시 멈춰 주시겠어요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잠깐의 중단, 쉼 (명사)",
+        "example": "After a short pause, she continued speaking.",
+        "exampleKo": "잠시 말을 멈췄다가 그녀는 다시 이야기를 이어 갔어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "permit": {
+    "meaning": "허락하다, 허용하다 (permit doing / permit A to do); 허가증 (명사)",
+    "example": "The museum does not permit flash photography.",
+    "exampleKo": "그 박물관은 플래시 촬영을 허용하지 않아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "허가증 (명사, /ˈpɜːrmɪt/)",
+        "example": "You need a permit to park here.",
+        "exampleKo": "여기에 주차하려면 허가증이 필요해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에게 ~하도록 허락하다",
+        "example": "The teacher permitted us to leave early.",
+        "exampleKo": "선생님은 우리가 일찍 나가는 것을 허락하셨어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "punish": {
+    "meaning": "벌주다, 처벌하다 (punish A for B)",
+    "example": "The teacher chose to explain the rule rather than punish the child.",
+    "exampleKo": "선생님은 아이를 벌주는 대신 규칙을 설명하기로 했어요.",
+    "exampleReviewed": true
+  },
+  "recycle": {
+    "meaning": "재활용하다, 다시 자원으로 활용하다",
+    "example": "This plant recycles used plastic bottles into new products.",
+    "exampleKo": "이 공장은 사용한 플라스틱병을 재활용해 새 제품을 만들어요.",
+    "exampleReviewed": true
+  },
+  "repair": {
+    "meaning": "수리하다, 고치다 (동사); 수리 (명사)",
+    "example": "A technician came to repair our washing machine.",
+    "exampleKo": "기술자가 세탁기를 수리하러 왔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수리 (명사)",
+        "example": "The bike needs some repairs.",
+        "exampleKo": "자전거는 수리가 좀 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ask for": {
+    "meaning": "~을 요청하다, 달라고 하다",
+    "example": "Don't be afraid to ask for help when you need it.",
+    "exampleKo": "도움이 필요할 때는 주저하지 말고 도움을 요청하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 달라고 하다",
+        "example": "Could I ask for a glass of water?",
+        "exampleKo": "물 한 잔 부탁드려도 될까요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "break down": {
+    "meaning": "고장 나다; 분해하다, 세부적으로 나누다; 감정적으로 무너지다",
+    "example": "Our car broke down on the way to the airport.",
+    "exampleKo": "공항에 가는 길에 우리 차가 고장 났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "세부적으로 나누어 설명하다",
+        "example": "Let's break the problem down into smaller parts.",
+        "exampleKo": "문제를 더 작은 부분으로 나누어 봅시다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "감정적으로 무너지다",
+        "example": "She broke down in tears after hearing the news.",
+        "exampleKo": "그 소식을 듣고 그녀는 울음을 터뜨렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bring up": {
+    "meaning": "(화제를) 꺼내다, 언급하다; 양육하다",
+    "example": "She brought up an important issue during the meeting.",
+    "exampleKo": "그녀는 회의 중에 중요한 문제를 꺼냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "양육하다",
+        "example": "He was brought up by his grandparents.",
+        "exampleKo": "그는 조부모님 손에서 자랐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "call back": {
+    "meaning": "다시 전화하다, 답전하다 (call me back)",
+    "example": "I'm in a meeting right now. I'll call you back in an hour.",
+    "exampleKo": "지금 회의 중이에요. 한 시간 뒤에 다시 전화할게요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 다시 전화하다 (대명사 목적어는 가운데)",
+        "example": "Could you call me back later?",
+        "exampleKo": "나중에 다시 전화해 주시겠어요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "call off": {
+    "meaning": "취소하다, 중단시키다 (call it off)",
+    "example": "They had to call off the picnic because of the storm.",
+    "exampleKo": "폭풍 때문에 소풍을 취소해야 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "취소하다 (대명사 목적어는 가운데)",
+        "example": "The meeting was unnecessary, so we called it off.",
+        "exampleKo": "회의가 필요하지 않아서 취소했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "carry on": {
+    "meaning": "계속하다 (carry on doing / carry on with + 명사)",
+    "example": "Even when it started raining, the runners carried on.",
+    "exampleKo": "비가 내리기 시작했지만 달리기 선수들은 계속 달렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 계속하다 (carry on with)",
+        "example": "Please carry on with your work.",
+        "exampleKo": "하던 일을 계속해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "check in": {
+    "meaning": "숙박·탑승 수속을 하다 (check in at 장소); 안부나 상황을 확인하다 (check in with)",
+    "example": "We need to check in at the airport two hours before our flight.",
+    "exampleKo": "항공편 출발 두 시간 전에 공항에서 탑승 수속을 해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "호텔에 체크인하다",
+        "example": "We checked in at the hotel around three.",
+        "exampleKo": "오후 세 시쯤 호텔에서 체크인했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "안부·상황을 확인하다 (check in with)",
+        "example": "I'll check in with you tomorrow.",
+        "exampleKo": "내일 연락해서 어떻게 지내는지 확인할게요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "check out": {
+    "meaning": "둘러보다, 확인하다; 숙박 시설에서 퇴실 수속을 하다; 대출하다",
+    "example": "Let's check out that new bookstore after lunch.",
+    "exampleKo": "점심을 먹고 새로 생긴 서점을 한번 둘러봐요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "숙박 시설에서 퇴실 수속을 하다",
+        "example": "We have to check out by noon.",
+        "exampleKo": "정오까지 체크아웃해야 해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "도서 등을 대출하다",
+        "example": "I checked out three books from the library.",
+        "exampleKo": "도서관에서 책 세 권을 빌렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "come across": {
+    "meaning": "우연히 발견하다, 우연히 만나다; ~한 인상을 주다 (come across as)",
+    "example": "I came across an old photo while cleaning my room.",
+    "exampleKo": "방을 청소하다가 우연히 옛 사진을 발견했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "우연히 만나다",
+        "example": "I came across a former classmate at the mall.",
+        "exampleKo": "쇼핑몰에서 옛 반 친구를 우연히 만났어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~한 인상을 주다 (come across as)",
+        "example": "She comes across as very friendly.",
+        "exampleKo": "그녀는 매우 친근한 인상을 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "come along": {
+    "meaning": "함께 가다; 나타나다; 진척되다",
+    "example": "Would you like to come along to the market?",
+    "exampleKo": "시장에 같이 갈래요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "진척되다",
+        "example": "How is your project coming along?",
+        "exampleKo": "프로젝트는 어떻게 진행되고 있나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "나타나다",
+        "example": "A better opportunity may come along.",
+        "exampleKo": "더 좋은 기회가 찾아올 수도 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "come up with": {
+    "meaning": "생각해 내다, 고안하다 (아이디어·해결책 등)",
+    "example": "Our group came up with a solution to the problem.",
+    "exampleKo": "우리 조는 그 문제의 해결책을 생각해 냈어요.",
+    "exampleReviewed": true
+  },
+  "count on": {
+    "meaning": "~을 믿고 의지하다 (count on A to do)",
+    "example": "You can count on me to pick you up after school.",
+    "exampleKo": "방과 후에 꼭 데리러 갈 테니 저를 믿어도 돼요.",
+    "exampleReviewed": true
+  },
+  "drop off": {
+    "meaning": "내려 주다, 물건을 맡기다; 잠들다; 감소하다",
+    "example": "I'll drop off the package on my way to work.",
+    "exampleKo": "출근하는 길에 소포를 맡기고 갈게요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "차로 데려다주고 내려 주다",
+        "example": "I'll drop you off at the station.",
+        "exampleKo": "역에 데려다줄게요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "잠들다",
+        "example": "I dropped off while watching TV.",
+        "exampleKo": "TV를 보다가 잠들었어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "감소하다",
+        "example": "Sales usually drop off after the holidays.",
+        "exampleKo": "연휴가 끝나면 보통 매출이 감소해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fill out": {
+    "meaning": "(신청서·양식 등을) 작성하다 (미국식, 영국식 fill in도 사용)",
+    "example": "Please fill out this form before your appointment.",
+    "exampleKo": "예약한 진료를 받기 전에 이 양식을 작성해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "양식을 작성하다 (대명사 목적어는 가운데)",
+        "example": "Here's the form. Please fill it out.",
+        "exampleKo": "여기 양식이 있습니다. 작성해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "find out": {
+    "meaning": "알아내다, 알게 되다 (find out about / that / 의문사절)",
+    "example": "I called the station to find out when the train leaves.",
+    "exampleKo": "기차가 언제 출발하는지 알아보려고 역에 전화했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라는 사실을 알게 되다",
+        "example": "I found out that the store was closed on Mondays.",
+        "exampleKo": "그 가게가 월요일에는 문을 닫는다는 사실을 알게 됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get along": {
+    "meaning": "사이좋게 지내다 (get along with); 그럭저럭 해 나가다",
+    "example": "My neighbors and I get along much better now.",
+    "exampleKo": "저와 이웃들은 이제 훨씬 더 사이좋게 지내요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 사이좋게 지내다 (get along with)",
+        "example": "Do you get along with your coworkers?",
+        "exampleKo": "직장 동료들과 사이좋게 지내나요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get back": {
+    "meaning": "돌아오다, 돌아가다; 되찾다 (get something back); 나중에 연락하다 (get back to)",
+    "example": "What time did you get back from the museum?",
+    "exampleKo": "박물관에서 몇 시에 돌아왔어요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "되찾다",
+        "example": "Did you get your money back?",
+        "exampleKo": "돈을 돌려받았나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "나중에 답변하다 (get back to)",
+        "example": "I'll get back to you after checking the schedule.",
+        "exampleKo": "일정을 확인하고 다시 연락드릴게요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get in": {
+    "meaning": "들어가다, 승용차·택시 등에 타다; 도착하다",
+    "example": "Please get in the car before it starts raining.",
+    "exampleKo": "비가 오기 전에 차에 타세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "도착하다",
+        "example": "What time does your flight get in?",
+        "exampleKo": "항공편이 몇 시에 도착하나요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get off": {
+    "meaning": "버스·기차·비행기 등에서 내리다; 일을 마치다",
+    "example": "We need to get off the bus at the next stop.",
+    "exampleKo": "우리는 다음 정류장에서 버스에서 내려야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "퇴근하다, 일을 마치다",
+        "example": "What time do you get off work?",
+        "exampleKo": "몇 시에 퇴근하세요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get on": {
+    "meaning": "버스·기차·비행기 등에 타다; 잘 지내다 (get on with, 주로 영국식); 일을 계속하다",
+    "example": "Hurry up and get on the train before the doors close.",
+    "exampleKo": "문이 닫히기 전에 서둘러 기차에 타세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 잘 지내다 (get on with, 주로 영국식)",
+        "example": "I get on well with my neighbors.",
+        "exampleKo": "저는 이웃들과 사이좋게 지내요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 계속 진행하다 (get on with)",
+        "example": "Let's get on with the meeting.",
+        "exampleKo": "회의를 계속 진행합시다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get out": {
+    "meaning": "밖으로 나가다 (get out of); (소식·비밀이) 알려지다",
+    "example": "Everyone must get out of the building during the fire drill.",
+    "exampleKo": "화재 대피 훈련 중에는 모두 건물 밖으로 나가야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "승용차 등에서 내리다 (get out of)",
+        "example": "She got out of the taxi in front of the hotel.",
+        "exampleKo": "그녀는 호텔 앞에서 택시에서 내렸어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "비밀이 알려지다",
+        "example": "We don't want the news to get out yet.",
+        "exampleKo": "아직 그 소식이 알려지지 않았으면 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get over": {
+    "meaning": "극복하다; 질병 등에서 회복하다",
+    "example": "It took him several weeks to get over the flu.",
+    "exampleKo": "그는 독감에서 회복하는 데 몇 주가 걸렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "실패·실망 등을 극복하다",
+        "example": "It took me a while to get over the disappointment.",
+        "exampleKo": "실망감을 극복하는 데 시간이 좀 걸렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "get together": {
+    "meaning": "모이다, 만나서 시간을 보내다",
+    "example": "My old classmates and I get together once a year.",
+    "exampleKo": "저와 옛 반 친구들은 일 년에 한 번 모여요.",
+    "exampleReviewed": true
+  },
+  "give away": {
+    "meaning": "무료로 나누어 주다; 비밀·정답을 누설하다",
+    "example": "We decided to give away the toys we no longer use.",
+    "exampleKo": "더 이상 쓰지 않는 장난감을 다른 사람들에게 나눠 주기로 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "비밀, 정답을 누설하다",
+        "example": "Don't give away the ending of the movie.",
+        "exampleKo": "영화 결말을 말해 버리지 마세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "give back": {
+    "meaning": "돌려주다, 반환하다; 사회에 보답하다 (give back to)",
+    "example": "Please give me back the book I lent you.",
+    "exampleKo": "제가 빌려준 책을 돌려주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사회에 보답하다 (give back to)",
+        "example": "She volunteers to give back to her community.",
+        "exampleKo": "그녀는 지역 사회에 보답하기 위해 자원봉사를 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "give up": {
+    "meaning": "포기하다, 그만두다 (give up doing)",
+    "example": "Don't give up just because the first lesson is difficult.",
+    "exampleKo": "첫 수업이 어렵다고 포기하지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것을 그만두다 (give up doing)",
+        "example": "He gave up drinking soda.",
+        "exampleKo": "그는 탄산음료를 마시는 것을 그만뒀어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "go ahead": {
+    "meaning": "진행하다, 먼저 하다; 허락할 때 '하세요'",
+    "example": "If you're ready, go ahead with your presentation.",
+    "exampleKo": "준비가 됐다면 발표를 진행하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "허락·권유: 하세요",
+        "example": "Can I open the window? — Sure, go ahead.",
+        "exampleKo": "창문을 열어도 될까요? — 네, 그러세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "go away": {
+    "meaning": "떠나다, 멀리 가다; 통증·문제 등이 사라지다",
+    "example": "The children didn't want their grandparents to go away.",
+    "exampleKo": "아이들은 할아버지와 할머니가 떠나시는 것을 원하지 않았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통증 등이 사라지다",
+        "example": "My headache finally went away.",
+        "exampleKo": "마침내 두통이 사라졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "go on": {
+    "meaning": "계속되다, 계속하다; 일어나다, 진행되다",
+    "example": "The concert will go on even if it rains.",
+    "exampleKo": "비가 와도 공연은 계속될 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "무슨 일이 일어나다",
+        "example": "What's going on outside?",
+        "exampleKo": "밖에서 무슨 일이 일어나고 있나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "계속 ~하다 (go on doing)",
+        "example": "She went on talking despite the noise.",
+        "exampleKo": "소음에도 불구하고 그녀는 계속 이야기했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "이어서 다른 일을 하다 (go on to do)",
+        "example": "He went on to explain the next step.",
+        "exampleKo": "그는 이어서 다음 단계를 설명했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "grow up": {
+    "meaning": "성장하다, 어른이 되다 (grow–grew–grown)",
+    "example": "She wants to be a veterinarian when she grows up.",
+    "exampleKo": "그녀는 자라서 수의사가 되고 싶어 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에서 자라다",
+        "example": "I grew up in a small town.",
+        "exampleKo": "저는 작은 마을에서 자랐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "hang out": {
+    "meaning": "어울려 시간을 보내다 (비격식; hang out with 사람)",
+    "example": "We often hang out at the park after school.",
+    "exampleKo": "우리는 방과 후에 공원에서 자주 어울려 놀아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 어울려 시간을 보내다",
+        "example": "I like hanging out with my friends on weekends.",
+        "exampleKo": "주말에 친구들과 어울려 시간을 보내는 것을 좋아해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "keep on": {
+    "meaning": "계속 ~하다 (keep on doing)",
+    "example": "Keep on practicing, and you'll find the song easier to play.",
+    "exampleKo": "계속 연습하면 그 곡을 연주하기가 더 쉬워질 거예요.",
+    "exampleReviewed": true
+  },
+  "leave out": {
+    "meaning": "빼놓다, 빠뜨리다, 제외하다",
+    "example": "Don't leave out your phone number when you fill out the application.",
+    "exampleKo": "신청서를 작성할 때 전화번호를 빠뜨리지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "제외하다 (대명사 목적어는 가운데)",
+        "example": "This detail isn't necessary, so leave it out.",
+        "exampleKo": "이 세부 내용은 필요 없으니 빼세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "look after": {
+    "meaning": "~을 돌보다, 보살피다",
+    "example": "Can you look after my cat while I'm away?",
+    "exampleKo": "제가 없는 동안 고양이를 돌봐 줄 수 있나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 돌보다 (목적어는 after 뒤에)",
+        "example": "Can you look after them for an hour?",
+        "exampleKo": "한 시간 동안 그들을 돌봐 줄 수 있나요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "look around": {
+    "meaning": "둘러보다, 주변을 살펴보다",
+    "example": "We had time to look around the market before lunch.",
+    "exampleKo": "우리는 점심 전에 시장을 둘러볼 시간이 있었어요.",
+    "exampleReviewed": true
+  },
+  "look for": {
+    "meaning": "~을 찾다 (찾는 과정; find는 찾아내다)",
+    "example": "I'm looking for a charger that fits this phone.",
+    "exampleKo": "이 휴대전화에 맞는 충전기를 찾고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 찾다 (목적어는 for 뒤에)",
+        "example": "I lost my keys, and I'm still looking for them.",
+        "exampleKo": "열쇠를 잃어버려서 아직 찾고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "look forward to": {
+    "meaning": "~을 기대하다, 고대하다 (to는 전치사; 뒤에 명사/동명사)",
+    "example": "I'm looking forward to meeting your family this weekend.",
+    "exampleKo": "이번 주말에 가족분들을 만날 생각에 기대돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하기를 고대하다 (to + 동명사)",
+        "example": "I look forward to hearing from you.",
+        "exampleKo": "연락을 기다리겠습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "look into": {
+    "meaning": "문제·사건을 조사하다, 자세히 알아보다",
+    "example": "The manager promised to look into the missing payment.",
+    "exampleKo": "관리자는 누락된 결제 건을 조사하겠다고 약속했어요.",
+    "exampleReviewed": true
+  },
+  "look out": {
+    "meaning": "조심하다, 주의하다 (look out for + 대상)",
+    "example": "Look out! There's a bicycle coming from behind you.",
+    "exampleKo": "조심해요! 뒤에서 자전거가 오고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 조심하다 (look out for)",
+        "example": "Look out for cars when crossing the street.",
+        "exampleKo": "길을 건널 때 자동차를 조심하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "look up": {
+    "meaning": "정보를 찾아보다; 고개를 들어 올려다보다; 상황이 좋아지다",
+    "example": "You can look up the word in an online dictionary.",
+    "exampleKo": "온라인 사전에서 그 단어를 찾아볼 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정보를 찾아보다 (대명사 목적어는 가운데)",
+        "example": "If you don't know the word, look it up.",
+        "exampleKo": "그 단어를 모르면 찾아보세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "올려다보다",
+        "example": "She looked up at the sky.",
+        "exampleKo": "그녀는 하늘을 올려다봤어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "상황이 좋아지다",
+        "example": "Things are finally looking up.",
+        "exampleKo": "상황이 마침내 좋아지고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "make up": {
+    "meaning": "지어내다; 화해하다; 구성하다; 화장하다; 보충하다",
+    "example": "He made up an excuse for being late.",
+    "exampleKo": "그는 지각한 이유를 꾸며냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화해하다 (make up with)",
+        "example": "She made up with her friend after the argument.",
+        "exampleKo": "그녀는 말다툼 후 친구와 화해했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "구성하다, 차지하다",
+        "example": "Women make up half of the team.",
+        "exampleKo": "여성이 팀의 절반을 차지해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "보충하다",
+        "example": "I need to make up the class I missed.",
+        "exampleKo": "빠졌던 수업을 보충해야 해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "화장하다 (make oneself up)",
+        "example": "She made herself up for the stage.",
+        "exampleKo": "그녀는 무대에 오르기 위해 화장을 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pick up": {
+    "meaning": "집어 들다; 데리러 가다, 찾아오다; 자연스럽게 익히다; 전화를 받다",
+    "example": "Could you pick up my package at the front desk?",
+    "exampleKo": "프런트 데스크에서 제 소포를 찾아다 주시겠어요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "집어 들다",
+        "example": "Please pick up the papers from the floor.",
+        "exampleKo": "바닥에 떨어진 종이를 주워 주세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "데리러 가다 (대명사 목적어는 가운데)",
+        "example": "Can you pick me up at six?",
+        "exampleKo": "여섯 시에 저를 데리러 와 줄 수 있나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "자연스럽게 익히다",
+        "example": "She picked up some Spanish while traveling.",
+        "exampleKo": "그녀는 여행하면서 스페인어를 조금 익혔어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "전화를 받다",
+        "example": "I called twice, but nobody picked up.",
+        "exampleKo": "두 번 전화했지만 아무도 받지 않았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "put away": {
+    "meaning": "제자리에 넣다, 정리하다; 돈을 저축하다",
+    "example": "Please put away your books before dinner.",
+    "exampleKo": "저녁을 먹기 전에 책을 제자리에 정리해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "저축하다",
+        "example": "I put away some money every month.",
+        "exampleKo": "매달 돈을 조금씩 저축해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "put off": {
+    "meaning": "미루다, 연기하다 (put off doing); 정떨어지게 하다",
+    "example": "We had to put off the trip because of the storm.",
+    "exampleKo": "폭풍 때문에 여행을 미뤄야 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것을 미루다 (put off doing)",
+        "example": "Don't put off studying until the night before the exam.",
+        "exampleKo": "시험 전날 밤까지 공부를 미루지 마세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "마음이 내키지 않게 하다",
+        "example": "The strong smell put me off the food.",
+        "exampleKo": "강한 냄새 때문에 그 음식을 먹고 싶지 않아졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "put on": {
+    "meaning": "입다, 착용하다; 공연 등을 열다; 체중이 늘다 (put on weight)",
+    "example": "Put on your jacket before you go outside.",
+    "exampleKo": "밖에 나가기 전에 재킷을 입으세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "착용하다 (대명사 목적어는 가운데)",
+        "example": "These gloves are warm. Put them on.",
+        "exampleKo": "이 장갑은 따뜻해요. 끼세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "공연을 열다",
+        "example": "The students put on a play for their parents.",
+        "exampleKo": "학생들은 부모님을 위해 연극 공연을 올렸어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "체중이 늘다 (put on weight)",
+        "example": "He put on some weight over the winter.",
+        "exampleKo": "그는 겨울 동안 체중이 조금 늘었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit37Middle, item.word)) return;
+    const p = audit37Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
