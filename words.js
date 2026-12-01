@@ -209,31 +209,31 @@ live|lɪv|살다, 거주하다
 call|kɔːl|부르다, 전화하다
 cook|kʊk|요리하다
 wash|wɑːʃ|씻다
-brush|brʌʃ|솔질하다
+brush|brʌʃ|솔로 닦다, 빗질하다
 smile|smaɪl|미소 짓다
 laugh|læf|웃다
 cry|kraɪ|울다
 dance|dæns|춤추다
 sing|sɪŋ|노래하다
-jump|dʒʌmp|뛰다
+jump|dʒʌmp|뛰어오르다, 뛰어내리다
 swim|swɪm|수영하다
 fly|flaɪ|날다
-catch|kætʃ|잡다
+catch|kætʃ|잡다, 붙잡다; (교통수단을) 타다
 throw|θroʊ|던지다
 kick|kɪk|차다
 pull|pʊl|당기다
 push|pʊʃ|밀다
 cut|kʌt|자르다
 paint|peɪnt|칠하다, 그림을 그리다
-fix|fɪks|고치다
-bake|beɪk|굽다
-boil|bɔɪl|끓이다
+fix|fɪks|고치다, 수리하다; 정하다
+bake|beɪk|오븐에 굽다
+boil|bɔɪl|끓이다, 끓다
 pick|pɪk|고르다, 따다
-feed|fiːd|먹이를 주다
+feed|fiːd|먹이를 주다, 먹이다
 use|juːz|사용하다
 ride|raɪd|타다
-turn|tɝːn|돌다, 돌리다
-stop|stɑːp|멈추다
+turn|tɝːn|돌다, 돌리다; ~해지다
+stop|stɑːp|멈추다, 멈추게 하다
 wave|weɪv|손을 흔들다
 point|pɔɪnt|가리키다
 touch|tʌtʃ|만지다
@@ -242,10 +242,10 @@ check|tʃek|확인하다
 cross|krɔːs|건너다
 rest|rest|쉬다
 hurry|ˈhɝːi|서두르다
-smell|smel|냄새를 맡다
-taste|teɪst|맛보다
-save|seɪv|구하다, 아끼다
-drop|drɑːp|떨어뜨리다
+smell|smel|냄새를 맡다, 냄새가 나다
+taste|teɪst|맛보다, ~한 맛이 나다
+save|seɪv|구하다, 절약하다, 저축하다, 저장하다
+drop|drɑːp|떨어뜨리다, 떨어지다
 shout|ʃaʊt|외치다
 `,
       adjective: `
@@ -1272,6 +1272,37 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "We organized a welcome party for the new students.": "신입생 환영 파티를 준비했어요.",
+    "I'll arrange a meeting for next week.": "다음 주에 회의 일정을 잡을게요.",
+    "What sort of music do you like?": "어떤 종류의 음악을 좋아하세요?",
+    "This bag weighs about five kilograms.": "이 가방은 무게가 약 5킬로그램이에요.",
+    "The school introduced new safety measures.": "학교는 새로운 안전 대책을 도입했어요.",
+    "The temperature drops quickly at night.": "밤에는 기온이 빠르게 내려가요.",
+    "Remember to save the file before closing it.": "파일을 닫기 전에 저장하는 것을 잊지 마세요.",
+    "The lifeguard saved a child from drowning.": "안전요원이 물에 빠진 아이를 구조했어요.",
+    "This soup tastes a little salty.": "이 수프는 조금 짠맛이 나요.",
+    "Something smells delicious in here.": "여기서 맛있는 냄새가 나네요.",
+    "I'll finish the rest of the work tomorrow.": "나머지 일은 내일 끝낼게요.",
+    "Could we have the check, please?": "계산서 좀 주시겠어요?",
+    "Every minute counts in an emergency.": "응급 상황에서는 매 순간이 중요해요.",
+    "Her kindness touched my heart.": "그녀의 친절에 마음이 감동했어요.",
+    "Our team won by two points.": "우리 팀은 2점 차이로 이겼어요.",
+    "The next bus stop is near the library.": "다음 버스 정류장은 도서관 근처에 있어요.",
+    "The leaves turn yellow in fall.": "가을에는 나뭇잎이 노랗게 변해요.",
+    "It's your turn to choose a song.": "노래를 고를 네 차례야.",
+    "Thanks for the ride home.": "집까지 태워 줘서 고마워요.",
+    "This room is for staff use only.": "이 방은 직원만 사용할 수 있어요.",
+    "We picked apples at the orchard.": "과수원에서 사과를 땄어요.",
+    "Let's fix a date for the next meeting.": "다음 회의 날짜를 정해요.",
+    "The paint is still wet.": "페인트가 아직 마르지 않았어요.",
+    "We need to cut our spending this month.": "이번 달에는 지출을 줄여야 해요.",
+    "We're throwing a party for her birthday.": "그녀의 생일을 맞아 파티를 열 거예요.",
+    "I caught a cold last week.": "지난주에 감기에 걸렸어요.",
+    "We need to catch the last train.": "막차를 타야 해요.",
+    "A fly landed on the kitchen table.": "파리 한 마리가 식탁에 내려앉았어요.",
+    "She greeted us with a warm smile.": "따뜻한 미소로 우리를 맞아 주었어요.",
+    "Use a soft brush to clean your shoes.": "부드러운 솔로 신발을 닦으세요.",
+    "My aunt is a cook at a local restaurant.": "이모는 동네 식당에서 요리사로 일해요.",
     "We watched the game live on TV.": "TV로 경기를 생중계로 봤어요.",
     "I found the book easy to read.": "그 책이 읽기 쉽다는 것을 알게 됐어요.",
     "I have a lot of work to finish today.": "오늘 끝내야 할 일이 많아요.",
@@ -1392,7 +1423,7 @@ widespread|ˈwaɪdspred|널리 퍼진
     "Passengers boarded the train at noon.": "승객들은 정오에 기차에 탔습니다.",
     "The two athletes boxed for three rounds.": "두 선수는 3라운드 동안 권투 경기를 했습니다.",
     "They danced together at the school ball.": "그들은 학교 무도회에서 함께 춤을 췄습니다.",
-    "I'll call you after the meeting.": "회의가 끝난 뒤 전화할게요.",
+    "Everyone calls me Alex.": "모두 저를 알렉스라고 불러요.",
     "Keep the change, please.": "잔돈은 가지세요.",
     "The station is close to my house.": "역은 우리 집에서 가깝습니다.",
     "Your new jacket looks cool.": "새 재킷이 멋져 보여요.",
@@ -1467,7 +1498,7 @@ widespread|ˈwaɪdspred|널리 퍼진
     "This device stores thousands of photos.": "이 기기는 사진 수천 장을 저장합니다.",
     "They train every morning before school.": "그들은 매일 아침 학교에 가기 전에 훈련합니다.",
     "We watched the birds from the window.": "창문에서 새들을 지켜보았습니다.",
-    "She waved goodbye from the train.": "그녀는 기차에서 손을 흔들며 작별 인사를 했습니다.",
+    "A large wave splashed over the boat.": "큰 파도가 배 위로 들이쳤어요.",
     "The villagers get water from a deep well.": "마을 사람들은 깊은 우물에서 물을 얻습니다.",
     "The lights work perfectly after the repair.": "수리 후에 조명이 완벽하게 작동합니다.",
     "You have my word that I will help.": "돕겠다고 약속할게요.",
@@ -1989,6 +2020,31 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    organize: [{"meaning":"행사를 기획하다, 준비하다","example":"We organized a welcome party for the new students."}],
+    arrange: [{"meaning":"준비하다, 일정을 잡다","example":"I'll arrange a meeting for next week."}],
+    sort: [{"meaning":"종류 (명사)","example":"What sort of music do you like?"}],
+    weigh: [{"meaning":"무게가 ~이다","example":"This bag weighs about five kilograms."}],
+    measure: [{"meaning":"조치, 대책 (명사)","example":"The school introduced new safety measures."}],
+    drop: [{"meaning":"떨어지다, 내려가다","example":"The temperature drops quickly at night."}],
+    taste: [{"meaning":"~한 맛이 나다","example":"This soup tastes a little salty."}],
+    smell: [{"meaning":"냄새가 나다","example":"Something smells delicious in here."}],
+    rest: [{"meaning":"나머지 (the rest)","example":"I'll finish the rest of the work tomorrow."}],
+    check: [{"meaning":"계산서 (미국식 명사)","example":"Could we have the check, please?"}],
+    count: [{"meaning":"중요하다","example":"Every minute counts in an emergency."}],
+    touch: [{"meaning":"감동시키다","example":"Her kindness touched my heart."}],
+    stop: [{"meaning":"정류장 (명사)","example":"The next bus stop is near the library."}],
+    turn: [{"meaning":"차례 (명사)","example":"It's your turn to choose a song."},{"meaning":"~해지다","example":"The leaves turn yellow in fall."}],
+    ride: [{"meaning":"차를 타고 가는 일, 승차 (명사)","example":"Thanks for the ride home."}],
+    use: [{"meaning":"사용, 용도 (명사, 발음 /juːs/)","example":"This room is for staff use only."}],
+    pick: [{"meaning":"꽃이나 열매를 따다","example":"We picked apples at the orchard."}],
+    fix: [{"meaning":"정하다 (날짜·시간 등)","example":"Let's fix a date for the next meeting."}],
+    paint: [{"meaning":"페인트, 물감 (명사)","example":"The paint is still wet."}],
+    cut: [{"meaning":"줄이다, 삭감하다","example":"We need to cut our spending this month."}],
+    throw: [{"meaning":"파티를 열다 (throw a party)","example":"We're throwing a party for her birthday."}],
+    catch: [{"meaning":"교통수단을 타다, 시간에 맞춰 타다","example":"We need to catch the last train."},{"meaning":"병에 걸리다","example":"I caught a cold last week."}],
+    smile: [{"meaning":"미소 (명사)","example":"She greeted us with a warm smile."}],
+    brush: [{"meaning":"솔, 빗 (명사)","example":"Use a soft brush to clean your shoes."}],
+    cook: [{"meaning":"요리사 (명사)","example":"My aunt is a cook at a local restaurant."}],
     live: [{"meaning":"생방송의, 생방송으로 (형용사·부사, 발음 /laɪv/)","example":"We watched the game live on TV."}],
     find: [{"meaning":"~라는 것을 알게 되다","example":"I found the book easy to read."}],
     study: [{"meaning":"연구 (명사)","example":"The study looked at people's sleep habits."}],
@@ -2084,7 +2140,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     board: [{ meaning: "탑승하다 (동사)", example: "Passengers boarded the train at noon." }],
     box: [{ meaning: "권투하다 (동사)", example: "The two athletes boxed for three rounds." }],
     ball: [{ meaning: "무도회", example: "They danced together at the school ball." }],
-    call: [{ meaning: "전화하다, 부르다", example: "I'll call you after the meeting." }],
+    call: [{ meaning: "~라고 부르다", example: "Everyone calls me Alex." }],
     change: [{ meaning: "잔돈, 거스름돈", example: "Keep the change, please." }],
     close: [{ meaning: "가까운 (형용사, 발음 /kloʊs/)", example: "The station is close to my house." }],
     cool: [{ meaning: "멋진, 근사한", example: "Your new jacket looks cool." }],
@@ -2101,7 +2157,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     field: [{ meaning: "분야, 전공", example: "She works in the field of medicine." }, {"meaning":"경기장, 운동장","example":"The players ran onto the field."}],
     figure: [{ meaning: "수치, 숫자", example: "The latest sales figures are encouraging." }],
     fine: [{ meaning: "벌금, 과태료", example: "Drivers may pay a fine for parking here." }],
-    fly: [{ meaning: "날다, 비행기로 가다 (동사)", example: "We flew to Chicago last summer." }],
+    fly: [{ meaning: "날다, 비행기로 가다 (동사)", example: "We flew to Chicago last summer." }, {"meaning":"파리 (명사)","example":"A fly landed on the kitchen table."}],
     foot: [{ meaning: "피트 (길이 단위)", example: "The room is ten feet wide." }],
     hard: [{ meaning: "열심히 (부사)", example: "She studied hard for the exam." }],
     head: [{ meaning: "이끌다, 향하다 (동사)", example: "Mina will head the new project." }],
@@ -2124,14 +2180,14 @@ derivative|The artist created a derivative work that acknowledged the original d
     part: [{ meaning: "참여하다 (동사)", example: "Everyone can take part in the school play." }],
     play: [{ meaning: "악기를 연주하다", example: "She plays the piano after dinner." }, { meaning: "연극", example: "Our class is putting on a play next week." }, {"meaning":"재생하다","example":"Can you play that song again?"}],
     plant: [{ meaning: "공장, 시설", example: "The new plant makes electric cars." }, { meaning: "심다 (동사)", example: "We planted flowers along the path." }],
-    point: [{ meaning: "요점, 핵심", example: "He made an important point during the discussion." }],
+    point: [{ meaning: "요점, 핵심", example: "He made an important point during the discussion." }, {"meaning":"점수 (명사)","example":"Our team won by two points."}],
     present: [{ meaning: "선물 (명사)", example: "I wrapped a present for my sister." }, { meaning: "제시하다, 발표하다 (동사)", example: "He will present his idea to the class." }, { meaning: "현재의", example: "Please describe the present situation." }],
     right: [{ meaning: "오른쪽, 오른편", example: "Turn right at the next street." }, { meaning: "옳은, 정답인", example: "You chose the right answer." }],
     ring: [{ meaning: "전화하다 (동사)", example: "I'll ring you when I get home." }],
     rock: [{ meaning: "흔들다 (동사)", example: "The wind rocked the boat gently." }, {"meaning":"록 음악","example":"My dad loves classic rock."}],
     round: [{ meaning: "한 차례, 회전", example: "The runners completed one round of the track." }],
     run: [{ meaning: "운영하다, 경영하다", example: "Her parents run a small bakery downtown." }, { meaning: "작동하다", example: "The old computer still runs well." }],
-    save: [{ meaning: "저축하다", example: "She saves a little money every month." }],
+    save: [{ meaning: "저축하다", example: "She saves a little money every month." }, {"meaning":"구하다, 구조하다","example":"The lifeguard saved a child from drowning."},{"meaning":"저장하다","example":"Remember to save the file before closing it."}],
     second: [{ meaning: "초 (시간 단위)", example: "The race was decided by one second." }, {"meaning":"두 번째의 (형용사)","example":"This is my second visit to Seoul."}],
     sentence: [{ meaning: "선고하다 (동사)", example: "The judge sentenced him to community service." }],
     school: [{ meaning: "학파, 유파", example: "He studied the works of the Impressionist school." }],
@@ -2145,7 +2201,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     table: [{ meaning: "표, 도표", example: "The table shows how much rain fell each month." }, { meaning: "논의를 보류하다 (미국식 동사)", example: "The committee decided to table the proposal." }],
     train: [{ meaning: "훈련하다 (동사)", example: "They train every morning before school." }],
     watch: [{ meaning: "보다, 지켜보다 (동사)", example: "We watched the birds from the window." }],
-    wave: [{ meaning: "손을 흔들다 (동사)", example: "She waved goodbye from the train." }],
+    wave: [{ meaning: "파도 (명사)", example: "A large wave splashed over the boat." }],
     well: [{ meaning: "우물 (명사)", example: "The villagers get water from a deep well." }],
     work: [{ meaning: "작동하다, 기능하다", example: "The lights work perfectly after the repair." }, {"meaning":"일, 업무 (명사)","example":"I have a lot of work to finish today."}],
     word: [{ meaning: "약속", example: "You have my word that I will help." }],

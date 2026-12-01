@@ -251,14 +251,14 @@ sink|sɪŋk|싱크대, 세면대
 toilet|ˈtɔɪlət|변기, 화장실 (주로 영국식)
 laundry|ˈlɔːndri|빨래, 세탁물; 세탁`,
   verb: `lend|lend|빌려주다
-unpack|ʌnˈpæk|짐을 풀다
+unpack|ʌnˈpæk|짐을 풀다, 포장을 뜯다
 unfold|ʌnˈfoʊld|펴다
-measure|ˈmeʒər|재다 (동사); 측정, 치수 (명사)
-weigh|weɪ|무게를 재다
+measure|ˈmeʒər|재다, 측정하다 (동사); 조치, 측정 수단 (명사)
+weigh|weɪ|무게를 재다, 무게가 ~이다
 sort|sɔːrt|분류하다 (동사); 종류 (명사)
-gather|ˈɡæðər|모으다
-arrange|əˈreɪndʒ|정리하다
-organize|ˈɔːrɡəˌnaɪz|정리하다
+gather|ˈɡæðər|모으다, 모이다
+arrange|əˈreɪndʒ|배치하다, 정리하다, 준비하다
+organize|ˈɔːrɡəˌnaɪz|정리하다, 체계화하다, 행사를 준비하다
 review|rɪˈvjuː|복습하다 (동사); 복습, 평론 (명사)
 memorize|ˈmeməˌraɪz|외우다
 spell|spel|철자를 말하다 (동사); 철자, 주문 (명사)

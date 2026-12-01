@@ -2604,7 +2604,7 @@
     "EN",
     "cook",
     "My father likes to cook breakfast on weekends.",
-    "아버지는 주말에 아침을 요리하는 걸 좋아하세요."
+    "아버지는 주말에 아침 식사 준비하는 걸 좋아하세요."
   ],
   [
     "EN",
@@ -2616,13 +2616,13 @@
     "EN",
     "brush",
     "I brush my teeth after every meal.",
-    "저는 식사 후마다 이를 닦아요."
+    "저는 매번 식사 후에 이를 닦아요."
   ],
   [
     "EN",
     "smile",
-    "The little girl gave me a big smile.",
-    "어린 여자아이가 저에게 환하게 웃어 보였어요."
+    "The little girl smiled at me.",
+    "어린 여자아이가 저를 보고 미소 지었어요."
   ],
   [
     "EN",
@@ -2657,7 +2657,7 @@
   [
     "EN",
     "swim",
-    "My brother learned to swim last summer.",
+    "My younger brother learned to swim last summer.",
     "제 남동생은 지난여름에 수영을 배웠어요."
   ],
   [
@@ -2688,7 +2688,7 @@
     "EN",
     "pull",
     "Pull the door gently to open it.",
-    "문을 열려면 부드럽게 당기세요."
+    "문을 열려면 살짝 당기세요."
   ],
   [
     "EN",
@@ -2742,7 +2742,7 @@
     "EN",
     "use",
     "May I use your phone for a minute?",
-    "잠깐 전화기를 사용해도 될까요?"
+    "휴대전화 좀 잠깐 써도 될까요?"
   ],
   [
     "EN",
@@ -2754,7 +2754,7 @@
     "EN",
     "turn",
     "Turn left at the next traffic light.",
-    "다음 신호등에서 왼쪽으로 도세요."
+    "다음 신호등에서 좌회전하세요."
   ],
   [
     "EN",
@@ -3792,7 +3792,7 @@
     "EN",
     "point",
     "Can you point to your house on this map?",
-    "이 지도에서 네 집을 가리킬 수 있니?"
+    "이 지도에서 네 집이 어디인지 가리켜 줄래?"
   ],
   [
     "EN",
@@ -3809,8 +3809,8 @@
   [
     "EN",
     "check",
-    "Please check your bag before leaving the bus.",
-    "버스에서 내리기 전에 가방을 확인하세요."
+    "Check your bag before you leave the house.",
+    "집에서 나가기 전에 가방을 확인하세요."
   ],
   [
     "EN",
@@ -3822,7 +3822,7 @@
     "EN",
     "rest",
     "We stopped under a tree to rest for a while.",
-    "우리는 잠시 쉬려고 나무 아래에 멈췄어요."
+    "나무 아래에 멈춰 잠시 쉬었어요."
   ],
   [
     "EN",
@@ -3840,13 +3840,13 @@
     "EN",
     "taste",
     "Would you like to taste the soup before I serve it?",
-    "수프를 내놓기 전에 맛을 봐 줄래요?"
+    "수프를 내놓기 전에 맛 좀 보실래요?"
   ],
   [
     "EN",
     "save",
-    "I save a little money each month for my trip.",
-    "저는 여행을 위해 매달 돈을 조금씩 모아요."
+    "Taking the train can save us time.",
+    "기차를 타면 시간을 절약할 수 있어요."
   ],
   [
     "EN",
@@ -3870,7 +3870,7 @@
     "EN",
     "unpack",
     "I'll unpack my suitcase after dinner.",
-    "저녁을 먹은 뒤 여행 가방을 풀 거예요."
+    "저녁 먹고 여행 가방에 든 짐을 풀 거예요."
   ],
   [
     "EN",
@@ -3906,7 +3906,7 @@
     "EN",
     "arrange",
     "Could you arrange the chairs in a circle?",
-    "의자들을 원형으로 배치해 줄 수 있나요?"
+    "의자를 원 모양으로 배치해 주실래요?"
   ],
   [
     "EN",

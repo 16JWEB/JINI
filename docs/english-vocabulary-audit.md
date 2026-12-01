@@ -80,3 +80,11 @@
 - 실용 다의어·구문 30개 추가. sleep의 표제어 누락 예문 교체, read 현재형/과거형 발음 구별, close/live의 품사별 발음을 뜻풀이에 명시, look/see 및 listen/hear 뜻 보완. 기본 표제어 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 451~500 (call부터).
+
+## 10/65 — 초등 451~500 — 2026-12-01
+
+- 검토: call, cook, wash, brush, smile, laugh, cry, dance, sing, jump, swim, fly, catch, throw, kick, pull, push, cut, paint, fix, bake, boil, pick, feed, use, ride, turn, stop, wave, point, touch, count, check, cross, rest, hurry, smell, taste, save, drop, shout, lend, unpack, unfold, measure, weigh, sort, gather, arrange, organize.
+- 수정: call, cook, brush, smile, jump, swim, fly, catch, throw, pull, cut, paint, fix, bake, boil, pick, feed, use, ride, turn, stop, wave, point, touch, count, check, rest, smell, taste, save, drop, unpack, measure, weigh, sort, gather, arrange, organize (38개).
+- 실용 다의어·구문 31개 추가, 중복 의미 예문 2개 교체(call, wave), save의 기본/추가 의미 구분, smile의 동사 예문 교체 및 use 명사 발음 명시. 기존 기본 IPA 및 품사 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 501~550 (review부터).
