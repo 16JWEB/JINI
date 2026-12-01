@@ -111,10 +111,10 @@ lesson|ˈlesən|수업
 homework|ˈhoʊmwɝːk|숙제
 test|test|시험
 subject|ˈsʌbdʒɪkt|과목
-lunch|lʌntʃ|점심
+lunch|lʌntʃ|점심, 점심 식사
 sandwich|ˈsændwɪtʃ|샌드위치
 breakfast|ˈbrekfəst|아침 식사
-dinner|ˈdɪnər|저녁 식사
+dinner|ˈdɪnər|저녁 식사 (하루의 주된 식사)
 snack|snæk|간식
 fruit|fruːt|과일
 banana|bəˈnænə|바나나
@@ -122,7 +122,7 @@ orange|ˈɔːrɪndʒ|오렌지
 grape|ɡreɪp|포도
 lemon|ˈlemən|레몬
 peach|piːtʃ|복숭아
-pear|per|배
+pear|per|배 (과일)
 strawberry|ˈstrɔːberi|딸기
 vegetable|ˈvedʒtəbəl|채소
 potato|pəˈteɪtoʊ|감자
@@ -137,10 +137,10 @@ soup|suːp|수프
 salad|ˈsæləd|샐러드
 cake|keɪk|케이크
 cookie|ˈkʊki|쿠키
-candy|ˈkændi|사탕
+candy|ˈkændi|사탕, 단 과자 (미국식)
 chocolate|ˈtʃɔːklət|초콜릿
 juice|dʒuːs|주스
-tea|tiː|차
+tea|tiː|차 (음료)
 coffee|ˈkɔːfi|커피
 sugar|ˈʃʊɡər|설탕
 salt|sɔːlt|소금
@@ -150,7 +150,7 @@ rabbit|ˈræbɪt|토끼
 mouse|maʊs|생쥐
 duck|dʌk|오리
 sheep|ʃiːp|양
-cow|kaʊ|소
+cow|kaʊ|소 (특히 암소)
 pig|pɪɡ|돼지
 goat|ɡoʊt|염소
 bear|ber|곰
@@ -1272,6 +1272,16 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "I can't bear this heat.": "이 더위를 견딜 수 없어요.",
+    "He ducked under the low doorway.": "낮은 문을 지나려고 몸을 숙였어요.",
+    "Click the button with your mouse.": "마우스로 버튼을 클릭하세요.",
+    "The chickens are looking for food in the yard.": "닭들이 마당에서 먹이를 찾고 있어요.",
+    "She wore an orange jacket.": "주황색 재킷을 입었어요.",
+    "Let's change the subject.": "다른 이야기로 넘어가요.",
+    "We need to test the new app before we release it.": "새 앱을 출시하기 전에 테스트해야 해요.",
+    "I learned an important lesson from that mistake.": "그 실수에서 중요한 교훈을 얻었어요.",
+    "She wrote a paper on climate change.": "기후 변화에 관한 논문을 썼어요.",
+    "The king was a fair ruler.": "그 왕은 공정한 통치자였어요.",
     "Cut the potatoes into pieces of uniform size.": "감자를 일정한 크기로 잘라 주세요.",
     "Put the cap back on the bottle.": "병뚜껑을 다시 닫으세요.",
     "I dressed quickly and left for work.": "서둘러 옷을 입고 출근했습니다.",
@@ -1880,6 +1890,16 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    bear: [{ meaning: "참다, 견디다 (동사)", example: "I can't bear this heat." }],
+    duck: [{ meaning: "몸을 숙이다 (동사)", example: "He ducked under the low doorway." }],
+    mouse: [{ meaning: "마우스 (컴퓨터 입력 장치)", example: "Click the button with your mouse." }],
+    chicken: [{ meaning: "닭 (동물)", example: "The chickens are looking for food in the yard." }],
+    orange: [{ meaning: "주황색; 주황색의 (명사·형용사)", example: "She wore an orange jacket." }],
+    subject: [{ meaning: "주제, 화제", example: "Let's change the subject." }],
+    test: [{ meaning: "검사하다, 시험하다 (동사)", example: "We need to test the new app before we release it." }],
+    lesson: [{ meaning: "교훈", example: "I learned an important lesson from that mistake." }],
+    paper: [{ meaning: "논문, 보고서", example: "She wrote a paper on climate change." }],
+    ruler: [{ meaning: "통치자, 지배자", example: "The king was a fair ruler." }],
     uniform: [{ meaning: "균일한, 일정한 (형용사)", example: "Cut the potatoes into pieces of uniform size." }],
     cap: [{ meaning: "뚜껑, 마개", example: "Put the cap back on the bottle." }],
     dress: [{ meaning: "옷을 입다, 입히다 (동사)", example: "I dressed quickly and left for work." }],

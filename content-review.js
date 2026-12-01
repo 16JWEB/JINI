@@ -36,31 +36,31 @@ desk|Please put your books on the desk.|책을 책상 위에 놓아 주세요.
 notebook|I wrote the new words in my notebook.|새 단어들을 공책에 적었어요.
 pencil|Can I borrow a pencil?|연필 하나 빌려도 될까요?
 pen|Please sign your name with a pen.|펜으로 서명해 주세요.
-eraser|I used an eraser to fix my mistake.|실수를 고치려고 지우개를 사용했어요.
+eraser|I used an eraser to erase a pencil mark.|연필 자국을 지우려고 지우개를 사용했어요.
 ruler|Use a ruler to draw a straight line.|자를 사용해서 직선을 그리세요.
 paper|Write your answer on a piece of paper.|종이 한 장에 답을 적으세요.
 lesson|Our English lesson starts at nine.|우리 영어 수업은 아홉 시에 시작해요.
 homework|I finished my homework before dinner.|저녁 먹기 전에 숙제를 끝냈어요.
 test|We have a math test on Friday.|금요일에 수학 시험이 있어요.
-subject|Science is my favorite school subject.|과학은 제가 학교에서 가장 좋아하는 과목이에요.
-lunch|We eat lunch at noon.|우리는 정오에 점심을 먹어요.
+subject|Science is my favorite subject.|과학은 제가 가장 좋아하는 과목이에요.
+lunch|We eat lunch at noon.|우리는 낮 12시에 점심을 먹어요.
 sandwich|I made a cheese sandwich for lunch.|점심으로 치즈 샌드위치를 만들었어요.
 breakfast|I usually eat eggs for breakfast.|저는 보통 아침 식사로 달걀을 먹어요.
-dinner|What are we having for dinner?|저녁으로 무엇을 먹나요?
+dinner|What are we having for dinner?|오늘 저녁은 뭐 먹어요?
 snack|I brought a snack for the train ride.|기차에서 먹을 간식을 가져왔어요.
-fruit|Fresh fruit tastes good in summer.|신선한 과일은 여름에 맛있어요.
+fruit|I try to eat fresh fruit every day.|매일 신선한 과일을 먹으려고 해요.
 banana|I ate a banana after my workout.|운동 후에 바나나를 먹었어요.
 orange|She peeled an orange for her little brother.|그녀는 남동생을 위해 오렌지 껍질을 벗겨 줬어요.
 grape|Would you like some grapes?|포도 좀 드실래요?
 lemon|Add a little lemon juice to the water.|물에 레몬즙을 조금 넣으세요.
-peach|This peach is sweet and juicy.|이 복숭아는 달고 과즙이 많아요.
-pear|He sliced a pear for the children.|그는 아이들을 위해 배를 얇게 썰었어요.
+peach|This peach is sweet and juicy.|이 복숭아는 달고 즙이 많아요.
+pear|He sliced a pear for the children.|아이들에게 주려고 배를 얇게 썰었어요.
 strawberry|We picked strawberries at the farm.|우리는 농장에서 딸기를 땄어요.
 vegetable|You should eat vegetables every day.|매일 채소를 먹는 게 좋아요.
 potato|I baked a potato for lunch.|점심으로 감자를 구웠어요.
 tomato|She added a tomato to her salad.|그녀는 샐러드에 토마토 하나를 넣었어요.
 carrot|The rabbit is eating a carrot.|토끼가 당근을 먹고 있어요.
-onion|Chop the onion into small pieces.|양파를 작은 조각으로 썰어 주세요.
+onion|Chop the onion into small pieces.|양파를 잘게 썰어 주세요.
 corn|We had corn with our dinner.|우리는 저녁 식사 때 옥수수를 먹었어요.
 bean|There are beans in this soup.|이 수프에는 콩이 들어 있어요.
 cheese|Would you like extra cheese on your pizza?|피자에 치즈를 더 올려 드릴까요?
@@ -68,7 +68,7 @@ butter|Spread some butter on the toast.|토스트에 버터를 조금 발라 주
 soup|The soup is too hot to eat.|수프가 너무 뜨거워서 먹을 수 없어요.
 salad|She ordered a chicken salad.|그녀는 치킨 샐러드를 주문했어요.
 cake|We made a chocolate cake for Mom.|엄마를 위해 초콜릿 케이크를 만들었어요.
-cookie|I baked cookies with my sister.|여동생과 함께 쿠키를 구웠어요.
+cookie|I baked cookies with my younger sister.|여동생과 함께 쿠키를 구웠어요.
 candy|The children shared a bag of candy.|아이들이 사탕 한 봉지를 나눠 먹었어요.
 chocolate|This chocolate melts quickly in the sun.|이 초콜릿은 햇볕에 빨리 녹아요.
 juice|Can I have a glass of orange juice?|오렌지 주스 한 잔 주실 수 있나요?
@@ -83,7 +83,7 @@ mouse|A mouse ran under the table.|생쥐 한 마리가 탁자 아래로 달려�
 duck|The duck is swimming in the pond.|오리가 연못에서 헤엄치고 있어요.
 sheep|The sheep are eating grass in the field.|양들이 들판에서 풀을 먹고 있어요.
 cow|The cows are resting under a tree.|소들이 나무 아래에서 쉬고 있어요.
-pig|The pig rolled in the mud.|돼지가 진흙에서 뒹굴었어요.
+pig|The pig rolled in the mud.|돼지가 진흙 속에서 뒹굴었어요.
 goat|A goat climbed onto a large rock.|염소 한 마리가 큰 바위 위로 올라갔어요.
 bear|We saw a bear from a safe distance.|우리는 안전한 거리에서 곰을 봤어요.
 lion|The lion was resting in the shade.|사자가 그늘에서 쉬고 있었어요.

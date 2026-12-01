@@ -24,3 +24,11 @@
 - 기존 문장 중 자연스러운 항목 유지. cup, dress, cap, uniform의 실용적인 다의어와 개별 예문/번역 추가.
 - 기본 품사 및 IPA는 유지. 실제 음성은 기기에서 별도 확인 필요.
 - 다음: 초등 원본 순서 101~150 (eraser부터).
+
+## 3/65 — 초등 101~150 — 2026-12-01
+
+- 검토: eraser, ruler, paper, lesson, homework, test, subject, lunch, sandwich, breakfast, dinner, snack, fruit, banana, orange, grape, lemon, peach, pear, strawberry, vegetable, potato, tomato, carrot, onion, corn, bean, cheese, butter, soup, salad, cake, cookie, candy, chocolate, juice, tea, coffee, sugar, salt, meat, chicken, rabbit, mouse, duck, sheep, cow, pig, goat, bear.
+- 수정: eraser, ruler, paper, lesson, test, subject, lunch, dinner, fruit, orange, peach, pear, onion, cookie, candy, tea, chicken, mouse, duck, cow, pig, bear (22개).
+- 기존의 자연스러운 예문 유지. 실용 다의어 10개 추가 및 개별 예문/번역 작성.
+- 기본 품사 및 IPA 유지. 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 151~200 (lion부터).
