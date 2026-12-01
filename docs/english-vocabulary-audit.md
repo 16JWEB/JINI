@@ -327,3 +327,12 @@
 - content-curated 기존 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 615~664 (put out부터), 전체 1851~1900.
+
+## 38/65 — 중등 615~664 (전체 1851~1900) — 2026-12-01
+
+- 검토: put out, afraid, angry, bright, careful, careless, comfortable, dangerous, different, difficult, excited, famous, friendly, healthy, important, interesting, popular, quiet, ready, rich, safe, same, special, surprised, surprising, useful, usual, wonderful, worried, local, necessary, possible, simple, terrible, thirsty, absent, active, alive, alone, amazing, awful, blind, bored, boring, cheerful, clear, clever, cloudy, dead, deep.
+- 50개 개별 검수 예문 원본 반영. 기존 학습용 예문 중 22개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 56개 추가. 형용사 49개 및 put out 검수. excited/exciting, surprised/surprising, bored/boring, interested/interesting, alone/lonely, alive/living 구분. famous 번역 조사 오류 정정, rich의 비옥한 뜻과 예문 일치, safe 기존 금고 용법 유지, 형용사 전치사 및 관용구 보완.
+- words.js 기존 34개 및 content-curated 16개 개별 예문을 기준으로 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 665~714 (gentle부터), 전체 1901~1950.
