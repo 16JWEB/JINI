@@ -264,3 +264,12 @@
 - content-curated의 개별 예문을 기준으로 words.js에 반영. 두 품사 정정 외 기존 단어 키, 기본 IPA, 순서 및 대상 외 데이터 유지. 원본+추가 어휘 실행 및 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 265~314 (poet부터), 전체 1501~1550.
+
+## 31/65 — 중등 265~314 (전체 1501~1550) — 2026-12-01
+
+- 검토: poet, portrait, rhythm, scene, stage, title, viewer, animation, applause, audition, composer, craft, film, lyrics, musician, screenplay, studio, talent, ticket office, wellness, dentist, diet, fever, fitness, headache, pain, pressure, stress, appointment card, bandage, checkup, clinic, emergency, injury, nap, nutrition, recovery, routine, throat, well-being, appointment time, allergy, breath, care, confidence, contentment, courage, curiosity, disappointment, doubt.
+- 원본 50개 개별 예문 저장 및 검수 표시. 기존 학습용 예문 중 16개 문장 또는 번역 개선, 뜻풀이 48개 개선.
+- 실용 다의어·구문 37개 추가. scene/stage/film/pressure/stress/recovery/care 등 의미 보완. breath(명사)와 breathe(동사) 혼동 정정, doubt 묵음 안내, lyrics 복수형 및 applause/nutrition/courage 등 불가산명사 용법 보완.
+- content-curated의 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 315~364 (dream부터), 전체 1551~1600.

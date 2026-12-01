@@ -5413,5 +5413,584 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit31Middle = {
+  "poet": {
+    "meaning": "시인, 시를 쓰는 사람",
+    "example": "The poet read her latest poem aloud at the library.",
+    "exampleKo": "그 시인은 도서관에서 자신의 최신 시를 낭독했어요.",
+    "exampleReviewed": true
+  },
+  "portrait": {
+    "meaning": "초상화, 인물 사진; 인물 묘사",
+    "example": "The portrait of her grandmother hangs in the living room.",
+    "exampleKo": "그녀의 할머니를 그린 초상화가 거실에 걸려 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인물 사진 (명사)",
+        "example": "The photographer took a portrait of my family.",
+        "exampleKo": "사진작가는 우리 가족의 인물 사진을 찍었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "rhythm": {
+    "meaning": "리듬, 박자감; 규칙적인 반복",
+    "example": "Try clapping your hands to the rhythm of the music.",
+    "exampleKo": "음악의 리듬에 맞춰 손뼉을 쳐 보세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "규칙적인 반복, 생활 리듬 (명사)",
+        "example": "It took me a week to get back into my daily rhythm.",
+        "exampleKo": "일상 리듬을 되찾는 데 일주일이 걸렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "scene": {
+    "meaning": "장면; 사건 현장; 특정 활동 분야",
+    "example": "The final scene of the movie made me cry.",
+    "exampleKo": "영화의 마지막 장면을 보고 눈물이 났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사건 현장 (명사)",
+        "example": "Police arrived at the scene of the accident.",
+        "exampleKo": "경찰이 사고 현장에 도착했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "특정 활동 분야 (명사)",
+        "example": "The city has a lively music scene.",
+        "exampleKo": "그 도시에서는 음악 활동이 활발해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "stage": {
+    "meaning": "무대; 단계, 시기 (명사); 공연을 올리다 (동사)",
+    "example": "The actors walked onto the stage when the lights came on.",
+    "exampleKo": "조명이 켜지자 배우들이 무대 위로 걸어 나왔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "단계, 시기 (명사)",
+        "example": "We're still in the early stages of the project.",
+        "exampleKo": "우리는 아직 프로젝트의 초기 단계에 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "공연을 올리다 (동사)",
+        "example": "The theater will stage a new play this summer.",
+        "exampleKo": "그 극장은 올여름 새 연극을 무대에 올릴 예정이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "title": {
+    "meaning": "제목; 직함, 칭호; 우승 타이틀",
+    "example": "I forgot the title of the book you recommended.",
+    "exampleKo": "추천해 주신 책의 제목을 잊어버렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "직함 (명사)",
+        "example": "What's your official job title?",
+        "exampleKo": "공식 직함이 무엇인가요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "우승 타이틀 (명사)",
+        "example": "She won her first national title.",
+        "exampleKo": "그녀는 처음으로 전국 대회에서 우승했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "viewer": {
+    "meaning": "시청자, 관람객 (영상·작품을 보는 사람)",
+    "example": "Millions of viewers watched the live broadcast.",
+    "exampleKo": "수백만 명의 시청자가 생방송을 시청했어요.",
+    "exampleReviewed": true
+  },
+  "animation": {
+    "meaning": "애니메이션, 움직이는 영상 제작 기법",
+    "example": "The animation was created by a small team of students.",
+    "exampleKo": "그 애니메이션은 몇 명의 학생이 한 팀을 이루어 제작했어요.",
+    "exampleReviewed": true
+  },
+  "applause": {
+    "meaning": "박수, 갈채 (불가산명사)",
+    "example": "The audience burst into applause after the song.",
+    "exampleKo": "노래가 끝나자 관객들이 큰 박수를 보냈어요.",
+    "exampleReviewed": true
+  },
+  "audition": {
+    "meaning": "오디션, 배역·공연을 위한 실기 심사 (명사); 오디션을 보다 (동사)",
+    "example": "She has an audition for the school musical tomorrow.",
+    "exampleKo": "그녀는 내일 학교 뮤지컬 오디션을 봐요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "오디션을 보다 (동사)",
+        "example": "He auditioned for the lead role.",
+        "exampleKo": "그는 주연 배역에 지원해 오디션을 봤어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "composer": {
+    "example": "The composer wrote this piece when he was only sixteen.",
+    "exampleKo": "그 작곡가는 겨우 열여섯 살 때 이 곡을 작곡했어요.",
+    "exampleReviewed": true
+  },
+  "craft": {
+    "meaning": "공예, 숙련된 기술; 선박·항공기 (명사); 정성 들여 만들다 (동사)",
+    "example": "My grandfather taught me a traditional craft.",
+    "exampleKo": "할아버지는 제게 전통 공예를 가르쳐 주셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정성 들여 만들다 (동사)",
+        "example": "She carefully crafted a wooden jewelry box.",
+        "exampleKo": "그녀는 나무 보석함을 정성 들여 만들었어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "숙련된 기술 (명사)",
+        "example": "The writer spent years perfecting her craft.",
+        "exampleKo": "그 작가는 글쓰기 기술을 다듬는 데 수년을 보냈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "film": {
+    "meaning": "영화; 필름, 얇은 막 (명사); 촬영하다 (동사)",
+    "example": "We watched a short film made by local teenagers.",
+    "exampleKo": "우리는 지역 청소년들이 만든 단편 영화를 봤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "촬영하다 (동사)",
+        "example": "We filmed the concert with our phones.",
+        "exampleKo": "휴대전화로 콘서트를 촬영했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "얇은 막 (명사)",
+        "example": "A thin film of oil covered the surface of the soup.",
+        "exampleKo": "수프 표면에 얇은 기름막이 떠 있었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "lyrics": {
+    "meaning": "노래 가사 (복수형)",
+    "example": "I looked up the lyrics so I could sing along.",
+    "exampleKo": "따라 부르려고 노래 가사를 찾아봤어요.",
+    "exampleReviewed": true
+  },
+  "musician": {
+    "meaning": "음악가, 연주자",
+    "example": "The musician tuned her guitar before the show.",
+    "exampleKo": "그 음악가는 공연 전에 기타를 조율했어요.",
+    "exampleReviewed": true
+  },
+  "screenplay": {
+    "meaning": "영화 각본, 시나리오",
+    "example": "The director made several changes to the screenplay.",
+    "exampleKo": "감독은 각본을 여러 군데 수정했어요.",
+    "exampleReviewed": true
+  },
+  "studio": {
+    "meaning": "작업실, 녹음실, 촬영 스튜디오",
+    "example": "The artist works in a small studio behind her house.",
+    "exampleKo": "그 예술가는 집 뒤편의 작은 작업실에서 작업해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "원룸형 주거 공간 (studio apartment)",
+        "example": "She rents a studio apartment near her office.",
+        "exampleKo": "그녀는 사무실 근처에 원룸을 빌려 살아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "talent": {
+    "meaning": "재능, 소질; 재능 있는 사람들",
+    "example": "She has a natural talent for playing the piano.",
+    "exampleKo": "그녀는 피아노 연주에 타고난 재능이 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "재능 있는 사람들 (명사)",
+        "example": "The company is looking for new talent.",
+        "exampleKo": "그 회사는 새로운 인재를 찾고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ticket office": {
+    "meaning": "매표소, 표를 판매하는 곳",
+    "example": "You can collect your tickets at the ticket office.",
+    "exampleKo": "매표소에서 표를 수령할 수 있어요.",
+    "exampleReviewed": true
+  },
+  "wellness": {
+    "meaning": "신체적·정신적 건강과 건강 관리 (불가산명사)",
+    "example": "The company offers a wellness program for employees.",
+    "exampleKo": "회사는 직원들을 위한 건강 관리 프로그램을 운영해요.",
+    "exampleReviewed": true
+  },
+  "dentist": {
+    "example": "I have an appointment with the dentist tomorrow morning.",
+    "exampleKo": "내일 아침에 치과 진료 예약이 있어요.",
+    "exampleReviewed": true
+  },
+  "diet": {
+    "meaning": "평소 식단, 식습관; 체중 조절 등을 위한 식이요법 (명사); 식이 조절을 하다 (동사)",
+    "example": "I'm trying to include more vegetables in my diet.",
+    "exampleKo": "식단에 채소를 더 많이 넣으려고 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "체중 조절 등을 위한 식이요법 (명사)",
+        "example": "He's on a low-salt diet.",
+        "exampleKo": "그는 저염 식단을 따르고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fever": {
+    "meaning": "발열, 열; 열광",
+    "example": "She stayed home because she had a high fever.",
+    "exampleKo": "그녀는 열이 높아서 집에서 쉬었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "열광 (명사)",
+        "example": "Football fever swept through the town.",
+        "exampleKo": "축구 열기가 마을 전체에 퍼졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fitness": {
+    "meaning": "체력, 신체 건강; 적합성",
+    "example": "Walking every day has improved my fitness.",
+    "exampleKo": "매일 걸었더니 체력이 좋아졌어요.",
+    "exampleReviewed": true
+  },
+  "headache": {
+    "meaning": "두통; 골칫거리",
+    "example": "I got a headache after staring at the screen all afternoon.",
+    "exampleKo": "오후 내내 화면을 들여다봤더니 머리가 아팠어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "골칫거리 (명사, 비유적)",
+        "example": "The constant delays are a real headache.",
+        "exampleKo": "계속되는 지연이 정말 골칫거리예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pain": {
+    "meaning": "통증, 고통; 정신적 괴로움",
+    "example": "Tell the doctor where you feel the most pain.",
+    "exampleKo": "어디가 가장 아픈지 의사에게 말씀하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정신적 고통 (명사)",
+        "example": "It took time to overcome the pain of losing a friend.",
+        "exampleKo": "친구를 잃은 슬픔을 극복하는 데 시간이 걸렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pressure": {
+    "meaning": "압력, 압박감; 혈압 (blood pressure)",
+    "example": "The nurse checked my blood pressure before the examination.",
+    "exampleKo": "간호사가 진찰 전에 제 혈압을 쟀어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "압박감 (명사)",
+        "example": "I work better when I'm not under pressure.",
+        "exampleKo": "압박을 받지 않을 때 일을 더 잘해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "물리적 압력 (명사)",
+        "example": "Check the tire pressure before a long trip.",
+        "exampleKo": "장거리 여행 전에 타이어 공기압을 확인하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "stress": {
+    "meaning": "스트레스, 압박; 강세 (명사); 강조하다 (동사)",
+    "example": "Taking short breaks helps me manage stress at work.",
+    "exampleKo": "중간중간 짧게 쉬면 직장에서 받는 스트레스를 관리하는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "강세 (명사)",
+        "example": "In this word, the stress falls on the second syllable.",
+        "exampleKo": "이 단어에서는 두 번째 음절에 강세가 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "강조하다 (동사)",
+        "example": "The teacher stressed the importance of regular practice.",
+        "exampleKo": "선생님은 꾸준한 연습의 중요성을 강조하셨어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "appointment card": {
+    "meaning": "진료·방문 예약 일시가 적힌 카드",
+    "example": "The receptionist wrote the date on my appointment card.",
+    "exampleKo": "접수 직원이 예약 카드에 날짜를 적어 줬어요.",
+    "exampleReviewed": true
+  },
+  "bandage": {
+    "meaning": "붕대 (명사); 붕대를 감다 (동사)",
+    "example": "The nurse wrapped a clean bandage around my wrist.",
+    "exampleKo": "간호사가 제 손목에 깨끗한 붕대를 감아 줬어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "붕대를 감다 (동사)",
+        "example": "The nurse bandaged his injured hand.",
+        "exampleKo": "간호사가 그의 다친 손에 붕대를 감아 줬어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "checkup": {
+    "meaning": "검진, 건강검진 (미국식; check-up도 사용)",
+    "example": "I booked a checkup for next Thursday.",
+    "exampleKo": "다음 주 목요일로 건강검진을 예약했어요.",
+    "exampleReviewed": true
+  },
+  "clinic": {
+    "meaning": "의원, 진료소, 전문 진료 기관",
+    "example": "There's a small clinic across from the station.",
+    "exampleKo": "역 맞은편에 작은 진료소가 있어요.",
+    "exampleReviewed": true
+  },
+  "emergency": {
+    "meaning": "긴급 상황, 응급 상황",
+    "example": "Call for help immediately in an emergency.",
+    "exampleKo": "응급 상황에서는 즉시 도움을 요청하세요.",
+    "exampleReviewed": true
+  },
+  "injury": {
+    "meaning": "부상, 신체적 손상",
+    "example": "She took a break from running after her ankle injury.",
+    "exampleKo": "그녀는 발목 부상 이후 달리기를 잠시 쉬었어요.",
+    "exampleReviewed": true
+  },
+  "nap": {
+    "meaning": "짧은 잠, 낮잠 (명사); 잠깐 자다 (동사)",
+    "example": "I took a short nap after lunch.",
+    "exampleKo": "점심을 먹고 잠깐 낮잠을 잤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잠깐 자다 (동사)",
+        "example": "The baby napped for an hour.",
+        "exampleKo": "아기는 한 시간 동안 낮잠을 잤어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "nutrition": {
+    "meaning": "영양, 영양 섭취 (불가산명사)",
+    "example": "Good nutrition is important for growing children.",
+    "exampleKo": "성장기 어린이에게는 균형 잡힌 영양 섭취가 중요해요.",
+    "exampleReviewed": true
+  },
+  "recovery": {
+    "meaning": "회복; 되찾음, 복구",
+    "example": "The doctor said her recovery was going well.",
+    "exampleKo": "의사는 그녀가 잘 회복하고 있다고 말했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "복구 (명사)",
+        "example": "The software helps with data recovery.",
+        "exampleKo": "그 소프트웨어는 데이터 복구에 도움이 돼요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "경기 회복 (명사)",
+        "example": "The economy is showing signs of recovery.",
+        "exampleKo": "경제가 회복될 조짐을 보이고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "routine": {
+    "meaning": "일과, 정해진 절차 (명사); 일상적인, 정기적인 (형용사)",
+    "example": "My morning routine includes stretching and eating breakfast.",
+    "exampleKo": "제 아침 일과에는 스트레칭과 아침 식사가 포함돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일상적인, 정기적인 (형용사)",
+        "example": "The car needs a routine inspection.",
+        "exampleKo": "차량에 정기 점검이 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "throat": {
+    "meaning": "목구멍, 인후",
+    "example": "My throat feels dry after speaking for hours.",
+    "exampleKo": "몇 시간 동안 말을 했더니 목이 건조해요.",
+    "exampleReviewed": true
+  },
+  "well-being": {
+    "meaning": "신체적·정신적 안녕, 건강하고 행복한 상태",
+    "example": "Spending time with friends supports my emotional well-being.",
+    "exampleKo": "친구들과 시간을 보내면 정서적 안정에 도움이 돼요.",
+    "exampleReviewed": true
+  },
+  "appointment time": {
+    "meaning": "예약 시간, 약속한 방문 시간",
+    "example": "I need to change my appointment time to three o'clock.",
+    "exampleKo": "예약 시간을 세 시로 변경해야 해요.",
+    "exampleReviewed": true
+  },
+  "allergy": {
+    "meaning": "알레르기, 특정 물질에 대한 과민 반응",
+    "example": "Please tell us if your child has a food allergy.",
+    "exampleKo": "자녀에게 음식 알레르기가 있다면 알려 주세요.",
+    "exampleReviewed": true
+  },
+  "breath": {
+    "meaning": "숨, 호흡, 한 번의 숨 (명사; 동사 breathe와 구별)",
+    "example": "Take a deep breath before you start speaking.",
+    "exampleKo": "말하기 전에 숨을 깊이 들이마시세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "숨이 차서 (out of breath)",
+        "example": "I was out of breath after climbing the stairs.",
+        "exampleKo": "계단을 올라가고 나니 숨이 찼어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "숨을 참다 (hold one's breath)",
+        "example": "He held his breath while swimming underwater.",
+        "exampleKo": "그는 물속에서 수영하는 동안 숨을 참았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "care": {
+    "meaning": "돌봄, 보살핌; 주의, 조심 (명사); 신경 쓰다, 돌보다 (동사)",
+    "example": "My grandmother needs extra care after her surgery.",
+    "exampleKo": "할머니는 수술 후 더 세심한 돌봄이 필요하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "주의, 조심 (명사)",
+        "example": "Handle the glass with care.",
+        "exampleKo": "유리 제품을 조심해서 다루세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "신경 쓰다, 중요하게 여기다 (동사)",
+        "example": "I care about what you think.",
+        "exampleKo": "저는 당신이 어떻게 생각하는지를 중요하게 여겨요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "돌보다 (care for)",
+        "example": "She cares for her elderly father.",
+        "exampleKo": "그녀는 연로한 아버지를 돌봐요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "confidence": {
+    "meaning": "자신감; 신뢰, 확신",
+    "example": "Practicing every day helped her build confidence.",
+    "exampleKo": "매일 연습한 덕분에 그녀는 자신감을 키웠어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신뢰, 확신 (명사)",
+        "example": "I have confidence in our team.",
+        "exampleKo": "저는 우리 팀을 신뢰해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "contentment": {
+    "meaning": "만족감, 마음이 충족된 상태 (불가산명사)",
+    "example": "She felt a deep sense of contentment with her quiet life.",
+    "exampleKo": "그녀는 소박하고 조용한 삶에 깊은 만족감을 느꼈어요.",
+    "exampleReviewed": true
+  },
+  "courage": {
+    "meaning": "용기 (불가산명사)",
+    "example": "It took courage to admit that I was wrong.",
+    "exampleKo": "제가 틀렸다는 것을 인정하려면 용기가 필요했어요.",
+    "exampleReviewed": true
+  },
+  "curiosity": {
+    "meaning": "호기심; 진기한 물건이나 대상",
+    "example": "The child's curiosity led her to ask many questions.",
+    "exampleKo": "그 아이는 호기심 때문에 질문을 많이 했어요.",
+    "exampleReviewed": true
+  },
+  "disappointment": {
+    "meaning": "실망, 실망감; 실망스러운 사람·일",
+    "example": "I could hear the disappointment in his voice.",
+    "exampleKo": "그의 목소리에서 실망한 마음이 느껴졌어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "실망스러운 일 (가산명사)",
+        "example": "The canceled concert was a big disappointment.",
+        "exampleKo": "콘서트가 취소된 것은 정말 실망스러운 일이었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "doubt": {
+    "meaning": "의심, 의문 (명사); 의심하다 (동사; b는 묵음)",
+    "example": "There is some doubt about the accuracy of the results.",
+    "exampleKo": "그 결과의 정확성에 대해 어느 정도 의문이 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "의심하다 (동사)",
+        "example": "I doubt that the store will be open this late.",
+        "exampleKo": "이렇게 늦은 시간에 가게가 열려 있을 것 같지는 않아요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "의심할 여지 없이 (without a doubt)",
+        "example": "She's without a doubt the best player on the team.",
+        "exampleKo": "그녀는 의심할 여지 없이 팀에서 가장 뛰어난 선수예요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit31Middle, item.word)) return;
+    const p = audit31Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
