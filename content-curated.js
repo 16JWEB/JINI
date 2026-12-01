@@ -192,19 +192,19 @@
     "EN",
     "burrow",
     "The rabbit disappeared into its burrow.",
-    "토끼가 자기 굴속으로 사라졌어요."
+    "토끼가 땅속 굴로 들어가 보이지 않게 됐어요."
   ],
   [
     "EN",
     "hive",
     "Bees carried pollen back to the hive.",
-    "벌들이 꽃가루를 벌집으로 날라 왔어요."
+    "벌들이 꽃가루를 벌집으로 옮겨 왔어요."
   ],
   [
     "EN",
     "pondweed",
     "Small fish hid among the pondweed.",
-    "작은 물고기들이 연못풀 사이에 숨었어요."
+    "작은 물고기들이 연못의 수초 사이에 숨었어요."
   ],
   [
     "EN",
@@ -215,8 +215,8 @@
   [
     "EN",
     "butcher",
-    "We bought fresh beef from the butcher.",
-    "우리는 정육점에서 신선한 소고기를 샀어요."
+    "The butcher cut the meat into thin slices.",
+    "정육점 주인이 고기를 얇게 썰어 줬어요."
   ],
   [
     "EN",
@@ -1266,19 +1266,19 @@
     "EN",
     "cinema",
     "Let's go to the cinema after dinner.",
-    "저녁을 먹고 영화관에 가요."
+    "저녁 먹고 영화 보러 가요."
   ],
   [
     "EN",
     "restaurant",
-    "We reserved a table at a restaurant near the station.",
-    "우리는 역 근처 식당에 자리를 예약했어요."
+    "We booked a table at a restaurant near the station.",
+    "역 근처 식당에 자리를 예약했어요."
   ],
   [
     "EN",
     "hotel",
     "Our hotel is a five-minute walk from the beach.",
-    "우리 호텔은 해변에서 걸어서 5분 거리에 있어요."
+    "우리가 묵는 호텔은 해변에서 걸어서 5분 거리에 있어요."
   ],
   [
     "EN",
@@ -1295,8 +1295,8 @@
   [
     "EN",
     "crosswalk",
-    "Wait for the green light before using the crosswalk.",
-    "횡단보도를 건너기 전에 초록불이 켜질 때까지 기다리세요."
+    "Wait at the crosswalk until it's safe to cross.",
+    "안전하게 건널 수 있을 때까지 횡단보도에서 기다리세요."
   ],
   [
     "EN",
@@ -1362,19 +1362,19 @@
     "EN",
     "carpet",
     "Please take off your shoes before stepping on the carpet.",
-    "카펫 위에 올라가기 전에 신발을 벗어 주세요."
+    "카펫을 밟기 전에 신발을 벗어 주세요."
   ],
   [
     "EN",
     "curtain",
-    "Close the curtain if the sunlight is too bright.",
+    "Close the curtains if the sunlight is too bright.",
     "햇빛이 너무 강하면 커튼을 쳐 주세요."
   ],
   [
     "EN",
     "mirror",
     "She checked her hair in the mirror before leaving.",
-    "그녀는 나가기 전에 거울로 머리를 확인했어요."
+    "외출하기 전에 거울을 보며 머리 모양을 확인했어요."
   ],
   [
     "EN",
@@ -1386,7 +1386,7 @@
     "EN",
     "shelf",
     "Put the books back on the shelf after reading.",
-    "책을 읽은 뒤에는 선반에 다시 꽂아 주세요."
+    "책을 다 읽은 뒤에는 선반에 다시 놓아 주세요."
   ],
   [
     "EN",
@@ -1452,7 +1452,7 @@
     "EN",
     "whisk",
     "Beat the eggs with a whisk until smooth.",
-    "거품기로 달걀을 부드럽게 풀어 주세요."
+    "거품기로 달걀을 덩어리 없이 잘 풀어 주세요."
   ],
   [
     "EN",
@@ -1476,13 +1476,13 @@
     "EN",
     "placemat",
     "Put a placemat under each plate.",
-    "접시마다 밑에 식탁 매트를 깔아 주세요."
+    "각 접시 아래에 식탁 매트를 깔아 주세요."
   ],
   [
     "EN",
     "pitcher",
     "She filled the pitcher with cold water.",
-    "그녀는 물병에 찬물을 채웠어요."
+    "물주전자에 찬물을 가득 채웠어요."
   ],
   [
     "EN",

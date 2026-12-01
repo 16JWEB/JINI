@@ -64,3 +64,11 @@
 - 실용 다의어 14개 추가 및 개별 예문·번역 작성. paw, shellfish, peacock 등 뜻의 범위와 번역 정확화. 기본 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 351~400 (burrow부터).
+
+## 8/65 — 초등 351~400 — 2026-12-01
+
+- 검토: burrow, hive, pondweed, bakery, butcher, pharmacy, aquarium, stadium, theater, cinema, restaurant, hotel, station, sidewalk, crosswalk, tunnel, elevator, staircase, balcony, basement, attic, chimney, roof, ceiling, wallpaper, carpet, curtain, mirror, drawer, shelf, cupboard, refrigerator, freezer, microwave, toaster, blender, kettle, saucepan, spatula, ladle, whisk, colander, napkin, tablecloth, placemat, pitcher, thermos, straw, toothbrush, toothpaste.
+- 수정: burrow, hive, pondweed, butcher, aquarium, cinema, restaurant, hotel, station, sidewalk, crosswalk, attic, ceiling, wallpaper, carpet, curtain, mirror, shelf, cupboard, freezer, microwave, saucepan, spatula, whisk, colander, napkin, placemat, pitcher, thermos, straw (30개).
+- 실용 다의어 12개 추가 및 개별 예문·번역 작성. butcher의 사람 의미, pitcher의 용기·투수 의미, 생활용품 뜻과 자연스러운 해석 개선. 기본 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 401~450 (comb부터).

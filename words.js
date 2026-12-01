@@ -1272,6 +1272,18 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "The farmer spread straw on the ground.": "농부가 바닥에 짚을 깔았어요.",
+    "The pitcher threw a fastball.": "투수가 빠른 공을 던졌어요.",
+    "Whisk the eggs and milk together.": "달걀과 우유를 함께 거품기로 섞어 주세요.",
+    "I'll microwave the soup for lunch.": "점심으로 수프를 전자레인지에 데울게요.",
+    "The survey results mirror our experience.": "설문 결과가 우리의 경험을 그대로 반영해요.",
+    "I changed the wallpaper on my phone.": "휴대전화 배경화면을 바꿨어요.",
+    "We set a ceiling on our monthly spending.": "월 지출에 상한선을 정했어요.",
+    "The police station is across the street.": "경찰서는 길 건너편에 있어요.",
+    "She works at a local radio station.": "지역 라디오 방송국에서 일해요.",
+    "I picked up some chicken at the butcher's.": "정육점에서 닭고기를 좀 샀어요.",
+    "We bought a small aquarium for our fish.": "물고기를 키울 작은 어항을 샀어요.",
+    "Rabbits burrow into the ground.": "토끼는 땅속으로 굴을 파고들어요.",
     "He reads in the den after dinner.": "그는 저녁 식사 후 작은 거실에서 책을 읽어요.",
     "I found the recipe on the web.": "웹에서 그 요리법을 찾았어요.",
     "Swallows often nest under the eaves of houses.": "제비는 흔히 집 처마 밑에 둥지를 틀어요.",
@@ -1947,6 +1959,17 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    straw: [{"meaning":"짚","example":"The farmer spread straw on the ground."}],
+    pitcher: [{"meaning":"투수 (야구)","example":"The pitcher threw a fastball."}],
+    whisk: [{"meaning":"거품기로 휘젓다 (동사)","example":"Whisk the eggs and milk together."}],
+    microwave: [{"meaning":"전자레인지로 데우다 (동사)","example":"I'll microwave the soup for lunch."}],
+    mirror: [{"meaning":"반영하다, 비추다 (동사)","example":"The survey results mirror our experience."}],
+    wallpaper: [{"meaning":"화면 배경 이미지","example":"I changed the wallpaper on my phone."}],
+    ceiling: [{"meaning":"상한선","example":"We set a ceiling on our monthly spending."}],
+    station: [{"meaning":"방송국","example":"She works at a local radio station."},{"meaning":"경찰서 (police station)","example":"The police station is across the street."}],
+    butcher: [{"meaning":"정육점","example":"I picked up some chicken at the butcher's."}],
+    aquarium: [{"meaning":"어항","example":"We bought a small aquarium for our fish."}],
+    burrow: [{"meaning":"굴을 파다, 파고들다 (동사)","example":"Rabbits burrow into the ground."}],
     den: [{"meaning":"집 안의 아늑한 휴식 공간 (미국식)","example":"He reads in the den after dinner."}],
     web: [{"meaning":"웹, 인터넷 정보망","example":"I found the recipe on the web."}],
     nest: [{"meaning":"둥지를 틀다 (동사)","example":"Swallows often nest under the eaves of houses."}],

@@ -189,54 +189,54 @@ shellfish|ˈʃelˌfɪʃ|조개류, 갑각류 등 껍데기가 있는 수산물
 nest|nest|둥지 (명사); 둥지를 틀다 (동사)
 web|web|거미줄, 웹 (인터넷의 정보 서비스)
 den|den|동물이 사는 굴, 은신처
-burrow|ˈbɝːoʊ|굴
+burrow|ˈbɝːoʊ|동물이 땅속에 파 놓은 굴
 hive|haɪv|벌집
-pondweed|ˈpɑːndˌwiːd|연못풀
+pondweed|ˈpɑːndˌwiːd|가래류 등 연못에 자라는 수초
 bakery|ˈbeɪkəri|빵집
-butcher|ˈbʊtʃər|정육점
+butcher|ˈbʊtʃər|정육점 주인, 정육업자; 정육점 (the butcher's)
 pharmacy|ˈfɑːrməsi|약국
-aquarium|əˈkweriəm|수족관
+aquarium|əˈkweriəm|수족관, 어항
 stadium|ˈsteɪdiəm|경기장
 theater|ˈθiːətər|극장
-cinema|ˈsɪnəmə|영화관
+cinema|ˈsɪnəmə|영화관 (주로 영국식), 영화 예술
 restaurant|ˈrestərɑːnt|식당
 hotel|hoʊˈtel|호텔
-station|ˈsteɪʃən|역
-sidewalk|ˈsaɪdˌwɔːk|인도
+station|ˈsteɪʃən|역, 정거장, 방송국, 관공서 등
+sidewalk|ˈsaɪdˌwɔːk|인도, 보도 (미국식)
 crosswalk|ˈkrɔːsˌwɔːk|횡단보도
 tunnel|ˈtʌnəl|터널
 elevator|ˈeləˌveɪtər|엘리베이터
 staircase|ˈsterˌkeɪs|계단
 balcony|ˈbælkəni|발코니
 basement|ˈbeɪsmənt|지하실
-attic|ˈætɪk|다락
+attic|ˈætɪk|다락방, 다락
 chimney|ˈtʃɪmni|굴뚝
 roof|ruːf|지붕
-ceiling|ˈsiːlɪŋ|천장
-wallpaper|ˈwɔːlˌpeɪpər|벽지
+ceiling|ˈsiːlɪŋ|천장, 상한선
+wallpaper|ˈwɔːlˌpeɪpər|벽지, 화면 배경 이미지
 carpet|ˈkɑːrpət|카펫
 curtain|ˈkɝːtən|커튼
 mirror|ˈmɪrər|거울
 drawer|drɔːr|서랍
 shelf|ʃelf|선반
-cupboard|ˈkʌbərd|찬장
+cupboard|ˈkʌbərd|찬장, 수납장
 refrigerator|rɪˈfrɪdʒəˌreɪtər|냉장고
-freezer|ˈfriːzər|냉동고
+freezer|ˈfriːzər|냉동고, 냉동실
 microwave|ˈmaɪkrəˌweɪv|전자레인지
 toaster|ˈtoʊstər|토스터
 blender|ˈblendər|믹서기
 kettle|ˈketəl|주전자
-saucepan|ˈsɔːsˌpæn|냄비
-spatula|ˈspætʃələ|뒤집개
+saucepan|ˈsɔːsˌpæn|손잡이가 하나 달린 냄비
+spatula|ˈspætʃələ|뒤집개, 주걱
 ladle|ˈleɪdəl|국자
 whisk|wɪsk|거품기
-colander|ˈkɑːləndər|채반
-napkin|ˈnæpkɪn|냅킨
+colander|ˈkɑːləndər|물기를 빼는 채반
+napkin|ˈnæpkɪn|냅킨, 식사용 종이·천
 tablecloth|ˈteɪbəlˌklɔːθ|식탁보
-placemat|ˈpleɪsˌmæt|식탁 매트
-pitcher|ˈpɪtʃər|물병
-thermos|ˈθɝːməs|보온병
-straw|strɔː|빨대
+placemat|ˈpleɪsˌmæt|개인용 식탁 매트
+pitcher|ˈpɪtʃər|물이나 음료를 따르는 주전자, 투수
+thermos|ˈθɝːməs|보온병, 보냉병
+straw|strɔː|빨대, 짚
 toothbrush|ˈtuːθˌbrʌʃ|칫솔
 toothpaste|ˈtuːθˌpeɪst|치약
 comb|koʊm|빗
