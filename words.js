@@ -250,14 +250,14 @@ shout|ʃaʊt|외치다
 `,
       adjective: `
 good|ɡʊd|좋은
-bad|bæd|나쁜
-big|bɪɡ|큰
-small|smɔːl|작은
-long|lɔːŋ|긴
+bad|bæd|나쁜, 좋지 않은
+big|bɪɡ|큰; 중요한
+small|smɔːl|작은, 적은
+long|lɔːŋ|긴, 오래 걸리는
 short|ʃɔːrt|짧은, 키가 작은
-new|nuː|새로운
+new|nuː|새로운, 새로 생긴
 old|oʊld|오래된, 나이 든
-young|jʌŋ|어린
+young|jʌŋ|어린, 젊은
 happy|ˈhæpi|행복한
 sad|sæd|슬픈
 nice|naɪs|좋은, 친절한
@@ -1272,6 +1272,48 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "There are little doodles in the margin of my notebook.": "공책 여백에 작은 낙서들이 있어요.",
+    "She wrapped a scarf around her neck.": "그녀는 목에 스카프를 둘렀어요.",
+    "He wore a blue tie to work.": "그는 파란 넥타이를 매고 출근했어요.",
+    "The game ended in a tie.": "경기는 무승부로 끝났어요.",
+    "There is a knot in my shoelace.": "신발 끈에 매듭이 생겼어요.",
+    "The zip on my bag is broken.": "가방 지퍼가 고장 났어요.",
+    "Press the button to open the door.": "문을 열려면 버튼을 누르세요.",
+    "The buckle on my belt is broken.": "벨트의 버클이 고장 났어요.",
+    "Reading can unlock your imagination.": "독서는 상상력을 펼칠 수 있게 해 줘요.",
+    "The light switch is next to the door.": "전등 스위치는 문 옆에 있어요.",
+    "Please switch off the lights before you leave.": "나가기 전에 전등을 꺼 주세요.",
+    "The plug won't fit this outlet.": "플러그가 이 콘센트에 맞지 않아요.",
+    "She answered questions from the press.": "그녀는 언론의 질문에 답했어요.",
+    "The door clicked shut.": "문이 딸깍 소리를 내며 닫혔어요.",
+    "The museum has an ancient scroll.": "박물관에는 고대 두루마리가 있어요.",
+    "Can I have a copy of the report?": "보고서 사본 한 부 받을 수 있을까요?",
+    "Mix the flour and water into a smooth paste.": "밀가루와 물을 섞어 매끈한 반죽을 만드세요.",
+    "The upload is almost complete.": "업로드가 거의 끝났어요.",
+    "Follow the signs to the exit.": "표지판을 따라 출구로 가세요.",
+    "Dark clouds are a sign of rain.": "먹구름은 비가 올 징조예요.",
+    "Did we get any mail today?": "오늘 온 우편물이 있나요?",
+    "I got a text from my dad.": "아빠에게서 문자가 왔어요.",
+    "Read the text and answer the questions.": "본문을 읽고 질문에 답하세요.",
+    "Turn the dial to set the temperature.": "다이얼을 돌려 온도를 설정하세요.",
+    "We often hang out after school.": "우리는 방과 후에 자주 어울려 놀아요.",
+    "I heard a loud clap behind me.": "제 뒤에서 큰 손뼉 소리가 들렸어요.",
+    "We applaud her efforts to help others.": "우리는 다른 사람들을 돕기 위한 그녀의 노력을 높이 평가해요.",
+    "He learned to shoot with a bow and arrow.": "그는 활 쏘는 법을 배웠어요.",
+    "Don't skip breakfast before school.": "학교에 가기 전에 아침을 거르지 마세요.",
+    "Hop on the bus before it leaves.": "버스가 출발하기 전에 얼른 타세요.",
+    "This discovery was a leap forward in medicine.": "이 발견은 의학의 큰 발전이었어요.",
+    "I stumbled upon an old photo.": "우연히 오래된 사진을 발견했어요.",
+    "We're planning a trip to Busan.": "우리는 부산 여행을 계획하고 있어요.",
+    "After a week at sea, we finally saw land.": "일주일간 바다에 있다가 마침내 육지가 보였어요.",
+    "She landed a new job last month.": "그녀는 지난달에 새 일자리를 얻었어요.",
+    "He lost his balance and fell.": "그는 균형을 잃고 넘어졌어요.",
+    "I checked my bank balance.": "은행 계좌 잔액을 확인했어요.",
+    "She's good at math.": "그녀는 수학을 잘해요.",
+    "Walking is good for your health.": "걷기는 건강에 좋아요.",
+    "Too much sugar is bad for your teeth.": "설탕을 너무 많이 먹으면 치아에 좋지 않아요.",
+    "Have you been waiting long?": "오래 기다리셨어요?",
+    "My dog is three years old.": "우리 강아지는 세 살이에요.",
     "He made a quick sketch of the building.": "그는 건물을 간단히 스케치했어요.",
     "There is a notice on the front door.": "현관문에 안내문이 붙어 있어요.",
     "She took a quick glance at the menu.": "그녀는 메뉴를 잠깐 훑어봤어요.",
@@ -1684,13 +1726,13 @@ buy|We bought fresh peaches at the farmers' market on Saturday.|토요일에 농
 find|I found my missing key under the notebook on my desk.|책상 위 공책 아래에서 잃어버린 열쇠를 찾았습니다.
 live|My cousins live near the coast, so they can walk to the beach.|사촌들은 해안 근처에 살아서 해변까지 걸어갈 수 있습니다.
 call|Call me when you reach the library, and I will meet you outside.|도서관에 도착하면 전화하세요. 밖에서 만날게요.
-good|This is a good place to watch the sunset because the hill faces west.|이 언덕은 서쪽을 향해 있어 해넘이를 보기 좋은 장소입니다.
-bad|Leaving food outside is a bad idea because it attracts insects.|음식을 밖에 두면 벌레가 꼬이므로 좋은 생각이 아닙니다.
+good|This is a good place to watch the sunset because the hill faces west.|이곳의 언덕은 서쪽을 향해 있어서 일몰을 보기 좋은 장소입니다.
+bad|Leaving food outside is a bad idea because it attracts insects.|음식을 밖에 두면 벌레가 꼬이기 때문에 좋지 않습니다.
 big|A big wave pushed the empty boat back toward the shore.|큰 파도가 빈 배를 다시 해안 쪽으로 밀었습니다.
 small|We found a small shell tucked between two rocks.|두 바위 사이에 끼어 있는 작은 조개껍데기를 찾았습니다.
 long|The long bridge crosses the river and connects the two villages.|그 긴 다리는 강을 건너 두 마을을 이어 줍니다.
 short|The movie was short, but its ending gave us a lot to discuss.|영화는 짧았지만 결말에 관해 이야기할 거리가 많았습니다.
-new|Our new neighbor introduced herself and invited us to her garden.|새 이웃이 자신을 소개하고 우리를 정원에 초대했습니다.
+new|Our new neighbor introduced herself and invited us to her garden.|새로 이사 온 이웃이 자기소개를 하고 우리를 자신의 정원에 초대했습니다.
 old|We found an old map in a drawer at my grandfather's house.|할아버지 댁 서랍에서 오래된 지도를 발견했습니다.
 young|The young puppy stayed close to its mother in the noisy park.|어린 강아지는 시끄러운 공원에서 어미 곁에 붙어 있었습니다.
 happy|Mia was happy when her class chose her story for the school paper.|반 친구들이 학교 신문에 실을 이야기로 미아의 글을 골라 미아는 기뻤습니다.
@@ -2078,6 +2120,41 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    doodle: [{"meaning":"낙서, 끄적인 그림 (명사)","example":"There are little doodles in the margin of my notebook."}],
+    wrap: [{"meaning":"몸에 감다, 두르다","example":"She wrapped a scarf around her neck."}],
+    tie: [{"meaning":"넥타이 (명사)","example":"He wore a blue tie to work."},{"meaning":"동점, 무승부 (명사)","example":"The game ended in a tie."}],
+    knot: [{"meaning":"매듭 (명사)","example":"There is a knot in my shoelace."}],
+    zip: [{"meaning":"지퍼 (명사, 주로 영국식)","example":"The zip on my bag is broken."}],
+    button: [{"meaning":"단추, 버튼 (명사)","example":"Press the button to open the door."}],
+    buckle: [{"meaning":"버클, 잠금쇠 (명사)","example":"The buckle on my belt is broken."}],
+    unlock: [{"meaning":"잠재력 등을 열어 주다, 발휘하게 하다","example":"Reading can unlock your imagination."}],
+    switch: [{"meaning":"스위치 (명사)","example":"The light switch is next to the door."},{"meaning":"켜다, 끄다 (switch on/off)","example":"Please switch off the lights before you leave."}],
+    plug: [{"meaning":"플러그 (명사)","example":"The plug won't fit this outlet."}],
+    press: [{"meaning":"언론, 언론계 (명사)","example":"She answered questions from the press."}],
+    click: [{"meaning":"딸깍 소리가 나다","example":"The door clicked shut."}],
+    scroll: [{"meaning":"두루마리 (명사)","example":"The museum has an ancient scroll."}],
+    copy: [{"meaning":"복사본, 책 한 부 (명사)","example":"Can I have a copy of the report?"}],
+    paste: [{"meaning":"풀, 반죽처럼 걸쭉한 물질 (명사)","example":"Mix the flour and water into a smooth paste."}],
+    upload: [{"meaning":"업로드, 파일 전송 (명사, /ˈʌpˌloʊd/)","example":"The upload is almost complete."}],
+    sign: [{"meaning":"표지판, 표시 (명사)","example":"Follow the signs to the exit."},{"meaning":"징후, 조짐 (명사)","example":"Dark clouds are a sign of rain."}],
+    mail: [{"meaning":"우편물 (명사)","example":"Did we get any mail today?"}],
+    text: [{"meaning":"문자 메시지 (명사)","example":"I got a text from my dad."},{"meaning":"글, 본문 (명사)","example":"Read the text and answer the questions."}],
+    dial: [{"meaning":"다이얼, 돌리는 조절 장치 (명사)","example":"Turn the dial to set the temperature."}],
+    hang: [{"meaning":"친구와 시간을 보내다, 어울리다 (hang out)","example":"We often hang out after school."}],
+    clap: [{"meaning":"손뼉 소리 (명사)","example":"I heard a loud clap behind me."}],
+    applaud: [{"meaning":"칭찬하다, 높이 평가하다","example":"We applaud her efforts to help others."}],
+    bow: [{"meaning":"활 (명사, /boʊ/)","example":"He learned to shoot with a bow and arrow."}],
+    skip: [{"meaning":"건너뛰다, 거르다","example":"Don't skip breakfast before school."}],
+    hop: [{"meaning":"재빨리 올라타다 (hop on)","example":"Hop on the bus before it leaves."}],
+    leap: [{"meaning":"큰 도약, 비약 (명사)","example":"This discovery was a leap forward in medicine."}],
+    stumble: [{"meaning":"우연히 발견하다 (stumble upon)","example":"I stumbled upon an old photo."}],
+    trip: [{"meaning":"여행 (명사)","example":"We're planning a trip to Busan."}],
+    land: [{"meaning":"땅, 육지 (명사)","example":"After a week at sea, we finally saw land."},{"meaning":"일자리 등을 얻다","example":"She landed a new job last month."}],
+    balance: [{"meaning":"균형 (명사)","example":"He lost his balance and fell."},{"meaning":"잔액 (명사)","example":"I checked my bank balance."}],
+    good: [{"meaning":"~을 잘하는 (good at)","example":"She's good at math."},{"meaning":"~에 좋은 (good for)","example":"Walking is good for your health."}],
+    bad: [{"meaning":"~에 해로운 (bad for)","example":"Too much sugar is bad for your teeth."}],
+    long: [{"meaning":"오랫동안 (부사)","example":"Have you been waiting long?"}],
+    old: [{"meaning":"나이가 ~인 (나이 표현)","example":"My dog is three years old."}],
     sketch: [{"meaning":"스케치, 밑그림 (명사)","example":"He made a quick sketch of the building."}],
     notice: [{"meaning":"공지, 안내문 (명사)","example":"There is a notice on the front door."}],
     glance: [{"meaning":"흘끗 봄 (명사)","example":"She took a quick glance at the menu."}],

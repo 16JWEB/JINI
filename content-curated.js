@@ -6378,7 +6378,7 @@
     "EN",
     "doodle",
     "I sometimes doodle little stars in my notebook.",
-    "나는 가끔 공책에 작은 별을 끄적여요."
+    "저는 가끔 공책에 작은 별을 끄적여요."
   ],
   [
     "EN",
@@ -6407,8 +6407,8 @@
   [
     "EN",
     "knot",
-    "Can you knot the end of this rope securely?",
-    "이 밧줄 끝에 매듭을 단단히 묶어 줄 수 있나요?"
+    "Knot the two ends of the rope together.",
+    "밧줄의 양 끝을 묶어 매듭을 지으세요."
   ],
   [
     "EN",
@@ -6425,26 +6425,26 @@
   [
     "EN",
     "button",
-    "It's getting cold, so button your jacket.",
-    "추워지고 있으니 재킷 단추를 잠그세요."
+    "It's getting cold, so button up your jacket.",
+    "날씨가 추워지니 재킷 단추를 채우세요."
   ],
   [
     "EN",
     "unbutton",
-    "Please unbutton your sleeves before washing your hands.",
-    "손을 씻기 전에 소매 단추를 풀어 주세요."
+    "Please unbutton your cuffs before washing your hands.",
+    "손을 씻기 전에 소매 끝 단추를 풀어 주세요."
   ],
   [
     "EN",
     "buckle",
     "Buckle your seat belt before the car starts moving.",
-    "차가 움직이기 전에 안전벨트 버클을 채우세요."
+    "차가 출발하기 전에 안전벨트를 매세요."
   ],
   [
     "EN",
     "fasten",
     "Please fasten the strap under your helmet.",
-    "헬멧 아래쪽의 끈을 잠가 주세요."
+    "헬멧의 턱끈을 단단히 채워 주세요."
   ],
   [
     "EN",
@@ -6455,8 +6455,8 @@
   [
     "EN",
     "switch",
-    "Switch the lamp on if it's too dark to read.",
-    "책 읽기에 너무 어두우면 스탠드 스위치를 켜세요."
+    "Can we switch seats so I can sit by the window?",
+    "제가 창가에 앉을 수 있게 자리를 바꿀까요?"
   ],
   [
     "EN",
@@ -6516,31 +6516,31 @@
     "EN",
     "sign",
     "Please sign your name at the bottom of the form.",
-    "서식 맨 아래에 서명해 주세요."
+    "양식 맨 아래에 서명해 주세요."
   ],
   [
     "EN",
     "mail",
-    "I will mail the postcard to my friend tomorrow.",
+    "I'll mail the postcard to my friend tomorrow.",
     "내일 친구에게 엽서를 우편으로 보낼 거예요."
   ],
   [
     "EN",
     "text",
     "Text me when you arrive at the station.",
-    "역에 도착하면 나에게 문자 보내 줘요."
+    "역에 도착하면 저에게 문자 보내 주세요."
   ],
   [
     "EN",
     "dial",
-    "Dial the number shown on the notice board.",
-    "게시판에 적힌 전화번호를 누르세요."
+    "Dial the number on the sign.",
+    "안내문에 적힌 전화번호를 누르세요."
   ],
   [
     "EN",
     "hang",
     "Can you hang your wet coat by the door?",
-    "젖은 외투를 문 옆에 걸어 줄래요?"
+    "젖은 외투를 문 옆에 걸어 둘래요?"
   ],
   [
     "EN",
@@ -6552,13 +6552,13 @@
     "EN",
     "applaud",
     "The audience stood up to applaud the young dancers.",
-    "관객들은 어린 무용수들에게 박수갈채를 보내려고 일어섰어요."
+    "관객들은 일어나 어린 무용수들에게 박수를 보냈어요."
   ],
   [
     "EN",
     "bow",
-    "In the play, the actors bow to the audience at the end.",
-    "연극이 끝나면 배우들이 관객에게 허리를 굽혀 인사해요."
+    "The actors bow to the audience at the end of the play.",
+    "연극이 끝나면 배우들이 관객에게 허리를 숙여 인사해요."
   ],
   [
     "EN",
@@ -6593,20 +6593,20 @@
   [
     "EN",
     "sneak",
-    "The cat tried to sneak into the kitchen unnoticed.",
-    "고양이는 들키지 않고 부엌으로 몰래 들어가려고 했어요."
+    "The cat tried to sneak into the kitchen.",
+    "고양이는 부엌으로 몰래 들어가려고 했어요."
   ],
   [
     "EN",
     "stumble",
-    "I started to stumble when my foot hit a rock.",
-    "발이 돌에 부딪혀 비틀거리기 시작했어요."
+    "I stumbled on a rock but managed not to fall.",
+    "돌에 발이 걸려 휘청거렸지만 넘어지지는 않았어요."
   ],
   [
     "EN",
     "trip",
-    "Be careful not to trip over the loose cable.",
-    "바닥에 놓인 느슨한 전선에 발이 걸려 넘어지지 않도록 조심하세요."
+    "Be careful not to trip over the cable on the floor.",
+    "바닥에 놓인 전선에 발이 걸려 넘어지지 않도록 조심하세요."
   ],
   [
     "EN",
@@ -6618,7 +6618,7 @@
     "EN",
     "balance",
     "I can balance on one foot for ten seconds.",
-    "나는 한 발로 10초 동안 균형을 잡을 수 있어요."
+    "저는 한 발로 10초 동안 균형을 잡을 수 있어요."
   ],
   [
     "EN",

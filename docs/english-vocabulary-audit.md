@@ -104,3 +104,11 @@
 - 실용 다의어·구문 29개 추가. hide의 타동사 뜻 누락 보완, wink/glance의 동사 예문 교체, pour의 부정확한 명사 뜻 제거, 생활 회화 및 번역 개선. 기본 IPA 및 품사 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 601~650 (doodle부터).
+
+## 13/65 — 초등 601~650 — 2026-12-01
+
+- 검토: doodle, wrap, unwrap, tie, untie, knot, zip, unzip, button, unbutton, buckle, fasten, unlock, switch, plug, unplug, press, click, scroll, copy, paste, delete, upload, sign, mail, text, dial, hang, clap, applaud, bow, skip, hop, leap, creep, tiptoe, sneak, stumble, trip, land, balance, good, bad, big, small, long, short, new, old, young.
+- 수정: doodle, wrap, unwrap, tie, untie, knot, zip, button, unbutton, buckle, fasten, unlock, switch, plug, unplug, press, click, scroll, copy, paste, upload, sign, mail, text, dial, hang, clap, applaud, bow, skip, hop, leap, creep, tiptoe, sneak, stumble, trip, land, balance, good, bad, big, small, long, new, old, young (47개).
+- 실용 다의어·구문 42개 추가. switch 기본 뜻 수정, skip/trip/land의 일상 표현 및 bow/upload 품사별 발음 명시, 생활 예문·한국어 해석 개선. 기본 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 651~700 (happy부터).

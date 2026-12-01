@@ -359,47 +359,47 @@ notice|ˈnoʊtɪs|알아차리다 (동사); 공지, 통지 (명사)
 imagine|ɪˈmædʒɪn|상상하다
 invent|ɪnˈvent|발명하다, 새로 만들어 내다
 sketch|sketʃ|간단히 그리다 (동사); 스케치, 밑그림 (명사)
-doodle|ˈduːdəl|낙서하다
-wrap|ræp|포장하다
-unwrap|ʌnˈræp|포장을 풀다
-tie|taɪ|묶다
-untie|ʌnˈtaɪ|풀다
-knot|nɑːt|매듭을 묶다
+doodle|ˈduːdəl|끄적거리다, 낙서하다
+wrap|ræp|싸다, 포장하다
+unwrap|ʌnˈræp|포장을 풀다, 포장지를 벗기다
+tie|taɪ|묶다, 매다
+untie|ʌnˈtaɪ|묶인 것을 풀다
+knot|nɑːt|매듭을 짓다
 zip|zɪp|지퍼를 잠그다
 unzip|ʌnˈzɪp|지퍼를 열다
-button|ˈbʌtən|단추를 잠그다
+button|ˈbʌtən|단추를 채우다, 잠그다
 unbutton|ʌnˈbʌtən|단추를 풀다
-buckle|ˈbʌkəl|버클을 채우다
-fasten|ˈfæsən|잠그다
-unlock|ʌnˈlɑːk|잠금을 풀다
-switch|swɪtʃ|스위치를 켜다
-plug|plʌɡ|플러그를 꽂다
-unplug|ʌnˈplʌɡ|플러그를 뽑다
-press|pres|누르다
+buckle|ˈbʌkəl|버클을 채우다, (안전벨트를) 매다
+fasten|ˈfæsən|잠그다, 단단히 고정하다
+unlock|ʌnˈlɑːk|잠금을 풀다, 자물쇠를 열다
+switch|swɪtʃ|바꾸다, 전환하다
+plug|plʌɡ|플러그를 꽂다 (plug in / plug into)
+unplug|ʌnˈplʌɡ|플러그를 뽑다, 전원을 분리하다
+press|pres|누르다, 꾹 누르다
 click|klɪk|클릭하다
-scroll|skroʊl|화면을 스크롤하다
-copy|ˈkɑːpi|복사하다
-paste|peɪst|붙여넣다
+scroll|skroʊl|화면을 위아래로 움직이다, 스크롤하다
+copy|ˈkɑːpi|복사하다, 베끼다
+paste|peɪst|붙이다, 붙여 넣다
 delete|dɪˈliːt|삭제하다
-upload|ˌʌpˈloʊd|올리다, 업로드하다
+upload|ˌʌpˈloʊd|파일을 올리다, 업로드하다
 sign|saɪn|서명하다
 mail|meɪl|우편으로 보내다
-text|tekst|문자를 보내다
-dial|ˈdaɪəl|전화번호를 누르다
-hang|hæŋ|걸다
-clap|klæp|박수 치다
-applaud|əˈplɔːd|박수갈채하다
-bow|baʊ|허리를 굽혀 인사하다
-skip|skɪp|깡충깡충 뛰다
-hop|hɑːp|한 발로 뛰다
-leap|liːp|뛰어오르다
-creep|kriːp|살금살금 움직이다
-tiptoe|ˈtɪpˌtoʊ|발끝으로 걷다
-sneak|sniːk|몰래 가다
-stumble|ˈstʌmbəl|비틀거리다
-trip|trɪp|발이 걸려 넘어지다
-land|lænd|착지하다
-balance|ˈbæləns|균형을 잡다`,
+text|tekst|문자 메시지를 보내다
+dial|ˈdaɪəl|전화번호를 누르다, 다이얼을 돌리다
+hang|hæŋ|걸다, 매달다; 걸려 있다
+clap|klæp|박수를 치다
+applaud|əˈplɔːd|박수를 보내다, 박수갈채를 보내다
+bow|baʊ|고개나 허리를 숙여 인사하다
+skip|skɪp|깡충깡충 뛰다; 건너뛰다
+hop|hɑːp|한 발로 깡충 뛰다; (작은 동물이) 깡충 뛰다
+leap|liːp|힘차게 뛰다, 뛰어넘다
+creep|kriːp|살금살금 움직이다, 천천히 기어가다
+tiptoe|ˈtɪpˌtoʊ|발끝으로 살금살금 걷다
+sneak|sniːk|몰래 움직이다, 몰래 들어가다
+stumble|ˈstʌmbəl|발이 걸려 휘청거리다
+trip|trɪp|발이 걸려 비틀거리다, 넘어지다
+land|lænd|착지하다, 착륙하다
+balance|ˈbæləns|균형을 잡다, 균형을 유지하다`,
   adjective: `awake|əˈweɪk|깨어 있는
 asleep|əˈsliːp|잠든
 deaf|def|귀가 들리지 않는
