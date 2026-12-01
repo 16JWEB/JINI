@@ -357,7 +357,8 @@ analogy|The teacher used an analogy to explain how the brain works.|선생님은
       const [word, example, translation] = cells;
       const item = map.get(word);
       if (!item) throw new Error(label + ': 원본에서 찾을 수 없음: ' + word);
-      if (item.exampleReviewed !== false) throw new Error(label + ': 이미 개별 예문이 있음: ' + word);
+      // Preserve already reviewed examples (including entries upgraded by later data files).
+      if (item.exampleReviewed !== false && item.example && item.exampleKo) return;
       item.example = example;
       item.exampleKo = translation;
       item.exampleReviewed = true;

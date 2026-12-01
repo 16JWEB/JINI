@@ -12043,7 +12043,8 @@
   for (const [type, key, example, translated] of rows) {
     const item = dicts[type].get(key);
     if (!item) throw Error('검수 데이터에 대응되는 항목 없음: '+type+'/'+key);
-    if (item.exampleReviewed !== false) throw Error('이미 개별 예문이 존재함: '+type+'/'+key);
+    // A reviewed entry must not abort the remaining English/Korean patches.
+    if (item.exampleReviewed !== false && item.example && item.exampleKo) continue;
     if (type === 'EN' && Object.prototype.hasOwnProperty.call(glossCorrections, key)) item.meaning = glossCorrections[key];
     item.example = example;
     item.exampleKo = translated;
