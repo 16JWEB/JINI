@@ -200,3 +200,12 @@
 - 추가 생활 어휘 12~13 파일 초등 대상만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 1151~1200 (flavor부터).
+
+## 24/65 — 초등 1151~1200 — 2026-12-01
+
+- 검토: flavor, corner, agree, break, burn, cover, fit, hate, hold, hug, lose, lower, pay, post, put, set, shop, sound, speak, split, stay, tell, treat, type, wake, watch, steam, annoying, broken, enough, fine, great, lazy, normal, outdoor, poor, relaxing, scary, single, stuck, tasty, weird, attraction, celebration, household, image, introduction, pattern, savings, slippers.
+- 수정: flavor, agree, break, burn, cover, fit, hold, hug, lose, lower, pay, post, put, set, shop, sound, speak, split, stay, tell, treat, type, wake, watch, steam, annoying, broken, enough, fine, great, lazy, normal, outdoor, poor, relaxing, scary, single, stuck, tasty, weird, attraction, celebration, household, image, introduction, pattern, savings, slippers (48개).
+- 실용 다의어·구문 52개 추가. break/cover/hold/put/set/tell/treat 등 기본 동사의 실용 다의어와 구동사 보완. hug 기본 예문의 동사 품사 일치, enough의 수량 표현 및 부사 어순, annoying/relaxing의 의미, household/savings 등의 의미와 예문·번역 개선.
+- 추가 생활 어휘 13~14 파일 초등 대상만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 1201~1236 (adapter부터, 남은 36개). 중등 진입 시 50단어 단위 기준 유지 여부 확인.

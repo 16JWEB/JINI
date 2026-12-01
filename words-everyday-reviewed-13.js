@@ -39,68 +39,68 @@
 초등|noun|recipe|ˈresəpi|요리법, 레시피|I found a simple pasta recipe online.|인터넷에서 간단한 파스타 레시피를 찾았어요.
 초등|noun|dessert|dɪˈzɝːt|디저트, 후식 (둘째 음절에 강세)|We shared a chocolate cake for dessert.|우리는 후식으로 초콜릿 케이크를 나눠 먹었어요.
 초등|noun|ingredient|ɪnˈɡriːdiənt|(음식 등의) 재료, 성분|I bought all the ingredients for dinner.|저녁 식사를 만들 재료를 전부 샀어요.
-초등|noun|flavor|ˈfleɪvər|맛, 풍미|This ice cream has a rich chocolate flavor.|이 아이스크림은 초콜릿 맛이 진해요.
+초등|noun|flavor|ˈfleɪvər|맛, 풍미 (명사, 미국식; 영국식 flavour)|This ice cream has a rich chocolate flavor.|이 아이스크림은 초콜릿 맛이 진해요.
 초등|noun|corner|ˈkɔːrnər|모퉁이, 구석|There's a convenience store around the corner.|모퉁이를 돌면 편의점이 있어요.
-초등|verb|agree|əˈɡriː|동의하다|I agree with you about taking the earlier train.|더 이른 기차를 타자는 의견에 동의해요.
-초등|verb|break|breɪk|깨뜨리다, 고장 내다|Be careful not to break the glass.|유리잔을 깨뜨리지 않도록 조심하세요.
-초등|verb|burn|bɝːn|태우다, 데다|I burned the toast because I wasn't paying attention.|딴생각하다가 토스트를 태웠어요.
-초등|verb|cover|ˈkʌvər|덮다, 가리다|Cover the pot while the soup is cooking.|국이 끓는 동안 냄비를 덮어 두세요.
-초등|verb|fit|fɪt|맞다, 잘 들어맞다|These jeans fit me much better than the old ones.|이 청바지는 예전 것보다 몸에 훨씬 잘 맞아요.
+초등|verb|agree|əˈɡriː|동의하다, 의견이 일치하다; 합의하다|I agree with you about taking the earlier train.|더 이른 기차를 타자는 네 의견에 동의해요.
+초등|verb|break|breɪk|깨뜨리다, 부수다; 고장 나다; 규칙 등을 어기다|Be careful not to break the glass.|유리잔을 깨뜨리지 않도록 조심하세요.
+초등|verb|burn|bɝːn|타다, 태우다; 데다, 화상을 입다|I burned the toast because I wasn't paying attention.|한눈을 팔다가 토스트를 태웠어요.
+초등|verb|cover|ˈkʌvər|덮다, 가리다; 비용을 부담하다; 다루다|Cover the pot while the soup is cooking.|수프가 끓는 동안 냄비에 뚜껑을 덮어 두세요.
+초등|verb|fit|fɪt|크기·모양이 맞다, 들어맞다 (동사)|These jeans fit me much better than the old ones.|이 청바지는 예전 것보다 몸에 훨씬 잘 맞아요.
 초등|verb|hate|heɪt|몹시 싫어하다|I hate waiting in a long line when I'm hungry.|배고플 때 긴 줄에서 기다리는 게 정말 싫어요.
-초등|verb|hold|hoʊld|잡다, 들고 있다|Could you hold my bag for a second?|제 가방 좀 잠깐 들어 주시겠어요?
-초등|verb|hug|hʌɡ|안아 주다|My mom gave me a hug when I got home.|집에 오자 엄마가 저를 안아 주셨어요.
+초등|verb|hold|hoʊld|잡다, 들고 있다; 개최하다; 담을 수 있다|Could you hold my bag for a second?|제 가방 좀 잠깐 들어 주시겠어요?
+초등|verb|hug|hʌɡ|껴안다, 포옹하다 (동사)|My mom hugged me when I got home.|집에 돌아오자 엄마가 저를 안아 주셨어요.
 중등|verb|lie|laɪ|눕다|I like to lie on the sofa after dinner.|저녁을 먹고 나면 소파에 누워 있는 걸 좋아해요.
-초등|verb|lose|luːz|잃어버리다|I always worry that I'll lose my keys.|열쇠를 잃어버릴까 봐 늘 걱정해요.
-초등|verb|lower|ˈloʊər|낮추다|Could you lower the volume a little?|소리를 조금 줄여 주시겠어요?
-초등|verb|pay|peɪ|지불하다, 계산하다|I'll pay for the tickets this time.|이번에는 제가 표값을 낼게요.
-초등|verb|post|poʊst|게시하다, 올리다|I posted a few pictures from our trip.|여행 사진 몇 장을 올렸어요.
-초등|verb|put|pʊt|놓다, 두다|Please put your phone on the table.|휴대전화를 탁자 위에 놓아 주세요.
+초등|verb|lose|luːz|잃어버리다, 잃다; 경기에서 지다|I always worry that I'll lose my keys.|열쇠를 잃어버릴까 봐 늘 걱정해요.
+초등|verb|lower|ˈloʊər|낮추다, 내리다 (동사)|Could you lower the volume a little?|음량을 조금 낮춰 주시겠어요?
+초등|verb|pay|peɪ|지불하다, 계산하다; 주의를 기울이다 (pay attention)|I'll pay for the tickets this time.|이번에는 제가 표값을 낼게요.
+초등|verb|post|poʊst|게시하다, 올리다; 우편으로 보내다 (동사)|I posted a few pictures from our trip.|여행 사진 몇 장을 올렸어요.
+초등|verb|put|pʊt|놓다, 두다; (말로) 표현하다|Please put your phone on the table.|휴대전화를 탁자 위에 놓아 주세요.
 중등|verb|renew|rɪˈnuː|갱신하다, 연장하다|I need to renew my passport before the trip.|여행 전에 여권을 갱신해야 해요.
-초등|verb|set|set|설정하다, 맞추다|I set my alarm for six thirty.|알람을 6시 30분에 맞췄어요.
-초등|verb|shop|ʃɑːp|쇼핑하다, 물건을 사다|We usually shop for groceries on Sundays.|우리는 보통 일요일마다 식료품을 사요.
-초등|verb|sound|saʊnd|~처럼 들리다, ~하게 느껴지다|That sounds like a great idea.|정말 좋은 생각인 것 같아요.
-초등|verb|speak|spiːk|말하다, 이야기하다|I want to speak English more naturally.|영어를 더 자연스럽게 말하고 싶어요.
-초등|verb|split|splɪt|나누다, 분담하다|Let's split the bill evenly.|계산은 똑같이 나눠서 해요.
-초등|verb|stay|steɪ|머무르다, 지내다|We're going to stay at a hotel near the station.|역 근처 호텔에서 묵을 예정이에요.
+초등|verb|set|set|설정하다, 맞추다; 놓다, 정하다 (동사)|I set my alarm for six thirty.|알람을 6시 30분에 맞췄어요.
+초등|verb|shop|ʃɑːp|쇼핑하다, 물건을 사러 다니다 (동사)|We usually shop for groceries on Sundays.|우리는 보통 일요일마다 식료품을 사요.
+초등|verb|sound|saʊnd|~하게 들리다, ~인 것 같다 (동사)|That sounds like a great idea.|정말 좋은 생각인 것 같아요.
+초등|verb|speak|spiːk|말하다, 이야기하다; 언어를 구사하다|I want to speak English more naturally.|영어를 더 자연스럽게 말하고 싶어요.
+초등|verb|split|splɪt|나누다, 쪼개다, 분담하다|Let's split the bill evenly.|계산은 똑같이 나눠서 해요.
+초등|verb|stay|steɪ|머무르다, 묵다; 상태를 유지하다|We're going to stay at a hotel near the station.|역 근처 호텔에 묵을 예정이에요.
 중등|verb|succeed|səkˈsiːd|성공하다|I finally succeeded in fixing the printer.|마침내 프린터를 고치는 데 성공했어요.
-초등|verb|tell|tel|말하다, 알려 주다|Please tell me when you're ready.|준비되면 알려 주세요.
+초등|verb|tell|tel|말하다, 알려 주다; 구별하다|Please tell me when you're ready.|준비되면 알려 주세요.
 중등|verb|track|træk|추적하다, 기록하다|I use an app to track my daily steps.|앱으로 매일 걸음 수를 기록해요.
-초등|verb|treat|triːt|대접하다|Let me treat you to lunch today.|오늘 점심은 제가 대접할게요.
-초등|verb|type|taɪp|타이핑하다, 입력하다|Type your name at the top of the page.|페이지 맨 위에 이름을 입력하세요.
-초등|verb|wake|weɪk|잠에서 깨다|I usually wake up before my alarm rings.|저는 보통 알람이 울리기 전에 잠에서 깨요.
-초등|verb|watch|wɑːtʃ|보다, 시청하다|We watched a movie together last night.|어젯밤에 함께 영화를 봤어요.
+초등|verb|treat|triːt|대접하다; 대하다; 치료하다|Let me treat you to lunch today.|오늘 점심은 제가 대접할게요.
+초등|verb|type|taɪp|타이핑하다, (글자를) 입력하다 (동사)|Type your name at the top of the page.|페이지 맨 위에 이름을 입력하세요.
+초등|verb|wake|weɪk|잠에서 깨다, 깨우다|I usually wake up before my alarm rings.|저는 보통 알람이 울리기 전에 잠에서 깨요.
+초등|verb|watch|wɑːtʃ|지켜보다, 시청하다; 조심하다 (watch out)|We watched a movie together last night.|어젯밤에 함께 영화를 봤어요.
 중등|verb|upgrade|ʌpˈɡreɪd|업그레이드하다, 개선하다|I decided to upgrade my phone after three years.|3년 만에 휴대전화를 업그레이드하기로 했어요.
-초등|verb|steam|stiːm|찌다, 증기로 익히다|I like to steam vegetables instead of frying them.|저는 채소를 볶기보다 쪄서 먹는 걸 좋아해요.
-초등|adjective|annoying|əˈnɔɪɪŋ|짜증 나는, 성가신|The constant notifications are really annoying.|알림이 계속 와서 정말 성가셔요.
+초등|verb|steam|stiːm|찌다, 증기로 익히다 (동사)|I like to steam vegetables instead of frying them.|저는 채소를 기름에 볶는 것보다 쪄서 먹는 걸 좋아해요.
+초등|adjective|annoying|əˈnɔɪɪŋ|짜증을 유발하는, 성가신|The constant notifications are really annoying.|알림이 계속 와서 정말 성가셔요.
 중등|adjective|average|ˈævərɪdʒ|평균의, 보통 수준의|The average waiting time is about fifteen minutes.|평균 대기 시간은 약 15분이에요.
-초등|adjective|broken|ˈbroʊkən|고장 난, 부서진|My headphones are broken, so I need a new pair.|헤드폰이 고장 나서 새로 사야 해요.
+초등|adjective|broken|ˈbroʊkən|고장 난, 부서진, 깨진|My headphones are broken, so I need a new pair.|헤드폰이 고장 나서 새로 사야 해요.
 중등|adjective|compact|kəmˈpækt|작고 공간을 적게 차지하는|This compact desk fits perfectly in my room.|이 작은 책상은 제 방에 딱 맞아요.
 중등|adjective|confusing|kənˈfjuːzɪŋ|헷갈리는, 이해하기 어려운|The instructions were confusing at first.|처음에는 설명이 헷갈렸어요.
 중등|adjective|damaged|ˈdæmɪdʒd|손상된|The package arrived with a damaged box.|택배 상자가 손상된 채로 도착했어요.
 중등|adjective|disappointing|ˌdɪsəˈpɔɪntɪŋ|실망스러운|The food looked delicious, but the taste was disappointing.|음식은 맛있어 보였지만 맛은 실망스러웠어요.
 중등|adjective|distant|ˈdɪstənt|먼, 멀리 떨어진|We could see distant mountains from our hotel room.|호텔 방에서 멀리 있는 산들이 보였어요.
-초등|adjective|enough|ɪˈnʌf|충분한|We have enough time to get some coffee before the train.|기차를 타기 전에 커피를 마실 시간이 충분해요.
+초등|adjective|enough|ɪˈnʌf|충분한 (수량 표현); 충분히 (부사)|We have enough time to get some coffee before the train leaves.|기차가 출발하기 전에 커피를 마실 시간이 충분해요.
 중등|adjective|entire|ɪnˈtaɪər|전체의, 온|I spent the entire weekend cleaning my apartment.|주말 내내 아파트를 청소했어요.
-초등|adjective|fine|faɪn|괜찮은, 좋은|I'm fine with meeting a little earlier.|조금 더 일찍 만나도 괜찮아요.
-초등|adjective|great|ɡreɪt|아주 좋은, 훌륭한|We had a great time at the beach.|해변에서 정말 즐거운 시간을 보냈어요.
+초등|adjective|fine|faɪn|괜찮은, 좋은; 미세한, 세밀한 (형용사)|I'm fine with meeting a little earlier.|조금 더 일찍 만나도 괜찮아요.
+초등|adjective|great|ɡreɪt|아주 좋은, 훌륭한; 큰, 위대한|We had a great time at the beach.|해변에서 정말 즐거운 시간을 보냈어요.
 중등|adjective|greasy|ˈɡriːsi|기름진|The pizza was tasty, but a little too greasy.|피자는 맛있었지만 조금 너무 기름졌어요.
-초등|adjective|lazy|ˈleɪzi|게으른, 느긋한|I feel lazy on rainy Sunday afternoons.|비 오는 일요일 오후에는 아무것도 하기 싫어져요.
+초등|adjective|lazy|ˈleɪzi|게으른, 나태한; 느긋한 (시간·날 등의 묘사)|I feel lazy on rainy Sunday afternoons.|비 오는 일요일 오후에는 아무것도 하기 싫어져요.
 중등|adjective|mild|maɪld|순한, 맵지 않은|I'd like a mild curry, please.|맵지 않은 카레로 주세요.
-초등|adjective|normal|ˈnɔːrməl|정상적인, 평범한|It's normal to feel nervous before an interview.|면접 전에 긴장하는 건 자연스러운 일이에요.
+초등|adjective|normal|ˈnɔːrməl|정상적인, 일반적인, 평범한|It's normal to feel nervous before an interview.|면접 전에 긴장하는 건 자연스러운 일이에요.
 중등|adjective|optional|ˈɑːpʃənəl|선택 사항인|Breakfast is optional at this hotel.|이 호텔에서 아침 식사는 선택 사항이에요.
-초등|adjective|outdoor|ˈaʊtdɔːr|야외의|I enjoy outdoor activities like hiking and cycling.|저는 등산이나 자전거 타기 같은 야외 활동을 좋아해요.
-초등|adjective|poor|pʊr|좋지 않은, 부족한|I couldn't hear him because of the poor connection.|통신 상태가 좋지 않아서 그의 말이 들리지 않았어요.
-초등|adjective|relaxing|rɪˈlæksɪŋ|긴장을 풀어 주는, 편안한|Listening to soft music after work is relaxing.|퇴근 후 잔잔한 음악을 들으면 마음이 편안해져요.
-초등|adjective|scary|ˈskeri|무서운|That movie was too scary for me.|그 영화는 저한테 너무 무서웠어요.
+초등|adjective|outdoor|ˈaʊtdɔːr|야외의, 실외의 (주로 명사 앞)|I enjoy outdoor activities like hiking and cycling.|저는 등산이나 자전거 타기 같은 야외 활동을 좋아해요.
+초등|adjective|poor|pʊr|질이 좋지 않은, 부족한; 가난한|I couldn't hear him because of the poor connection.|통화 연결 상태가 좋지 않아서 그의 말이 들리지 않았어요.
+초등|adjective|relaxing|rɪˈlæksɪŋ|긴장을 풀어 주는, 편안하게 해 주는|Listening to soft music after work is relaxing.|퇴근 후 잔잔한 음악을 들으면 마음이 편안해져요.
+초등|adjective|scary|ˈskeri|무서운, 겁나게 하는|That movie was too scary for me.|그 영화는 제가 보기에는 너무 무서웠어요.
 중등|adjective|secure|sɪˈkjʊr|안전하게 보호된|Make sure your online account is secure.|온라인 계정이 안전하게 보호되는지 확인하세요.
-초등|adjective|single|ˈsɪŋɡəl|하나의, 단일한|I couldn't find a single empty seat on the bus.|버스에서 빈자리 하나도 찾지 못했어요.
+초등|adjective|single|ˈsɪŋɡəl|하나의, 단 하나의; 미혼의, 연인이 없는|I couldn't find a single empty seat on the bus.|버스에서 빈자리를 단 하나도 찾지 못했어요.
 중등|adjective|steep|stiːp|가파른|The road up to the temple was very steep.|절까지 올라가는 길이 아주 가팔랐어요.
-초등|adjective|stuck|stʌk|꼼짝 못 하는, 막힌|We got stuck in traffic on the way home.|집에 오는 길에 차가 막혀 꼼짝 못 했어요.
+초등|adjective|stuck|stʌk|꼼짝 못 하는, 끼인, 막힌|We got stuck in traffic on the way home.|집에 오는 길에 차가 막혀 꼼짝 못 했어요.
 중등|adjective|sudden|ˈsʌdən|갑작스러운|A sudden rainstorm interrupted our picnic.|갑작스러운 소나기 때문에 소풍이 중단됐어요.
-초등|adjective|tasty|ˈteɪsti|맛있는|This homemade soup is really tasty.|집에서 만든 이 국은 정말 맛있어요.
+초등|adjective|tasty|ˈteɪsti|맛있는, 맛이 좋은|This homemade soup is really tasty.|집에서 만든 이 국은 정말 맛있어요.
 중등|adjective|tough|tʌf|힘든, 어려운|It was a tough week, but I finished everything.|힘든 한 주였지만 할 일을 모두 끝냈어요.
 중등|adjective|urgent|ˈɝːdʒənt|긴급한, 급한|I need to make an urgent phone call.|급하게 전화 한 통 해야 해요.
-초등|adjective|weird|wɪrd|이상한, 낯선|My phone made a weird noise last night.|어젯밤에 휴대전화에서 이상한 소리가 났어요.`;
+초등|adjective|weird|wɪrd|이상한, 기묘한 (비격식)|My phone made a weird noise last night.|어젯밤에 휴대전화에서 이상한 소리가 났어요.`;
   const audit23Senses = {
   "chance": [
     {
@@ -243,6 +243,346 @@
     }
   ]
 };
+  const audit24Senses = {
+  "flavor": [
+    {
+      "meaning": "맛을 내다, 풍미를 더하다 (동사)",
+      "example": "We flavored the soup with garlic.",
+      "exampleKo": "수프에 마늘을 넣어 맛을 냈어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "agree": [
+    {
+      "meaning": "~하기로 합의하다 (agree to do)",
+      "example": "We agreed to meet at noon.",
+      "exampleKo": "정오에 만나기로 했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "break": [
+    {
+      "meaning": "고장 나다 (동사)",
+      "example": "My washing machine broke yesterday.",
+      "exampleKo": "어제 세탁기가 고장 났어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "규칙을 어기다 (동사)",
+      "example": "Don't break the rules.",
+      "exampleKo": "규칙을 어기지 마세요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "휴식 (명사)",
+      "example": "Let's take a short break.",
+      "exampleKo": "잠깐 쉬어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "burn": [
+    {
+      "meaning": "화상을 입다, 데다 (동사)",
+      "example": "I burned my finger on the pan.",
+      "exampleKo": "프라이팬에 손가락을 데었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "cover": [
+    {
+      "meaning": "비용을 부담하다 (동사)",
+      "example": "Does the fee cover breakfast?",
+      "exampleKo": "그 요금에 아침 식사도 포함되나요?",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "내용을 다루다 (동사)",
+      "example": "The course covers basic grammar.",
+      "exampleKo": "이 강좌는 기초 문법을 다뤄요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "덮개, 표지 (명사)",
+      "example": "The book has a colorful cover.",
+      "exampleKo": "그 책은 표지가 알록달록해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "fit": [
+    {
+      "meaning": "건강한, 몸이 좋은 (형용사)",
+      "example": "I walk every day to stay fit.",
+      "exampleKo": "건강을 유지하려고 매일 걸어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "hold": [
+    {
+      "meaning": "개최하다, 열다 (동사)",
+      "example": "We're holding a meeting tomorrow.",
+      "exampleKo": "내일 회의를 열 예정이에요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "담다, 수용하다 (동사)",
+      "example": "This bottle holds one liter of water.",
+      "exampleKo": "이 병에는 물이 1리터 들어가요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "잠시 기다리다 (hold on)",
+      "example": "Hold on a second, please.",
+      "exampleKo": "잠시만 기다려 주세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "hug": [
+    {
+      "meaning": "포옹 (명사)",
+      "example": "She gave me a warm hug.",
+      "exampleKo": "그녀는 저를 따뜻하게 안아 줬어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "lose": [
+    {
+      "meaning": "경기에서 지다 (동사)",
+      "example": "Our team lost the game.",
+      "exampleKo": "우리 팀은 경기에서 졌어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "감량하다 (lose weight)",
+      "example": "I'm trying to lose weight.",
+      "exampleKo": "체중을 줄이려고 노력하고 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "lower": [
+    {
+      "meaning": "더 낮은 (형용사)",
+      "example": "The lower shelf is easier to reach.",
+      "exampleKo": "아래쪽 선반은 손이 더 쉽게 닿아요.",
+      "exampleReviewed": true
+    }
+  ],
+  "pay": [
+    {
+      "meaning": "주의를 기울이다 (pay attention)",
+      "example": "Please pay attention to the instructions.",
+      "exampleKo": "안내 사항을 주의 깊게 들어 주세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "post": [
+    {
+      "meaning": "게시물 (명사)",
+      "example": "I read your latest post.",
+      "exampleKo": "네가 올린 최신 게시물을 읽었어.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "우편으로 보내다 (동사, 주로 영국식)",
+      "example": "I'll post the letter tomorrow.",
+      "exampleKo": "내일 편지를 부칠게요.",
+      "exampleReviewed": true
+    }
+  ],
+  "put": [
+    {
+      "meaning": "말로 표현하다 (동사)",
+      "example": "I don't know how to put it into words.",
+      "exampleKo": "그걸 어떻게 말로 표현해야 할지 모르겠어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "입다, 착용하다 (put on)",
+      "example": "Put on your coat before you go out.",
+      "exampleKo": "외출하기 전에 코트를 입으세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "set": [
+    {
+      "meaning": "정하다 (동사)",
+      "example": "Let's set a date for the meeting.",
+      "exampleKo": "회의 날짜를 정해요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "한 세트, 한 벌 (명사)",
+      "example": "I bought a set of kitchen knives.",
+      "exampleKo": "주방용 칼 한 세트를 샀어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "shop": [
+    {
+      "meaning": "가게, 상점 (명사)",
+      "example": "There's a small shop near my house.",
+      "exampleKo": "집 근처에 작은 가게가 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "sound": [
+    {
+      "meaning": "소리 (명사)",
+      "example": "I heard the sound of rain.",
+      "exampleKo": "빗소리가 들렸어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "~처럼 들리다 (sound + 형용사)",
+      "example": "That sounds exciting.",
+      "exampleKo": "재미있을 것 같아요.",
+      "exampleReviewed": true
+    }
+  ],
+  "speak": [
+    {
+      "meaning": "~와 이야기하다 (speak to/with)",
+      "example": "May I speak to the manager?",
+      "exampleKo": "관리자와 이야기할 수 있을까요?",
+      "exampleReviewed": true
+    }
+  ],
+  "split": [
+    {
+      "meaning": "쪼개다, 갈라지다 (동사)",
+      "example": "The wood split in two.",
+      "exampleKo": "나무가 두 조각으로 갈라졌어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "stay": [
+    {
+      "meaning": "상태를 유지하다 (동사)",
+      "example": "Stay calm and take your time.",
+      "exampleKo": "침착하게 천천히 하세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "tell": [
+    {
+      "meaning": "구별하다, 알아차리다 (동사)",
+      "example": "I can't tell the difference between the two.",
+      "exampleKo": "둘의 차이를 구별할 수 없어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "~하라고 말하다 (tell someone to do)",
+      "example": "She told me to wait outside.",
+      "exampleKo": "그녀는 저에게 밖에서 기다리라고 했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "treat": [
+    {
+      "meaning": "대하다, 취급하다 (동사)",
+      "example": "We should treat everyone with respect.",
+      "exampleKo": "우리는 모든 사람을 존중하며 대해야 해요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "치료하다 (동사)",
+      "example": "The doctor treated his injury.",
+      "exampleKo": "의사가 그의 부상을 치료했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "type": [
+    {
+      "meaning": "유형, 종류 (명사)",
+      "example": "What type of music do you like?",
+      "exampleKo": "어떤 종류의 음악을 좋아하세요?",
+      "exampleReviewed": true
+    }
+  ],
+  "wake": [
+    {
+      "meaning": "깨우다 (wake someone up)",
+      "example": "Could you wake me up at seven?",
+      "exampleKo": "7시에 저를 깨워 주시겠어요?",
+      "exampleReviewed": true
+    }
+  ],
+  "watch": [
+    {
+      "meaning": "손목시계 (명사)",
+      "example": "I looked at my watch.",
+      "exampleKo": "손목시계를 봤어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "조심하다 (watch out)",
+      "example": "Watch out for the wet floor.",
+      "exampleKo": "젖은 바닥을 조심하세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "steam": [
+    {
+      "meaning": "증기, 김 (명사)",
+      "example": "Steam rose from the cup.",
+      "exampleKo": "컵에서 김이 올라왔어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "broken": [
+    {
+      "meaning": "깨진, 부서진 (형용사)",
+      "example": "Be careful around the broken glass.",
+      "exampleKo": "깨진 유리 조각을 조심하세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "enough": [
+    {
+      "meaning": "충분히 (부사: 형용사 뒤)",
+      "example": "Is the room warm enough?",
+      "exampleKo": "방이 충분히 따뜻한가요?",
+      "exampleReviewed": true
+    }
+  ],
+  "fine": [
+    {
+      "meaning": "미세한, 고운 (형용사)",
+      "example": "The beach is covered with fine sand.",
+      "exampleKo": "해변은 고운 모래로 덮여 있어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "벌금 (명사)",
+      "example": "He had to pay a parking fine.",
+      "exampleKo": "그는 주차 위반 벌금을 내야 했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "poor": [
+    {
+      "meaning": "가난한 (형용사)",
+      "example": "The charity helps poor families.",
+      "exampleKo": "그 자선단체는 형편이 어려운 가정들을 도와요.",
+      "exampleReviewed": true
+    }
+  ],
+  "single": [
+    {
+      "meaning": "미혼인, 연인이 없는 (형용사)",
+      "example": "I'm single at the moment.",
+      "exampleKo": "저는 지금 만나는 사람이 없어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "stuck": [
+    {
+      "meaning": "문제를 풀지 못하는, 막힌 (형용사)",
+      "example": "I'm stuck on this question.",
+      "exampleKo": "이 문제에서 막혔어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
   const words = window.WORDS;
   if (!Array.isArray(words)) throw Error("JINI vocabulary not loaded");
   const known = new Set(words.map(entry => entry.word.trim().toLowerCase()));
@@ -254,7 +594,7 @@
     if (!["초등", "중등", "고등"].includes(level) || !["noun", "verb", "adjective", "adverb"].includes(partOfSpeech)) throw Error("Invalid word category: " + word);
     if (known.has(word.toLowerCase())) throw Error("Duplicate English vocabulary: " + word);
     known.add(word.toLowerCase());
-    additions.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: audit23Senses[word] || []});
+    additions.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: [...(audit23Senses[word] || []), ...(audit24Senses[word] || [])]});
   });
   if (additions.length !== 100) throw Error("Expected 100 new vocabulary words");
   words.push(...additions);

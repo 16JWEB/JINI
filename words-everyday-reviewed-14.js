@@ -2,26 +2,26 @@
 (function () {
   "use strict";
   const rows = String.raw`중등|noun|access|ˈækses|접근, 이용 권한|Guests have free access to the hotel gym.|투숙객은 호텔 헬스장을 무료로 이용할 수 있어요.
-초등|noun|attraction|əˈtrækʃən|관광 명소, 매력|The castle is one of the city's most popular attractions.|그 성은 도시에서 가장 인기 있는 관광 명소 중 하나예요.
+초등|noun|attraction|əˈtrækʃən|관광 명소; 매력, 끌림|The castle is one of the city's most popular attractions.|그 성은 도시에서 가장 인기 있는 관광 명소 중 하나예요.
 중등|noun|boundary|ˈbaʊndəri|경계, 한계|We agreed on a clear boundary between work and personal time.|우리는 업무 시간과 개인 시간의 경계를 분명히 하기로 했어요.
-초등|noun|celebration|ˌseləˈbreɪʃən|축하 행사|We had a small celebration after finishing the project.|프로젝트를 마친 뒤 작은 축하 자리를 가졌어요.
+초등|noun|celebration|ˌseləˈbreɪʃən|축하, 기념 행사|We had a small celebration after finishing the project.|프로젝트를 마친 뒤 작은 축하 자리를 가졌어요.
 중등|noun|content|ˈkɑːntent|콘텐츠, 내용|This website has useful content for English learners.|이 웹사이트에는 영어 학습자에게 유용한 콘텐츠가 있어요.
 중등|noun|convenience|kənˈviːniəns|편리함|I chose this location for its convenience.|편리해서 이 위치를 선택했어요.
 중등|noun|equipment|ɪˈkwɪpmənt|장비|Please check the equipment before the training session.|교육을 시작하기 전에 장비를 확인해 주세요.
 중등|noun|facility|fəˈsɪləti|시설|The new apartment complex has a fitness facility.|새 아파트 단지에는 운동 시설이 있어요.
-초등|noun|household|ˈhaʊshoʊld|가정, 가구|Our household uses more electricity in the summer.|우리 집은 여름에 전기를 더 많이 사용해요.
+초등|noun|household|ˈhaʊshoʊld|가구, 한집에 사는 사람들 (명사)|Our household uses more electricity in the summer.|우리 집은 여름에 전기를 더 많이 사용해요.
 중등|noun|humidity|hjuːˈmɪdəti|습도|The humidity is high today, so the laundry is drying slowly.|오늘은 습도가 높아서 빨래가 잘 마르지 않아요.
-초등|noun|image|ˈɪmɪdʒ|이미지, 사진|I saved the image to use as my desktop background.|컴퓨터 배경화면으로 쓰려고 그 이미지를 저장했어요.
+초등|noun|image|ˈɪmɪdʒ|이미지, 그림, 사진; 인상, 이미지|I saved the image to use as my desktop background.|컴퓨터 배경화면으로 쓰려고 그 이미지를 저장했어요.
 중등|noun|income|ˈɪnkʌm|소득, 수입|I set aside part of my monthly income for savings.|매달 소득의 일부를 저축해요.
 중등|noun|interaction|ˌɪntərˈækʃən|상호작용, 교류|Regular interaction with native speakers helps me practice English.|원어민과 꾸준히 대화하는 것이 영어 연습에 도움이 돼요.
-초등|noun|introduction|ˌɪntrəˈdʌkʃən|소개, 도입|The meeting began with a short introduction.|회의는 간단한 소개로 시작했어요.
+초등|noun|introduction|ˌɪntrəˈdʌkʃən|소개, 도입; 서론|The meeting began with a short introduction.|회의는 간단한 소개로 시작했어요.
 중등|noun|landscape|ˈlændskeɪp|풍경, 경관|The mountain landscape looked beautiful in the morning light.|아침 햇살을 받은 산 풍경이 아름다웠어요.
-초등|noun|pattern|ˈpætərn|패턴, 규칙|I noticed a pattern in the mistakes I keep making.|제가 반복해서 하는 실수에서 일정한 패턴을 발견했어요.
+초등|noun|pattern|ˈpætərn|반복되는 양상, 패턴; 무늬|I noticed a pattern in the mistakes I keep making.|제가 반복해서 하는 실수에서 일정한 패턴을 발견했어요.
 중등|noun|position|pəˈzɪʃən|위치, 자세, 직책|Try changing your sitting position if your back hurts.|허리가 아프면 앉은 자세를 바꿔 보세요.
 중등|noun|possibility|ˌpɑːsəˈbɪləti|가능성|There's a possibility that the train will be delayed.|열차가 지연될 가능성이 있어요.
 중등|noun|protection|prəˈtekʃən|보호|This phone case offers good protection against drops.|이 휴대전화 케이스는 떨어뜨렸을 때 기기를 잘 보호해 줘요.
-초등|noun|savings|ˈseɪvɪŋz|저축한 돈, 저축|I'm putting some of my savings toward a new home.|저축한 돈 일부를 새집 마련에 쓰려고 해요.
-초등|noun|slippers|ˈslɪpərz|실내화, 슬리퍼|Please wear slippers inside the house.|집 안에서는 슬리퍼를 신어 주세요.
+초등|noun|savings|ˈseɪvɪŋz|저축한 돈, 저축액 (복수형); 절약액|I'm putting some of my savings toward a new home.|저축한 돈의 일부를 새집 마련에 쓰려고 해요.
+초등|noun|slippers|ˈslɪpərz|실내화, 슬리퍼 (복수형)|Please wear slippers inside the house.|집 안에서는 슬리퍼를 신어 주세요.
 초등|noun|adapter|əˈdæptər|어댑터, 변환 플러그|I packed an adapter for charging my phone overseas.|해외에서 휴대전화를 충전하려고 어댑터를 챙겼어요.
 초등|noun|mug|mʌɡ|머그컵|I drink tea from my favorite mug every morning.|매일 아침 좋아하는 머그컵으로 차를 마셔요.
 초등|noun|fan|fæn|선풍기, 팬|I turned on the fan because the room was too warm.|방이 너무 더워서 선풍기를 켰어요.
@@ -101,6 +101,56 @@
 초등|adverb|aloud|əˈlaʊd|소리 내어|Try reading the sentence aloud three times.|그 문장을 세 번 소리 내어 읽어 보세요.
 중등|adverb|perhaps|pərˈhæps|아마, 어쩌면|Perhaps we should leave a little earlier.|조금 더 일찍 출발하는 게 좋을지도 몰라요.
 초등|adverb|luckily|ˈlʌkəli|다행히|Luckily, we arrived just before the train left.|다행히 열차가 출발하기 직전에 도착했어요.`;
+  const audit24Senses = {
+  "attraction": [
+    {
+      "meaning": "끌림, 매력 (명사)",
+      "example": "She felt a strong attraction to him.",
+      "exampleKo": "그녀는 그에게 강한 끌림을 느꼈어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "household": [
+    {
+      "meaning": "가정용의 (명사 앞 수식)",
+      "example": "We need some household supplies.",
+      "exampleKo": "생활용품이 좀 필요해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "image": [
+    {
+      "meaning": "인상, 대외 이미지 (명사)",
+      "example": "The company wants to improve its public image.",
+      "exampleKo": "그 회사는 대중에게 비치는 이미지를 개선하고 싶어 해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "introduction": [
+    {
+      "meaning": "서론, 도입부 (명사)",
+      "example": "Read the introduction before the first chapter.",
+      "exampleKo": "첫 장을 읽기 전에 서론을 읽으세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "pattern": [
+    {
+      "meaning": "무늬 (명사)",
+      "example": "I like the floral pattern on this shirt.",
+      "exampleKo": "이 셔츠의 꽃무늬가 마음에 들어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "savings": [
+    {
+      "meaning": "절약액 (명사, 복수형)",
+      "example": "The sale offers big savings on winter clothes.",
+      "exampleKo": "이번 세일에서는 겨울옷을 훨씬 저렴하게 살 수 있어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
   const list = window.WORDS;
   if (!Array.isArray(list)) throw Error("Missing base English vocabulary");
   const known = new Set(list.map(item => String(item.word || "").trim().toLowerCase()));
@@ -113,7 +163,7 @@
     const key = word.toLowerCase();
     if (known.has(key)) throw Error("Duplicate word in essential batch 14: " + word);
     known.add(key);
-    added.push({level,partOfSpeech,word,ipa:"/"+ipa+"/",meaning,example,exampleKo,exampleReviewed:true,otherSenses:[],sourceBatch:14});
+    added.push({level,partOfSpeech,word,ipa:"/"+ipa+"/",meaning,example,exampleKo,exampleReviewed:true,otherSenses:audit24Senses[word] || [],sourceBatch:14});
   });
   if (added.length !== 100) throw Error("Expected 100 new essential words");
   list.push(...added);
