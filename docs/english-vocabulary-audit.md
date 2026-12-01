@@ -282,3 +282,12 @@
 - content-curated 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 365~414 (tournament부터), 전체 1601~1650.
+
+## 33/65 — 중등 365~414 (전체 1601~1650) — 2026-12-01
+
+- 검토: tournament, traffic jam, translation, youth center, guesthouse, landmark, ask, begin, believe, bring, build, carry, choose, climb, decide, draw, drive, enjoy, explain, feel, finish, follow, forget, grow, hope, invite, join, keep, leave, meet, move, need, order, pass, practice, remember, send, show, spend, start, teach, travel, try, understand, visit, wait, wear, win, wish, borrow.
+- 50개 개별 검수 예문 원본 반영. 기존 학습용 예문 중 23개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 53개 추가, 기존 주 의미와 중복된 추가 용법 2개 정리. 불규칙 동사 변화, forget/remember/try의 동명사·to부정사 차이, ask/explain/keep/borrow 등 필수 구문 보완. 기존 grow 재배 및 order 순서 예문 유지.
+- content-curated의 명사 6개 및 words.js의 동사 44개 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 415~464 (return부터), 전체 1651~1700.

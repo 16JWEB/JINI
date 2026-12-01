@@ -6557,5 +6557,715 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit33Middle = {
+  "tournament": {
+    "meaning": "경기 대회, 토너먼트 (여러 경기로 우승자를 가리는 대회)",
+    "example": "Our team reached the final round of the basketball tournament.",
+    "exampleKo": "우리 팀은 농구 대회 결승 라운드에 진출했어요.",
+    "exampleReviewed": true
+  },
+  "traffic jam": {
+    "meaning": "교통 체증, 차량 정체",
+    "example": "We missed the beginning of the movie because of a traffic jam.",
+    "exampleKo": "차가 막혀서 영화의 처음 부분을 놓쳤어요.",
+    "exampleReviewed": true
+  },
+  "translation": {
+    "meaning": "번역, 번역문",
+    "example": "The Korean translation helped me understand the poem.",
+    "exampleKo": "한국어 번역문 덕분에 그 시를 이해할 수 있었어요.",
+    "exampleReviewed": true
+  },
+  "youth center": {
+    "meaning": "청소년 활동·문화 센터",
+    "example": "The youth center runs art workshops after school.",
+    "exampleKo": "청소년 센터에서는 방과 후 미술 수업을 운영해요.",
+    "exampleReviewed": true
+  },
+  "guesthouse": {
+    "meaning": "게스트하우스, 소규모 숙박 시설",
+    "example": "We stayed at a small guesthouse near the train station.",
+    "exampleKo": "기차역 근처의 작은 게스트하우스에 묵었어요.",
+    "exampleReviewed": true
+  },
+  "landmark": {
+    "meaning": "랜드마크, 눈에 띄는 지형물·건축물; 중요한 이정표",
+    "example": "The old clock tower is a famous landmark in our town.",
+    "exampleKo": "오래된 시계탑은 우리 마을을 대표하는 유명한 건축물이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "중요한 이정표 (비유적 명사)",
+        "example": "The discovery was a landmark in medical research.",
+        "exampleKo": "그 발견은 의학 연구의 중요한 이정표였습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ask": {
+    "meaning": "묻다, 질문하다; 부탁하다, 요청하다",
+    "example": "Before we left, I asked the guide where the mountain trail began.",
+    "exampleKo": "출발하기 전에 안내원에게 등산로가 어디서 시작하는지 물었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "부탁하다 (ask someone to do)",
+        "example": "Could you ask him to call me back?",
+        "exampleKo": "그에게 제게 다시 전화해 달라고 부탁해 주시겠어요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 요청하다 (ask for)",
+        "example": "Don't be afraid to ask for help.",
+        "exampleKo": "도움을 요청하는 것을 두려워하지 마세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "begin": {
+    "meaning": "시작하다, 시작되다 (begin–began–begun)",
+    "example": "The movie will begin as soon as everyone finds a seat.",
+    "exampleKo": "모두 자리를 찾으면 영화가 시작됩니다.",
+    "exampleReviewed": true
+  },
+  "believe": {
+    "meaning": "믿다, 사실이라고 생각하다; 신뢰하다 (believe in)",
+    "example": "I believe her story because she showed us the photograph she took.",
+    "exampleKo": "그녀가 직접 찍은 사진을 보여 주어서 그 이야기를 믿습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "존재나 능력을 믿다 (believe in)",
+        "example": "I believe in your ability to succeed.",
+        "exampleKo": "저는 당신이 성공할 수 있다고 믿습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bring": {
+    "meaning": "가져오다, 데려오다 (bring–brought–brought)",
+    "example": "Please bring your library card so you can borrow the book today.",
+    "exampleKo": "오늘 책을 빌릴 수 있도록 도서관 카드를 가져오세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "데려오다",
+        "example": "Feel free to bring a friend to the party.",
+        "exampleKo": "파티에 친구를 데려와도 괜찮습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "build": {
+    "meaning": "짓다, 만들다; 쌓다, 발전시키다 (build–built–built)",
+    "example": "The volunteers will build a ramp so everyone can enter the garden.",
+    "exampleKo": "누구나 정원에 들어올 수 있도록 자원봉사자들이 경사로를 만들 예정입니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "쌓다, 기르다",
+        "example": "Regular practice helps build confidence.",
+        "exampleKo": "꾸준한 연습은 자신감을 기르는 데 도움이 됩니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "carry": {
+    "meaning": "나르다, 들고 다니다; (상품을) 취급하다",
+    "example": "He carried the groceries upstairs while his sister opened the door.",
+    "exampleKo": "그의 여동생이 문을 열어 주는 동안 그는 장 본 물건을 위층으로 옮겼습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "들고 다니다",
+        "example": "I always carry a water bottle in my bag.",
+        "exampleKo": "저는 항상 가방에 물병을 가지고 다닙니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "상품을 취급하다",
+        "example": "Does this store carry men's shoes?",
+        "exampleKo": "이 가게에서 남성용 신발도 판매하나요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "choose": {
+    "meaning": "선택하다, 고르다 (choose–chose–chosen)",
+    "example": "You can choose either the blue folder or the green one for your report.",
+    "exampleKo": "보고서를 넣을 파란색 폴더와 초록색 폴더 중 하나를 고르면 됩니다.",
+    "exampleReviewed": true
+  },
+  "climb": {
+    "meaning": "오르다, 기어오르다; 상승하다 (b는 묵음)",
+    "example": "We climbed the steps slowly and stopped to admire the view.",
+    "exampleKo": "우리는 천천히 계단을 올라가다가 멈춰 서서 경치를 감상했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상승하다",
+        "example": "Temperatures climbed throughout the afternoon.",
+        "exampleKo": "오후 내내 기온이 올랐습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "decide": {
+    "meaning": "결정하다, 결심하다 (decide to do)",
+    "example": "After comparing both routes, we decided to take the train.",
+    "exampleKo": "두 경로를 비교한 뒤 기차를 타기로 결정했습니다.",
+    "exampleReviewed": true
+  },
+  "draw": {
+    "meaning": "그리다; 끌어당기다; 이끌어 내다 (draw–drew–drawn)",
+    "example": "She drew a map to show me how to get to her house.",
+    "exampleKo": "그녀는 집에 가는 길을 알려 주려고 지도를 그려 주었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "끌다, 유도하다",
+        "example": "The exhibition drew a large crowd.",
+        "exampleKo": "그 전시회에 많은 관람객이 몰렸습니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "결론을 내리다 (draw a conclusion)",
+        "example": "We need more evidence before we draw a conclusion.",
+        "exampleKo": "결론을 내리기 전에 증거가 더 필요합니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "drive": {
+    "meaning": "운전하다; 차로 데려다주다; 몰아가다 (drive–drove–driven)",
+    "example": "My aunt drives carefully when the road is wet or icy.",
+    "exampleKo": "이모는 도로가 젖거나 얼었을 때 조심해서 운전합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "차로 데려다주다",
+        "example": "Can you drive me to the airport?",
+        "exampleKo": "공항까지 차로 데려다주실 수 있나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~한 상태로 몰아가다",
+        "example": "The constant noise is driving me crazy.",
+        "exampleKo": "계속되는 소음 때문에 미칠 것 같습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enjoy": {
+    "meaning": "즐기다, 즐겁게 시간을 보내다 (enjoy + 명사/동명사)",
+    "example": "We enjoyed singing along with the musicians at the concert.",
+    "exampleKo": "공연에서 음악가들과 함께 노래를 따라 부르며 즐거운 시간을 보냈습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "즐거운 시간을 보내다 (enjoy oneself)",
+        "example": "We really enjoyed ourselves at the party.",
+        "exampleKo": "파티에서 정말 즐거운 시간을 보냈습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "explain": {
+    "meaning": "설명하다 (explain something to someone)",
+    "example": "Could you explain why the plants need sunlight to grow?",
+    "exampleKo": "식물이 자라는 데 햇빛이 필요한 이유를 설명해 주시겠어요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 설명하다 (explain something to someone)",
+        "example": "Could you explain this rule to me?",
+        "exampleKo": "이 규칙을 저에게 설명해 주시겠어요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "feel": {
+    "meaning": "느끼다; ~한 기분이 들다; 만져 보다 (feel–felt–felt)",
+    "example": "I feel more confident speaking English after practicing with my partner.",
+    "exampleKo": "짝과 연습한 뒤 영어로 말하는 데 자신감이 더 생겼습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "촉감이 ~하다 (feel + 형용사)",
+        "example": "This blanket feels soft.",
+        "exampleKo": "이 담요는 촉감이 부드럽습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "finish": {
+    "meaning": "끝내다, 마치다 (finish + 명사/동명사)",
+    "example": "She finished her science report early and helped her partner check his.",
+    "exampleKo": "그녀는 과학 보고서를 일찍 끝내고 짝이 쓴 보고서를 검토하는 것을 도왔습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것을 끝내다 (finish doing)",
+        "example": "Have you finished reading the book?",
+        "exampleKo": "그 책을 다 읽으셨나요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "follow": {
+    "meaning": "따라가다; 따르다, 준수하다; 이해하다",
+    "example": "Follow the blue signs through the station to find the exit nearest the museum.",
+    "exampleKo": "역 안의 파란 표지판을 따라가면 박물관에서 가장 가까운 출구를 찾을 수 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "규칙이나 지시를 따르다",
+        "example": "Please follow the instructions carefully.",
+        "exampleKo": "지시 사항을 잘 따라 주세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "말이나 설명을 이해하다",
+        "example": "Sorry, I couldn't follow your explanation.",
+        "exampleKo": "죄송하지만 설명을 이해하지 못했습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "forget": {
+    "meaning": "잊다, 깜빡하다 (forget–forgot–forgotten)",
+    "example": "Don't forget to return the keys to the front desk before you leave.",
+    "exampleKo": "떠나기 전에 열쇠를 프런트 데스크에 반납하는 것을 잊지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "과거에 한 일을 잊다 (forget doing)",
+        "example": "I'll never forget meeting you for the first time.",
+        "exampleKo": "당신을 처음 만난 일을 절대 잊지 못할 겁니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "grow": {
+    "meaning": "자라다, 기르다; 점차 ~해지다 (grow–grew–grown)",
+    "example": "The young trees grew quickly after the community planted them by the river.",
+    "exampleKo": "주민들이 강가에 심은 어린 나무들은 빠르게 자랐습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "점차 ~해지다",
+        "example": "She grew tired of waiting.",
+        "exampleKo": "그녀는 기다리는 데 점점 지쳤습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "hope": {
+    "meaning": "바라다, 희망하다 (hope to do / hope that)",
+    "example": "We hope the rain stops before the outdoor concert begins.",
+    "exampleKo": "야외 음악회가 시작하기 전에 비가 그치기를 바랍니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하기를 바라다 (hope to do)",
+        "example": "I hope to see you again soon.",
+        "exampleKo": "곧 다시 뵙기를 바랍니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "invite": {
+    "meaning": "초대하다, 권하다 (invite someone to do)",
+    "example": "They invited their new neighbors to join them for dinner.",
+    "exampleKo": "그들은 새 이웃들을 저녁 식사에 초대했습니다.",
+    "exampleReviewed": true
+  },
+  "join": {
+    "meaning": "가입하다, 참여하다; 합류하다; 연결하다",
+    "example": "Several students joined the cleanup after they saw the littered beach.",
+    "exampleKo": "쓰레기가 널린 해변을 본 학생 몇 명이 정화 활동에 참여했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "합류하다",
+        "example": "Would you like to join us for lunch?",
+        "exampleKo": "저희와 함께 점심을 드시겠어요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "연결하다",
+        "example": "This bridge joins the two islands.",
+        "exampleKo": "이 다리는 두 섬을 연결합니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "keep": {
+    "meaning": "유지하다, 보관하다; 계속하다 (keep–kept–kept)",
+    "example": "Keep your ticket until the end of the trip in case an inspector asks.",
+    "exampleKo": "검표원이 확인할 수도 있으니 여행이 끝날 때까지 표를 가지고 계세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "계속하다 (keep doing)",
+        "example": "Keep practicing until you feel comfortable.",
+        "exampleKo": "익숙해질 때까지 계속 연습하세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "상태를 유지하다 (keep + 목적어 + 형용사)",
+        "example": "Please keep the door closed.",
+        "exampleKo": "문을 닫아 두세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "leave": {
+    "meaning": "떠나다, 출발하다; 남겨 두다, 두고 오다 (leave–left–left)",
+    "example": "We left the campsite cleaner than we found it.",
+    "exampleKo": "우리는 캠핑장을 처음 도착했을 때보다 더 깨끗하게 해 놓고 떠났습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "두고 오다",
+        "example": "I left my phone at home.",
+        "exampleKo": "휴대전화를 집에 두고 왔습니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "남겨 두다",
+        "example": "Leave some space for your notes.",
+        "exampleKo": "메모할 공간을 조금 남겨 두세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "meet": {
+    "meaning": "만나다; 충족하다 (meet–met–met)",
+    "example": "Let's meet beside the information desk at half past two.",
+    "exampleKo": "두 시 반에 안내 데스크 옆에서 만납시다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "충족하다",
+        "example": "This product meets all our requirements.",
+        "exampleKo": "이 제품은 우리의 모든 요구 사항을 충족합니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "기한을 지키다 (meet a deadline)",
+        "example": "We worked hard to meet the deadline.",
+        "exampleKo": "마감 기한을 지키기 위해 열심히 일했습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "move": {
+    "meaning": "움직이다, 옮기다, 이사하다; 감동시키다",
+    "example": "The family moved closer to the school so the children could walk.",
+    "exampleKo": "아이들이 걸어 다닐 수 있도록 가족은 학교 가까이로 이사했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "감동시키다",
+        "example": "Her speech moved the audience.",
+        "exampleKo": "그녀의 연설은 청중에게 감동을 주었습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "need": {
+    "meaning": "필요로 하다; ~할 필요가 있다 (need to do)",
+    "example": "You need a helmet and a light to ride safely after sunset.",
+    "exampleKo": "해가 진 뒤 안전하게 자전거를 타려면 헬멧과 자전거 조명이 필요합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 필요가 있다 (need to do)",
+        "example": "You need to charge your phone.",
+        "exampleKo": "휴대전화를 충전해야 합니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "order": {
+    "meaning": "주문하다; 명령하다 (동사); 주문, 순서, 질서 (명사)",
+    "example": "We ordered vegetable soup to warm up after our walk in the cold.",
+    "exampleKo": "추운 날씨에 산책을 한 뒤 몸을 녹이려고 채소 수프를 주문했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "명령하다",
+        "example": "The officer ordered everyone to leave the building.",
+        "exampleKo": "경찰관은 모두에게 건물 밖으로 나가라고 명령했습니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "주문 (명사)",
+        "example": "Is my order ready?",
+        "exampleKo": "제 주문이 준비되었나요?",
+        "exampleReviewed": true
+      }
+    ],
+    "removeSenses": [
+      "We ordered soup and salad for lunch."
+    ]
+  },
+  "pass": {
+    "meaning": "지나가다, 통과하다; 합격하다; 건네다; (시간이) 흐르다",
+    "example": "The hikers passed a small waterfall before reaching the campsite.",
+    "exampleKo": "등산객들은 캠핑장에 도착하기 전에 작은 폭포를 지나갔습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "합격하다",
+        "example": "She passed her driving test.",
+        "exampleKo": "그녀는 운전면허 시험에 합격했습니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "건네다",
+        "example": "Could you pass me the salt?",
+        "exampleKo": "소금을 좀 건네주시겠어요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "시간이 흐르다",
+        "example": "Two hours passed quickly.",
+        "exampleKo": "두 시간이 빠르게 흘렀습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "practice": {
+    "meaning": "연습하다 (동사, 미국식; 영국식 practise); 연습, 관행 (명사)",
+    "example": "Our choir practices twice a week before the spring concert.",
+    "exampleKo": "우리 합창단은 봄 음악회를 앞두고 일주일에 두 번 연습합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연습 (명사)",
+        "example": "It takes practice to speak fluently.",
+        "exampleKo": "유창하게 말하려면 연습이 필요합니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~하는 연습을 하다 (practice doing)",
+        "example": "I practice speaking English every day.",
+        "exampleKo": "저는 매일 영어로 말하는 연습을 합니다.",
+        "exampleReviewed": true
+      }
+    ],
+    "removeSenses": [
+      "He practices the guitar every afternoon."
+    ]
+  },
+  "remember": {
+    "meaning": "기억하다, 잊지 않고 ~하다",
+    "example": "I remember visiting this museum with my grandmother when I was little.",
+    "exampleKo": "어렸을 때 할머니와 이 박물관을 방문했던 기억이 납니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잊지 않고 ~하다 (remember to do)",
+        "example": "Remember to lock the door before you leave.",
+        "exampleKo": "나가기 전에 잊지 말고 문을 잠그세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "send": {
+    "meaning": "보내다 (send–sent–sent)",
+    "example": "Please send me the address so I can find the meeting place.",
+    "exampleKo": "모임 장소를 찾을 수 있도록 주소를 보내 주세요.",
+    "exampleReviewed": true
+  },
+  "show": {
+    "meaning": "보여 주다, 나타내다 (show–showed–shown)",
+    "example": "The guide showed us a photograph of the village before the bridge was built.",
+    "exampleKo": "안내자는 다리가 놓이기 전 마을 사진을 보여 주었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "나타내다",
+        "example": "The survey shows that most students prefer online classes.",
+        "exampleKo": "설문 조사는 대부분의 학생이 온라인 수업을 선호한다는 것을 보여 줍니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "공연, 방송 (명사)",
+        "example": "We watched a comedy show last night.",
+        "exampleKo": "어젯밤에 코미디 프로그램을 봤습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "spend": {
+    "meaning": "(돈을) 쓰다, (시간을) 보내다 (spend–spent–spent)",
+    "example": "We spent the afternoon making signs for the neighborhood cleanup.",
+    "exampleKo": "우리는 오후 내내 동네 환경 정화 활동에 쓸 안내판을 만들었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "돈을 쓰다 (spend money on)",
+        "example": "I spend most of my money on food and rent.",
+        "exampleKo": "저는 대부분의 돈을 식비와 집세에 씁니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "start": {
+    "meaning": "시작하다, 출발하다; (기계 등을) 작동시키다",
+    "example": "The runners started slowly and saved their energy for the final lap.",
+    "exampleKo": "선수들은 천천히 출발해 마지막 바퀴를 돌 때 쓸 힘을 아껴 두었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "작동시키다",
+        "example": "The car won't start.",
+        "exampleKo": "자동차 시동이 걸리지 않습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "teach": {
+    "meaning": "가르치다 (teach–taught–taught)",
+    "example": "My grandfather taught me to recognize birds by their songs.",
+    "exampleKo": "할아버지는 새의 울음소리를 듣고 어떤 새인지 알아보는 법을 가르쳐 주셨습니다.",
+    "exampleReviewed": true
+  },
+  "travel": {
+    "meaning": "여행하다, 이동하다; (빛·소리 등이) 전달되다",
+    "example": "They traveled by train so they could enjoy the scenery along the coast.",
+    "exampleKo": "해안 풍경을 즐기려고 기차를 타고 여행했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전달되다, 이동하다",
+        "example": "Sound travels through water.",
+        "exampleKo": "소리는 물을 통해 전달됩니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "try": {
+    "meaning": "시도하다, 노력하다; 시험 삼아 해 보다",
+    "example": "If the soup is too spicy, try adding a little yogurt.",
+    "exampleKo": "수프가 너무 매우면 요구르트를 조금 넣어 보세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하려고 노력하다 (try to do)",
+        "example": "I tried to open the window, but it was stuck.",
+        "exampleKo": "창문을 열려고 했지만 꼼짝하지 않았습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "understand": {
+    "meaning": "이해하다, 알아듣다 (understand–understood–understood)",
+    "example": "The diagram made it easier to understand how the water cycle works.",
+    "exampleKo": "도표 덕분에 물의 순환이 어떻게 이루어지는지 이해하기 쉬웠습니다.",
+    "exampleReviewed": true
+  },
+  "visit": {
+    "meaning": "방문하다, 찾아가다 (동사); 방문 (명사)",
+    "example": "We visited the history museum to learn about the town's first settlers.",
+    "exampleKo": "마을의 초기 정착민에 대해 배우려고 역사 박물관을 방문했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방문 (명사)",
+        "example": "Thank you for your visit.",
+        "exampleKo": "방문해 주셔서 감사합니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "wait": {
+    "meaning": "기다리다 (wait for + 대상)",
+    "example": "We waited under the station's covered entrance until the rain eased.",
+    "exampleKo": "비가 잦아들 때까지 역 입구의 지붕 아래에서 기다렸습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 기다리다 (wait for)",
+        "example": "I'm waiting for the bus.",
+        "exampleKo": "버스를 기다리고 있습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "wear": {
+    "meaning": "입다, 착용하다; 닳게 하다 (wear–wore–worn)",
+    "example": "Wear comfortable shoes because the museum tour lasts two hours.",
+    "exampleKo": "박물관 관람이 두 시간 동안 이어지니 편한 신발을 신으세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "닳다 (wear out)",
+        "example": "These shoes have worn out.",
+        "exampleKo": "이 신발은 다 닳았습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "win": {
+    "meaning": "이기다, 우승하다; 상 등을 얻다 (win–won–won)",
+    "example": "Our class won the garden contest because every student helped.",
+    "exampleKo": "학생 모두가 힘을 보태 우리 반이 정원 대회에서 우승했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상이나 보상을 얻다",
+        "example": "She won a scholarship to study abroad.",
+        "exampleKo": "그녀는 해외 유학 장학금을 받았습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "wish": {
+    "meaning": "바라다, 소원하다; 행운 등을 빌다",
+    "example": "I wish you good luck in the spelling contest tomorrow.",
+    "exampleKo": "내일 철자 대회에서 행운을 빌어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "현실과 다른 상황을 바라다 (wish + 과거형)",
+        "example": "I wish I had more free time.",
+        "exampleKo": "자유 시간이 더 많으면 좋겠습니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "행운을 빌다 (wish someone luck)",
+        "example": "Wish me luck on my interview.",
+        "exampleKo": "제 면접이 잘되도록 행운을 빌어 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "borrow": {
+    "meaning": "빌리다 (borrow something from someone; lend는 빌려주다)",
+    "example": "May I borrow your ruler to draw a straight line on my map?",
+    "exampleKo": "지도에 직선을 그리려고 하는데 자를 빌려도 될까요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게서 빌리다 (borrow from)",
+        "example": "I borrowed a book from my friend.",
+        "exampleKo": "친구에게서 책을 빌렸습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit33Middle, item.word)) return;
+    const p = audit33Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.removeSenses) item.otherSenses = item.otherSenses.filter(x => !p.removeSenses.includes(x.example));
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
