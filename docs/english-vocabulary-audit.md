@@ -237,3 +237,12 @@
 - 기존 content-review/part2의 50개 개별 예문을 기준으로 검수하여 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 후 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 115~164 (appointment부터), 전체 1351~1400.
+
+## 28/65 — 중등 115~164 (전체 1351~1400) — 2026-12-01
+
+- 검토: appointment, atmosphere, basket, bicycle, bridge, custom, announcement, apology, application, audience, bell, campus, certificate, club, conclusion, conversation, course, degree, exam, grade, grammar, group, instruction, interview, mark, note, paragraph, presentation, semester, vocabulary, workshop, admission, agenda, algebra, attendance, chapter, comment, coursework, credit, diploma, essay, field trip, final, flashcard, handout, lab, midterm, outline, period, quiz.
+- 원본 50개 개별 예문 저장 및 검수 표시. 기존 학습용 예문 중 17개 문장 또는 번역 개선, 뜻풀이 49개 개선.
+- 실용 다의어·구문 43개 추가. appointment/application/course/degree/grade/note/admission/credit/final/period 등 용법 보완. grammar/attendance/coursework 불가산 용법, instruction 복수형 사용, 미국식·영국식 차이 안내.
+- content-review-part2의 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 후 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 165~214 (staff부터), 전체 1401~1450.

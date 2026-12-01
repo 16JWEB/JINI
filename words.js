@@ -3648,5 +3648,629 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit28Middle = {
+  "appointment": {
+    "meaning": "예약, 약속 (특히 진료·업무 등); 임명",
+    "example": "I have a dentist's appointment tomorrow morning.",
+    "exampleKo": "내일 아침에 치과 진료 예약이 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "임명 (명사)",
+        "example": "Her appointment as director was announced yesterday.",
+        "exampleKo": "그녀의 이사 임명 소식이 어제 발표됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "atmosphere": {
+    "meaning": "분위기; 대기",
+    "example": "The café has a warm and friendly atmosphere.",
+    "exampleKo": "그 카페는 따뜻하고 친근한 분위기예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "대기 (명사)",
+        "example": "The Earth's atmosphere protects us from much of the sun's harmful radiation.",
+        "exampleKo": "지구의 대기는 태양의 유해한 복사 에너지 상당 부분으로부터 우리를 보호해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "basket": {
+    "meaning": "바구니; 농구 골대, 득점",
+    "example": "She carried the groceries home in a large basket.",
+    "exampleKo": "그녀는 큰 바구니에 식료품을 담아 집으로 가져갔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "농구 골대에 공을 넣어 얻는 득점",
+        "example": "She scored a basket just before the game ended.",
+        "exampleKo": "그녀는 경기 종료 직전에 골을 넣었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bicycle": {
+    "meaning": "자전거 (줄여서 bike)",
+    "example": "I ride my bicycle to school when the weather is nice.",
+    "exampleKo": "날씨가 좋으면 자전거를 타고 학교에 가요.",
+    "exampleReviewed": true
+  },
+  "bridge": {
+    "meaning": "다리, 교량; 연결하는 것",
+    "example": "We crossed the bridge to get to the museum.",
+    "exampleKo": "박물관에 가려고 다리를 건넜어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "차이를 좁히다, 연결하다 (동사)",
+        "example": "The program helps bridge the gap between school and work.",
+        "exampleKo": "그 프로그램은 학교 교육과 직장 생활 사이의 격차를 좁히는 데 도움이 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "custom": {
+    "meaning": "관습, 풍습; (형용사) 맞춤 제작의",
+    "example": "Removing your shoes indoors is a common custom in Korea.",
+    "exampleKo": "실내에서 신발을 벗는 것은 한국에서 흔한 관습이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "맞춤 제작의 (형용사)",
+        "example": "We ordered a custom desk for the small room.",
+        "exampleKo": "작은 방에 맞게 책상을 주문 제작했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "announcement": {
+    "meaning": "공지, 발표, 안내 방송",
+    "example": "An announcement at the airport told us that our gate had changed.",
+    "exampleKo": "공항 안내 방송에서 탑승구가 바뀌었다고 알려 줬어요.",
+    "exampleReviewed": true
+  },
+  "apology": {
+    "meaning": "사과, 사죄",
+    "example": "She accepted his apology after they talked.",
+    "exampleKo": "두 사람이 대화한 뒤 그녀는 그의 사과를 받아들였어요.",
+    "exampleReviewed": true
+  },
+  "application": {
+    "meaning": "신청, 지원, 신청서; 응용 프로그램; 적용",
+    "example": "I submitted my application for the summer course.",
+    "exampleKo": "여름 강좌 신청서를 제출했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "응용 프로그램, 앱 (명사)",
+        "example": "This application helps me track my expenses.",
+        "exampleKo": "이 앱은 지출을 기록하는 데 도움이 돼요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "적용, 활용 (명사)",
+        "example": "We discussed the practical applications of this technology.",
+        "exampleKo": "이 기술을 실제로 활용할 방법에 대해 이야기했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "audience": {
+    "meaning": "청중, 관객, 시청자",
+    "example": "The audience applauded at the end of the concert.",
+    "exampleKo": "관객들은 공연이 끝나자 박수를 쳤어요.",
+    "exampleReviewed": true
+  },
+  "bell": {
+    "meaning": "종, 벨, 초인종",
+    "example": "The bell rang just as the lesson ended.",
+    "exampleKo": "수업이 끝나는 순간 종이 울렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "초인종, 벨 (명사)",
+        "example": "Ring the bell when you arrive.",
+        "exampleKo": "도착하면 벨을 눌러 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "campus": {
+    "meaning": "대학 등의 교정, 캠퍼스",
+    "example": "There is a small lake in the middle of the campus.",
+    "exampleKo": "캠퍼스 한가운데 작은 호수가 있어요.",
+    "exampleReviewed": true
+  },
+  "certificate": {
+    "meaning": "증명서, 수료증, 자격증",
+    "example": "You will receive a certificate after completing the course.",
+    "exampleKo": "강좌를 수료하면 수료증을 받게 돼요.",
+    "exampleReviewed": true
+  },
+  "club": {
+    "meaning": "동아리, 클럽, 모임; 곤봉",
+    "example": "She joined the school's photography club.",
+    "exampleKo": "그녀는 학교 사진 동아리에 가입했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "골프채 (golf club)",
+        "example": "He bought a new set of golf clubs.",
+        "exampleKo": "그는 새 골프채 세트를 샀어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conclusion": {
+    "meaning": "결론, 결말",
+    "example": "We reached the same conclusion after examining the evidence.",
+    "exampleKo": "증거를 검토한 뒤 우리는 같은 결론에 도달했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결말, 끝부분 (명사)",
+        "example": "The conclusion of the film was unexpected.",
+        "exampleKo": "영화의 결말은 예상 밖이었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conversation": {
+    "meaning": "대화, 이야기",
+    "example": "I had a short conversation with my new neighbor.",
+    "exampleKo": "새 이웃과 잠깐 이야기를 나눴어요.",
+    "exampleReviewed": true
+  },
+  "course": {
+    "meaning": "강좌, 과정; 경로; 식사의 한 코스",
+    "example": "I'm taking an online course in basic programming.",
+    "exampleKo": "저는 기초 프로그래밍 온라인 강좌를 듣고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "경로, 진행 방향 (명사)",
+        "example": "The storm changed its course overnight.",
+        "exampleKo": "폭풍의 이동 경로가 밤사이에 바뀌었어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "식사의 한 코스 (명사)",
+        "example": "We ordered a three-course meal.",
+        "exampleKo": "우리는 세 가지 코스로 구성된 식사를 주문했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "degree": {
+    "meaning": "학위; 정도; 도 (온도·각도 단위)",
+    "example": "She earned a degree in computer science.",
+    "exampleKo": "그녀는 컴퓨터 과학 학위를 받았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "온도·각도의 단위, 도 (명사)",
+        "example": "It's twenty degrees outside.",
+        "exampleKo": "바깥 기온은 20도예요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "정도 (명사)",
+        "example": "The job requires a high degree of patience.",
+        "exampleKo": "그 일에는 상당한 인내심이 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exam": {
+    "meaning": "시험 (examination의 줄임말)",
+    "example": "I studied for the math exam all weekend.",
+    "exampleKo": "주말 내내 수학 시험공부를 했어요.",
+    "exampleReviewed": true
+  },
+  "grade": {
+    "meaning": "성적, 등급; 학년 (미국식); 채점하다 (동사)",
+    "example": "He received a good grade on his science project.",
+    "exampleKo": "그는 과학 과제에서 좋은 성적을 받았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학년 (명사, 미국식)",
+        "example": "My sister is in the seventh grade.",
+        "exampleKo": "제 여동생은 7학년이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "채점하다 (동사)",
+        "example": "The teacher is grading the exams.",
+        "exampleKo": "선생님은 시험지를 채점하고 계세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "grammar": {
+    "meaning": "문법 (불가산명사)",
+    "example": "This book explains English grammar in simple terms.",
+    "exampleKo": "이 책은 영어 문법을 쉽게 설명해요.",
+    "exampleReviewed": true
+  },
+  "group": {
+    "meaning": "집단, 모둠, 무리 (명사); 분류하다 (동사)",
+    "example": "Our group worked together on the presentation.",
+    "exampleKo": "우리 모둠은 발표를 함께 준비했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "분류하다, 무리 짓다 (동사)",
+        "example": "Group the words by meaning.",
+        "exampleKo": "단어들을 의미에 따라 분류하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "instruction": {
+    "meaning": "지시, 설명 (보통 복수형 instructions); 교육, 지도",
+    "example": "Please follow the instructions on the screen.",
+    "exampleKo": "화면에 나오는 안내를 따라 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "교육, 지도 (명사)",
+        "example": "The course includes instruction in basic photography.",
+        "exampleKo": "그 강좌에는 기초 사진 촬영 교육이 포함돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "interview": {
+    "meaning": "면접, 인터뷰 (명사); 면접하다, 인터뷰하다 (동사)",
+    "example": "I have a job interview on Thursday.",
+    "exampleKo": "목요일에 취업 면접이 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "면접하다, 인터뷰하다 (동사)",
+        "example": "The reporter interviewed the author.",
+        "exampleKo": "기자가 작가를 인터뷰했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "mark": {
+    "meaning": "표시, 흔적; 점수 (주로 영국식); 표시하다, 채점하다 (동사)",
+    "example": "The teacher gave me a high mark for my essay.",
+    "exampleKo": "선생님은 제 글에 높은 점수를 주셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "흔적, 자국 (명사)",
+        "example": "There is a small mark on the table.",
+        "exampleKo": "탁자에 작은 자국이 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "표시하다 (동사)",
+        "example": "Mark the correct answer with a circle.",
+        "exampleKo": "정답에 동그라미를 표시하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "note": {
+    "meaning": "메모, 필기; 음표; 지폐 (주로 영국식); 주목하다 (동사)",
+    "example": "I wrote a note to remind myself to call her.",
+    "exampleKo": "그녀에게 전화하는 걸 잊지 않으려고 메모를 남겼어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "음표, 음 (명사)",
+        "example": "She played the wrong note on the piano.",
+        "exampleKo": "그녀는 피아노에서 음 하나를 잘못 쳤어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "지폐 (명사, 주로 영국식)",
+        "example": "Do you have a ten-pound note?",
+        "exampleKo": "10파운드 지폐가 있나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "주목하다, 유의하다 (동사)",
+        "example": "Please note that the office closes at five.",
+        "exampleKo": "사무실이 5시에 문을 닫는다는 점에 유의해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "paragraph": {
+    "meaning": "문단, 단락",
+    "example": "Write one paragraph about your favorite place.",
+    "exampleKo": "가장 좋아하는 장소에 관해 한 문단을 쓰세요.",
+    "exampleReviewed": true
+  },
+  "presentation": {
+    "meaning": "발표, 프레젠테이션; 제시 방식",
+    "example": "She practiced giving her presentation in front of her family.",
+    "exampleKo": "그녀는 가족 앞에서 발표하는 연습을 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "제시 방식, 차림새 (명사)",
+        "example": "The presentation of the food was beautiful.",
+        "exampleKo": "음식을 담아낸 모습이 아름다웠어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "semester": {
+    "meaning": "학기 (보통 2학기제로 나눈 한 학기)",
+    "example": "We have three major exams this semester.",
+    "exampleKo": "이번 학기에는 주요 시험이 세 번 있어요.",
+    "exampleReviewed": true
+  },
+  "vocabulary": {
+    "meaning": "어휘, 어휘력, 단어 목록",
+    "example": "Reading regularly can help you expand your vocabulary.",
+    "exampleKo": "꾸준히 책을 읽으면 어휘력을 늘리는 데 도움이 돼요.",
+    "exampleReviewed": true
+  },
+  "workshop": {
+    "meaning": "워크숍, 실습 중심 연수·강좌; 작업장",
+    "example": "I attended a workshop on public speaking.",
+    "exampleKo": "대중 앞에서 말하는 법을 배우는 워크숍에 참가했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "작업장 (명사)",
+        "example": "He makes furniture in his workshop.",
+        "exampleKo": "그는 작업장에서 가구를 만들어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "admission": {
+    "meaning": "입장, 입장료; 입학 허가; 인정",
+    "example": "Admission to the museum is free on Sundays.",
+    "exampleKo": "일요일에는 박물관에 무료로 입장할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "입학 허가 (명사)",
+        "example": "She applied for admission to the university.",
+        "exampleKo": "그녀는 그 대학에 입학 지원을 했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "인정 (명사)",
+        "example": "His admission that he was wrong surprised us.",
+        "exampleKo": "그가 자신의 잘못을 인정해서 우리는 놀랐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "agenda": {
+    "meaning": "의제, 회의 안건 목록",
+    "example": "The manager shared the meeting agenda in advance.",
+    "exampleKo": "관리자가 회의 의제를 미리 공유했어요.",
+    "exampleReviewed": true
+  },
+  "algebra": {
+    "example": "We learned how to solve simple equations in algebra class.",
+    "exampleKo": "대수학 수업에서 간단한 방정식을 푸는 법을 배웠어요.",
+    "exampleReviewed": true
+  },
+  "attendance": {
+    "meaning": "출석, 참석 (불가산명사)",
+    "example": "The teacher takes attendance at the beginning of class.",
+    "exampleKo": "선생님은 수업을 시작할 때 출석을 확인하세요.",
+    "exampleReviewed": true
+  },
+  "chapter": {
+    "meaning": "장, 단원; 인생 등의 한 시기",
+    "example": "Please read the next chapter before Monday.",
+    "exampleKo": "월요일 전까지 다음 장을 읽어 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인생 등의 한 시기 (명사)",
+        "example": "Moving abroad marked a new chapter in her life.",
+        "exampleKo": "해외 이주는 그녀의 삶에 새로운 장을 열었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "comment": {
+    "meaning": "의견, 논평, 댓글 (명사); 의견을 말하다 (동사)",
+    "example": "She left a helpful comment on my essay.",
+    "exampleKo": "그녀가 제 에세이에 유용한 의견을 남겼어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "댓글 (명사)",
+        "example": "I left a comment under the video.",
+        "exampleKo": "영상 아래에 댓글을 남겼어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "의견을 말하다 (동사)",
+        "example": "She declined to comment on the decision.",
+        "exampleKo": "그녀는 그 결정에 관해 의견을 밝히지 않았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "coursework": {
+    "meaning": "수업 과제, 학기 중 학업 활동 (불가산명사)",
+    "example": "I spend two hours a day on my coursework.",
+    "exampleKo": "저는 수업 과제에 하루 두 시간을 써요.",
+    "exampleReviewed": true
+  },
+  "credit": {
+    "meaning": "학점; 공로, 인정; 신용, 외상",
+    "example": "You need three more credits to graduate.",
+    "exampleKo": "졸업하려면 3학점이 더 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공로, 인정 (명사)",
+        "example": "Give her credit for all her hard work.",
+        "exampleKo": "그녀가 열심히 노력한 공로를 인정해 주세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "신용, 외상 (명사)",
+        "example": "They bought the furniture on credit.",
+        "exampleKo": "그들은 가구를 외상으로 샀어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "diploma": {
+    "meaning": "졸업장, 과정 수료·자격 증서",
+    "example": "He received his diploma at the graduation ceremony.",
+    "exampleKo": "그는 졸업식에서 졸업장을 받았어요.",
+    "exampleReviewed": true
+  },
+  "essay": {
+    "meaning": "에세이, 짧은 논술문, 수필",
+    "example": "Our teacher asked us to write an essay about friendship.",
+    "exampleKo": "선생님이 우정에 관한 글을 쓰라고 하셨어요.",
+    "exampleReviewed": true
+  },
+  "field trip": {
+    "meaning": "현장 학습, 견학",
+    "example": "Our class went on a field trip to the science museum.",
+    "exampleKo": "우리 반은 과학관으로 현장 학습을 갔어요.",
+    "exampleReviewed": true
+  },
+  "final": {
+    "meaning": "기말시험 (주로 미국식), 결승전 (명사); 마지막의 (형용사)",
+    "example": "I have to study for my history final tonight.",
+    "exampleKo": "오늘 밤에는 역사 기말시험 공부를 해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결승전 (명사)",
+        "example": "Our team reached the final.",
+        "exampleKo": "우리 팀은 결승전에 진출했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "마지막의, 최종적인 (형용사)",
+        "example": "Is that your final decision?",
+        "exampleKo": "그게 최종 결정인가요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "flashcard": {
+    "meaning": "학습용 카드, 암기 카드",
+    "example": "I make flashcards to help me remember new words.",
+    "exampleKo": "새 단어를 쉽게 기억하려고 암기 카드를 만들어요.",
+    "exampleReviewed": true
+  },
+  "handout": {
+    "meaning": "유인물, 배포 자료; 무상 지원",
+    "example": "The teacher gave us a handout before the lecture.",
+    "exampleKo": "선생님이 강의 전에 유인물을 나눠 주셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "무상 지원, 지원금·물품 (명사)",
+        "example": "The charity provides food handouts to people in need.",
+        "exampleKo": "그 자선단체는 도움이 필요한 사람들에게 식량을 무료로 나눠 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "lab": {
+    "meaning": "실험실 (laboratory의 줄임말)",
+    "example": "We tested the water samples in the lab.",
+    "exampleKo": "실험실에서 물 시료를 검사했어요.",
+    "exampleReviewed": true
+  },
+  "midterm": {
+    "meaning": "중간고사 (미국식); 중간 시기의 (형용사)",
+    "example": "The midterm covers the first five chapters.",
+    "exampleKo": "중간고사의 시험 범위는 1장부터 5장까지예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "중간 시기의 (형용사)",
+        "example": "We discussed the results of the midterm review.",
+        "exampleKo": "중간 점검 결과에 대해 이야기했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "outline": {
+    "meaning": "개요, 윤곽 (명사); 개략적으로 설명하다 (동사)",
+    "example": "Make an outline before writing your report.",
+    "exampleKo": "보고서를 쓰기 전에 개요를 작성하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "윤곽 (명사)",
+        "example": "We could see the outline of the mountains.",
+        "exampleKo": "산의 윤곽이 보였어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "개략적으로 설명하다 (동사)",
+        "example": "She outlined the plan at the meeting.",
+        "exampleKo": "그녀는 회의에서 계획을 개략적으로 설명했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "period": {
+    "meaning": "기간; 교시; 마침표 (미국식); 생리 기간",
+    "example": "Math is our first period on Mondays.",
+    "exampleKo": "월요일 1교시는 수학이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기간 (명사)",
+        "example": "The store will be closed for a short period.",
+        "exampleKo": "그 가게는 잠시 문을 닫을 예정이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "마침표 (명사, 미국식)",
+        "example": "Put a period at the end of the sentence.",
+        "exampleKo": "문장 끝에 마침표를 찍으세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "생리 (명사)",
+        "example": "My period started yesterday.",
+        "exampleKo": "어제 생리가 시작됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "quiz": {
+    "meaning": "짧은 시험, 퀴즈 (명사); 질문하여 시험하다 (동사)",
+    "example": "We have a short vocabulary quiz every Friday.",
+    "exampleKo": "금요일마다 짧은 단어 시험이 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "질문하여 지식을 확인하다 (동사)",
+        "example": "Can you quiz me on these words?",
+        "exampleKo": "이 단어들로 저한테 퀴즈를 내 줄래요?",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit28Middle, item.word)) return;
+    const p = audit28Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
