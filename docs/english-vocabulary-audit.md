@@ -291,3 +291,12 @@
 - content-curated의 명사 6개 및 words.js의 동사 44개 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 415~464 (return부터), 전체 1651~1700.
+
+## 34/65 — 중등 415~464 (전체 1651~1700) — 2026-12-01
+
+- 검토: return, share, add, advise, announce, apologize, apply, behave, complain, complete, continue, control, divide, enter, escape, expect, fail, fill, guess, happen, introduce, miss, prepare, promise, reach, receive, refuse, repeat, reply, search, seem, thank, translate, waste, wonder, belong, collect, deliver, handle, lead, print, raise, pack, remind, fold, calculate, celebrate, cancel, decorate, disagree.
+- 50개 개별 검수 예문 원본 반영. 기존 학습용 예문 중 18개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 53개 추가, miss의 주 의미와 중복된 추가 용법 1개 정리(그리워하다 용법 유지). advise/advice, raise/rise, apply for/to, apologize to/for, remind to/of, enter/reach, lead/refuse의 명사·동사 발음 차이 및 cancel 철자 차이 보완.
+- content-curated의 48개 및 words.js의 2개 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 465~514 (download부터), 전체 1701~1750.
