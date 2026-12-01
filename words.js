@@ -60,28 +60,28 @@ leg|leɡ|다리
 car|kɑːr|자동차
 bus|bʌs|버스
 train|treɪn|기차
-bike|baɪk|자전거
+bike|baɪk|자전거 (문맥에 따라 오토바이)
 ball|bɔːl|공
 game|ɡeɪm|게임, 경기
 music|ˈmjuːzɪk|음악
 picture|ˈpɪktʃər|그림, 사진
 toy|tɔɪ|장난감
 box|bɑːks|상자
-bag|bæɡ|가방
-cup|kʌp|컵
-clock|klɑːk|시계
+bag|bæɡ|가방, 봉투
+cup|kʌp|컵, 잔
+clock|klɑːk|시계 (벽시계·탁상시계 등)
 park|pɑːrk|공원
 city|ˈsɪti|도시
 garden|ˈɡɑːrdən|정원
-street|striːt|거리
-aunt|ænt|이모, 고모, 숙모
-uncle|ˈʌŋkəl|삼촌, 외삼촌
+street|striːt|거리, 도로
+aunt|ænt|이모, 고모, 숙모, 외숙모, 큰어머니
+uncle|ˈʌŋkəl|삼촌, 외삼촌, 고모부, 이모부, 큰아버지
 cousin|ˈkʌzən|사촌
 baby|ˈbeɪbi|아기
 child|tʃaɪld|아이
 man|mæn|남자
 woman|ˈwʊmən|여자
-parent|ˈperənt|부모
+parent|ˈperənt|부모 중 한 사람
 son|sʌn|아들
 daughter|ˈdɔːtər|딸
 shirt|ʃɝːt|셔츠
@@ -93,10 +93,10 @@ jacket|ˈdʒækɪt|재킷
 shoe|ʃuː|신발
 sock|sɑːk|양말
 hat|hæt|모자
-cap|kæp|야구 모자
-scarf|skɑːrf|목도리
+cap|kæp|챙이 있는 모자
+scarf|skɑːrf|목도리, 스카프
 glove|ɡlʌv|장갑
-belt|belt|벨트
+belt|belt|벨트, 허리띠
 pocket|ˈpɑːkɪt|주머니
 uniform|ˈjuːnəfɔːrm|교복, 제복
 classroom|ˈklæsruːm|교실
@@ -1272,6 +1272,10 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "Cut the potatoes into pieces of uniform size.": "감자를 일정한 크기로 잘라 주세요.",
+    "Put the cap back on the bottle.": "병뚜껑을 다시 닫으세요.",
+    "I dressed quickly and left for work.": "서둘러 옷을 입고 출근했습니다.",
+    "Add one cup of flour to the bowl.": "그릇에 밀가루 한 컵을 넣으세요.",
     "Apple makes computers and phones.": "애플은 컴퓨터와 휴대전화를 만듭니다.",
     "We booked a table for six.": "여섯 명이 앉을 자리를 예약했습니다.",
     "We clean our classroom after art class.": "미술 수업이 끝나면 교실을 청소합니다.",
@@ -1298,7 +1302,7 @@ widespread|ˈwaɪdspred|널리 퍼진
     "The latest sales figures are encouraging.": "최근 판매 수치는 고무적입니다.",
     "Drivers may pay a fine for parking here.": "이곳에 주차하면 운전자는 벌금을 낼 수 있습니다.",
     "We flew to Chicago last summer.": "지난여름에 비행기를 타고 시카고에 갔습니다.",
-    "The room is ten feet wide.": "그 방의 너비는 10피트입니다.",
+    "The room is ten feet wide.": "그 방의 너비는 10피트입니다(약 3미터).",
     "She studied hard for the exam.": "그녀는 시험을 위해 열심히 공부했습니다.",
     "Mina will head the new project.": "미나가 새 프로젝트를 이끌 예정입니다.",
     "What kind of music do you enjoy?": "어떤 종류의 음악을 즐겨 듣나요?",
@@ -1422,22 +1426,22 @@ hand|She raised her hand to answer the question about the story.|그녀는 이�
 head|Wear a helmet to protect your head when you ride your bike.|자전거를 탈 때 머리를 보호할 수 있도록 헬멧을 쓰세요.
 eye|The doctor checked each eye with a small light during the exam.|진료 중 의사는 작은 조명으로 양쪽 눈을 하나씩 검사했습니다.
 face|He wiped the paint from his face before taking the class photo.|그는 학급 사진을 찍기 전에 얼굴에 묻은 페인트를 닦았습니다.
-foot|I stepped on a sharp shell, so my foot hurt for the rest of the walk.|날카로운 조개껍데기를 밟아서 남은 산책 동안 발이 아팠습니다.
-mouth|Cover your mouth when you cough, and wash your hands afterward.|기침할 때는 입을 가리고 나중에 손을 씻으세요.
-leg|She stretched her leg gently after the soccer game.|그녀는 축구 경기 후 다리를 부드럽게 스트레칭했습니다.
-car|We packed the car the night before our trip to avoid a morning rush.|아침에 서두르지 않도록 여행 전날 밤 차에 짐을 실었습니다.
-bus|The bus was late, so the students waited together under the shelter.|버스가 늦게 와서 학생들은 정류장 지붕 아래서 함께 기다렸습니다.
-train|We took the train because it was faster than driving through traffic.|교통 체증 속에서 운전하는 것보다 빨라서 기차를 탔습니다.
-bike|I put a light on my bike so drivers can see me after dark.|어두워진 뒤 운전자들이 볼 수 있도록 자전거에 등을 달았습니다.
-ball|The ball bounced over the fence, and Maya asked the neighbor to get it.|공이 울타리를 넘어가서 마야는 이웃에게 가져다 달라고 부탁했습니다.
+foot|I stepped on a sharp shell, so my foot hurt for the rest of the walk.|날카로운 조개껍데기를 밟아서 산책을 마칠 때까지 발이 아팠습니다.
+mouth|Cover your mouth when you cough, and wash your hands afterward.|기침할 때 입을 가리고 그 뒤에 손을 씻으세요.
+leg|She stretched her leg gently after the soccer game.|축구 경기가 끝난 뒤 다리를 천천히 스트레칭했습니다.
+car|We packed the car the night before our trip so we wouldn't have to rush in the morning.|아침에 서두르지 않으려고 여행 전날 밤 차에 짐을 실었습니다.
+bus|The bus was late, so the students waited together at the bus stop.|버스가 늦어서 학생들은 정류장에서 함께 기다렸습니다.
+train|We took the train because it was faster than driving in heavy traffic.|차가 많이 막혀 운전하는 것보다 빨라서 기차를 탔습니다.
+bike|I put a light on my bike so drivers can see me after dark.|어두워진 뒤 운전자들이 저를 볼 수 있도록 자전거에 조명을 달았습니다.
+ball|The ball bounced over the fence, so Maya asked her neighbor to throw it back.|공이 울타리를 넘어가서 마야는 이웃에게 공을 다시 던져 달라고 부탁했습니다.
 game|Our team changed its strategy at halftime and won the game.|우리 팀은 하프타임에 전략을 바꾸고 경기에서 이겼습니다.
 music|Soft music played in the café while we finished our homework.|우리가 숙제를 마치는 동안 카페에서는 잔잔한 음악이 흘렀습니다.
-picture|She drew a picture of the mountain she could see from her window.|그녀는 창문에서 보이는 산의 그림을 그렸습니다.
-toy|The toddler put each toy back in the box before bedtime.|아이는 잠자리에 들기 전에 장난감을 하나씩 상자에 넣었습니다.
-box|The delivery box was too large to fit through the gate.|배달 상자는 너무 커서 대문을 통과할 수 없었습니다.
-bag|I keep a spare snack in my bag in case practice runs late.|연습이 늦게 끝날 경우를 대비해 가방에 간식을 여분으로 넣어 둡니다.
-cup|He warmed his hands around a cup of tea after coming in from the cold.|그는 추위를 피해 들어온 뒤 차 한 잔을 감싸 쥐고 손을 녹였습니다.
-clock|The clock in the classroom is five minutes fast, so check the schedule.|교실 시계는 5분 빠르니 시간표를 확인하세요.
+picture|She drew a picture of the mountain she could see from her window.|창문 너머로 보이는 산을 그림으로 그렸습니다.
+toy|The toddler put each toy back in the box before bedtime.|어린아이는 잠자리에 들기 전에 장난감을 하나씩 상자에 도로 넣었습니다.
+box|The box was so heavy that I needed help carrying it.|상자가 너무 무거워서 옮기는 데 도움이 필요했습니다.
+bag|I keep an extra snack in my bag in case practice runs late.|연습이 늦게 끝날 때를 대비해 가방에 간식을 하나 더 넣어 둡니다.
+cup|He held a cup of hot tea to warm his hands.|뜨거운 차가 담긴 컵을 쥐고 손을 녹였습니다.
+clock|The clock in the classroom is five minutes fast.|교실 시계는 실제 시간보다 5분 빠릅니다.
 park|We walked through the park and watched the ducks near the pond.|공원을 걸으며 연못가의 오리들을 구경했습니다.
 city|The city added a new bus route to connect the library and the hospital.|시는 도서관과 병원을 잇는 새 버스 노선을 만들었습니다.
 garden|Grandma grows herbs in the garden and uses them in her cooking.|할머니는 정원에서 허브를 길러 요리에 사용하십니다.
@@ -1876,6 +1880,10 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    uniform: [{ meaning: "균일한, 일정한 (형용사)", example: "Cut the potatoes into pieces of uniform size." }],
+    cap: [{ meaning: "뚜껑, 마개", example: "Put the cap back on the bottle." }],
+    dress: [{ meaning: "옷을 입다, 입히다 (동사)", example: "I dressed quickly and left for work." }],
+    cup: [{ meaning: "한 컵 분량 (계량 단위)", example: "Add one cup of flour to the bowl." }],
     apple: [{ meaning: "애플(회사명)", example: "Apple makes computers and phones." }],
     book: [{ meaning: "예약하다 (동사)", example: "We booked a table for six." }],
     clean: [{ meaning: "청소하다 (동사)", example: "We clean our classroom after art class." }],

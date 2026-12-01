@@ -16,3 +16,11 @@
 - 수정: boy, girl, sister, brother, sun, fish, table, teacher, rice, egg, food, cat, flower, star, rain, time, eye, bed, hand, book.
 - 그 외 기존 예문 유지. 실제 기기 음성 출력은 미확인.
 - 다음: 초등 원본 순서 51~100 (foot부터).
+
+## 2/65 — 초등 51~100 — 2026-12-01
+
+- 검토: foot, mouth, leg, car, bus, train, bike, ball, game, music, picture, toy, box, bag, cup, clock, park, city, garden, street, aunt, uncle, cousin, baby, child, man, woman, parent, son, daughter, shirt, pants, dress, skirt, coat, jacket, shoe, sock, hat, cap, scarf, glove, belt, pocket, uniform, classroom, desk, notebook, pencil, pen.
+- 수정: foot, mouth, leg, car, bus, train, bike, ball, picture, toy, box, bag, cup, clock, street, aunt, uncle, baby, parent, son, dress, cap, scarf, belt, uniform, pen (26개).
+- 기존 문장 중 자연스러운 항목 유지. cup, dress, cap, uniform의 실용적인 다의어와 개별 예문/번역 추가.
+- 기본 품사 및 IPA는 유지. 실제 음성은 기기에서 별도 확인 필요.
+- 다음: 초등 원본 순서 101~150 (eraser부터).

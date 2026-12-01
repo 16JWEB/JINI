@@ -9,12 +9,12 @@
 aunt|My aunt lives near the beach.|우리 이모는 해변 근처에 살아요.
 uncle|My uncle makes pancakes on Sundays.|우리 삼촌은 일요일마다 팬케이크를 만들어요.
 cousin|My cousin and I are in the same class.|사촌과 저는 같은 반이에요.
-baby|The baby is sleeping in her crib.|아기가 아기 침대에서 자고 있어요.
+baby|The baby is sleeping in her crib.|아기가 아기용 침대에서 자고 있어요.
 child|Every child needs time to play.|모든 아이에게는 놀 시간이 필요해요.
 man|A man helped me carry the box.|한 남자가 상자를 옮기는 것을 도와줬어요.
 woman|The woman at the desk gave me directions.|안내 데스크에 있던 여성이 길을 알려 줬어요.
 parent|A parent must sign this form.|부모님 중 한 분이 이 서류에 서명해야 해요.
-son|Their son started school this year.|그들의 아들은 올해 학교에 입학했어요.
+son|Their son started school this year.|그 부부의 아들은 올해 학교에 다니기 시작했어요.
 daughter|My daughter loves drawing animals.|제 딸은 동물 그리기를 좋아해요.
 shirt|I need a clean shirt for tomorrow.|내일 입을 깨끗한 셔츠가 필요해요.
 pants|These pants are too long for me.|이 바지는 제게 너무 길어요.
@@ -25,17 +25,17 @@ jacket|I left my jacket on the bus.|버스에 재킷을 두고 내렸어요.
 shoe|I can't find my left shoe.|왼쪽 신발을 찾을 수 없어요.
 sock|There's a hole in my sock.|제 양말에 구멍이 났어요.
 hat|Wear a hat to protect your face from the sun.|햇빛으로부터 얼굴을 보호하려면 모자를 쓰세요.
-cap|He put on a cap before going for a run.|그는 달리러 나가기 전에 야구 모자를 썼어요.
+cap|He put on a cap before going for a run.|달리러 나가기 전에 챙이 있는 모자를 썼어요.
 scarf|My grandmother knitted me a scarf.|할머니가 제게 목도리를 떠 주셨어요.
 glove|I lost one glove in the snow.|눈밭에서 장갑 한 짝을 잃어버렸어요.
-belt|This belt is too big for me.|이 벨트는 제게 너무 커요.
+belt|This belt is too long for me.|이 벨트는 제게 너무 길어요.
 pocket|I put my keys in my pocket.|열쇠를 주머니에 넣었어요.
 uniform|Students wear a uniform at this school.|이 학교 학생들은 교복을 입어요.
 classroom|Our classroom is on the second floor.|우리 교실은 2층에 있어요.
 desk|Please put your books on the desk.|책을 책상 위에 놓아 주세요.
 notebook|I wrote the new words in my notebook.|새 단어들을 공책에 적었어요.
 pencil|Can I borrow a pencil?|연필 하나 빌려도 될까요?
-pen|Please sign your name with a pen.|펜으로 이름에 서명해 주세요.
+pen|Please sign your name with a pen.|펜으로 서명해 주세요.
 eraser|I used an eraser to fix my mistake.|실수를 고치려고 지우개를 사용했어요.
 ruler|Use a ruler to draw a straight line.|자를 사용해서 직선을 그리세요.
 paper|Write your answer on a piece of paper.|종이 한 장에 답을 적으세요.
