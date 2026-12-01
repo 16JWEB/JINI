@@ -7956,7 +7956,7 @@
     "EN",
     "wooden",
     "We sat on a wooden bench under the tree.",
-    "우리는 나무 아래 나무 벤치에 앉았어요."
+    "우리는 나무 아래에 있는 목재 벤치에 앉았어요."
   ],
   [
     "EN",
@@ -8843,14 +8843,14 @@
   [
     "EN",
     "feathery",
-    "The baby bird had soft, feathery wings.",
-    "새끼 새의 날개는 깃털처럼 부드러웠어요."
+    "The plant has soft, feathery leaves.",
+    "그 식물에는 깃털처럼 부드러운 잎이 달려 있어요."
   ],
   [
     "EN",
     "prickly",
     "Be careful; this plant has prickly leaves.",
-    "조심하세요. 이 식물에는 가시가 있는 잎이 달려 있어요."
+    "조심하세요. 이 식물의 잎은 만지면 따끔거려요."
   ],
   [
     "EN",
@@ -8886,7 +8886,7 @@
     "EN",
     "sandy",
     "There was a sandy path leading to the beach.",
-    "해변으로 이어지는 모래가 많은 길이 있었어요."
+    "해변으로 이어지는 모랫길이 있었어요."
   ],
   [
     "EN",
@@ -8909,8 +8909,8 @@
   [
     "EN",
     "snowy",
-    "The children made a snowman on a snowy morning.",
-    "아이들은 눈이 내리는 아침에 눈사람을 만들었어요."
+    "The children made a snowman in the snowy yard.",
+    "아이들은 눈으로 덮인 마당에서 눈사람을 만들었어요."
   ],
   [
     "EN",
@@ -8922,13 +8922,13 @@
     "EN",
     "sunny",
     "We ate lunch outside on a sunny afternoon.",
-    "햇살이 좋은 오후에 밖에서 점심을 먹었어요."
+    "햇살이 좋은 오후에 야외에서 점심을 먹었어요."
   ],
   [
     "EN",
     "foggy",
-    "The driver slowed down because the road was foggy.",
-    "도로에 안개가 끼어서 운전자가 속도를 줄였어요."
+    "It was foggy, so the driver slowed down.",
+    "안개가 끼어서 운전자가 속도를 줄였어요."
   ],
   [
     "EN",
@@ -8952,7 +8952,7 @@
     "EN",
     "humid",
     "The air feels humid after a summer shower.",
-    "여름 소나기가 내린 뒤에는 공기가 습하게 느껴져요."
+    "여름 소나기가 내린 뒤에는 공기가 습해요."
   ],
   [
     "EN",
@@ -8964,7 +8964,7 @@
     "EN",
     "lukewarm",
     "The tea was lukewarm by the time I drank it.",
-    "제가 차를 마실 때쯤에는 미지근해졌어요."
+    "차를 마실 때쯤에는 미지근해져 있었어요."
   ],
   [
     "EN",
@@ -8993,8 +8993,8 @@
   [
     "EN",
     "chewy",
-    "The rice cakes are soft but pleasantly chewy.",
-    "떡은 부드러우면서도 기분 좋게 쫄깃해요."
+    "These rice cakes are soft and chewy.",
+    "이 떡은 부드럽고 쫄깃해요."
   ],
   [
     "EN",
@@ -9012,7 +9012,7 @@
     "EN",
     "grumpy",
     "Dad gets grumpy when he hasn't slept enough.",
-    "아빠는 잠을 충분히 못 자면 심술이 나요."
+    "아빠는 잠을 충분히 못 자면 기분이 언짢아지세요."
   ],
   [
     "EN",
@@ -9042,7 +9042,7 @@
     "EN",
     "grateful",
     "She was grateful for the help from her neighbors.",
-    "그녀는 이웃들이 도와준 것에 감사했어요."
+    "그녀는 이웃들의 도움에 감사했어요."
   ],
   [
     "EN",
@@ -9054,13 +9054,13 @@
     "EN",
     "puzzled",
     "He looked puzzled when he read the unusual sign.",
-    "그는 낯선 표지판을 읽고 어리둥절한 표정을 지었어요."
+    "그는 특이한 표지판을 읽고 어리둥절한 표정을 지었어요."
   ],
   [
     "EN",
     "confused",
     "I was confused by the instructions, so I asked again.",
-    "설명이 헷갈려서 다시 물어봤어요."
+    "안내 사항이 헷갈려서 다시 물어봤어요."
   ],
   [
     "EN",
@@ -9072,7 +9072,7 @@
     "EN",
     "embarrassed",
     "I felt embarrassed when I called my teacher by the wrong name.",
-    "선생님 이름을 잘못 불러서 당황했어요."
+    "선생님 이름을 잘못 불러서 민망했어요."
   ],
   [
     "EN",

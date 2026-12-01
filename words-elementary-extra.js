@@ -450,54 +450,54 @@ dotted|ˈdɑːtɪd|점무늬가 있는, 점이 찍힌
 shiny|ˈʃaɪni|반짝이는, 윤이 나는
 sparkling|ˈspɑːrkəlɪŋ|반짝이는; 탄산이 든
 glowing|ˈɡloʊɪŋ|빛을 내는, 빛나는
-dull|dʌl|윤기가 없는
-golden|ˈɡoʊldən|금빛의
-silvery|ˈsɪlvəri|은빛의
-wooden|ˈwʊdən|나무로 된
-plastic|ˈplæstɪk|플라스틱으로 된
-metallic|məˈtælɪk|금속의
-woolly|ˈwʊli|양털 같은
-furry|ˈfɝːi|털이 많은
-feathery|ˈfeðəri|깃털 같은
-prickly|ˈprɪkli|가시가 있는
-bumpy|ˈbʌmpi|울퉁불퉁한
-sticky|ˈstɪki|끈적끈적한
+dull|dʌl|윤기가 없는, 흐릿한; 지루한; 무딘
+golden|ˈɡoʊldən|금빛의, 황금색의
+silvery|ˈsɪlvəri|은빛의, 은처럼 빛나는
+wooden|ˈwʊdən|나무로 된, 목제의
+plastic|ˈplæstɪk|플라스틱으로 된 (형용사); 플라스틱 (명사)
+metallic|məˈtælɪk|금속의, 금속 같은
+woolly|ˈwʊli|양털 같은, 양털로 된; 복슬복슬한
+furry|ˈfɝːi|털로 덮인, 복슬복슬한
+feathery|ˈfeðəri|깃털 같은, 깃털처럼 가볍고 부드러운
+prickly|ˈprɪkli|가시가 있는, 따끔거리는
+bumpy|ˈbʌmpi|울퉁불퉁한, 덜컹거리는
+sticky|ˈstɪki|끈적끈적한, 달라붙는
 slippery|ˈslɪpəri|미끄러운
-muddy|ˈmʌdi|진흙투성이의
-dusty|ˈdʌsti|먼지투성이의
-sandy|ˈsændi|모래가 많은
-grassy|ˈɡræsi|풀이 무성한
+muddy|ˈmʌdi|진흙이 묻은, 진흙투성이의
+dusty|ˈdʌsti|먼지가 쌓인, 먼지투성이의
+sandy|ˈsændi|모래가 많은, 모래로 덮인
+grassy|ˈɡræsi|풀이 자라는, 풀로 덮인
 leafy|ˈliːfi|잎이 무성한
-rocky|ˈrɑːki|바위가 많은
-snowy|ˈsnoʊi|눈이 내리는
-windy|ˈwɪndi|바람이 부는
-sunny|ˈsʌni|햇볕이 잘 드는
-foggy|ˈfɔːɡi|안개가 낀
+rocky|ˈrɑːki|바위가 많은; 순탄하지 않은
+snowy|ˈsnoʊi|눈이 내리는, 눈으로 덮인
+windy|ˈwɪndi|바람이 많이 부는
+sunny|ˈsʌni|햇볕이 잘 드는, 맑은
+foggy|ˈfɔːɡi|안개가 낀, 뿌연
 stormy|ˈstɔːrmi|폭풍우가 치는
-breezy|ˈbriːzi|산들바람이 부는
+breezy|ˈbriːzi|바람이 솔솔 부는
 chilly|ˈtʃɪli|쌀쌀한
-humid|ˈhjuːmɪd|습한
-icy|ˈaɪsi|얼음으로 덮인
-lukewarm|ˌluːkˈwɔːrm|미지근한
-damp|dæmp|축축한
-soggy|ˈsɑːɡi|흠뻑 젖은
-bland|blænd|싱거운
-crunchy|ˈkrʌntʃi|아삭아삭한
-chewy|ˈtʃuːi|쫄깃한
-juicy|ˈdʒuːsi|즙이 많은
-rotten|ˈrɑːtən|썩은
-grumpy|ˈɡrʌmpi|심술이 난
-cranky|ˈkræŋki|짜증을 잘 내는
-miserable|ˈmɪzərəbəl|비참한
-calm|kɑːm|차분한
-thankful|ˈθæŋkfəl|고마워하는
-grateful|ˈɡreɪtfəl|감사하는
-amazed|əˈmeɪzd|깜짝 놀란
-puzzled|ˈpʌzəld|어리둥절한
-confused|kənˈfjuːzd|혼란스러운
+humid|ˈhjuːmɪd|습한, 습도가 높은
+icy|ˈaɪsi|얼음으로 덮인, 얼음처럼 차가운
+lukewarm|ˌluːkˈwɔːrm|미지근한; 미온적인
+damp|dæmp|약간 젖은, 축축한
+soggy|ˈsɑːɡi|물에 젖어 흐물흐물한, 눅눅한
+bland|blænd|맛이 밋밋한, 싱거운
+crunchy|ˈkrʌntʃi|아삭아삭한, 바삭바삭한
+chewy|ˈtʃuːi|쫄깃한; 오래 씹어야 하는
+juicy|ˈdʒuːsi|즙이 많은, 과즙·육즙이 풍부한
+rotten|ˈrɑːtən|썩은, 부패한
+grumpy|ˈɡrʌmpi|기분이 언짢은, 심술이 난
+cranky|ˈkræŋki|짜증이 난, 짜증을 잘 내는 (주로 미국식)
+miserable|ˈmɪzərəbəl|몹시 불행한, 괴로운
+calm|kɑːm|차분한, 침착한; 잔잔한
+thankful|ˈθæŋkfəl|고마워하는, 감사하는
+grateful|ˈɡreɪtfəl|고마워하는, 감사하는
+amazed|əˈmeɪzd|매우 놀란, 감탄한
+puzzled|ˈpʌzəld|어리둥절한, 이해가 안 되어 의아한
+confused|kənˈfjuːzd|혼란스러운, 헷갈리는
 disappointed|ˌdɪsəˈpɔɪntɪd|실망한
-embarrassed|ɪmˈberəst|당황한
-scared|skerd|겁먹은
-frightened|ˈfraɪtənd|겁에 질린
+embarrassed|ɪmˈberəst|창피한, 민망한, 당황한
+scared|skerd|겁이 난, 무서워하는
+frightened|ˈfraɪtənd|겁이 난, 겁에 질린
 delighted|dɪˈlaɪtɪd|매우 기쁜`
 };

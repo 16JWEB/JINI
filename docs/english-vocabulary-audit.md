@@ -128,3 +128,12 @@
 - 실용 다의어·구문 24개 추가, well/free/flat/rough 등 실용 의미 보완, boiling/dotted/checked/plaid의 뜻 구분과 생활 예문·한국어 해석 개선. 기존 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 751~800 (dull부터).
+
+## 16/65 — 초등 751~800 — 2026-12-01
+
+- 검토: dull, golden, silvery, wooden, plastic, metallic, woolly, furry, feathery, prickly, bumpy, sticky, slippery, muddy, dusty, sandy, grassy, leafy, rocky, snowy, windy, sunny, foggy, stormy, breezy, chilly, humid, icy, lukewarm, damp, soggy, bland, crunchy, chewy, juicy, rotten, grumpy, cranky, miserable, calm, thankful, grateful, amazed, puzzled, confused, disappointed, embarrassed, scared, frightened, delighted.
+- 수정: dull, golden, silvery, wooden, plastic, metallic, woolly, furry, feathery, prickly, bumpy, sticky, muddy, dusty, sandy, grassy, leafy, rocky, snowy, windy, sunny, foggy, breezy, humid, icy, lukewarm, damp, soggy, bland, crunchy, chewy, juicy, rotten, grumpy, cranky, miserable, calm, thankful, grateful, amazed, puzzled, confused, disappointed, embarrassed, scared, frightened, delighted (47개).
+- 실용 다의어·구문 28개 추가. dull, bland, crunchy, chewy, damp/soggy, embarrassed 등의 의미 차이 및 생활 예문·한국어 해석 보완. 기존 품사 및 IPA 유지.
+- 기본 초등 데이터 800개 검수 완료. 추가 생활 어휘 파일을 번호순으로 로드하고 초등 항목만 추출한 순서로 계속 검수. 전체 로드 결과 초등 1,236 / 중등 1,119 / 고등 805개 확인.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 801~850 (floor부터, words-everyday-reviewed-01.js 이후 초등 항목).
