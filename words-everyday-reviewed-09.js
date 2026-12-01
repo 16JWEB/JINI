@@ -30,16 +30,16 @@ headlight|ˈhedlaɪt|전조등, 헤드라이트|Turn on the headlights when it g
 taillight|ˈteɪllaɪt|후미등|One of the taillights is broken.|후미등 하나가 고장 났어요.|중등|noun
 turn signal|tɝːn ˈsɪɡnəl|방향지시등, 깜빡이 (미국식)|Use your turn signal before changing lanes.|차로를 변경하기 전에 방향지시등을 켜세요.|초등|noun
 detour|ˈdiːtʊr|우회로|We took a detour because the bridge was closed.|다리가 통제돼서 우회로로 갔어요.|중등|noun
-directions|dəˈrekʃənz|길 안내, 방향|I asked a local person for directions.|현지인에게 길을 물었어요.|초등|noun
-shortcut|ˈʃɔːrtkʌt|지름길|My friend showed me a shortcut to the station.|친구가 역으로 가는 지름길을 알려 줬어요.|초등|noun
-dead end|ded end|막다른 길|We turned around when we reached a dead end.|막다른 길에 도착해서 돌아 나왔어요.|초등|noun
+directions|dəˈrekʃənz|길 안내, 찾아가는 방법; 사용 지침 (복수형)|I asked a local person for directions.|현지인에게 길을 물었어요.|초등|noun
+shortcut|ˈʃɔːrtkʌt|지름길; 빠른 방법, 단축키|My friend showed me a shortcut to the station.|친구가 역으로 가는 지름길을 알려 줬어요.|초등|noun
+dead end|ded end|막다른 길; 더 이상 진전할 수 없는 상황|We turned around when we reached a dead end.|막다른 길에 도착해서 돌아 나왔어요.|초등|noun
 one-way street|ˌwʌn weɪ striːt|일방통행 도로|You can't turn right because this is a one-way street.|여기는 일방통행 도로라 오른쪽으로 돌 수 없어요.|중등|noun
-alley|ˈæli|골목|There is a small bakery down that alley.|저 골목 아래에 작은 빵집이 있어요.|초등|noun
+alley|ˈæli|좁은 골목, 골목길|There is a small bakery down that alley.|저 골목 안쪽에 작은 빵집이 있어요.|초등|noun
 curb|kɝːb|도로 경계석, 연석|Be careful when you step off the curb.|도로 경계석에서 내려설 때 조심하세요.|중등|noun
 pavement|ˈpeɪvmənt|포장도로, 보도|The pavement was wet after the rain.|비가 온 뒤 포장도로가 젖어 있었어요.|중등|noun
-walkway|ˈwɔːkweɪ|보행로, 통로|Keep bicycles off this walkway.|이 보행로에서는 자전거를 타지 마세요.|초등|noun
-stop sign|stɑːp saɪn|정지 표지판|The driver stopped at the stop sign.|운전자가 정지 표지판 앞에서 멈췄어요.|초등|noun
-U-turn|ˈjuː tɝːn|유턴|Make a U-turn at the next intersection.|다음 교차로에서 유턴하세요.|초등|noun`;
+walkway|ˈwɔːkweɪ|보행로, 사람이 걷는 통로|Keep bicycles off this walkway.|이 보행로에는 자전거가 들어오지 않도록 해 주세요.|초등|noun
+stop sign|stɑːp saɪn|일시 정지 표지판|The driver came to a complete stop at the stop sign.|운전자는 일시 정지 표지판 앞에서 완전히 멈췄어요.|초등|noun
+U-turn|ˈjuː tɝːn|유턴, 반대 방향으로 돌아가는 것|Make a U-turn at the next intersection.|다음 교차로에서 유턴하세요.|초등|noun`;
 const audit20Senses = {
   "lane": [
     {
@@ -90,6 +90,32 @@ const audit20Senses = {
     }
   ]
 };
+const audit21Senses = {
+  "directions": [
+    {
+      "meaning": "사용 지침, 설명 (복수형)",
+      "example": "Read the directions on the package before use.",
+      "exampleKo": "사용하기 전에 포장에 적힌 사용 지침을 읽으세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "shortcut": [
+    {
+      "meaning": "단축키 (keyboard shortcut)",
+      "example": "Is there a keyboard shortcut for saving this file?",
+      "exampleKo": "이 파일을 저장하는 단축키가 있나요?",
+      "exampleReviewed": true
+    }
+  ],
+  "dead end": [
+    {
+      "meaning": "막다른 상황, 더 이상 진전이 없는 상태",
+      "example": "The negotiations reached a dead end.",
+      "exampleKo": "협상이 교착 상태에 빠졌어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
 const words=window.WORDS;
 if(!Array.isArray(words))throw Error("Dictionary missing");
 const seen=new Set(words.map(x=>x.word.trim().toLowerCase()));
@@ -101,7 +127,7 @@ const [word,ipa,meaning,example,exampleKo,level,partOfSpeech]=c;
 if(seen.has(word.toLowerCase()))throw Error("Duplicate word "+word);
 if(!["초등","중등","고등"].includes(level)||!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Invalid classification "+word);
 seen.add(word.toLowerCase());
-added.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:audit20Senses[word] || []});
+added.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:[...(audit20Senses[word] || []), ...(audit21Senses[word] || [])]});
 });
 words.push(...added);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:9,count:added.length});

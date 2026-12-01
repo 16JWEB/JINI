@@ -1,11 +1,11 @@
 /* JINI: 60 individually reviewed, nonduplicate English vocabulary entries. */
 (function () {
   "use strict";
-  const rows = String.raw`초등|noun|entryway|ˈentriweɪ|현관, 입구 공간|Please leave your shoes in the entryway.|현관에 신발을 벗어 두세요.
-초등|noun|shoe rack|ʃuː ræk|신발 선반|I put my sneakers on the shoe rack.|운동화를 신발 선반에 올려놓았어요.
+  const rows = String.raw`초등|noun|entryway|ˈentriweɪ|현관, 건물 입구 안팎의 공간|Please leave your shoes in the entryway.|현관에 신발을 벗어 두세요.
+초등|noun|shoe rack|ʃuː ræk|신발 정리 선반, 신발 거치대|I put my sneakers on the shoe rack.|운동화를 신발 정리대에 올려놓았어요.
 중등|noun|peephole|ˈpiːphoʊl|현관문 확인 구멍|I looked through the peephole before opening the door.|문을 열기 전에 현관문 확인 구멍으로 밖을 봤어요.
-초등|noun|handrail|ˈhændreɪl|계단 난간, 손잡이|Hold the handrail when you go downstairs.|계단을 내려갈 때 난간을 잡으세요.
-초등|noun|windowsill|ˈwɪndoʊsɪl|창턱|I keep a small plant on the windowsill.|창턱에 작은 화분을 놓아두어요.
+초등|noun|handrail|ˈhændreɪl|손잡이 난간, 손으로 잡는 난간|Hold the handrail when you go downstairs.|계단을 내려갈 때 난간을 잡으세요.
+초등|noun|windowsill|ˈwɪndoʊsɪl|창턱, 창문 아래쪽의 선반 모양 부분|I keep a small plant on the windowsill.|창턱에 작은 화분을 놓아두어요.
 중등|noun|lampshade|ˈlæmpʃeɪd|전등갓|The white lampshade makes the room look brighter.|흰색 전등갓 덕분에 방이 더 밝아 보여요.
 초등|noun|light switch|laɪt swɪtʃ|전등 스위치|The light switch is next to the bedroom door.|전등 스위치는 침실 문 옆에 있어요.
 초등|noun|charging cable|ˈtʃɑːrdʒɪŋ ˈkeɪbəl|충전 케이블|I left my charging cable at the office.|충전 케이블을 사무실에 두고 왔어요.
@@ -13,18 +13,18 @@
 초등|noun|air purifier|er ˈpjʊrɪfaɪər|공기청정기|I run the air purifier when the air quality is poor.|공기 질이 나쁠 때 공기청정기를 켜요.
 초등|noun|humidifier|hjuːˈmɪdɪfaɪər|가습기|I use a humidifier when the air gets dry in winter.|겨울에 공기가 건조해지면 가습기를 사용해요.
 중등|noun|thermostat|ˈθɝːməstæt|온도 조절기|I turned down the thermostat before going to bed.|잠들기 전에 온도 조절기를 낮췄어요.
-초등|noun|remote control|rɪˈmoʊt kənˈtroʊl|리모컨|Have you seen the TV remote control?|TV 리모컨 어디 있는지 봤어요?
+초등|noun|remote control|rɪˈmoʊt kənˈtroʊl|리모컨; 원격 제어|Have you seen the TV remote control?|TV 리모컨 어디 있는지 아세요?
 초등|noun|curtain rod|ˈkɝːtən rɑːd|커튼 봉|We need a longer curtain rod for this window.|이 창문에는 더 긴 커튼 봉이 필요해요.
 중등|noun|fire extinguisher|ˈfaɪər ɪkˈstɪŋɡwɪʃər|소화기|There's a fire extinguisher beside the kitchen door.|주방 문 옆에 소화기가 있어요.
-초등|noun|stovetop|ˈstoʊvtɑːp|레인지 상판|I wiped the stovetop after making breakfast.|아침을 만든 뒤 레인지 상판을 닦았어요.
-초등|noun|countertop|ˈkaʊntərtɑːp|주방 조리대|There's no space left on the countertop.|주방 조리대에 남은 공간이 없어요.
+초등|noun|stovetop|ˈstoʊvtɑːp|레인지 상판, 조리용 가열부|I wiped the stovetop after making breakfast.|아침 식사를 만든 뒤 레인지 상판을 닦았어요.
+초등|noun|countertop|ˈkaʊntərtɑːp|주방 조리대 등의 윗면 (미국식)|There's no space left on the countertop.|주방 조리대에 빈 공간이 하나도 없어요.
 중등|noun|drainpipe|ˈdreɪnpaɪp|배수관|Water was leaking from the drainpipe under the sink.|싱크대 아래 배수관에서 물이 새고 있었어요.
 중등|noun|plunger|ˈplʌndʒər|배수구 뚫는 도구, 뚫어뻥|I used a plunger to clear the blocked toilet.|막힌 변기를 뚫어뻥으로 뚫었어요.
 중등|noun|compost bin|ˈkɑːmpoʊst bɪn|퇴비통|We put fruit peels in the compost bin.|과일 껍질을 퇴비통에 넣어요.
-초등|noun|drying rack|ˈdraɪɪŋ ræk|빨래 건조대|I hung the wet shirts on the drying rack.|젖은 셔츠를 빨래 건조대에 널었어요.
-초등|noun|ironing board|ˈaɪərnɪŋ bɔːrd|다리미판|I set up the ironing board in the living room.|거실에 다리미판을 펼쳤어요.
+초등|noun|drying rack|ˈdraɪɪŋ ræk|건조대 (빨래 등을 말리는 거치대)|I hung the wet shirts on the drying rack.|젖은 셔츠를 빨래 건조대에 널었어요.
+초등|noun|ironing board|ˈaɪərnɪŋ bɔːrd|다리미판, 다림질판|I set up the ironing board in the living room.|거실에 다리미판을 펼쳤어요.
 중등|verb|declutter|diːˈklʌtər|불필요한 물건을 정리하다|I try to declutter my desk every Friday.|매주 금요일 책상 위의 불필요한 물건을 정리하려고 해요.
-초등|noun|soap dispenser|soʊp dɪˈspensər|비누 디스펜서|The soap dispenser in the bathroom is empty.|욕실 비누 디스펜서가 비었어요.
+초등|noun|soap dispenser|soʊp dɪˈspensər|비누 디스펜서, 비누를 일정량씩 내주는 용기|The soap dispenser in the bathroom is empty.|욕실의 비누 디스펜서에 비누가 다 떨어졌어요.
 초등|noun|water filter|ˈwɔːtər ˈfɪltər|정수 필터|It's time to replace the water filter.|정수 필터를 교체할 때가 됐어요.
 초등|noun|commuter|kəˈmjuːtər|통근자, 출퇴근하는 사람|The train was full of commuters this morning.|오늘 아침 기차는 출퇴근하는 사람들로 가득했어요.
 중등|noun|security checkpoint|sɪˈkjʊrəti ˈtʃekpɔɪnt|보안 검색대|We waited twenty minutes at the security checkpoint.|보안 검색대에서 20분을 기다렸어요.
@@ -61,6 +61,16 @@
 고등|adjective|overwhelmed|ˌoʊvərˈwelmd|감당하기 벅찬, 압도된|I felt overwhelmed when three deadlines fell on the same day.|마감일 세 개가 같은 날에 겹쳐서 감당하기 벅찼어요.
 초등|adjective|stressful|ˈstresfəl|스트레스가 많은|Moving to a new apartment can be stressful.|새 아파트로 이사하는 일은 스트레스가 많을 수 있어요.
 초등|noun|free time|friː taɪm|여가 시간, 자유 시간|I like to take a walk in my free time.|여가 시간에는 산책하는 것을 좋아해요.`;
+const audit21Senses = {
+  "remote control": [
+    {
+      "meaning": "원격 제어 (명사)",
+      "example": "The robot can be operated by remote control.",
+      "exampleKo": "로봇은 원격으로 조종할 수 있어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
   const words = window.WORDS;
   if (!Array.isArray(words)) throw Error("Missing JINI dictionary");
   const known = new Set(words.map(item => item.word.trim().toLowerCase()));
@@ -72,7 +82,7 @@
     if (known.has(word.toLowerCase())) throw Error("Duplicate word: " + word);
     if (!["초등", "중등", "고등"].includes(level) || !["noun", "verb", "adjective", "adverb"].includes(partOfSpeech)) throw Error("Invalid classification: " + word);
     known.add(word.toLowerCase());
-    added.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: []});
+    added.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: audit21Senses[word] || []});
   });
   if (added.length !== 60) throw Error("Incorrect vocabulary batch size");
   words.push(...added);

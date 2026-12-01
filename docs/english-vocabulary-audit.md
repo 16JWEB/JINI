@@ -173,3 +173,12 @@
 - 추가 생활 어휘 07~09 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 1001~1050 (directions부터).
+
+## 21/65 — 초등 1001~1050 — 2026-12-01
+
+- 검토: directions, shortcut, dead end, alley, walkway, stop sign, U-turn, dishcloth, food waste, plastic bottle, laundry basket, garbage bag, laundry detergent, dish rack, frying pan, tongs, peeler, soy sauce, sesame oil, olive oil, ginger, pepper, vinegar, takeout, delivery, leftovers, measuring cup, oven mitt, apron, strainer, foil, plastic wrap, reheat, seasoning, refill, entryway, shoe rack, handrail, windowsill, light switch, charging cable, air purifier, humidifier, remote control, curtain rod, stovetop, countertop, drying rack, ironing board, soap dispenser.
+- 수정: directions, shortcut, dead end, alley, walkway, stop sign, U-turn, dishcloth, food waste, laundry basket, garbage bag, laundry detergent, frying pan, tongs, peeler, sesame oil, olive oil, pepper, vinegar, takeout, delivery, leftovers, measuring cup, oven mitt, apron, strainer, foil, plastic wrap, reheat, seasoning, refill, entryway, shoe rack, handrail, windowsill, remote control, stovetop, countertop, drying rack, ironing board, soap dispenser (41개).
+- 실용 다의어·구문 9개 추가. directions의 사용 지침, shortcut의 단축키, pepper의 피망, refill의 명사 용법과 발음 차이 등 보완. 주방용어 foil/strainer/oven mitt 및 생활용품 뜻 정확화, 길 안내·조리 예문과 한국어 번역 개선. 드문 다의어보다 일상 활용도 우선.
+- 추가 생활 어휘 09~11 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 1051~1100 (water filter부터).
