@@ -25,16 +25,16 @@
 초등|verb|mute|mjuːt|음소거하다, 소리를 끄다|Please mute your phone during the movie.|영화를 보는 동안 휴대전화를 음소거해 주세요.
 초등|noun|doormat|ˈdɔːrmæt|현관 발매트, 현관 깔개|Wipe your shoes on the doormat before coming in.|들어오기 전에 현관 매트에 신발 밑창을 닦으세요.
 초등|noun|doorbell|ˈdɔːrbel|초인종|Someone is ringing the doorbell.|누군가 초인종을 누르고 있어요.
-초등|noun|doorway|ˈdɔːrweɪ|문간, 출입구|Don't leave your shoes in the doorway.|출입구에 신발을 놓아두지 마세요.
-초등|noun|keychain|ˈkiːtʃeɪn|열쇠고리|I bought a small keychain as a souvenir.|기념품으로 작은 열쇠고리를 샀어요.
+초등|noun|doorway|ˈdɔːrweɪ|문간, 문이 있는 출입구|Don't leave your shoes in the doorway.|출입구에 신발을 두지 마세요.
+초등|noun|keychain|ˈkiːtʃeɪn|열쇠고리, 키링 (주로 미국식)|I bought a small keychain as a souvenir.|기념품으로 작은 열쇠고리를 샀어요.
 중등|noun|bathrobe|ˈbæθroʊb|목욕가운|He put on a bathrobe after his shower.|그는 샤워를 마친 뒤 목욕가운을 입었어요.
 중등|noun|floss|flɔːs|치실|My dentist told me to use floss every day.|치과 의사가 매일 치실을 사용하라고 했어요.
-초등|noun|razor|ˈreɪzər|면도기|I bought a new razor at the store.|가게에서 새 면도기를 샀어요.
-초등|noun|shampoo|ʃæmˈpuː|샴푸|We're almost out of shampoo.|샴푸가 거의 다 떨어졌어요.
-초등|noun|conditioner|kənˈdɪʃənər|린스, 헤어 컨디셔너|I use conditioner after washing my hair.|머리를 감은 다음 린스를 사용해요.
+초등|noun|razor|ˈreɪzər|면도기, 면도칼|I bought a new razor at the store.|가게에서 새 면도기를 샀어요.
+초등|noun|shampoo|ʃæmˈpuː|샴푸 (명사); 샴푸로 감다 (동사)|We're almost out of shampoo.|샴푸가 거의 다 떨어졌어요.
+초등|noun|conditioner|kənˈdɪʃənər|헤어 컨디셔너, 린스|I use conditioner after washing my hair.|머리를 감은 뒤에는 컨디셔너를 써요.
 초등|noun|hair dryer|ˈher draɪər|헤어드라이어|I packed my hair dryer for the trip.|여행 가방에 헤어드라이어를 넣었어요.
 초등|noun|washing machine|ˈwɑːʃɪŋ məʃiːn|세탁기|Our washing machine stopped working yesterday.|우리 집 세탁기가 어제 고장 났어요.
-초등|noun|dryer|ˈdraɪər|건조기|Put the wet towels in the dryer.|젖은 수건을 건조기에 넣으세요.
+초등|noun|dryer|ˈdraɪər|건조기 (특히 의류 건조기)|Put the wet towels in the dryer.|젖은 수건을 건조기에 넣으세요.
 중등|noun|power strip|ˈpaʊər strɪp|멀티탭|Don't plug too many devices into one power strip.|멀티탭 하나에 기기를 너무 많이 꽂지 마세요.
 중등|noun|extension cord|ɪkˈstenʃən kɔːrd|연장 코드|We used an extension cord to reach the outlet.|콘센트에 닿도록 연장 코드를 사용했어요.`;
   const audit17Senses = {
@@ -129,6 +129,16 @@
     }
   ]
 };
+const audit18Senses = {
+  "shampoo": [
+    {
+      "meaning": "샴푸로 감다 (동사)",
+      "example": "I shampoo my hair every morning.",
+      "exampleKo": "저는 매일 아침 샴푸로 머리를 감아요.",
+      "exampleReviewed": true
+    }
+  ]
+};
   const list = window.WORDS;
   if (!Array.isArray(list)) throw Error("Missing WORDS source");
   const known = new Set(list.map(x => x.word.trim().toLowerCase()));
@@ -141,7 +151,7 @@
     if(!["초등","중등","고등"].includes(level))throw Error("Bad level "+word);
     if(!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Bad part of speech "+word);
     known.add(word.toLowerCase());
-    added.push({level,partOfSpeech,word,ipa:"/"+ipa+"/",meaning,example,exampleKo,exampleReviewed:true,otherSenses:audit17Senses[word] || []});
+    added.push({level,partOfSpeech,word,ipa:"/"+ipa+"/",meaning,example,exampleKo,exampleReviewed:true,otherSenses:[...(audit17Senses[word] || []), ...(audit18Senses[word] || [])]});
   });
   list.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:2,count:added.length});

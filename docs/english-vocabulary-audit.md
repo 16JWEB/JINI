@@ -146,3 +146,12 @@
 - 추가 생활 어휘 01~02 파일 초등 항목 검수. 기존 floor 추가 예문 유지. 대상 외 단어 데이터 불변 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 851~900 (doorbell부터).
+
+## 18/65 — 초등 851~900 — 2026-12-01
+
+- 검토: doorbell, doorway, keychain, razor, shampoo, conditioner, hair dryer, washing machine, dryer, light bulb, bookshelf, cushion, garage, driveway, mailbox, roommate, dish soap, trash can, cutting board, garlic, cabbage, cucumber, lettuce, spinach, mushroom, flour, noodles, pasta, cereal, yogurt, jam, toast, ticket counter, hotel lobby, room key, key card, check-in, check-out, boarding, window seat, seat belt, airline, round trip, one-way, sightseeing, tour guide, ankle, thigh, shin, elbow.
+- 수정: doorway, keychain, razor, shampoo, conditioner, dryer, bookshelf, cushion, garage, driveway, mailbox, roommate, dish soap, trash can, cutting board, lettuce, mushroom, flour, noodles, pasta, cereal, yogurt, jam, toast, ticket counter, room key, key card, check-in, check-out, boarding, window seat, seat belt, round trip, one-way, sightseeing, tour guide, thigh, shin, elbow (39개).
+- 실용 다의어·구문 15개 추가. 생활용품·식재료·여행·신체 관련 뜻과 예문 및 번역 보완. check-in/check-out 명사와 check in/check out 동사 표기 구분, jam/toast/one-way 등의 실용 의미 추가.
+- 추가 생활 어휘 02~05 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 901~950 (wrist부터).

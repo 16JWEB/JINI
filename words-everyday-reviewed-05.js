@@ -2,9 +2,9 @@
 (function(){
 "use strict";
 const rows = `ankle|ˈæŋkəl|발목|I twisted my ankle while walking down the stairs.|계단을 내려가다가 발목을 삐었어요.|초등|noun
-thigh|θaɪ|허벅지|My thighs were sore after the long hike.|긴 등산을 하고 나서 허벅지가 아팠어요.|초등|noun
-shin|ʃɪn|정강이|I hit my shin on the coffee table.|커피 테이블에 정강이를 부딪혔어요.|초등|noun
-elbow|ˈelboʊ|팔꿈치|He rested his elbows on the table.|그는 팔꿈치를 탁자에 올려놓았어요.|초등|noun
+thigh|θaɪ|허벅지, 넓적다리|My thighs were sore after the long hike.|오랫동안 등산하고 나서 허벅지가 아팠어요.|초등|noun
+shin|ʃɪn|정강이|I hit my shin on the coffee table.|거실 탁자에 정강이를 부딪혔어요.|초등|noun
+elbow|ˈelboʊ|팔꿈치 (명사); 팔꿈치로 밀다 (동사)|He rested his elbows on the table.|그는 탁자에 양쪽 팔꿈치를 올려놓았어요.|초등|noun
 wrist|rɪst|손목|My wrist hurts when I type for too long.|오래 타자를 치면 손목이 아파요.|초등|noun
 shoulder|ˈʃoʊldər|어깨|She carried the bag over her shoulder.|그녀는 가방을 어깨에 메었어요.|초등|noun
 waist|weɪst|허리둘레, 허리|This belt is too tight around my waist.|이 벨트는 허리에 너무 꽉 껴요.|초등|noun
@@ -48,6 +48,16 @@ injection|ɪnˈdʒekʃən|주사|The nurse gave me an injection in my arm.|간�
 sore throat|ˌsɔːr ˈθroʊt|인후통, 목 아픔|I stayed home because I had a sore throat.|목이 아파서 집에서 쉬었어요.|초등|noun
 medical record|ˈmedɪkəl ˈrekərd|진료 기록|I asked the hospital for a copy of my medical record.|병원에 제 진료 기록 사본을 요청했어요.|중등|noun
 insurance|ɪnˈʃʊrəns|보험|Please check whether your insurance covers the visit.|이번 진료가 보험 적용 대상인지 확인해 주세요.|중등|noun`;
+const audit18Senses = {
+  "elbow": [
+    {
+      "meaning": "팔꿈치로 밀다 (동사)",
+      "example": "He elbowed his way through the crowd.",
+      "exampleKo": "그는 팔꿈치로 사람들을 밀며 군중 사이를 지나갔어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
 const words=window.WORDS;
 if(!Array.isArray(words))throw Error("Missing dictionary");
 const known=new Set(words.map(x=>x.word.toLowerCase()));
@@ -59,7 +69,7 @@ rows.trim().split(/\n/).forEach((line,i)=>{
  if(known.has(word.toLowerCase()))throw Error("Duplicate health word "+word);
  if(!["초등","중등","고등"].includes(level)||!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Invalid data "+word);
  known.add(word.toLowerCase());
- added.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:[]});
+ added.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:audit18Senses[word] || []});
 });
 words.push(...added);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:5,count:added.length});
