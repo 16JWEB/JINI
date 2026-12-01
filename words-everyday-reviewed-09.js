@@ -1,34 +1,34 @@
 /* Road transport and driving terms with original bilingual examples, batch 09. */
 (function(){"use strict";
-const data = `traffic light|ˈtræfɪk laɪt|신호등|Turn left at the next traffic light.|다음 신호등에서 왼쪽으로 도세요.|초등|noun
-parking lot|ˈpɑːrkɪŋ lɑːt|주차장|The supermarket has a large parking lot.|슈퍼마켓에는 큰 주차장이 있어요.|초등|noun
-gas station|ɡæs ˈsteɪʃən|주유소|We stopped at a gas station on the way home.|집에 가는 길에 주유소에 들렀어요.|초등|noun
-rush hour|ˈrʌʃ aʊər|출퇴근 혼잡 시간|The subway is crowded during rush hour.|출퇴근 시간에는 지하철이 붐벼요.|초등|noun
+const data = `traffic light|ˈtræfɪk laɪt|교통 신호등|Turn left at the next traffic light.|다음 신호등에서 좌회전하세요.|초등|noun
+parking lot|ˈpɑːrkɪŋ lɑːt|주차장 (주로 미국식)|The supermarket has a large parking lot.|슈퍼마켓에는 큰 주차장이 있어요.|초등|noun
+gas station|ɡæs ˈsteɪʃən|주유소 (미국식)|We stopped at a gas station on the way home.|집에 가는 길에 주유소에 들렀어요.|초등|noun
+rush hour|ˈrʌʃ aʊər|출퇴근 등 교통이 가장 혼잡한 시간대|The subway is crowded during rush hour.|출퇴근 시간에는 지하철이 붐벼요.|초등|noun
 pedestrian|pəˈdestriən|보행자|Drivers must stop for pedestrians at a crosswalk.|운전자는 횡단보도에서 보행자를 위해 멈춰야 해요.|중등|noun
 roundabout|ˈraʊndəbaʊt|회전교차로|Take the second exit at the roundabout.|회전교차로에서 두 번째 출구로 나가세요.|중등|noun
-lane|leɪn|차선|Stay in the right lane until the next exit.|다음 출구까지 오른쪽 차선으로 가세요.|초등|noun
+lane|leɪn|차로, 주행 차선; 좁은 길|Stay in the right lane until the next exit.|다음 진출로까지 오른쪽 차로를 유지하세요.|초등|noun
 speed limit|spiːd ˈlɪmɪt|제한 속도|The speed limit here is forty kilometers per hour.|이곳의 제한 속도는 시속 40킬로미터예요.|초등|noun
-speed bump|spiːd bʌmp|과속방지턱|Slow down before the speed bump.|과속방지턱 앞에서 속도를 줄이세요.|초등|noun
+speed bump|spiːd bʌmp|과속 방지턱|Slow down before the speed bump.|과속방지턱 앞에서 속도를 줄이세요.|초등|noun
 toll booth|toʊl buːθ|고속도로 요금소|We paid the toll at the toll booth.|고속도로 요금소에서 통행료를 냈어요.|중등|noun
-parking space|ˈpɑːrkɪŋ speɪs|주차 공간|I couldn't find an empty parking space.|빈 주차 공간을 찾을 수 없었어요.|초등|noun
+parking space|ˈpɑːrkɪŋ speɪs|주차 자리, 주차 공간|I couldn't find an empty parking space.|빈 주차 공간을 찾을 수 없었어요.|초등|noun
 parking ticket|ˈpɑːrkɪŋ ˈtɪkɪt|주차 위반 딱지|He got a parking ticket for leaving his car there.|그는 그곳에 차를 세웠다가 주차 위반 딱지를 받았어요.|중등|noun
 parking meter|ˈpɑːrkɪŋ ˈmiːtər|주차 요금계|I paid for one hour at the parking meter.|주차 요금계에서 한 시간 요금을 냈어요.|중등|noun
-parking fee|ˈpɑːrkɪŋ fiː|주차 요금|The parking fee is waived for the first hour.|첫 한 시간은 주차 요금이 면제돼요.|초등|noun
-fuel|ˈfjuːəl|연료|The car is almost out of fuel.|자동차 연료가 거의 떨어졌어요.|초등|noun
-gasoline|ˈɡæsəliːn|휘발유|Gasoline prices have gone up this week.|이번 주에 휘발유 가격이 올랐어요.|초등|noun
+parking fee|ˈpɑːrkɪŋ fiː|주차 요금|There's no parking fee for the first hour.|첫 1시간은 주차 요금이 없어요.|초등|noun
+fuel|ˈfjuːəl|연료 (명사); 연료를 공급하다, 부추기다 (동사)|The car is almost out of fuel.|차에 연료가 거의 남지 않았어요.|초등|noun
+gasoline|ˈɡæsəliːn|휘발유 (미국식, gas라고도 함)|Gasoline prices have gone up this week.|이번 주에 휘발유 가격이 올랐어요.|초등|noun
 diesel|ˈdiːzəl|경유, 디젤|This truck runs on diesel.|이 트럭은 경유를 사용해요.|중등|noun
-engine|ˈendʒɪn|엔진|The engine made a strange noise.|엔진에서 이상한 소리가 났어요.|초등|noun
-brake|breɪk|브레이크, 제동장치|Press the brake gently when you slow down.|속도를 줄일 때 브레이크를 부드럽게 밟으세요.|초등|noun
-tire|taɪər|타이어|One of the tires is flat.|타이어 하나에 바람이 빠졌어요.|초등|noun
-wheel|wiːl|바퀴|The bicycle has two wheels.|자전거에는 바퀴가 두 개 있어요.|초등|noun
-seatbelt|ˈsiːtbelt|안전벨트|Always wear your seatbelt in the car.|차에서는 항상 안전벨트를 매세요.|초등|noun
+engine|ˈendʒɪn|엔진, 기관; 특정 작업을 수행하는 시스템|The engine made a strange noise.|엔진에서 이상한 소리가 났어요.|초등|noun
+brake|breɪk|브레이크, 제동 장치 (명사); 제동하다 (동사)|Press the brake pedal gently to slow down.|속도를 줄이려면 브레이크 페달을 살짝 밟으세요.|초등|noun
+tire|taɪər|타이어 (명사, 미국식); 지치게 하다, 지치다 (동사)|One of the tires is flat.|타이어 하나에 바람이 빠졌어요.|초등|noun
+wheel|wiːl|바퀴; 운전대 (the wheel)|The bicycle has two wheels.|자전거에는 바퀴가 두 개 있어요.|초등|noun
+seatbelt|ˈsiːtbelt|안전벨트 (seat belt와 같은 뜻의 표기 변형)|Always wear your seatbelt in the car.|차에서는 항상 안전벨트를 매세요.|초등|noun
 windshield|ˈwɪndʃiːld|자동차 앞유리|Rain covered the windshield.|빗물이 자동차 앞유리를 뒤덮었어요.|중등|noun
-wiper|ˈwaɪpər|와이퍼|My windshield wipers need to be replaced.|자동차 와이퍼를 교체해야 해요.|초등|noun
+wiper|ˈwaɪpər|와이퍼, 유리 닦개|My windshield wipers need to be replaced.|제 차의 앞유리 와이퍼를 교체해야 해요.|초등|noun
 rearview mirror|ˈrɪrvjuː ˈmɪrər|실내 후사경|Check the rearview mirror before changing lanes.|차선을 바꾸기 전에 실내 후사경을 확인하세요.|중등|noun
 dashboard|ˈdæʃbɔːrd|자동차 계기판|A warning light appeared on the dashboard.|계기판에 경고등이 켜졌어요.|중등|noun
-headlight|ˈhedlaɪt|전조등|Turn on the headlights when it gets dark.|어두워지면 전조등을 켜세요.|초등|noun
+headlight|ˈhedlaɪt|전조등, 헤드라이트|Turn on the headlights when it gets dark.|어두워지면 전조등을 켜세요.|초등|noun
 taillight|ˈteɪllaɪt|후미등|One of the taillights is broken.|후미등 하나가 고장 났어요.|중등|noun
-turn signal|tɝːn ˈsɪɡnəl|방향지시등|Use your turn signal before changing lanes.|차선을 바꾸기 전에 방향지시등을 켜세요.|초등|noun
+turn signal|tɝːn ˈsɪɡnəl|방향지시등, 깜빡이 (미국식)|Use your turn signal before changing lanes.|차로를 변경하기 전에 방향지시등을 켜세요.|초등|noun
 detour|ˈdiːtʊr|우회로|We took a detour because the bridge was closed.|다리가 통제돼서 우회로로 갔어요.|중등|noun
 directions|dəˈrekʃənz|길 안내, 방향|I asked a local person for directions.|현지인에게 길을 물었어요.|초등|noun
 shortcut|ˈʃɔːrtkʌt|지름길|My friend showed me a shortcut to the station.|친구가 역으로 가는 지름길을 알려 줬어요.|초등|noun
@@ -40,6 +40,56 @@ pavement|ˈpeɪvmənt|포장도로, 보도|The pavement was wet after the rain.|
 walkway|ˈwɔːkweɪ|보행로, 통로|Keep bicycles off this walkway.|이 보행로에서는 자전거를 타지 마세요.|초등|noun
 stop sign|stɑːp saɪn|정지 표지판|The driver stopped at the stop sign.|운전자가 정지 표지판 앞에서 멈췄어요.|초등|noun
 U-turn|ˈjuː tɝːn|유턴|Make a U-turn at the next intersection.|다음 교차로에서 유턴하세요.|초등|noun`;
+const audit20Senses = {
+  "lane": [
+    {
+      "meaning": "좁은 길 (명사)",
+      "example": "We walked along a quiet country lane.",
+      "exampleKo": "조용한 시골길을 따라 걸었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "fuel": [
+    {
+      "meaning": "부추기다, 더욱 강하게 만들다 (동사)",
+      "example": "The news fueled speculation about the company's future.",
+      "exampleKo": "그 소식은 회사의 미래에 관한 추측을 부추겼어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "engine": [
+    {
+      "meaning": "검색 엔진 (search engine)",
+      "example": "I used a search engine to find the address.",
+      "exampleKo": "검색 엔진을 이용해서 주소를 찾았어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "brake": [
+    {
+      "meaning": "브레이크를 밟다, 제동하다 (동사)",
+      "example": "The driver braked suddenly.",
+      "exampleKo": "운전자가 갑자기 브레이크를 밟았어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "tire": [
+    {
+      "meaning": "지치다, 피곤하게 하다 (동사)",
+      "example": "I tire easily when I haven't slept enough.",
+      "exampleKo": "잠을 충분히 못 자면 쉽게 지쳐요.",
+      "exampleReviewed": true
+    }
+  ],
+  "wheel": [
+    {
+      "meaning": "운전대 (the wheel)",
+      "example": "Keep both hands on the wheel.",
+      "exampleKo": "양손을 운전대에 올려 두세요.",
+      "exampleReviewed": true
+    }
+  ]
+};
 const words=window.WORDS;
 if(!Array.isArray(words))throw Error("Dictionary missing");
 const seen=new Set(words.map(x=>x.word.trim().toLowerCase()));
@@ -51,7 +101,7 @@ const [word,ipa,meaning,example,exampleKo,level,partOfSpeech]=c;
 if(seen.has(word.toLowerCase()))throw Error("Duplicate word "+word);
 if(!["초등","중등","고등"].includes(level)||!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Invalid classification "+word);
 seen.add(word.toLowerCase());
-added.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:[]});
+added.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:audit20Senses[word] || []});
 });
 words.push(...added);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:9,count:added.length});

@@ -32,13 +32,13 @@ sync|sɪŋk|동기화하다|I sync my contacts between my phone and laptop.|휴�
 offline|ˌɔːfˈlaɪn|인터넷에 연결되지 않은 (형용사); 오프라인으로 (부사)|The app works even when your phone is offline.|휴대전화가 인터넷에 연결되지 않아도 앱이 작동해요.|초등|adjective
 loading|ˈloʊdɪŋ|데이터를 불러오는 과정; 적재 (명사)|The loading of large files can take a few minutes.|큰 파일을 불러오는 데 몇 분이 걸릴 수 있어요.|초등|noun
 error|ˈerər|오류, 실수|An error appeared when I tried to sign in.|로그인하려고 하자 오류가 떴어요.|초등|noun
-bug|bʌɡ|프로그램 오류, 벌레|I reported a bug in the new version of the app.|앱의 새 버전에서 발견한 오류를 신고했어요.|초등|noun
+bug|bʌɡ|프로그램 오류, 버그; 벌레|I reported a bug in the new version of the app.|앱의 새 버전에서 발견한 오류를 보고했어요.|초등|noun
 glitch|ɡlɪtʃ|일시적인 기술 오류|The video froze because of a small glitch.|일시적인 오류 때문에 영상이 멈췄어요.|중등|noun
 lag|læɡ|화면 반응 지연|There is some lag when I play games on this phone.|이 휴대전화로 게임을 하면 반응이 조금 늦어요.|중등|noun
-link|lɪŋk|인터넷 링크|Could you send me the link to the article?|그 기사 링크를 보내 주시겠어요?|초등|noun
-webpage|ˈwebpeɪdʒ|웹페이지|The webpage took a long time to open.|웹페이지가 열리는 데 오래 걸렸어요.|초등|noun
-log out|lɔːɡ aʊt|로그아웃하다|Remember to log out on a shared computer.|공용 컴퓨터에서는 로그아웃하는 것을 잊지 마세요.|초등|verb
-sign in|saɪn ɪn|로그인하다|You need to sign in to see your saved notes.|저장한 메모를 보려면 로그인해야 해요.|초등|verb
+link|lɪŋk|인터넷 링크; 연결, 관련성 (명사)|Could you send me the link to the article?|그 기사 링크를 보내 주시겠어요?|초등|noun
+webpage|ˈwebpeɪdʒ|웹페이지, 웹 문서 (web page로도 표기)|The webpage took a long time to load.|웹페이지가 로딩되는 데 오래 걸렸어요.|초등|noun
+log out|lɔːɡ aʊt|로그아웃하다, 계정에서 접속을 종료하다|Remember to log out before leaving a shared computer.|공용 컴퓨터 사용을 마치기 전에 로그아웃하는 것을 잊지 마세요.|초등|verb
+sign in|saɪn ɪn|로그인하다; 방문자 명부 등에 서명하다|You need to sign in to see your saved notes.|저장한 메모를 보려면 로그인해야 해요.|초등|verb
 password manager|ˈpæswɝːd ˈmænɪdʒər|비밀번호 관리자|I use a password manager to keep my accounts organized.|비밀번호 관리자를 사용해 계정을 관리해요.|중등|noun`;
 const audit19Senses = {
   "tab": [
@@ -128,6 +128,44 @@ const audit19Senses = {
     }
   ]
 };
+const audit20Senses = {
+  "bug": [
+    {
+      "meaning": "벌레 (명사)",
+      "example": "A tiny bug landed on my hand.",
+      "exampleKo": "작은 벌레 한 마리가 제 손에 내려앉았어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "귀찮게 하다 (동사, 비격식)",
+      "example": "Stop bugging me while I'm working.",
+      "exampleKo": "일하는 동안 자꾸 귀찮게 하지 마세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "link": [
+    {
+      "meaning": "연결, 관련성 (명사)",
+      "example": "There is a link between sleep and concentration.",
+      "exampleKo": "수면과 집중력 사이에는 관련성이 있어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "연결하다 (동사)",
+      "example": "You can link your account to the app.",
+      "exampleKo": "계정을 앱에 연결할 수 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "sign in": [
+    {
+      "meaning": "방문자 명부 등에 서명하다 (동사)",
+      "example": "Please sign in at the front desk.",
+      "exampleKo": "안내 데스크에서 방문자 명부에 서명해 주세요.",
+      "exampleReviewed": true
+    }
+  ]
+};
 const words=window.WORDS;if(!Array.isArray(words))throw Error("Missing dictionary");
 const seen=new Set(words.map(x=>x.word.trim().toLowerCase()));
 const additions=[];
@@ -138,7 +176,7 @@ const [word,ipa,meaning,example,exampleKo,level,partOfSpeech]=c;
 if(seen.has(word.toLowerCase()))throw Error("Duplicate word "+word);
 if(!["초등","중등","고등"].includes(level)||!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Invalid classification "+word);
 seen.add(word.toLowerCase());
-additions.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:audit19Senses[word] || []});
+additions.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:[...(audit19Senses[word] || []), ...(audit20Senses[word] || [])]});
 });
 words.push(...additions);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:7,count:additions.length});

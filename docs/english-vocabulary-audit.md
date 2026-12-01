@@ -164,3 +164,12 @@
 - 추가 생활 어휘 05~07 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 951~1000 (bug부터).
+
+## 20/65 — 초등 951~1000 — 2026-12-01
+
+- 검토: bug, link, webpage, log out, sign in, cash, coin, credit card, debit card, ATM, cash register, checkout counter, self checkout, shopping cart, shopping basket, store clerk, salesperson, price tag, barcode, label, package, shipping, delivery driver, delivery fee, tip, bill, tap to pay, payment, card reader, bank account, bank transfer, traffic light, parking lot, gas station, rush hour, lane, speed limit, speed bump, parking space, parking fee, fuel, gasoline, engine, brake, tire, wheel, seatbelt, wiper, headlight, turn signal.
+- 수정: bug, link, webpage, log out, sign in, cash, coin, debit card, ATM, cash register, checkout counter, self checkout, shopping cart, shopping basket, store clerk, salesperson, barcode, label, package, shipping, delivery driver, tip, bill, tap to pay, payment, card reader, traffic light, parking lot, gas station, rush hour, lane, speed bump, parking space, parking fee, fuel, gasoline, engine, brake, tire, wheel, seatbelt, wiper, headlight, turn signal (44개).
+- 실용 다의어·구문 20개 추가. 디지털·쇼핑·결제·교통 관련 뜻 및 예문·번역 보완. tip은 자발적 사례금과 조언 구분, bill의 청구서·지폐·법안, tire/brake의 명사·동사 용법 보완. seatbelt/seat belt는 표기 변형으로 명시하고 기존 키 유지. self checkout 표기 변형 안내.
+- 추가 생활 어휘 07~09 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 1001~1050 (directions부터).
