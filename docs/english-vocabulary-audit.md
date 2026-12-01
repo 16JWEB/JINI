@@ -137,3 +137,12 @@
 - 기본 초등 데이터 800개 검수 완료. 추가 생활 어휘 파일을 번호순으로 로드하고 초등 항목만 추출한 순서로 계속 검수. 전체 로드 결과 초등 1,236 / 중등 1,119 / 고등 805개 확인.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 801~850 (floor부터, words-everyday-reviewed-01.js 이후 초등 항목).
+
+## 17/65 — 초등 801~850 — 2026-12-01
+
+- 검토: floor, stairs, rug, pillow, blanket, mattress, blinds, lamp, outlet, cabinet, closet, broom, mop, bucket, vacuum, trash, garbage, backyard, detergent, hanger, dishwasher, oven, fridge, stove, pan, pot, spoon, fork, knife, chopsticks, plate, bowl, receipt, cashier, counter, discount, coupon, wallet, purse, suitcase, toothache, sweat, jog, lean, charge, settings, swipe, volume, mute, doormat.
+- 수정: floor, stairs, rug, pillow, blanket, mattress, blinds, lamp, outlet, mop, vacuum, trash, garbage, backyard, detergent, dishwasher, fridge, stove, pan, pot, fork, knife, chopsticks, plate, bowl, receipt, cashier, counter, discount, coupon, wallet, purse, suitcase, sweat, jog, lean, charge, settings, swipe, volume, mute, doormat (42개).
+- 실용 다의어·구문 25개 추가. 생활용품, 쇼핑, 디지털 기기 관련 뜻 및 예문·한국어 해석 보완. 기존 품사, IPA 및 단어 순서 유지.
+- 추가 생활 어휘 01~02 파일 초등 항목 검수. 기존 floor 추가 예문 유지. 대상 외 단어 데이터 불변 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 851~900 (doorbell부터).
