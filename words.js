@@ -2664,5 +2664,438 @@ derivative|The artist created a derivative work that acknowledged the original d
   result.forEach(function (item) {
     if (item.level === "중등" && audit25MiddleSenses[item.word]) item.otherSenses.push(...audit25MiddleSenses[item.word]);
   });
+  const audit26Middle = {
+  "number": {
+    "meaning": "숫자, 수, 번호",
+    "example": "Write the page number in the top-right corner.",
+    "exampleKo": "페이지 번호를 오른쪽 위 모서리에 적으세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전화번호 (phone number)",
+        "example": "Could I have your phone number?",
+        "exampleKo": "전화번호를 알려 주시겠어요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "example": {
+    "meaning": "예, 사례, 본보기",
+    "example": "The teacher gave an example to show us how to use the new rule.",
+    "exampleKo": "선생님은 새 규칙을 어떻게 적용하는지 예를 들어 보여 주셨습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "본보기 (set a good example)",
+        "example": "She sets a good example for younger students.",
+        "exampleKo": "그녀는 어린 학생들에게 좋은 본보기가 됩니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reason": {
+    "meaning": "이유, 근거; 이성",
+    "addSenses": [
+      {
+        "meaning": "이성, 합리적 판단 (명사)",
+        "example": "Try to listen to reason.",
+        "exampleKo": "합리적인 말에 귀를 기울여 보세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "추론하다 (동사)",
+        "example": "She reasoned that leaving early would save time.",
+        "exampleKo": "그녀는 일찍 출발하면 시간을 절약할 수 있다고 판단했습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "result": {
+    "meaning": "결과, 성과",
+    "example": "We were surprised by the survey results because most students preferred walking.",
+    "exampleKo": "대부분의 학생이 걷는 것을 더 좋아한다는 설문 결과에 놀랐습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 초래하다 (result in)",
+        "example": "The heavy rain resulted in delays.",
+        "exampleKo": "폭우로 인해 지연이 발생했습니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에서 비롯되다 (result from)",
+        "example": "The problem resulted from a misunderstanding.",
+        "exampleKo": "그 문제는 오해에서 비롯되었습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "change": {
+    "meaning": "변화, 변경; 잔돈, 거스름돈 (명사); 바꾸다 (동사)",
+    "addSenses": [
+      {
+        "meaning": "바꾸다, 변하다 (동사)",
+        "example": "Can we change the date of our meeting?",
+        "exampleKo": "회의 날짜를 변경할 수 있을까요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "minute": {
+    "meaning": "분 (60초); 아주 작은 (형용사, 발음 다름)",
+    "example": "The bus will arrive in five minutes, so let's wait at the stop.",
+    "exampleKo": "버스가 5분 뒤에 도착하니 정류장에서 기다립시다.",
+    "exampleReviewed": true,
+    "senseFix": {
+      "example": "A minute detail changed the whole design.",
+      "meaning": "아주 작은, 미세한 (형용사, /maɪˈnuːt/)"
+    }
+  },
+  "hour": {
+    "meaning": "시간 (60분; h는 묵음)",
+    "example": "After an hour of practice, the band could play the song without stopping.",
+    "exampleKo": "한 시간 연습한 뒤 밴드는 멈추지 않고 곡을 연주할 수 있었습니다.",
+    "exampleReviewed": true
+  },
+  "week": {
+    "meaning": "주, 일주일 (7일)"
+  },
+  "month": {
+    "meaning": "달, 월, 한 달"
+  },
+  "holiday": {
+    "meaning": "휴일, 공휴일; 휴가·방학 (주로 영국식)"
+  },
+  "weather": {
+    "meaning": "날씨, 기상 상태 (불가산명사)",
+    "example": "The weather changed quickly, so we moved the picnic indoors.",
+    "exampleKo": "날씨가 빠르게 바뀌어서 소풍 장소를 실내로 옮겼습니다.",
+    "exampleReviewed": true
+  },
+  "season": {
+    "meaning": "계절; 특정 활동의 시기, 시즌",
+    "addSenses": [
+      {
+        "meaning": "특정 활동의 시기, 시즌 (명사)",
+        "example": "The baseball season starts next month.",
+        "exampleKo": "야구 시즌은 다음 달에 시작합니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "양념하다 (동사)",
+        "example": "Season the soup with salt and pepper.",
+        "exampleKo": "수프에 소금과 후추로 간을 하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "spring": {
+    "meaning": "봄; 샘, 용수철 (명사); 튀어 오르다 (동사)",
+    "addSenses": [
+      {
+        "meaning": "용수철, 스프링 (명사)",
+        "example": "The spring in the pen is broken.",
+        "exampleKo": "펜 안의 용수철이 고장 났습니다.",
+        "exampleReviewed": true
+      }
+    ],
+    "senseFix": {
+      "example": "A clear spring flows near the village.",
+      "meaning": "샘, 샘물 (명사)"
+    }
+  },
+  "autumn": {
+    "meaning": "가을 (미국식 fall도 사용)"
+  },
+  "river": {
+    "meaning": "강, 하천"
+  },
+  "beach": {
+    "meaning": "해변, 물가의 모래·자갈 사장"
+  },
+  "forest": {
+    "meaning": "숲, 삼림",
+    "example": "A marked trail leads through the forest to a small waterfall.",
+    "exampleKo": "표지판을 따라 숲길을 걸으면 작은 폭포가 나옵니다.",
+    "exampleReviewed": true
+  },
+  "island": {
+    "meaning": "섬 (s는 묵음)",
+    "example": "The family took a ferry to the island and rented bicycles there.",
+    "exampleKo": "그 가족은 여객선을 타고 섬으로 가서 자전거를 빌렸습니다.",
+    "exampleReviewed": true
+  },
+  "ocean": {
+    "meaning": "대양, 바다",
+    "example": "Scientists study the ocean to understand how its temperature is changing.",
+    "exampleKo": "과학자들은 바닷물의 온도가 어떻게 변하는지 알아보기 위해 바다를 연구합니다.",
+    "exampleReviewed": true
+  },
+  "earth": {
+    "meaning": "지구 (the Earth); 땅, 흙",
+    "example": "Earth is the only planet currently known to support life.",
+    "exampleKo": "지구는 현재까지 생명체가 살 수 있다고 알려진 유일한 행성입니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "흙, 땅 (명사)",
+        "example": "The seeds were covered with moist earth.",
+        "exampleKo": "씨앗을 촉촉한 흙으로 덮었습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "plant": {
+    "meaning": "식물; 공장, 시설 (명사); 심다 (동사)"
+  },
+  "health": {
+    "meaning": "건강, 건강 상태",
+    "example": "Getting enough sleep and exercising regularly are good for your health.",
+    "exampleKo": "충분히 자고 규칙적으로 운동하는 것은 건강에 좋습니다.",
+    "exampleReviewed": true
+  },
+  "hospital": {
+    "meaning": "병원 (입원·치료 시설)"
+  },
+  "doctor": {
+    "example": "The doctor listened to my breathing and asked when the cough began.",
+    "exampleKo": "의사는 제 숨소리를 듣고 기침이 언제 시작됐는지 물었습니다.",
+    "exampleReviewed": true
+  },
+  "medicine": {
+    "meaning": "약, 의약품; 의학",
+    "example": "The pharmacist explained how to take the medicine.",
+    "exampleKo": "약사는 그 약을 어떻게 복용하는지 설명했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "의학 (명사)",
+        "example": "He wants to study medicine at university.",
+        "exampleKo": "그는 대학에서 의학을 공부하고 싶어 합니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "computer": {
+    "example": "I saved my project on the computer before shutting it down.",
+    "exampleKo": "컴퓨터를 끄기 전에 과제 파일을 저장했습니다.",
+    "exampleReviewed": true
+  },
+  "internet": {
+    "meaning": "인터넷 (보통 the internet)",
+    "example": "The school uses the internet to share homework assignments with students and their families.",
+    "exampleKo": "학교는 인터넷을 통해 학생과 학부모에게 숙제를 안내합니다.",
+    "exampleReviewed": true
+  },
+  "email": {
+    "meaning": "이메일, 전자우편 (명사); 이메일을 보내다 (동사)",
+    "addSenses": [
+      {
+        "meaning": "이메일을 보내다 (동사)",
+        "example": "I'll email you the details tomorrow.",
+        "exampleKo": "내일 자세한 내용을 이메일로 보내겠습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "phone": {
+    "meaning": "전화기, 휴대전화 (명사); 전화하다 (동사)",
+    "example": "My phone battery was low, so I used the map at the station instead.",
+    "exampleKo": "휴대전화 배터리가 얼마 남지 않아 대신 역에 있는 지도를 이용했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전화하다 (동사)",
+        "example": "Please phone me when you arrive.",
+        "exampleKo": "도착하면 전화해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "office": {
+    "meaning": "사무실, 업무 기관; 공직",
+    "addSenses": [
+      {
+        "meaning": "공직, 직책 (명사)",
+        "example": "She held public office for ten years.",
+        "exampleKo": "그녀는 10년간 공직에 있었습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "store": {
+    "meaning": "가게, 상점 (주로 미국식); 저장하다 (동사)"
+  },
+  "market": {
+    "meaning": "시장, 장터; 상품의 시장, 수요",
+    "addSenses": [
+      {
+        "meaning": "상품의 시장, 수요 (명사)",
+        "example": "There is a growing market for electric bikes.",
+        "exampleKo": "전기 자전거 시장이 성장하고 있습니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "판매를 촉진하다, 마케팅하다 (동사)",
+        "example": "The company markets its products online.",
+        "exampleKo": "그 회사는 온라인에서 제품을 홍보합니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "money": {
+    "meaning": "돈, 금전 (불가산명사)"
+  },
+  "price": {
+    "meaning": "가격, 값; 대가",
+    "addSenses": [
+      {
+        "meaning": "대가 (명사)",
+        "example": "Success often comes at a price.",
+        "exampleKo": "성공에는 종종 대가가 따릅니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "job": {
+    "meaning": "직업, 일자리; 맡은 일",
+    "example": "Her first job at a bakery taught her how to serve customers.",
+    "exampleKo": "빵집에서 처음 일하면서 손님을 응대하는 법을 배웠습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "맡은 일, 과업 (명사)",
+        "example": "You did a great job on the presentation.",
+        "exampleKo": "발표를 아주 잘했습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "vacation": {
+    "meaning": "휴가, 방학 (주로 미국식)",
+    "example": "We planned a relaxing vacation so everyone could rest after exams.",
+    "exampleKo": "시험이 끝난 뒤 모두 쉴 수 있도록 여유로운 휴가를 계획했습니다.",
+    "exampleReviewed": true
+  },
+  "festival": {
+    "meaning": "축제, 기념 행사"
+  },
+  "museum": {
+    "meaning": "박물관, 미술관",
+    "example": "The museum allows visitors to handle some of the objects on display.",
+    "exampleKo": "그 박물관에서는 관람객이 일부 전시품을 직접 만져 볼 수 있습니다.",
+    "exampleReviewed": true
+  },
+  "library": {
+    "meaning": "도서관; 자료 모음",
+    "addSenses": [
+      {
+        "meaning": "자료 모음, 라이브러리 (명사)",
+        "example": "The app has a large library of videos.",
+        "exampleKo": "그 앱에는 방대한 영상 자료가 있습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "science": {
+    "meaning": "과학, 과학 분야",
+    "example": "For our science project, we tested which type of soil helped bean seeds grow fastest.",
+    "exampleKo": "과학 과제로 어떤 종류의 흙에서 콩 씨앗이 가장 빨리 자라는지 실험했습니다.",
+    "exampleReviewed": true
+  },
+  "history": {
+    "meaning": "역사, 이력",
+    "example": "The guide explained the history of the old bridge and its importance to the town.",
+    "exampleKo": "안내자는 오래된 다리의 역사와 마을에서 그 다리가 갖는 중요성을 설명했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이력, 과거 기록 (명사)",
+        "example": "The doctor asked about my medical history.",
+        "exampleKo": "의사는 제 병력을 물었습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "art": {
+    "meaning": "예술, 미술; 기술",
+    "example": "The students used recycled paper to create works of art for the school hallway.",
+    "exampleKo": "학생들은 재활용 종이로 학교 복도에 전시할 예술 작품을 만들었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기술, 기법 (명사)",
+        "example": "She is learning the art of public speaking.",
+        "exampleKo": "그녀는 대중 앞에서 말하는 기술을 배우고 있습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "energy": {
+    "meaning": "에너지, 기운, 활력",
+    "addSenses": [
+      {
+        "meaning": "기운, 활력 (명사)",
+        "example": "I don't have much energy today.",
+        "exampleKo": "오늘은 기운이 별로 없습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accident": {
+    "meaning": "사고; 뜻밖의 일, 우연",
+    "example": "Nobody was hurt in the accident.",
+    "exampleKo": "그 사고로 다친 사람은 없었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "우연히, 실수로 (by accident)",
+        "example": "I deleted the file by accident.",
+        "exampleKo": "실수로 파일을 삭제했습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "activity": {
+    "meaning": "활동, 행위",
+    "example": "The teacher planned a fun activity for the class.",
+    "exampleKo": "선생님은 수업 시간에 할 재미있는 활동을 계획하셨습니다.",
+    "exampleReviewed": true
+  },
+  "actor": {
+    "meaning": "배우, 연기자",
+    "example": "The actor answered questions after the film screening.",
+    "exampleKo": "배우는 영화 상영이 끝난 뒤 질문에 답했습니다.",
+    "exampleReviewed": true
+  },
+  "address": {
+    "meaning": "주소; 연설 (명사); 다루다, 해결에 착수하다 (동사)",
+    "example": "Please write your address on the form.",
+    "exampleKo": "양식에 주소를 적어 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문제를 다루다, 해결에 착수하다 (동사, /əˈdres/)",
+        "example": "We need to address this problem as soon as possible.",
+        "exampleKo": "가능한 한 빨리 이 문제를 해결해야 합니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "연설 (명사)",
+        "example": "The president gave a brief address.",
+        "exampleKo": "대통령은 짧은 연설을 했습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit26Middle, item.word)) return;
+    const p = audit26Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    if (p.example) { item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true; }
+    if (p.senseFix) { const sense = item.otherSenses.find(x => x.example === p.senseFix.example); if (!sense) throw Error("Missing audited sense: " + item.word); sense.meaning = p.senseFix.meaning; }
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());

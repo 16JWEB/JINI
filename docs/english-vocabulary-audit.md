@@ -219,3 +219,12 @@
 - 초등 전체 1,236개 검수 완료. 중등 14개 검수 완료. 누적 1,250/3,160개. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 원본 순서 15~64 (number부터), 전체 1251~1300.
+
+## 26/65 — 중등 15~64 (전체 1251~1300) — 2026-12-01
+
+- 검토: number, example, reason, result, change, minute, hour, week, month, holiday, weather, season, spring, summer, autumn, winter, river, mountain, beach, forest, island, ocean, earth, plant, health, hospital, doctor, medicine, computer, internet, email, phone, office, store, market, money, price, job, vacation, festival, museum, library, science, history, art, energy, accident, activity, actor, address.
+- 수정: number, example, reason, result, change, minute, hour, week, month, holiday, weather, season, spring, autumn, river, beach, forest, island, ocean, earth, plant, health, hospital, doctor, medicine, computer, internet, email, phone, office, store, market, money, price, job, vacation, festival, museum, library, science, history, art, energy, accident, activity, actor, address (47개).
+- 실용 다의어·구문 26개 추가. result in/from, change, season, earth, market, address 등의 용법 보완. minute 형용사 발음 구분, hour/island 묵음, weather/money 불가산 용법 안내. 기존 자동 생성 원본 4개는 content-review/part2 실제 학습 예문 기준으로 재검수하여 원본에 개별 예문 저장.
+- words.js의 중등 대상만 적용. 기존 단어 키, 기본 품사, IPA 및 순서 유지. 원본+추가 어휘 로드 후 대상 외 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 65~114 (advertisement부터), 전체 1301~1350.
