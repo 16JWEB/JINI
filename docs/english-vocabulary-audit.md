@@ -209,3 +209,13 @@
 - 추가 생활 어휘 13~14 파일 초등 대상만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 1201~1236 (adapter부터, 남은 36개). 중등 진입 시 50단어 단위 기준 유지 여부 확인.
+
+## 25/65 — 초등 1201~1236 + 중등 1~14 — 2026-12-01
+
+- 검토(초등 36): adapter, mug, fan, wall, escalator, downtown, serving, container, souvenir, recheck, recharge, settle, bump, tidy, scan, disconnect, retry, iron, unusual, spacious, oversized, lightweight, pricey, stylish, anymore, either, anywhere, somewhere, anyway, finally, upstairs, downstairs, nearby, abroad, aloud, luckily.
+- 검토(중등 14): animal, country, language, world, people, person, place, problem, question, answer, idea, story, word, letter.
+- 수정: adapter, mug, fan, wall, escalator, downtown, serving, container, souvenir, recheck, recharge, settle, bump, tidy, scan, retry, iron, unusual, spacious, oversized, lightweight, pricey, stylish, anymore, either, anywhere, somewhere, anyway, finally, upstairs, downstairs, nearby, abroad, aloud, luckily, animal, country, language, world, people, person, place, problem, question, answer, idea, story, word, letter (49개).
+- 실용 다의어·구문 33개 추가. settle/bump/recharge/iron/either/anyway 등 생활 회화 활용, 부사·형용사 구분 및 중등 people/person 복수형, country/place/question/story/word 다의어 보완. 기존 품사, IPA, 단어 순서 및 이전 추가 예문 유지.
+- 초등 전체 1,236개 검수 완료. 중등 14개 검수 완료. 누적 1,250/3,160개. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 원본 순서 15~64 (number부터), 전체 1251~1300.

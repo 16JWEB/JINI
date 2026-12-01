@@ -313,19 +313,19 @@ messy|ˈmesi|어질러진, 지저분한
     중등: {
       noun: `
 animal|ˈænəməl|동물
-country|ˈkʌntri|나라
-language|ˈlæŋɡwɪdʒ|언어
-world|wɝːld|세계
-people|ˈpiːpəl|사람들
-person|ˈpɝːsən|사람
-place|pleɪs|장소
-problem|ˈprɑːbləm|문제
-question|ˈkwestʃən|질문
-answer|ˈænsər|대답, 답
-idea|aɪˈdiːə|생각, 아이디어
-story|ˈstɔːri|이야기
-word|wɝːd|단어
-letter|ˈletər|편지, 글자
+country|ˈkʌntri|나라, 국가; 시골, 전원 (the country)
+language|ˈlæŋɡwɪdʒ|언어; 말투, 표현 방식
+world|wɝːld|세계, 세상; 특정 분야의 세계
+people|ˈpiːpəl|사람들 (person의 일반적인 복수형); 민족
+person|ˈpɝːsən|사람, 개인 (일반 복수형 people)
+place|pleɪs|장소, 자리 (명사); 놓다, 주문하다 (동사)
+problem|ˈprɑːbləm|문제, 어려움; 풀어야 할 문제
+question|ˈkwestʃən|질문, 의문 (명사); 의문을 제기하다 (동사)
+answer|ˈænsər|대답, 답, 해결책 (명사); 대답하다 (동사)
+idea|aɪˈdiːə|생각, 아이디어, 의견; 대략적인 이해
+story|ˈstɔːri|이야기, 사연; 기사; 건물의 층 (미국식)
+word|wɝːd|단어, 말; 소식, 약속
+letter|ˈletər|편지; 문자, 글자
 number|ˈnʌmbər|숫자
 example|ɪɡˈzæmpəl|예, 사례
 reason|ˈriːzən|이유
@@ -1846,20 +1846,20 @@ tired|I felt tired after the long walk, but the view was worth it.|오래 걸어
 `;
 
   const additionalCuratedExampleData = `
-animal|The wildlife center cared for an injured animal until it could return to the forest.|야생동물 보호소는 다친 동물이 숲으로 돌아갈 수 있을 때까지 돌봤습니다.
+animal|The wildlife center cared for an injured animal until it could return to the forest.|야생동물 보호소는 다친 동물이 숲으로 돌아갈 수 있을 때까지 돌봐 주었습니다.
 country|She learned how people in that country celebrate the first day of spring.|그녀는 그 나라 사람들이 봄의 첫날을 어떻게 기념하는지 배웠습니다.
-language|Knowing another language helped Luis talk with his new neighbors.|외국어를 아는 덕분에 루이스는 새 이웃들과 이야기할 수 있었습니다.
-world|News from around the world was discussed in our social studies class.|우리 사회 수업에서는 세계 곳곳의 뉴스를 토론했습니다.
-people|Many people brought reusable bags to the neighborhood market.|많은 사람이 동네 시장에 재사용 가방을 가져왔습니다.
-person|The first person to finish the puzzle checked the answer for everyone.|퍼즐을 가장 먼저 푼 사람이 모두를 위해 답을 확인했습니다.
-place|We found a quiet place near the lake to eat our lunch.|호수 근처에서 점심을 먹을 조용한 장소를 찾았습니다.
-problem|Instead of blaming each other, the team worked together to solve the problem.|서로를 탓하는 대신 팀은 문제를 해결하려고 힘을 합쳤습니다.
-question|Her question about the experiment helped the class notice a missing step.|실험에 관한 그녀의 질문 덕분에 반 친구들은 빠진 단계를 발견했습니다.
-answer|The answer was hidden in the final paragraph, not in the chart.|정답은 도표가 아니라 마지막 문단에 숨겨져 있었습니다.
-idea|Jamal had the idea of turning the empty lot into a community garden.|자말은 빈터를 공동체 텃밭으로 바꾸자는 아이디어를 냈습니다.
+language|Knowing another language helped Luis talk with his new neighbors.|다른 언어를 할 줄 아는 덕분에 루이스는 새 이웃들과 이야기를 나눌 수 있었습니다.
+world|We discussed news from around the world in our social studies class.|사회 수업 시간에 세계 각지의 뉴스를 토론했습니다.
+people|Many people brought reusable bags to the neighborhood market.|많은 사람이 동네 시장에 재사용할 수 있는 가방을 가져왔습니다.
+person|The first person to finish the puzzle helped the others.|퍼즐을 가장 먼저 푼 사람이 다른 사람들을 도와주었습니다.
+place|We found a quiet place near the lake to eat our lunch.|호수 근처에서 조용히 점심을 먹을 만한 곳을 찾았습니다.
+problem|Instead of blaming each other, the team worked together to solve the problem.|팀원들은 서로를 탓하는 대신 힘을 합쳐 문제를 해결했습니다.
+question|Her question about the experiment helped the class notice a missing step.|실험에 관한 그녀의 질문 덕분에 반 친구들은 빠진 단계가 있다는 것을 알아차렸습니다.
+answer|The answer was in the final paragraph, not in the chart.|정답은 도표가 아니라 마지막 문단에 있었습니다.
+idea|Jamal had the idea of turning the empty lot into a community garden.|자말은 빈터를 주민들이 함께 가꾸는 텃밭으로 만들자는 생각을 했습니다.
 story|Grandpa told us a story about the first time he saw the ocean.|할아버지는 처음 바다를 보셨을 때의 이야기를 들려주셨습니다.
-word|I looked up the word in a dictionary because its meaning was unclear.|뜻이 분명하지 않아 사전에서 그 단어를 찾아봤습니다.
-letter|She wrote a letter to thank the volunteers who cleaned the beach.|그녀는 해변 청소를 도운 자원봉사자들에게 감사 편지를 썼습니다.
+word|I looked up the word in a dictionary because I wasn't sure what it meant.|뜻을 잘 몰라 사전에서 그 단어를 찾아봤습니다.
+letter|She wrote a letter to thank the volunteers who cleaned the beach.|그녀는 해변을 청소한 자원봉사자들에게 감사 편지를 썼습니다.
 number|Write the number of each page in the top-right corner.|각 페이지의 번호를 오른쪽 위 모서리에 적으세요.
 example|The teacher gave an example that showed how to use the new rule.|선생님은 새 규칙을 어떻게 쓰는지 보여 주는 예를 들었습니다.
 reason|The reason the plants wilted was that no one watered them over the weekend.|식물이 시든 이유는 주말 동안 아무도 물을 주지 않았기 때문이었습니다.
@@ -2564,6 +2564,105 @@ derivative|The artist created a derivative work that acknowledged the original d
         exampleReviewed: Boolean(alternateExampleTranslations[sense.example])
       };
     });
+  });
+  const audit25MiddleSenses = {
+  "language": [
+    {
+      "meaning": "표현 방식, 말투",
+      "example": "Please use polite language in your email.",
+      "exampleKo": "이메일에서는 공손한 표현을 사용해 주세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "world": [
+    {
+      "meaning": "특정 분야의 세계",
+      "example": "She wants to work in the world of fashion.",
+      "exampleKo": "그녀는 패션계에서 일하고 싶어 합니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "people": [
+    {
+      "meaning": "민족 (명사, 가산)",
+      "example": "The region is home to many different peoples.",
+      "exampleKo": "그 지역에는 여러 민족이 살고 있습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "person": [
+    {
+      "meaning": "직접 만나서 (in person)",
+      "example": "I'd rather discuss this in person.",
+      "exampleKo": "이 문제는 직접 만나서 이야기하고 싶습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "place": [
+    {
+      "meaning": "놓다 (동사)",
+      "example": "Please place your bag under the seat.",
+      "exampleKo": "가방을 좌석 아래에 놓아 주세요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "주문하다 (place an order)",
+      "example": "I'd like to place an order for two pizzas.",
+      "exampleKo": "피자 두 판을 주문하고 싶습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "problem": [
+    {
+      "meaning": "괜찮아요, 문제없어요 (no problem)",
+      "example": "No problem. I can help you tomorrow.",
+      "exampleKo": "괜찮아요. 내일 도와드릴 수 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "question": [
+    {
+      "meaning": "의문을 제기하다 (동사)",
+      "example": "Some students questioned the decision.",
+      "exampleKo": "일부 학생들은 그 결정에 의문을 제기했습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "answer": [
+    {
+      "meaning": "해결책 (명사)",
+      "example": "There is no easy answer to this problem.",
+      "exampleKo": "이 문제에는 간단한 해결책이 없습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "idea": [
+    {
+      "meaning": "대략적인 이해 (have an idea of)",
+      "example": "I have a rough idea of how much it will cost.",
+      "exampleKo": "비용이 얼마나 들지 대략 알고 있습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "story": [
+    {
+      "meaning": "뉴스 기사 (명사)",
+      "example": "I read a story about the new library.",
+      "exampleKo": "새 도서관에 관한 기사를 읽었습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "word": [
+    {
+      "meaning": "소식 (명사)",
+      "example": "Have you had any word from him?",
+      "exampleKo": "그에게서 무슨 소식이 있었나요?",
+      "exampleReviewed": true
+    }
+  ]
+};
+  result.forEach(function (item) {
+    if (item.level === "중등" && audit25MiddleSenses[item.word]) item.otherSenses.push(...audit25MiddleSenses[item.word]);
   });
   window.WORDS = result;
 }());
