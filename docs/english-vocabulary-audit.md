@@ -309,3 +309,12 @@
 - content-curated의 기존 개별 예문을 기준으로 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 515~564 (retire부터), 전체 1751~1800.
+
+## 36/65 — 중등 515~564 (전체 1751~1800) — 2026-12-01
+
+- 검토: retire, sign up, absorb, accomplish, accuse, adjust, aim, appoint, astonish, doubtful, ban, beg, block, bookmark, capture, carve, command, commit, compose, confuse, conserve, contact, crash, criticize, damage, deny, deserve, donate, edit, elect, employ, export, force, forbid, forecast, frighten, guarantee, hire, host, hunt, imitate, inform, injure, insist, instruct, invest, launch, leak, load, motivate.
+- 50개 개별 검수 예문 원본 반영. 기존 학습용 예문 중 17개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 48개 추가. doubtful 동사→형용사 정정, accuse A of B, commit to doing, deny doing, insist on doing, forbid의 불규칙 변화, contact 직접 목적어, export 명사·동사 강세, crash/launch/leak/load의 디지털·일상 용법 보완.
+- content-curated 기존 개별 예문을 기준으로 words.js에 반영. doubtful 품사 정정 외 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 565~614 (pause부터), 전체 1801~1850.

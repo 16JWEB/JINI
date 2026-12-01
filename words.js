@@ -8617,5 +8617,680 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit36Middle = {
+  "retire": {
+    "meaning": "은퇴하다, 퇴직하다 (retire from 직장·직업)",
+    "example": "My grandfather plans to retire at the end of this year.",
+    "exampleKo": "할아버지는 올해 말에 은퇴하실 계획이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에서 은퇴하다 (retire from)",
+        "example": "She retired from teaching last year.",
+        "exampleKo": "그녀는 지난해 교직에서 은퇴했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sign up": {
+    "meaning": "등록하다, 신청하다 (sign up for 활동; sign up to do)",
+    "example": "You can sign up for the cooking class online.",
+    "exampleKo": "요리 수업은 온라인으로 등록할 수 있어요.",
+    "exampleReviewed": true
+  },
+  "absorb": {
+    "meaning": "흡수하다; 지식·정보를 받아들이다; 몰두하게 하다",
+    "example": "A dry towel can absorb the spilled water.",
+    "exampleKo": "마른 수건은 쏟아진 물을 흡수할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정보를 받아들이다, 이해하다",
+        "example": "It takes time to absorb new information.",
+        "exampleKo": "새로운 정보를 이해하고 받아들이는 데는 시간이 걸려요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에 몰두하다 (be absorbed in)",
+        "example": "He was absorbed in his book.",
+        "exampleKo": "그는 책 읽기에 푹 빠져 있었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accomplish": {
+    "meaning": "완수하다, 성취하다, 이루다",
+    "example": "Our team worked together to accomplish its goal.",
+    "exampleKo": "우리 팀은 목표를 이루기 위해 힘을 합쳤어요.",
+    "exampleReviewed": true
+  },
+  "accuse": {
+    "meaning": "~의 혐의를 제기하다, ~했다고 비난하다 (accuse A of B/doing)",
+    "example": "It's unfair to accuse someone of stealing without evidence.",
+    "exampleKo": "증거도 없이 누군가가 물건을 훔쳤다고 주장하는 것은 불공평해요.",
+    "exampleReviewed": true
+  },
+  "adjust": {
+    "meaning": "조절하다, 조정하다; 적응하다 (adjust to)",
+    "example": "You can adjust the seat to make it more comfortable.",
+    "exampleKo": "더 편하게 앉을 수 있도록 좌석을 조절할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 적응하다 (adjust to)",
+        "example": "It took me a week to adjust to the new schedule.",
+        "exampleKo": "새 일정에 적응하는 데 일주일이 걸렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "aim": {
+    "meaning": "목표로 하다, 겨누다 (aim to do / aim at); 목표 (명사)",
+    "example": "The athlete aims to break the school record.",
+    "exampleKo": "그 선수는 학교 기록을 깨는 것을 목표로 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "겨누다, 향하게 하다",
+        "example": "She aimed the camera at the waterfall.",
+        "exampleKo": "그녀는 카메라를 폭포 쪽으로 향하게 했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "목표, 목적 (명사)",
+        "example": "The main aim of the course is to improve communication skills.",
+        "exampleKo": "그 강좌의 주요 목표는 의사소통 능력을 높이는 것이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "appoint": {
+    "meaning": "임명하다, 지명하다; 시간·장소를 정하다",
+    "example": "The principal will appoint a new team leader tomorrow.",
+    "exampleKo": "교장 선생님은 내일 새 팀장을 임명하실 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 정하다",
+        "example": "They appointed a time for the meeting.",
+        "exampleKo": "그들은 회의 시간을 정했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "astonish": {
+    "meaning": "깜짝 놀라게 하다, 경탄하게 하다",
+    "example": "The magician's final trick astonished the audience.",
+    "exampleKo": "마술사의 마지막 묘기는 관객들을 깜짝 놀라게 했어요.",
+    "exampleReviewed": true
+  },
+  "doubtful": {
+    "meaning": "의심스러운, 확신이 없는; 가능성이 낮은 (형용사; b 묵음)",
+    "example": "It's doubtful that the parcel will arrive before noon.",
+    "exampleKo": "소포가 정오 전에 도착할 가능성은 낮아요.",
+    "exampleReviewed": true,
+    "partOfSpeech": "adjective",
+    "addSenses": [
+      {
+        "meaning": "확신이 없는 (doubtful about)",
+        "example": "I'm doubtful about the accuracy of these figures.",
+        "exampleKo": "이 수치가 정확한지 확신이 서지 않아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ban": {
+    "meaning": "금지하다 (ban A from doing); 금지 조치 (명사)",
+    "example": "The city plans to ban smoking in public parks.",
+    "exampleKo": "시는 공공 공원에서의 흡연을 금지할 계획이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "금지 조치 (명사)",
+        "example": "The museum introduced a ban on flash photography.",
+        "exampleKo": "박물관은 플래시 촬영 금지 조치를 도입했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "beg": {
+    "meaning": "간청하다, 애원하다 (beg A to do); 구걸하다",
+    "example": "The child begged her parents to let her stay longer.",
+    "exampleKo": "그 아이는 조금 더 머물게 해 달라고 부모님께 간청했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "구걸하다 (beg for)",
+        "example": "He begged for food on the street.",
+        "exampleKo": "그는 거리에서 음식을 구걸했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "block": {
+    "meaning": "막다, 차단하다 (동사); 덩어리, 구획, 도시의 한 블록 (명사)",
+    "example": "A fallen tree blocked the road after the storm.",
+    "exampleKo": "폭풍이 지나간 뒤 쓰러진 나무가 길을 막았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "차단하다",
+        "example": "I blocked the unknown number on my phone.",
+        "exampleKo": "휴대전화에서 모르는 번호를 차단했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "도시의 한 블록 (명사)",
+        "example": "The café is two blocks from the station.",
+        "exampleKo": "카페는 역에서 두 블록 떨어져 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bookmark": {
+    "meaning": "즐겨찾기에 추가하다 (동사); 책갈피, 즐겨찾기 (명사)",
+    "example": "Bookmark this page so you can find it again later.",
+    "exampleKo": "나중에 다시 찾을 수 있도록 이 페이지를 즐겨찾기에 추가하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "책갈피 (명사)",
+        "example": "I put a bookmark between the pages.",
+        "exampleKo": "책장 사이에 책갈피를 끼웠어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "capture": {
+    "meaning": "붙잡다, 포획하다; 사진·영상 등에 담다; 관심을 사로잡다",
+    "example": "The photographer captured a beautiful sunset.",
+    "exampleKo": "사진작가는 아름다운 노을을 사진에 담았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "붙잡다, 포획하다",
+        "example": "The rescue team captured the escaped animal safely.",
+        "exampleKo": "구조팀은 탈출한 동물을 안전하게 포획했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "관심을 사로잡다",
+        "example": "The colorful display captured my attention.",
+        "exampleKo": "화려한 전시물이 제 눈길을 사로잡았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "carve": {
+    "meaning": "깎아 만들다, 조각하다; 고기를 썰다",
+    "example": "He learned how to carve a small bird from wood.",
+    "exampleKo": "그는 나무를 깎아 작은 새 모양을 만드는 법을 배웠어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "조각하다, 새기다",
+        "example": "She carved her initials into the wooden box.",
+        "exampleKo": "그녀는 나무 상자에 자신의 이름 머리글자를 새겼어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "command": {
+    "meaning": "명령하다 (동사); 명령, 지휘권 (명사)",
+    "example": "The officer commanded the soldiers to stop.",
+    "exampleKo": "장교는 병사들에게 멈추라고 명령했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "명령 (명사)",
+        "example": "The dog responded to a simple command.",
+        "exampleKo": "개는 간단한 명령에 반응했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "commit": {
+    "meaning": "(범죄·잘못을) 저지르다; 전념하다, 약속하다 (commit to + 명사/동명사)",
+    "example": "He was arrested for committing a serious crime.",
+    "exampleKo": "그는 중대한 범죄를 저질러 체포됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 전념하다 (commit to doing)",
+        "example": "She committed to practicing English every day.",
+        "exampleKo": "그녀는 매일 영어를 연습하기로 굳게 결심했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "compose": {
+    "meaning": "작곡하다, 글을 작성하다; 구성하다 (be composed of: ~으로 이루어지다)",
+    "example": "She composed a short song for the school concert.",
+    "exampleKo": "그녀는 학교 음악회를 위해 짧은 곡을 작곡했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~으로 구성되다 (be composed of)",
+        "example": "The team is composed of five students.",
+        "exampleKo": "그 팀은 학생 다섯 명으로 이루어져 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "글을 작성하다",
+        "example": "He composed a short email to his teacher.",
+        "exampleKo": "그는 선생님께 보낼 짧은 이메일을 작성했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "confuse": {
+    "meaning": "혼란스럽게 하다, 혼동하다 (confuse A with B)",
+    "example": "The two similar street names confuse visitors.",
+    "exampleKo": "방문객들은 비슷한 두 거리 이름 때문에 혼란스러워해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "A를 B와 혼동하다",
+        "example": "I sometimes confuse these two words with each other.",
+        "exampleKo": "가끔 이 두 단어를 서로 혼동해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conserve": {
+    "meaning": "보존하다, 보호하다; 자원·에너지를 아끼다",
+    "example": "Turn off the lights when you leave to conserve energy.",
+    "exampleKo": "에너지를 아끼려면 나갈 때 불을 끄세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "보존하다, 보호하다",
+        "example": "The park was created to conserve local wildlife.",
+        "exampleKo": "그 공원은 지역 야생동물을 보호하기 위해 조성되었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "contact": {
+    "meaning": "연락하다 (contact + 사람·기관); 연락, 접촉 (명사)",
+    "example": "Please contact the hotel if your flight is delayed.",
+    "exampleKo": "항공편이 지연되면 호텔에 연락하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연락, 접촉 (명사)",
+        "example": "We stayed in contact after graduation.",
+        "exampleKo": "졸업 후에도 계속 연락하고 지냈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "crash": {
+    "meaning": "충돌하다; 컴퓨터·프로그램이 갑자기 멈추다 (동사); 충돌 사고 (명사)",
+    "example": "The car crashed into a fence, but no one was hurt.",
+    "exampleKo": "차가 울타리에 충돌했지만 다친 사람은 없었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "프로그램이 갑자기 멈추다",
+        "example": "My browser crashed while I was filling out the form.",
+        "exampleKo": "양식을 작성하던 중 브라우저가 갑자기 종료됐어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "충돌 사고 (명사)",
+        "example": "The crash caused a long traffic jam.",
+        "exampleKo": "그 충돌 사고 때문에 심한 교통 체증이 발생했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "criticize": {
+    "meaning": "비판하다, 흠을 지적하다 (criticize A for B; 영국식 criticise도 사용)",
+    "example": "It's easier to criticize a plan than to improve it.",
+    "exampleKo": "계획을 개선하는 것보다 비판하는 게 더 쉬워요.",
+    "exampleReviewed": true
+  },
+  "damage": {
+    "meaning": "손상시키다, 피해를 입히다 (동사); 손상, 피해 (명사, 일반적으로 불가산)",
+    "example": "The heavy rain damaged several houses near the river.",
+    "exampleKo": "폭우로 강 근처의 집 여러 채가 파손됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "손상, 피해 (명사)",
+        "example": "The storm caused considerable damage to the roof.",
+        "exampleKo": "폭풍으로 지붕이 크게 손상됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deny": {
+    "meaning": "부인하다 (deny doing/that절); ~을 주지 않다, 거부하다",
+    "example": "She denied taking the missing notebook.",
+    "exampleKo": "그녀는 사라진 공책을 가져가지 않았다고 부인했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 허락하지 않다, 거부하다",
+        "example": "Visitors were denied access to the building.",
+        "exampleKo": "방문객들은 건물에 들어갈 수 없었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deserve": {
+    "meaning": "~을 받을 만하다, ~할 자격이 있다 (deserve + 명사/to do)",
+    "example": "You worked hard, and you deserve a break.",
+    "exampleKo": "열심히 일했으니 좀 쉬어도 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 만하다 (deserve to do)",
+        "example": "Everyone deserves to be treated with respect.",
+        "exampleKo": "모든 사람은 존중받을 자격이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "donate": {
+    "meaning": "기부하다, 기증하다 (donate A to B)",
+    "example": "We decided to donate our old books to the library.",
+    "exampleKo": "우리는 다 읽은 책들을 도서관에 기증하기로 했어요.",
+    "exampleReviewed": true
+  },
+  "edit": {
+    "meaning": "편집하다, 수정하다, 교정하다",
+    "example": "I need to edit the video before uploading it.",
+    "exampleKo": "영상을 올리기 전에 편집해야 해요.",
+    "exampleReviewed": true
+  },
+  "elect": {
+    "meaning": "선거로 선출하다 (elect A as/to 직위)",
+    "example": "The students will elect a class president on Friday.",
+    "exampleKo": "학생들은 금요일에 반장을 선출할 거예요.",
+    "exampleReviewed": true
+  },
+  "employ": {
+    "meaning": "고용하다; 방법·수단을 사용하다",
+    "example": "The factory employs more than two hundred workers.",
+    "exampleKo": "그 공장은 직원 200명 이상을 고용하고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방법·수단을 사용하다",
+        "example": "The researchers employed a new method.",
+        "exampleKo": "연구진은 새로운 방법을 사용했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "export": {
+    "meaning": "수출하다; 데이터를 내보내다 (동사); 수출품, 수출 (명사)",
+    "example": "The company exports coffee to several countries.",
+    "exampleKo": "그 회사는 여러 나라에 커피를 수출해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "데이터를 내보내다",
+        "example": "You can export the report as a PDF.",
+        "exampleKo": "보고서를 PDF로 내보낼 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "수출품 (명사, /ˈekspɔːrt/)",
+        "example": "Coffee is one of the country's main exports.",
+        "exampleKo": "커피는 그 나라의 주요 수출품 중 하나예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "force": {
+    "meaning": "강요하다, 억지로 ~하게 하다 (force A to do); 힘 (명사)",
+    "example": "Don't force your younger brother to play if he doesn't want to.",
+    "exampleKo": "남동생이 놀고 싶어 하지 않으면 억지로 놀게 하지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "힘 (명사)",
+        "example": "The force of the wind broke several branches.",
+        "exampleKo": "바람의 힘으로 나뭇가지 몇 개가 부러졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "forbid": {
+    "meaning": "금지하다 (forbid doing / forbid A to do; forbid–forbade–forbidden)",
+    "example": "The school rules forbid using phones during exams.",
+    "exampleKo": "학교 규정은 시험 중 휴대전화 사용을 금지해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 ~하는 것을 금지하다",
+        "example": "The rules forbid visitors to touch the paintings.",
+        "exampleKo": "규정상 방문객은 그림을 만질 수 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "forecast": {
+    "meaning": "예측하다, 예보하다 (동사); 예보, 전망 (명사)",
+    "example": "Meteorologists forecast rain for the weekend.",
+    "exampleKo": "기상학자들은 주말에 비가 올 것으로 예측해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "예보, 전망 (명사)",
+        "example": "The weather forecast says it will rain tomorrow.",
+        "exampleKo": "일기예보에 따르면 내일 비가 올 거래요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "frighten": {
+    "meaning": "겁주다, 무섭게 하다 (frightened: 겁먹은)",
+    "example": "Loud fireworks can frighten young children and pets.",
+    "exampleKo": "큰 폭죽 소리에 어린아이들과 반려동물이 겁을 먹을 수 있어요.",
+    "exampleReviewed": true
+  },
+  "guarantee": {
+    "meaning": "보장하다, 확약하다 (동사); 보장, 보증 (명사)",
+    "example": "A receipt does not guarantee a full refund.",
+    "exampleKo": "영수증이 있다고 해서 전액 환불이 보장되지는 않아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "보증 (명사)",
+        "example": "The washing machine comes with a two-year guarantee.",
+        "exampleKo": "그 세탁기는 2년간 품질 보증이 제공돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "hire": {
+    "meaning": "고용하다; 돈을 내고 빌리다 (주로 영국식)",
+    "example": "The restaurant plans to hire two more servers.",
+    "exampleKo": "그 식당은 종업원 두 명을 더 고용할 계획이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "돈을 내고 빌리다 (주로 영국식)",
+        "example": "We hired a car for the weekend.",
+        "exampleKo": "주말에 이용할 차를 빌렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "host": {
+    "meaning": "주최하다, 진행하다, 손님을 맞이하다 (동사); 주최자, 진행자, 주인 (명사)",
+    "example": "Our school will host a science fair next month.",
+    "exampleKo": "우리 학교는 다음 달에 과학 박람회를 개최할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "진행자 (명사)",
+        "example": "The host welcomed the guests to the show.",
+        "exampleKo": "진행자는 방송에 출연한 손님들을 환영했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "hunt": {
+    "meaning": "사냥하다; 찾아다니다 (hunt for)",
+    "example": "The children hunted for hidden clues around the classroom.",
+    "exampleKo": "아이들은 교실 곳곳에 숨겨진 단서를 찾아다녔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사냥하다",
+        "example": "Some birds hunt at night.",
+        "exampleKo": "일부 새들은 밤에 사냥해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "imitate": {
+    "meaning": "흉내 내다, 모방하다",
+    "example": "The toddler tried to imitate his father's dance moves.",
+    "exampleKo": "어린아이는 아빠의 춤 동작을 흉내 내려 했어요.",
+    "exampleReviewed": true
+  },
+  "inform": {
+    "meaning": "알리다, 통지하다 (inform A of/about B)",
+    "example": "Please inform the teacher if you cannot attend.",
+    "exampleKo": "참석할 수 없다면 선생님께 알려 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 ~을 알리다 (inform A of B)",
+        "example": "Please inform us of any changes to your plans.",
+        "exampleKo": "계획에 변경 사항이 있으면 알려 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "injure": {
+    "meaning": "다치게 하다, 부상을 입히다",
+    "example": "She injured her ankle while playing basketball.",
+    "exampleKo": "그녀는 농구를 하다가 발목을 다쳤어요.",
+    "exampleReviewed": true
+  },
+  "insist": {
+    "meaning": "강하게 주장하다, 요구하다 (insist that / insist on + 명사·동명사)",
+    "example": "He insisted that he had locked the door.",
+    "exampleKo": "그는 문을 잠갔다고 계속 주장했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 강하게 요구하다 (insist on doing)",
+        "example": "She insisted on paying for dinner.",
+        "exampleKo": "그녀는 저녁값을 꼭 자신이 내겠다고 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "instruct": {
+    "meaning": "지시하다 (instruct A to do); 가르치다 (instruct A in B)",
+    "example": "The coach instructed us to warm up before running.",
+    "exampleKo": "코치는 달리기 전에 준비 운동을 하라고 지시했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가르치다 (instruct A in B)",
+        "example": "He instructs beginners in basic photography.",
+        "exampleKo": "그는 초보자들에게 기초 사진 촬영법을 가르쳐요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "invest": {
+    "meaning": "투자하다; 시간·노력을 들이다 (invest in)",
+    "example": "They decided to invest in new equipment for the bakery.",
+    "exampleKo": "그들은 빵집에 들일 새 장비에 투자하기로 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시간이나 노력을 들이다",
+        "example": "It's worth investing time in learning a new skill.",
+        "exampleKo": "새로운 기술을 배우는 데 시간을 들일 가치가 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "launch": {
+    "meaning": "출시하다, 시작하다; 발사하다 (동사); 출시, 발사 (명사)",
+    "example": "The company will launch its new app next week.",
+    "exampleKo": "그 회사는 다음 주에 새 앱을 출시할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "발사하다",
+        "example": "The space agency launched a satellite.",
+        "exampleKo": "우주 기관은 인공위성을 발사했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "출시, 시작 (명사)",
+        "example": "The product launch attracted a lot of attention.",
+        "exampleKo": "제품 출시가 많은 관심을 끌었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "leak": {
+    "meaning": "(액체·기체가) 새다; (비밀을) 유출하다 (동사); 누출 (명사)",
+    "example": "Water began to leak from the pipe under the sink.",
+    "exampleKo": "싱크대 아래 배관에서 물이 새기 시작했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정보를 유출하다",
+        "example": "Someone leaked the details of the new product.",
+        "exampleKo": "누군가 새 제품의 세부 정보를 유출했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "누출 (명사)",
+        "example": "We found a leak in the roof.",
+        "exampleKo": "지붕에서 물이 새는 곳을 발견했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "load": {
+    "meaning": "싣다, 적재하다; 데이터를 불러오다 (동사); 짐, 적재량 (명사)",
+    "example": "We loaded our luggage into the car before sunrise.",
+    "exampleKo": "우리는 해 뜨기 전에 짐을 차에 실었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "데이터를 불러오다",
+        "example": "The page takes a few seconds to load.",
+        "exampleKo": "페이지를 불러오는 데 몇 초가 걸려요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "짐, 적재량 (명사)",
+        "example": "The truck was carrying a heavy load.",
+        "exampleKo": "트럭은 무거운 짐을 싣고 있었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "motivate": {
+    "meaning": "동기를 부여하다, 의욕을 북돋우다 (motivate A to do)",
+    "example": "Her kind words motivated me to keep practicing.",
+    "exampleKo": "그녀의 따뜻한 말 덕분에 계속 연습할 의욕이 생겼어요.",
+    "exampleReviewed": true
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit36Middle, item.word)) return;
+    const p = audit36Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    if (p.partOfSpeech) item.partOfSpeech = p.partOfSpeech;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
