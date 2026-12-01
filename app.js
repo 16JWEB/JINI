@@ -827,6 +827,21 @@
     }
   }
 
+  // One eligibility rule for visible and spoken vocabulary examples.
+  function hasReviewedExample(item) {
+    return Boolean(item && item.exampleReviewed !== false &&
+      typeof item.example === "string" && item.example.trim() &&
+      typeof item.exampleKo === "string" && item.exampleKo.trim());
+  }
+
+  function reviewedExampleParts(item, exampleLanguage, translationLanguage) {
+    if (!hasReviewedExample(item)) return [];
+    return [
+      { text: item.example, language: exampleLanguage, isTranslation: false },
+      { text: item.exampleKo, language: translationLanguage, isTranslation: true }
+    ];
+  }
+
   function updatePlayerCard() {
     document.getElementById("toggle-playback").disabled = !playerWords.length;
     document.getElementById("previous-word").disabled = !playerWords.length;
@@ -858,14 +873,14 @@
     }
     document.getElementById("player-ipa").hidden = currentPageView === "english-expression-player";
     document.getElementById("player-meaning").textContent = item.meaning;
-    document.getElementById("player-example").textContent = item.exampleReviewed === false ?
+    document.getElementById("player-example").textContent = !hasReviewedExample(item) ?
       "예문 검수 중 · 자동 생성 문장은 학습 오류를 방지하기 위해 숨겼습니다." : item.example;
     document.getElementById("player-example-translation").textContent =
-      item.exampleReviewed === false ? "" : item.exampleKo;
+      hasReviewedExample(item) ? item.exampleKo : "";
     document.getElementById("player-other-senses").innerHTML = (item.otherSenses || []).map(function (sense) {
       return '<div><span class="other-sense-label">다른 뜻</span> ' + escapeHtml(sense.meaning) + '</div>';
     }).join("");
-    document.getElementById("player-example-extra").innerHTML = (item.otherSenses || []).map(function (sense) {
+    document.getElementById("player-example-extra").innerHTML = (item.otherSenses || []).filter(hasReviewedExample).map(function (sense) {
       return '<div><span class="other-example-label">' + escapeHtml(sense.meaning) + '</span>' +
         escapeHtml(sense.example) + '<span class="player-sense-translation">' + escapeHtml(sense.exampleKo) + '</span></div>';
     }).join("");
@@ -973,17 +988,10 @@
   function playExampleAt(item, exampleIndex, token, reading) {
     const exampleLanguage = currentStudy === "korean" ? "ko-KR" : "en-US";
     const translationLanguage = currentStudy === "korean" ? "vi-VN" : "ko-KR";
-    const examplesForItem = [
-      { text: item.example, language: exampleLanguage, isTranslation: false },
-      { text: item.exampleKo, language: translationLanguage, isTranslation: true }
-    ];
+    const spokenExamples = reviewedExampleParts(item, exampleLanguage, translationLanguage);
     (item.otherSenses || []).forEach(function (sense) {
-      examplesForItem.push(
-        { text: sense.example, language: exampleLanguage, isTranslation: false },
-        { text: sense.exampleKo, language: translationLanguage, isTranslation: true }
-      );
+      spokenExamples.push(...reviewedExampleParts(sense, exampleLanguage, translationLanguage));
     });
-    const spokenExamples = examplesForItem.filter(function (example) { return example.text; });
     if (exampleIndex >= spokenExamples.length) {
       finishPlayerItem(token);
       return;
@@ -1094,11 +1102,11 @@
       '</div>' +
       '<div class="word-example">' +
         '<span class="example-label">' + (currentStudy === "korean" ? "예문" : "EXAMPLE") + '</span>' +
-        (item.exampleReviewed === false ?
+        (!hasReviewedExample(item) ?
           '<span class="example-en example-pending">예문 검수 중 · 자동 생성 문장은 숨겼습니다.</span>' :
           '<span class="example-en">' + escapeHtml(item.example) + '</span>' +
           '<span class="example-translation">' + escapeHtml(item.exampleKo) + '</span>') +
-        (item.otherSenses || []).map(function (sense) {
+        (item.otherSenses || []).filter(hasReviewedExample).map(function (sense) {
           return '<span class="word-extra-example"><strong>' + escapeHtml(sense.meaning) + '</strong> · ' +
             escapeHtml(sense.example) + '<span class="example-translation">' + escapeHtml(sense.exampleKo) + '</span></span>';
         }).join("") +
@@ -1139,20 +1147,15 @@
         { text: item.word, language: wordLanguage, waitAfter: true },
         { text: item.word, language: wordLanguage }
       ];
-      spokenParts.push(
-        { text: item.meaning, language: meaningLanguage },
-        { text: item.example, language: wordLanguage, waitAfter: true },
-        { text: item.example, language: wordLanguage },
-        { text: item.exampleKo, language: meaningLanguage }
-      );
-      (item.otherSenses || []).forEach(function (sense) {
-        spokenParts.push(
-          { text: sense.meaning, language: meaningLanguage },
-          { text: sense.example, language: wordLanguage, waitAfter: true },
-          { text: sense.example, language: wordLanguage },
-          { text: sense.exampleKo, language: meaningLanguage }
-        );
-      });
+      function appendMeaningAndExamples(entry) {
+        spokenParts.push({ text: entry.meaning, language: meaningLanguage });
+        reviewedExampleParts(entry, wordLanguage, meaningLanguage).forEach(function (part) {
+          if (!part.isTranslation) spokenParts.push({ text: part.text, language: part.language, waitAfter: true });
+          spokenParts.push({ text: part.text, language: part.language });
+        });
+      }
+      appendMeaningAndExamples(item);
+      (item.otherSenses || []).forEach(appendMeaningAndExamples);
       const validSpokenParts = spokenParts.filter(function (part) { return part.text; });
       function speakPart(index) {
         if (token !== cardSpeechToken) return;
@@ -1314,7 +1317,7 @@
     filtered.slice(start, start + PAGE_SIZE).forEach(function (item, index) {
       list.appendChild(makeCard(item, start + index + 1));
     });
-    const individualExampleCount = filtered.filter(function (item) { return item.exampleReviewed !== false; }).length;
+    const individualExampleCount = filtered.filter(hasReviewedExample).length;
     resultCount.textContent = (expressionStudy ? filtered.length + "개 표현 · 베트남어 번역" :
       currentStudy === "korean" ? filtered.length + "개 단어 · 베트남어 뜻" : filtered.length + "개 단어") +
       " · 개별 예문 " + individualExampleCount + "개 · 검수 중 " + (filtered.length - individualExampleCount) + "개";

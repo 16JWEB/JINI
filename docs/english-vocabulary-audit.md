@@ -1,0 +1,18 @@
+# 영어 단어 정밀 검수 기록
+
+- 대상: 초등 1,236 / 중등 1,119 / 고등 805, 총 3,160개.
+- 50개씩 난이도별 원본 데이터 순서(화면 학습순서와 별개)로 진행: 초등 25회, 중등 23회, 고등 17회.
+- 단어 키, 학습 기록, 북마크, 화면 학습순서는 보존. 잘 작성된 내용은 유지.
+- 기준: 철자, 품사, 미국식 IPA, 뜻, 다의어, 자연스러운 실생활 영어 예문, 한국어 해석, 난이도, 중복, 화면과 음성 일치.
+- 실제 기기 음성 품질 및 원어민 감수는 별도 확인 필요.
+
+## 0단계 — 2026-12-01
+
+화면과 단어 카드/듣기 재생 모두 동일한 검수 예문 조건을 적용. 미검수 예문 및 해석은 재생하지 않음. 다의어 예문에도 동일 조건 적용. 기존 재생 횟수 유지.
+
+## 1/65 — 초등 1~50 — 2026-12-01
+
+- 검토: apple, book, boy, girl, school, teacher, student, friend, family, mother, father, sister, brother, house, room, door, window, table, chair, bed, water, milk, bread, rice, egg, food, cat, dog, bird, fish, horse, tree, flower, sun, moon, star, sky, rain, snow, wind, day, night, morning, time, year, name, hand, head, eye, face.
+- 수정: boy, girl, sister, brother, sun, fish, table, teacher, rice, egg, food, cat, flower, star, rain, time, eye, bed, hand, book.
+- 그 외 기존 예문 유지. 실제 기기 음성 출력은 미확인.
+- 다음: 초등 원본 순서 51~100 (foot부터).

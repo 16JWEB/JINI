@@ -6,8 +6,8 @@
       noun: `
 apple|ˈæpəl|사과
 book|bʊk|책
-boy|bɔɪ|소년
-girl|ɡɝːl|소녀
+boy|bɔɪ|남자아이, 소년
+girl|ɡɝːl|여자아이, 소녀
 school|skuːl|학교
 teacher|ˈtiːtʃər|선생님
 student|ˈstuːdənt|학생
@@ -15,13 +15,13 @@ friend|frend|친구
 family|ˈfæməli|가족
 mother|ˈmʌðər|어머니
 father|ˈfɑːðər|아버지
-sister|ˈsɪstər|자매
-brother|ˈbrʌðər|형제
+sister|ˈsɪstər|자매, 언니·누나·여동생
+brother|ˈbrʌðər|남자 형제, 형·오빠·남동생
 house|haʊs|집
 room|ruːm|방
 door|dɔːr|문
 window|ˈwɪndoʊ|창문
-table|ˈteɪbəl|탁자
+table|ˈteɪbəl|탁자, 식탁
 chair|tʃer|의자
 bed|bed|침대
 water|ˈwɔːtər|물
@@ -33,11 +33,11 @@ food|fuːd|음식
 cat|kæt|고양이
 dog|dɔːɡ|개
 bird|bɝːd|새
-fish|fɪʃ|물고기
+fish|fɪʃ|물고기, 생선
 horse|hɔːrs|말
 tree|triː|나무
 flower|ˈflaʊər|꽃
-sun|sʌn|태양
+sun|sʌn|해, 태양
 moon|muːn|달
 star|stɑːr|별
 sky|skaɪ|하늘
@@ -1273,9 +1273,9 @@ widespread|ˈwaɪdspred|널리 퍼진
 
   const alternateExampleTranslations = {
     "Apple makes computers and phones.": "애플은 컴퓨터와 휴대전화를 만듭니다.",
-    "We booked a table for six.": "여섯 명 자리를 예약했습니다.",
+    "We booked a table for six.": "여섯 명이 앉을 자리를 예약했습니다.",
     "We clean our classroom after art class.": "미술 수업이 끝나면 교실을 청소합니다.",
-    "The boat rested on the riverbed.": "배가 강바닥에 놓여 있었습니다.",
+    "We planted herbs in a raised bed.": "우리는 높게 만든 화단에 허브를 심었습니다.",
     "Passengers boarded the train at noon.": "승객들은 정오에 기차에 탔습니다.",
     "The two athletes boxed for three rounds.": "두 선수는 3라운드 동안 권투 경기를 했습니다.",
     "They danced together at the school ball.": "그들은 학교 무도회에서 함께 춤을 췄습니다.",
@@ -1288,7 +1288,7 @@ widespread|ˈwaɪdspred|널리 퍼진
     "We made a deal with the local store.": "동네 가게와 거래를 했습니다.",
     "My grandparents grow tomatoes in their garden.": "조부모님은 정원에서 토마토를 기르십니다.",
     "Please hand me the blue notebook.": "파란 공책을 건네주세요.",
-    "The minute hand points to the twelve.": "분침이 12를 가리킵니다.",
+    "The minute hand is pointing to twelve.": "분침이 12를 가리키고 있습니다.",
     "We went home before it got dark.": "어두워지기 전에 집에 갔습니다.",
     "The building houses a small art collection.": "그 건물에는 작은 미술품 컬렉션이 있습니다.",
     "We must face the problem together.": "우리는 함께 그 문제에 맞서야 합니다.",
@@ -1374,17 +1374,17 @@ widespread|ˈwaɪdspred|널리 퍼진
   const curatedExampleData = `
 apple|The apple rolled off the table, so Mia picked it up and washed it.|사과가 탁자에서 굴러 떨어져서 미아는 주워 씻었습니다.
 book|I borrowed a book about space from the library and finished it in two days.|도서관에서 우주에 관한 책을 빌려 이틀 만에 다 읽었습니다.
-boy|The boy wore his raincoat and walked to school with his sister.|그 소년은 우비를 입고 여동생과 함께 학교까지 걸어갔습니다.
-girl|The girl practiced her song every evening before the school concert.|그 소녀는 학교 음악회 전에 매일 저녁 노래를 연습했습니다.
+boy|The boy wore his raincoat and walked to school.|남자아이는 우비를 입고 학교에 걸어갔습니다.
+girl|The girl practiced her song every evening before the school concert.|그 여자아이는 학교 음악회를 앞두고 매일 저녁 노래를 연습했습니다.
 school|Our school is collecting old books to donate to a children's hospital.|우리 학교는 어린이 병원에 기부할 헌책을 모으고 있습니다.
-teacher|Our teacher gave us a helpful hint when we got stuck on the puzzle.|우리가 퍼즐을 풀다 막혔을 때 선생님이 도움이 되는 힌트를 주셨습니다.
+teacher|Our teacher gave us a hint when we got stuck on the puzzle.|우리가 퍼즐을 풀다가 막혔을 때 선생님이 힌트를 주셨습니다.
 student|Every student wrote one question for the guest speaker.|학생들은 각자 초청 강연자에게 할 질문을 하나씩 적었습니다.
 friend|My friend saved me a seat, so we could work on the project together.|친구가 자리를 맡아 두어서 우리는 함께 과제를 할 수 있었습니다.
 family|My family takes turns cooking dinner when everyone is home.|우리 가족은 모두 집에 있을 때 돌아가며 저녁을 준비합니다.
 mother|My mother showed me how to make soup with the vegetables from our garden.|어머니는 정원에서 딴 채소로 수프를 만드는 법을 알려 주셨습니다.
 father|My father checks the tire pressure before we leave on a long drive.|아버지는 장거리 운전을 떠나기 전에 타이어 공기압을 확인하십니다.
-sister|My sister lent me her umbrella when the rain started after school.|방과 후 비가 내리기 시작하자 여동생이 우산을 빌려 주었습니다.
-brother|My brother is saving his allowance to buy a used guitar.|남자 형제는 중고 기타를 사려고 용돈을 모으고 있습니다.
+sister|My sister lent me her umbrella when it started raining after school.|방과 후 비가 내리기 시작하자 자매가 우산을 빌려 주었습니다.
+brother|My brother is saving up for a used guitar.|제 남자 형제는 중고 기타를 사려고 돈을 모으고 있습니다.
 house|The old house has a blue door and a small garden in the back.|그 오래된 집에는 파란 문과 뒤편의 작은 정원이 있습니다.
 room|Please leave your shoes by the door so the room stays clean.|방을 깨끗하게 유지할 수 있도록 신발은 문 옆에 두세요.
 door|Someone knocked on the door just as we sat down to eat.|우리가 막 식탁에 앉았을 때 누군가 문을 두드렸습니다.
@@ -1395,32 +1395,32 @@ bed|After the long hike, everyone was ready to go to bed early.|긴 하이킹을
 water|Bring a bottle of water because the trail has no drinking fountain.|산책로에는 식수대가 없으니 물 한 병을 가져오세요.
 milk|She poured milk into the bowl before adding the cereal.|그녀는 시리얼을 넣기 전에 그릇에 우유를 부었습니다.
 bread|We toasted the bread and topped it with eggs for breakfast.|아침으로 빵을 구워 달걀을 얹어 먹었습니다.
-rice|Dad added a little water to the rice before turning on the cooker.|아빠는 밥솥을 켜기 전에 쌀에 물을 조금 더 넣으셨습니다.
-egg|I cracked an egg into the pan and stirred it until it was fluffy.|달걀을 프라이팬에 깨 넣고 부드러워질 때까지 저었습니다.
-food|The food at the market smelled so good that we stopped for lunch.|시장 음식 냄새가 너무 좋아서 우리는 점심을 먹으러 멈췄습니다.
-cat|Our cat waits by the window whenever it hears birds outside.|우리 고양이는 밖에서 새소리가 들릴 때마다 창가에서 기다립니다.
+rice|Dad added a little water to the rice before turning on the rice cooker.|아빠는 밥솥을 켜기 전에 쌀에 물을 조금 더 넣으셨습니다.
+egg|I cracked an egg into the pan and cooked it for breakfast.|아침 식사로 프라이팬에 달걀을 하나 깨뜨려 넣고 익혔습니다.
+food|The food at the market smelled so good that we stopped for lunch.|시장 음식 냄새가 너무 좋아서 점심을 먹으러 들렀습니다.
+cat|Our cat sits by the window whenever it hears birds outside.|우리 고양이는 밖에서 새소리가 들릴 때마다 창가에 앉습니다.
 dog|The dog carried its ball back to Leo and wagged its tail.|개는 공을 레오에게 물어다 주고 꼬리를 흔들었습니다.
 bird|A small bird built its nest in the tree outside my bedroom.|작은 새 한 마리가 내 침실 밖 나무에 둥지를 틀었습니다.
-fish|We watched the fish swim beneath the bridge at the park.|공원 다리 아래에서 물고기들이 헤엄치는 모습을 지켜봤습니다.
+fish|We watched the fish swim under the bridge in the park.|공원 다리 아래에서 물고기들이 헤엄치는 모습을 지켜봤습니다.
 horse|The horse slowed down when the path became rocky.|길이 울퉁불퉁해지자 말은 속도를 늦췄습니다.
 tree|We rested in the shade of a tree while we ate our lunch.|점심을 먹으며 나무 그늘에서 쉬었습니다.
-flower|A yellow flower opened beside the fence after the rain.|비가 온 뒤 울타리 옆에 노란 꽃이 피었습니다.
+flower|A yellow flower bloomed beside the fence after the rain.|비가 온 뒤 울타리 옆에 노란 꽃이 피었습니다.
 sun|The sun came out, and the wet playground began to dry.|해가 나자 젖었던 운동장이 마르기 시작했습니다.
 moon|The moon looked bright above the lake, even though it was cloudy.|구름이 꼈는데도 호수 위의 달은 밝아 보였습니다.
-star|We found the North Star by following the map in our book.|책에 있는 지도를 따라 북극성을 찾았습니다.
+star|We used a star chart to find the North Star.|별자리지도를 이용해 북극성을 찾았습니다.
 sky|The sky turned orange as the sun went down behind the hills.|해가 언덕 너머로 지면서 하늘이 주황빛으로 변했습니다.
-rain|The rain filled the garden barrel, so we saved water for the plants.|비가 정원 물통을 채워서 식물에 쓸 물을 모았습니다.
+rain|The rain filled our rain barrel, and we used the water for the plants.|빗물통에 비가 가득 차서 그 물을 식물에 주었습니다.
 snow|Fresh snow covered the path, and our footprints showed where we had walked.|새로 내린 눈이 길을 덮어 우리가 걸어간 자리에 발자국이 남았습니다.
 wind|The strong wind blew my hat off, and it landed beside the fence.|강한 바람에 모자가 날아가 울타리 옆에 떨어졌습니다.
 day|We spent the day at the beach and came home before sunset.|해변에서 하루를 보내고 해가 지기 전에 집에 돌아왔습니다.
 night|The campsite grew quiet at night, except for the sound of crickets.|밤이 되자 캠핑장은 귀뚜라미 소리만 빼고 조용해졌습니다.
 morning|I pack my lunch the night before so my morning is less rushed.|아침에 서두르지 않도록 전날 밤 도시락을 챙겨 둡니다.
-time|We left with plenty of time, so we did not have to hurry to the station.|시간 여유를 두고 출발해서 역까지 서두를 필요가 없었습니다.
+time|We left with plenty of time to get to the station.|역에 충분히 여유 있게 도착할 수 있도록 일찍 출발했습니다.
 year|This year, our class is growing tomatoes for the school garden.|올해 우리 반은 학교 텃밭에서 토마토를 기르고 있습니다.
 name|Write your name on the first page before you hand in the workbook.|학습지를 제출하기 전에 첫 페이지에 이름을 쓰세요.
 hand|She raised her hand to answer the question about the story.|그녀는 이야기와 관련된 질문에 답하려고 손을 들었습니다.
 head|Wear a helmet to protect your head when you ride your bike.|자전거를 탈 때 머리를 보호할 수 있도록 헬멧을 쓰세요.
-eye|The doctor checked each eye with a small light during the exam.|진료 중 의사는 작은 조명으로 양쪽 눈을 검사했습니다.
+eye|The doctor checked each eye with a small light during the exam.|진료 중 의사는 작은 조명으로 양쪽 눈을 하나씩 검사했습니다.
 face|He wiped the paint from his face before taking the class photo.|그는 학급 사진을 찍기 전에 얼굴에 묻은 페인트를 닦았습니다.
 foot|I stepped on a sharp shell, so my foot hurt for the rest of the walk.|날카로운 조개껍데기를 밟아서 남은 산책 동안 발이 아팠습니다.
 mouth|Cover your mouth when you cough, and wash your hands afterward.|기침할 때는 입을 가리고 나중에 손을 씻으세요.
@@ -1879,7 +1879,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     apple: [{ meaning: "애플(회사명)", example: "Apple makes computers and phones." }],
     book: [{ meaning: "예약하다 (동사)", example: "We booked a table for six." }],
     clean: [{ meaning: "청소하다 (동사)", example: "We clean our classroom after art class." }],
-    bed: [{ meaning: "바닥, 하상", example: "The boat rested on the riverbed." }],
+    bed: [{ meaning: "화단, 재배용 두둑", example: "We planted herbs in a raised bed." }],
     board: [{ meaning: "탑승하다 (동사)", example: "Passengers boarded the train at noon." }],
     box: [{ meaning: "권투하다 (동사)", example: "The two athletes boxed for three rounds." }],
     ball: [{ meaning: "무도회", example: "They danced together at the school ball." }],
@@ -1891,7 +1891,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     date: [{ meaning: "데이트하다 (동사)", example: "They have been dating for a year." }],
     deal: [{ meaning: "거래, 합의", example: "We made a deal with the local store." }],
     grow: [{ meaning: "기르다, 재배하다", example: "My grandparents grow tomatoes in their garden." }],
-    hand: [{ meaning: "건네주다 (동사)", example: "Please hand me the blue notebook." }, { meaning: "시곗바늘", example: "The minute hand points to the twelve." }],
+    hand: [{ meaning: "건네주다 (동사)", example: "Please hand me the blue notebook." }, { meaning: "시곗바늘", example: "The minute hand is pointing to twelve." }],
     home: [{ meaning: "고향, 집으로", example: "We went home before it got dark." }],
     house: [{ meaning: "수용하다, 담다 (동사)", example: "The building houses a small art collection." }],
     face: [{ meaning: "마주하다, 직면하다 (동사)", example: "We must face the problem together." }],
@@ -1941,7 +1941,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     stand: [{ meaning: "견디다, 참다 (동사)", example: "I can't stand the noise in this room." }],
     state: [{ meaning: "주, 미국의 주", example: "Texas is a large state in the United States." }, { meaning: "말하다, 진술하다 (동사)", example: "Please state your name clearly." }],
     store: [{ meaning: "저장하다 (동사)", example: "This device stores thousands of photos." }],
-    table: [{ meaning: "표, 도표", example: "The table shows how much rain fell each month." }, { meaning: "상정 보류하다 (동사)", example: "The committee decided to table the proposal." }],
+    table: [{ meaning: "표, 도표", example: "The table shows how much rain fell each month." }, { meaning: "논의를 보류하다 (미국식 동사)", example: "The committee decided to table the proposal." }],
     train: [{ meaning: "훈련하다 (동사)", example: "They train every morning before school." }],
     watch: [{ meaning: "보다, 지켜보다 (동사)", example: "We watched the birds from the window." }],
     wave: [{ meaning: "손을 흔들다 (동사)", example: "She waved goodbye from the train." }],
