@@ -228,3 +228,12 @@
 - words.js의 중등 대상만 적용. 기존 단어 키, 기본 품사, IPA 및 순서 유지. 원본+추가 어휘 로드 후 대상 외 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 65~114 (advertisement부터), 전체 1301~1350.
+
+## 27/65 — 중등 65~114 (전체 1301~1350) — 2026-12-01
+
+- 검토: advertisement, advice, airport, album, author, background, building, business, capital, career, century, character, college, concert, customer, deadline, department, direction, discussion, distance, driver, entrance, event, exercise, factory, flight, guest, guide, habit, information, machine, meal, neighbor, news, novel, passenger, permission, postcard, product, program, project, report, skill, sport, traffic, village, website, invention, journey, map.
+- 원본 50개 개별 예문 저장 및 검수 표시. 실제 학습용 기존 개별 예문 중 25개 문장 또는 번역 개선, 뜻풀이 46개 개선.
+- 실용 다의어·구문 33개 추가. capital/character/direction/exercise/flight/guide/novel/project/report 등 용법 보완. advice/information/news/permission/traffic 불가산 및 news 단수 취급, project 명사·동사 발음 구분.
+- 기존 content-review/part2의 50개 개별 예문을 기준으로 검수하여 words.js에 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 후 대상 외 데이터 불변 검사 통과. 캐시 갱신.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 중등 115~164 (appointment부터), 전체 1351~1400.

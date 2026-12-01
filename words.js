@@ -3097,5 +3097,556 @@ derivative|The artist created a derivative work that acknowledged the original d
     if (p.senseFix) { const sense = item.otherSenses.find(x => x.example === p.senseFix.example); if (!sense) throw Error("Missing audited sense: " + item.word); sense.meaning = p.senseFix.meaning; }
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit27Middle = {
+  "advertisement": {
+    "meaning": "광고, 광고물 (줄여서 ad)",
+    "example": "I saw an advertisement for a new phone on the subway.",
+    "exampleKo": "지하철에서 새 휴대전화 광고를 봤어요.",
+    "exampleReviewed": true
+  },
+  "advice": {
+    "meaning": "조언, 충고 (불가산명사; a piece of advice: 조언 하나)",
+    "example": "My teacher gave me some useful advice on how to improve my writing.",
+    "exampleKo": "선생님이 글쓰기 실력을 높이는 방법에 대해 유용한 조언을 해 주셨어요.",
+    "exampleReviewed": true
+  },
+  "airport": {
+    "example": "We arrived at the airport two hours before our flight.",
+    "exampleKo": "항공편 출발 두 시간 전에 공항에 도착했어요.",
+    "exampleReviewed": true
+  },
+  "album": {
+    "meaning": "앨범, 음반; 사진첩",
+    "example": "Their new album comes out next month.",
+    "exampleKo": "그 밴드의 새 앨범이 다음 달에 나와요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사진첩 (명사)",
+        "example": "We looked through an old photo album.",
+        "exampleKo": "오래된 사진첩을 함께 넘겨 봤어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "author": {
+    "meaning": "저자, 작가 (명사)",
+    "example": "The author signed my copy of her book.",
+    "exampleKo": "그 작가는 제가 가지고 있던 자신의 책에 사인해 줬어요.",
+    "exampleReviewed": true
+  },
+  "background": {
+    "meaning": "배경; 출신·경력 등의 배경 지식",
+    "example": "The mountains in the background make this photo even more beautiful.",
+    "exampleKo": "배경에 보이는 산들이 이 사진을 한층 더 아름답게 만들어 줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "출신, 경험, 경력 등의 배경",
+        "example": "She has a background in computer science.",
+        "exampleKo": "그녀는 컴퓨터 과학을 공부한 경력이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "building": {
+    "meaning": "건물; 건축하는 일",
+    "example": "The new library is the tallest building on campus.",
+    "exampleKo": "새 도서관은 캠퍼스에서 가장 높은 건물이에요.",
+    "exampleReviewed": true
+  },
+  "business": {
+    "meaning": "사업, 장사; 회사; 업무",
+    "example": "Her family runs a small business.",
+    "exampleKo": "그녀의 가족은 작은 사업체를 운영해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "업무 (명사)",
+        "example": "I'm here on business.",
+        "exampleKo": "업무차 이곳에 왔어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "회사, 사업체 (명사)",
+        "example": "Many local businesses support the festival.",
+        "exampleKo": "많은 지역 업체가 그 축제를 후원해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "capital": {
+    "meaning": "수도; 자본, 자금; 대문자 (명사)",
+    "example": "Tokyo is the capital of Japan.",
+    "exampleKo": "도쿄는 일본의 수도예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자본, 사업 자금 (명사)",
+        "example": "They need more capital to start the business.",
+        "exampleKo": "사업을 시작하려면 자금이 더 필요해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "대문자 (명사·수식)",
+        "example": "Write your name in capital letters.",
+        "exampleKo": "이름을 대문자로 적어 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "career": {
+    "meaning": "직업 생활, 경력, 진로",
+    "example": "He wants to pursue a career in medicine.",
+    "exampleKo": "그는 의료 분야에서 경력을 쌓고 싶어 해요.",
+    "exampleReviewed": true
+  },
+  "century": {
+    "meaning": "세기, 100년",
+    "example": "This temple was built in the eighteenth century.",
+    "exampleKo": "이 사원은 18세기에 지어졌어요.",
+    "exampleReviewed": true
+  },
+  "character": {
+    "meaning": "등장인물; 성격, 인품; 문자",
+    "example": "The main character learns to trust her friends.",
+    "exampleKo": "주인공은 친구들을 믿는 법을 배우게 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "성격, 인품",
+        "example": "She has a strong character.",
+        "exampleKo": "그녀는 의지가 강한 사람이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "문자, 기호",
+        "example": "Your password must contain at least eight characters.",
+        "exampleKo": "비밀번호는 최소 여덟 자여야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "college": {
+    "meaning": "대학, 단과대학",
+    "example": "My brother plans to study engineering in college.",
+    "exampleKo": "제 형은 대학에서 공학을 공부할 계획이에요.",
+    "exampleReviewed": true
+  },
+  "concert": {
+    "meaning": "콘서트, 음악회",
+    "example": "The concert starts at eight tonight.",
+    "exampleKo": "콘서트는 오늘 밤 여덟 시에 시작해요.",
+    "exampleReviewed": true
+  },
+  "customer": {
+    "meaning": "고객, 손님 (상품·서비스를 구매하는 사람)",
+    "example": "A customer asked for a refund.",
+    "exampleKo": "한 고객이 환불을 요청했어요.",
+    "exampleReviewed": true
+  },
+  "deadline": {
+    "meaning": "마감일, 마감 시한",
+    "example": "The deadline for submitting the report is Friday.",
+    "exampleKo": "보고서 제출 마감일은 금요일이에요.",
+    "exampleReviewed": true
+  },
+  "department": {
+    "meaning": "부서, 학과, (매장 등의) 구역",
+    "example": "She works in the sales department.",
+    "exampleKo": "그녀는 영업 부서에서 일해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학과 (명사)",
+        "example": "He teaches in the history department.",
+        "exampleKo": "그는 역사학과에서 가르쳐요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "direction": {
+    "meaning": "방향; 길 안내·지시 사항 (주로 복수형 directions)",
+    "example": "Which direction should we go to get to the station?",
+    "exampleKo": "역에 가려면 어느 방향으로 가야 하나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "길 안내 (directions)",
+        "example": "Can you give me directions to the station?",
+        "exampleKo": "역까지 가는 길을 알려 주시겠어요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "지시 사항 (directions)",
+        "example": "Follow the directions on the package.",
+        "exampleKo": "포장에 적힌 사용법을 따르세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "discussion": {
+    "meaning": "논의, 토론",
+    "example": "We had a discussion about the new rules.",
+    "exampleKo": "우리는 새 규칙에 대해 이야기를 나눴어요.",
+    "exampleReviewed": true
+  },
+  "distance": {
+    "meaning": "거리, 간격",
+    "example": "The distance between the two cities is about 50 kilometers.",
+    "exampleKo": "두 도시 사이의 거리는 약 50킬로미터예요.",
+    "exampleReviewed": true
+  },
+  "driver": {
+    "meaning": "운전자, 운전기사; 장치 구동 프로그램",
+    "example": "The bus driver stopped to let a passenger get off.",
+    "exampleKo": "버스 기사가 승객 한 명을 내려 주려고 차를 세웠어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "장치 구동 프로그램 (명사)",
+        "example": "You may need to update the printer driver.",
+        "exampleKo": "프린터 드라이버를 업데이트해야 할 수도 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "entrance": {
+    "meaning": "입구; 입장, 입학",
+    "example": "Meet me near the main entrance to the station.",
+    "exampleKo": "역의 주 출입구 근처에서 만나요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "입학 (명사 수식: entrance exam)",
+        "example": "She's preparing for the university entrance exam.",
+        "exampleKo": "그녀는 대학 입학시험을 준비하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "event": {
+    "meaning": "행사, 사건; 경기 종목",
+    "example": "The school is holding a sports event on Saturday.",
+    "exampleKo": "학교에서 토요일에 체육 행사를 열어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사건, 일 (명사)",
+        "example": "That event changed the course of his life.",
+        "exampleKo": "그 사건은 그의 인생을 바꿔 놓았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exercise": {
+    "meaning": "운동; 연습, 연습 문제 (명사); 운동하다 (동사)",
+    "example": "I try to get some exercise every day.",
+    "exampleKo": "매일 조금이라도 운동하려고 노력해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연습 문제 (명사)",
+        "example": "Complete the grammar exercises on page ten.",
+        "exampleKo": "10페이지의 문법 연습 문제를 풀어 보세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "운동하다 (동사)",
+        "example": "She exercises three times a week.",
+        "exampleKo": "그녀는 일주일에 세 번 운동해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "factory": {
+    "example": "The factory makes car parts.",
+    "exampleKo": "그 공장은 자동차 부품을 만들어요.",
+    "exampleReviewed": true
+  },
+  "flight": {
+    "meaning": "항공편, 비행; 계단 한 층 구간",
+    "example": "Our flight was delayed by an hour.",
+    "exampleKo": "우리 항공편은 한 시간 지연됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "비행 (명사)",
+        "example": "The bird was injured during flight.",
+        "exampleKo": "그 새는 날다가 다쳤어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "계단 한 구간 (a flight of stairs)",
+        "example": "We walked up a flight of stairs.",
+        "exampleKo": "계단을 한 층 올라갔어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "guest": {
+    "meaning": "손님, 투숙객, 초대받은 사람",
+    "example": "We have a guest staying with us tonight.",
+    "exampleKo": "오늘 밤 우리 집에 손님이 머물 예정이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "투숙객 (명사)",
+        "example": "Hotel guests can use the pool for free.",
+        "exampleKo": "호텔 투숙객은 수영장을 무료로 이용할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "guide": {
+    "meaning": "안내자, 안내서 (명사); 안내하다 (동사)",
+    "example": "Our guide explained the history of the old palace.",
+    "exampleKo": "안내원이 옛 궁궐의 역사를 설명해 줬어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "안내서 (명사)",
+        "example": "I bought a travel guide before the trip.",
+        "exampleKo": "여행 전에 여행 안내서를 샀어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "안내하다 (동사)",
+        "example": "The staff guided us to our seats.",
+        "exampleKo": "직원이 우리를 자리로 안내해 줬어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "habit": {
+    "meaning": "습관, 버릇",
+    "example": "Reading before bed is a good habit.",
+    "exampleKo": "자기 전에 책을 읽는 것은 좋은 습관이에요.",
+    "exampleReviewed": true
+  },
+  "information": {
+    "meaning": "정보 (불가산명사; a piece of information: 정보 하나)",
+    "example": "I need more information about the course.",
+    "exampleKo": "그 강좌에 대한 정보가 더 필요해요.",
+    "exampleReviewed": true
+  },
+  "machine": {
+    "meaning": "기계, 기기",
+    "example": "This machine makes coffee in less than a minute.",
+    "exampleKo": "이 기계는 1분도 안 돼 커피를 만들어요.",
+    "exampleReviewed": true
+  },
+  "meal": {
+    "meaning": "식사, 한 끼",
+    "example": "We enjoyed a delicious meal together.",
+    "exampleKo": "함께 맛있는 식사를 했어요.",
+    "exampleReviewed": true
+  },
+  "neighbor": {
+    "meaning": "이웃 (미국식; 영국식 neighbour)",
+    "example": "Our neighbor helped us move the sofa.",
+    "exampleKo": "이웃이 소파 옮기는 것을 도와줬어요.",
+    "exampleReviewed": true
+  },
+  "news": {
+    "meaning": "소식, 뉴스 (불가산명사, 단수 취급)",
+    "example": "I heard the news on the radio.",
+    "exampleKo": "라디오에서 그 소식을 들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "뉴스·소식의 단수 취급",
+        "example": "That's great news!",
+        "exampleKo": "정말 좋은 소식이네요!",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "novel": {
+    "meaning": "소설 (명사); 새로운, 참신한 (형용사)",
+    "example": "I borrowed a mystery novel from the library.",
+    "exampleKo": "도서관에서 추리 소설을 빌렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "새로운, 참신한 (형용사)",
+        "example": "They came up with a novel solution.",
+        "exampleKo": "그들은 참신한 해결책을 생각해 냈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "passenger": {
+    "example": "Every passenger must wear a seat belt.",
+    "exampleKo": "모든 승객은 안전벨트를 매야 해요.",
+    "exampleReviewed": true
+  },
+  "permission": {
+    "meaning": "허락, 허가 (불가산명사)",
+    "example": "You need permission to enter this room.",
+    "exampleKo": "이 방에 들어가려면 허락을 받아야 해요.",
+    "exampleReviewed": true
+  },
+  "postcard": {
+    "example": "She sent me a postcard while she was visiting Paris.",
+    "exampleKo": "그녀는 파리를 여행하는 동안 제게 엽서를 보냈어요.",
+    "exampleReviewed": true
+  },
+  "product": {
+    "meaning": "제품, 상품; 결과물",
+    "example": "Please read the instructions before using the product.",
+    "exampleKo": "제품을 사용하기 전에 설명서를 읽어 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결과물 (명사)",
+        "example": "The book is the product of years of research.",
+        "exampleKo": "그 책은 수년간의 연구 결과물이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "program": {
+    "meaning": "프로그램, 방송 프로그램, 계획된 활동 (미국식)",
+    "example": "The school offers an after-school music program.",
+    "exampleKo": "그 학교는 방과 후 음악 프로그램을 운영해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방송 프로그램 (명사)",
+        "example": "I watched a cooking program on TV.",
+        "exampleKo": "TV에서 요리 프로그램을 봤어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "프로그래밍하다 (동사)",
+        "example": "She programmed the robot to move forward.",
+        "exampleKo": "그녀는 로봇이 앞으로 움직이도록 프로그래밍했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "project": {
+    "meaning": "과제, 프로젝트, 계획된 사업 (명사)",
+    "example": "Our team finished the project on time.",
+    "exampleKo": "우리 팀은 프로젝트를 기한 내에 끝냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "예측하다 (동사, /prəˈdʒekt/)",
+        "example": "The company projects higher sales next year.",
+        "exampleKo": "그 회사는 내년 매출이 늘어날 것으로 예상해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "report": {
+    "meaning": "보고서, 보도 (명사); 보고하다 (동사)",
+    "example": "Please send me the report by Monday.",
+    "exampleKo": "월요일까지 보고서를 보내 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "보고하다, 신고하다 (동사)",
+        "example": "Please report any problems to the manager.",
+        "exampleKo": "문제가 있으면 관리자에게 알려 주세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "보도 (명사)",
+        "example": "I read a news report about the storm.",
+        "exampleKo": "폭풍에 관한 뉴스 보도를 읽었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "skill": {
+    "meaning": "기술, 숙련된 능력",
+    "example": "Cooking is a useful life skill.",
+    "exampleKo": "요리는 일상생활에 유용한 기술이에요.",
+    "exampleReviewed": true
+  },
+  "sport": {
+    "meaning": "스포츠, 운동 경기",
+    "example": "Basketball is the sport I enjoy most.",
+    "exampleKo": "농구는 제가 가장 좋아하는 스포츠예요.",
+    "exampleReviewed": true
+  },
+  "traffic": {
+    "meaning": "교통량, 차량 통행; 인터넷 이용량 (불가산명사)",
+    "example": "There was heavy traffic on the way home.",
+    "exampleKo": "집에 오는 길에 교통 체증이 심했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인터넷 이용량, 접속량 (명사)",
+        "example": "The website gets a lot of traffic on weekends.",
+        "exampleKo": "그 웹사이트는 주말에 접속량이 많아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "village": {
+    "meaning": "마을, 소규모 취락",
+    "example": "My grandparents live in a small mountain village.",
+    "exampleKo": "조부모님은 작은 산골 마을에 사세요.",
+    "exampleReviewed": true
+  },
+  "website": {
+    "meaning": "웹사이트, 여러 웹페이지로 이루어진 사이트",
+    "example": "I found the schedule on the school's website.",
+    "exampleKo": "학교 웹사이트에서 일정을 찾았어요.",
+    "exampleReviewed": true
+  },
+  "invention": {
+    "meaning": "발명품, 발명",
+    "example": "The washing machine was an invention that made daily life easier.",
+    "exampleKo": "세탁기는 일상생활을 더 편리하게 만든 발명품이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "발명 (명사)",
+        "example": "The invention of the telephone changed communication.",
+        "exampleKo": "전화기의 발명은 의사소통 방식을 바꿨어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "journey": {
+    "meaning": "여행, 여정 (주로 이동 과정에 초점)",
+    "example": "The long journey left us tired but excited.",
+    "exampleKo": "긴 여행으로 피곤했지만 설레는 기분이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "비유적 여정 (명사)",
+        "example": "Learning a new language is a long journey.",
+        "exampleKo": "새로운 언어를 배우는 것은 긴 여정이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "map": {
+    "meaning": "지도 (명사); 지도로 나타내다 (동사)",
+    "example": "Can you show me the route on the map?",
+    "exampleKo": "지도에서 이동 경로를 보여 주실 수 있나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지도로 나타내다, 경로를 계획하다 (map out)",
+        "example": "Let's map out our route before we leave.",
+        "exampleKo": "출발 전에 이동 경로를 계획해요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit27Middle, item.word)) return;
+    const p = audit27Middle[item.word];
+    if (p.meaning) item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
