@@ -259,56 +259,56 @@ sort|sɔːrt|분류하다 (동사); 종류 (명사)
 gather|ˈɡæðər|모으다, 모이다
 arrange|əˈreɪndʒ|배치하다, 정리하다, 준비하다
 organize|ˈɔːrɡəˌnaɪz|정리하다, 체계화하다, 행사를 준비하다
-review|rɪˈvjuː|복습하다 (동사); 복습, 평론 (명사)
+review|rɪˈvjuː|복습하다, 검토하다 (동사); 복습, 후기, 평론 (명사)
 memorize|ˈmeməˌraɪz|외우다
-spell|spel|철자를 말하다 (동사); 철자, 주문 (명사)
+spell|spel|철자를 쓰다, 철자를 말하다 (동사); 마법 주문, 한동안 (명사)
 pronounce|prəˈnaʊns|발음하다
-discuss|dɪˈskʌs|토론하다
+discuss|dɪˈskʌs|논의하다, 토론하다
 subtract|səbˈtrækt|빼다
-multiply|ˈmʌltəˌplaɪ|곱하다
+multiply|ˈmʌltəˌplaɪ|곱하다, 늘어나다, 번식하다
 observe|əbˈzɝːv|관찰하다
-experiment|ɪkˈsperəˌment|실험하다
+experiment|ɪkˈsperəˌment|실험하다, 시험 삼아 해 보다 (동사); 실험 (명사)
 investigate|ɪnˈvestəˌɡeɪt|조사하다
-record|rɪˈkɔːrd|기록하다 (동사); 기록 (명사)
-present|prɪˈzent|발표하다 (동사); 선물 (명사), 현재의 (형용사)
-greet|ɡriːt|인사하다
+record|rɪˈkɔːrd|기록하다, 녹음하다 (동사); 기록 (명사 /ˈrekərd/)
+present|prɪˈzent|발표하다, 제시하다 (동사); 선물 (명사), 현재의 (형용사) /ˈprezənt/
+greet|ɡriːt|인사하다, 맞이하다
 congratulate|kənˈɡrætʃəˌleɪt|축하하다
 forgive|fərˈɡɪv|용서하다
-warn|wɔːrn|경고하다
+warn|wɔːrn|경고하다, 주의를 주다
 rescue|ˈreskjuː|구조하다
-trade|treɪd|교환하다 (동사); 거래 (명사)
-drag|dræɡ|끌다
+trade|treɪd|교환하다, 거래하다 (동사); 무역, 거래 (명사)
+drag|dræɡ|끌다, 끌어서 이동시키다
 lift|lɪft|들어 올리다
-bounce|baʊns|튀기다
-roll|roʊl|굴리다 (동사); 두루마리, 빵 (명사)
-slide|slaɪd|미끄러지다 (동사); 미끄럼틀, 미끄러짐 (명사)
-step|step|발을 디디다 (동사); 걸음, 계단 (명사)
+bounce|baʊns|튀어 오르다, 튀기다
+roll|roʊl|굴리다, 구르다 (동사); 두루마리, 작은 둥근 빵 (명사)
+slide|slaɪd|미끄러지다, 밀어서 움직이다 (동사); 미끄럼틀, 발표 자료 한 장 (명사)
+step|step|발을 디디다 (동사); 걸음, 계단, 단계 (명사)
 march|mɑːrtʃ|행진하다 (동사); 행진 (명사)
 race|reɪs|경주하다 (동사); 경주 (명사)
 chase|tʃeɪs|뒤쫓다 (동사); 추격 (명사)
-exit|ˈeɡzɪt|나가다
+exit|ˈeɡzɪt|나가다 (동사); 출구 (명사)
 arrive|əˈraɪv|도착하다
 depart|dɪˈpɑːrt|출발하다
-board|bɔːrd|탑승하다 (동사); 판자 (명사)
-steer|stɪr|조종하다
-pedal|ˈpedəl|페달을 밟다
-row|roʊ|노를 젓다 (동사); 줄 (명사)
+board|bɔːrd|탑승하다 (동사); 판자, 게시판, 이사회 (명사)
+steer|stɪr|방향을 조종하다
+pedal|ˈpedəl|페달을 밟다 (동사); 페달 (명사)
+row|roʊ|노를 젓다 (동사); 줄, 열 (명사)
 sail|seɪl|항해하다 (동사); 돛 (명사)
-float|floʊt|뜨다 (동사); 부표 (명사)
-dive|daɪv|잠수하다 (동사); 다이빙 (명사)
+float|floʊt|뜨다, 떠다니다 (동사); 부표 (명사)
+dive|daɪv|물속으로 뛰어들다, 잠수하다 (동사); 다이빙 (명사)
 splash|splæʃ|물을 튀기다
-wiggle|ˈwɪɡəl|꿈틀거리다
-stretch|stretʃ|뻗다
+wiggle|ˈwɪɡəl|꼼지락거리다, 꼼지락거리게 하다
+stretch|stretʃ|뻗다, 늘어나다, 늘리다
 bend|bend|굽히다 (동사); 굽은 곳 (명사)
-twist|twɪst|비틀다 (동사); 비틀림 (명사)
-shake|ʃeɪk|흔들다 (동사); 흔들기 (명사)
+twist|twɪst|비틀다, 돌리다 (동사); 예상 밖의 전개 (명사)
+shake|ʃeɪk|흔들다, 흔들리다 (동사); 흔들기, 셰이크 (명사)
 nod|nɑːd|끄덕이다
-tap|tæp|톡톡 두드리다 (동사); 가볍게 두드림 (명사)
+tap|tæp|가볍게 두드리다, 화면을 톡 누르다 (동사); 가볍게 두드림, 수도꼭지 (명사)
 knock|nɑːk|두드리다 (동사); 노크 (명사)
 scratch|skrætʃ|긁다 (동사); 긁힌 자국 (명사)
 rub|rʌb|문지르다 (동사); 문지르기 (명사)
-wipe|waɪp|닦다 (동사); 닦기 (명사)
-polish|ˈpɑːlɪʃ|닦아 윤을 내다 (동사); 광택제 (명사)
+wipe|waɪp|닦다 (동사); 닦는 행위, 닦는 데 쓰는 천·물티슈 (명사)
+polish|ˈpɑːlɪʃ|닦아 윤을 내다, 다듬다 (동사); 광택제 (명사)
 scrub|skrʌb|박박 문지르다
 rinse|rɪns|헹구다
 pour|pɔːr|붓다 (동사); 붓기 (명사)

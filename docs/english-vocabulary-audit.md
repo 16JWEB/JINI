@@ -88,3 +88,11 @@
 - 실용 다의어·구문 31개 추가, 중복 의미 예문 2개 교체(call, wave), save의 기본/추가 의미 구분, smile의 동사 예문 교체 및 use 명사 발음 명시. 기존 기본 IPA 및 품사 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 501~550 (review부터).
+
+## 11/65 — 초등 501~550 — 2026-12-01
+
+- 검토: review, memorize, spell, pronounce, discuss, subtract, multiply, observe, experiment, investigate, record, present, greet, congratulate, forgive, warn, rescue, trade, drag, lift, bounce, roll, slide, step, march, race, chase, exit, arrive, depart, board, steer, pedal, row, sail, float, dive, splash, wiggle, stretch, bend, twist, shake, nod, tap, knock, scratch, rub, wipe, polish.
+- 수정: review, spell, discuss, multiply, experiment, record, present, greet, forgive, warn, rescue, trade, drag, lift, bounce, roll, slide, step, race, exit, depart, board, steer, pedal, row, sail, float, dive, wiggle, stretch, bend, twist, shake, tap, scratch, wipe, polish (37개).
+- 실용 다의어·구문 29개 추가, board/present 중복 의미 예문 교체, record/present/experiment 품사별 발음 명시. 기본 IPA 및 품사 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 551~600 (scrub부터).

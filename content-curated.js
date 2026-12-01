@@ -3930,7 +3930,7 @@
     "EN",
     "spell",
     "Could you spell your last name for me?",
-    "성의 철자를 알려주시겠어요?"
+    "성의 철자를 알려 주시겠어요?"
   ],
   [
     "EN",
@@ -3953,8 +3953,8 @@
   [
     "EN",
     "multiply",
-    "To find the total, multiply six by four.",
-    "합계를 구하려면 6에 4를 곱하세요."
+    "Multiply six by four to get twenty-four.",
+    "6에 4를 곱하면 24가 돼요."
   ],
   [
     "EN",
@@ -3966,7 +3966,7 @@
     "EN",
     "experiment",
     "Students experiment with different colors in art class.",
-    "학생들은 미술 시간에 여러 색을 직접 섞어 보며 실험해요."
+    "학생들은 미술 시간에 다양한 색을 시험 삼아 써 봐요."
   ],
   [
     "EN",
@@ -3984,7 +3984,7 @@
     "EN",
     "present",
     "Each student will present a short report on Friday.",
-    "학생마다 금요일에 짧은 보고서를 발표할 거예요."
+    "금요일에는 학생들이 각자 짧은 보고서를 발표할 거예요."
   ],
   [
     "EN",
@@ -4002,13 +4002,13 @@
     "EN",
     "forgive",
     "I hope you can forgive me for being late.",
-    "늦은 저를 용서해 주셨으면 좋겠어요."
+    "제가 늦은 것을 용서해 주시면 좋겠어요."
   ],
   [
     "EN",
     "warn",
     "The sign warns drivers about the sharp curve ahead.",
-    "그 표지판은 운전자들에게 앞쪽 급커브를 경고해요."
+    "그 표지판은 운전자들에게 앞에 급커브가 있다고 경고해요."
   ],
   [
     "EN",
@@ -5052,7 +5052,7 @@
     "EN",
     "lift",
     "Can you help me lift this heavy box?",
-    "이 무거운 상자 드는 것 좀 도와줄래요?"
+    "이 무거운 상자를 들어 올리는 것 좀 도와주실래요?"
   ],
   [
     "EN",
@@ -5069,8 +5069,8 @@
   [
     "EN",
     "slide",
-    "Be careful not to slide on the wet tiles.",
-    "젖은 타일 바닥에서 미끄러지지 않도록 조심하세요."
+    "Slide the door open to let in some fresh air.",
+    "문을 옆으로 밀어 열어서 신선한 공기가 들어오게 하세요."
   ],
   [
     "EN",
@@ -5087,8 +5087,8 @@
   [
     "EN",
     "race",
-    "My brother and I race to the school gate.",
-    "동생과 나는 학교 정문까지 달리기 시합을 해요."
+    "My younger brother and I raced to the school gate.",
+    "남동생과 학교 정문까지 달리기 시합을 했어요."
   ],
   [
     "EN",
@@ -5100,7 +5100,7 @@
     "EN",
     "exit",
     "Please exit the building through the side door.",
-    "옆문으로 건물에서 나가 주세요."
+    "건물에서 나갈 때는 옆문을 이용해 주세요."
   ],
   [
     "EN",
@@ -5112,7 +5112,7 @@
     "EN",
     "depart",
     "Our flight will depart at seven in the morning.",
-    "우리 비행기는 아침 일곱 시에 출발해요."
+    "우리가 탈 비행기는 아침 일곱 시에 출발해요."
   ],
   [
     "EN",
@@ -5129,14 +5129,14 @@
   [
     "EN",
     "pedal",
-    "Keep your feet on the pedals as you pedal uphill.",
-    "오르막길에서 페달을 밟을 때 발을 페달에 올려 두세요."
+    "I had to pedal hard to get up the hill.",
+    "언덕을 올라가려고 페달을 힘껏 밟아야 했어요."
   ],
   [
     "EN",
     "row",
-    "We took turns rowing the small boat across the lake.",
-    "우리는 번갈아 노를 저어 작은 배로 호수를 건넜어요."
+    "We took turns rowing the boat across the lake.",
+    "번갈아 노를 저으며 배를 타고 호수를 건넜어요."
   ],
   [
     "EN",
@@ -5154,7 +5154,7 @@
     "EN",
     "dive",
     "Never dive into water if you don't know how deep it is.",
-    "수심을 모르는 물속에는 절대 다이빙하지 마세요."
+    "물의 깊이를 모를 때는 절대 머리부터 뛰어들지 마세요."
   ],
   [
     "EN",
@@ -5190,7 +5190,7 @@
     "EN",
     "shake",
     "Shake the bottle gently before you pour the juice.",
-    "주스를 따르기 전에 병을 부드럽게 흔드세요."
+    "주스를 따르기 전에 병을 가볍게 흔들어 주세요."
   ],
   [
     "EN",
@@ -5214,7 +5214,7 @@
     "EN",
     "scratch",
     "Try not to scratch the itchy spot on your arm.",
-    "팔에서 가려운 부분을 긁지 않도록 해 보세요."
+    "팔이 가려워도 그 부분을 긁지 않도록 하세요."
   ],
   [
     "EN",
