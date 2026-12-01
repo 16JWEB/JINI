@@ -2,26 +2,26 @@
 (function () {
   "use strict";
   const rows = String.raw`초등|noun|light bulb|ˈlaɪt bʌlb|전구|The light bulb in the hallway went out.|복도 전구가 나갔어요.
-중등|noun|nightstand|ˈnaɪtstænd|침대 옆 협탁|I keep a glass of water on my nightstand.|침대 옆 협탁에 물 한 잔을 둬요.
+중등|noun|nightstand|ˈnaɪtstænd|침대 옆 협탁 (미국식; 영국식 bedside table)|I keep a glass of water on my nightstand.|침대 옆 협탁에 물 한 잔을 둬요.
 초등|noun|bookshelf|ˈbʊkʃelf|책장, 책을 놓는 선반|My new bookshelf is already full of books.|새 책장이 벌써 책으로 가득 찼어요.
 초등|noun|cushion|ˈkʊʃən|쿠션, 방석, 완충재 (명사); 충격을 완화하다 (동사)|There are two cushions on the sofa.|소파에 쿠션이 두 개 있어요.
-중등|noun|pillowcase|ˈpɪloʊkeɪs|베갯잇|I change my pillowcase every week.|저는 매주 베갯잇을 갈아요.
-중등|noun|duvet|duːˈveɪ|두꺼운 이불|This duvet keeps me warm in winter.|이 이불은 겨울에 따뜻하게 해 줘요.
+중등|noun|pillowcase|ˈpɪloʊkeɪs|베갯잇, 베개 커버|I change my pillowcase every week.|저는 매주 베갯잇을 갈아요.
+중등|noun|duvet|duːˈveɪ|충전재가 들어 있는 이불, 솜이불 (duvet cover: 이불 커버)|This duvet keeps me warm in winter.|이 이불 덕분에 겨울에도 따뜻하게 잘 수 있어요.
 초등|noun|garage|ɡəˈrɑːʒ|차고; 자동차 정비소|My father's car is in the garage.|아버지 차는 차고에 있어요.
 초등|noun|driveway|ˈdraɪvweɪ|도로에서 집·차고까지 이어지는 차량 진입로|Please don't park in our driveway.|우리 집 진입로에 주차하지 마세요.
-중등|noun|porch|pɔːrtʃ|현관 앞 공간, 베란다|We sat on the porch and watched the rain.|우리는 현관 앞에 앉아 비를 바라봤어요.
+중등|noun|porch|pɔːrtʃ|현관에 붙은 지붕이 있는 공간, 현관 앞 툇마루|We sat on the porch and watched the rain.|우리는 현관 앞 툇마루에 앉아 내리는 비를 바라봤어요.
 초등|noun|mailbox|ˈmeɪlbɑːks|우편함 (미국식); 이메일 우편함|There was a postcard in our mailbox.|우편함에 엽서 한 장이 있었어요.
-중등|noun|landlord|ˈlændlɔːrd|집주인|I called the landlord about the broken heater.|고장 난 난방기 때문에 집주인에게 전화했어요.
-중등|noun|tenant|ˈtenənt|세입자|The tenant reported a leak in the kitchen.|세입자가 주방 누수를 신고했어요.
-중등|noun|lease|liːs|임대차 계약|We signed a one-year lease for the apartment.|우리는 그 아파트에 대해 1년짜리 임대차 계약을 맺었어요.
+중등|noun|landlord|ˈlændlɔːrd|집이나 건물을 빌려주는 임대인, 집주인|I called the landlord about the broken heater.|고장 난 난방기 때문에 집주인에게 전화했어요.
+중등|noun|tenant|ˈtenənt|세입자, 임차인|The tenant reported a leak in the kitchen.|세입자가 주방에 물이 샌다고 알렸어요.
+중등|noun|lease|liːs|임대차 계약; 임대하다, 임차하다 (동사)|We signed a one-year lease for the apartment.|우리는 그 아파트의 1년 임대차 계약을 맺었어요.
 초등|noun|roommate|ˈruːmmeɪt|방이나 집을 함께 쓰는 사람, 룸메이트|My roommate makes coffee every morning.|룸메이트는 매일 아침 커피를 내려요.
-중등|adjective|clogged|klɑːɡd|막힌|The kitchen sink is clogged again.|주방 싱크대가 또 막혔어요.
-중등|noun|drain|dreɪn|배수구|Hair can block the shower drain.|머리카락이 샤워실 배수구를 막을 수 있어요.
+중등|adjective|clogged|klɑːɡd|막힌, 무엇인가에 의해 꽉 막힌 (clogged with)|The kitchen sink is clogged again.|주방 싱크대가 또 막혔어요.
+중등|noun|drain|dreɪn|배수구, 배수관; 물을 빼다, 빠지다 (동사)|Hair can block the shower drain.|머리카락이 샤워실 배수구를 막을 수 있어요.
 초등|noun|dish soap|ˈdɪʃ soʊp|손 설거지용 주방 세제 (미국식)|We need dish soap to wash the plates.|접시를 씻으려면 주방 세제가 필요해요.
 초등|noun|trash can|ˈtræʃ kæn|쓰레기통 (미국식)|The trash can is full.|쓰레기통이 가득 찼어요.
-중등|noun|recycling bin|riːˈsaɪklɪŋ bɪn|재활용 수거함|Put empty bottles in the recycling bin.|빈 병을 재활용 수거함에 넣으세요.
+중등|noun|recycling bin|riːˈsaɪklɪŋ bɪn|재활용품 수거함|Put empty bottles in the recycling bin.|빈 병을 재활용 수거함에 넣으세요.
 초등|noun|cutting board|ˈkʌtɪŋ bɔːrd|도마 (미국식)|Wash the cutting board after cutting raw meat.|생고기를 자른 뒤에는 도마를 씻으세요.
-중등|noun|grater|ˈɡreɪtər|강판|Use a grater to shred the cheese.|강판으로 치즈를 갈아 주세요.
+중등|noun|grater|ˈɡreɪtər|강판, 음식 재료를 가는 도구|Use a grater to shred the cheese.|강판으로 치즈를 갈아 주세요.
 초등|noun|garlic|ˈɡɑːrlɪk|마늘|Add two cloves of garlic to the soup.|수프에 마늘 두 쪽을 넣으세요.
 초등|noun|cabbage|ˈkæbɪdʒ|양배추|I bought a small cabbage at the market.|시장에서 작은 양배추 한 통을 샀어요.
 초등|noun|cucumber|ˈkjuːkʌmbər|오이|She sliced a cucumber for the salad.|그녀는 샐러드에 넣을 오이를 썰었어요.
@@ -119,6 +119,95 @@ const audit18Senses = {
     known.add(word.toLowerCase());
     added.push({level,partOfSpeech,word,ipa:"/"+ipa+"/",meaning,example,exampleKo,exampleReviewed:true,otherSenses:audit18Senses[word] || []});
   });
-  list.push(...added);
+  const audit42Senses = {
+  "nightstand": [
+    {
+      "meaning": "침대 옆 협탁",
+      "example": "My phone is on the nightstand.",
+      "exampleKo": "제 휴대폰은 침대 옆 협탁 위에 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "pillowcase": [
+    {
+      "meaning": "베개 커버",
+      "example": "Could I have a clean pillowcase, please?",
+      "exampleKo": "깨끗한 베개 커버 하나 주시겠어요?",
+      "exampleReviewed": true
+    }
+  ],
+  "duvet": [
+    {
+      "meaning": "이불 커버 (duvet cover)",
+      "example": "I need to wash the duvet cover.",
+      "exampleKo": "이불 커버를 빨아야 해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "landlord": [
+    {
+      "meaning": "임대인에게 수리를 요청하는 표현",
+      "example": "I asked my landlord to fix the leak.",
+      "exampleKo": "집주인에게 물이 새는 곳을 수리해 달라고 했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "tenant": [
+    {
+      "meaning": "임차인, 세입자",
+      "example": "The new tenant moves in next month.",
+      "exampleKo": "새 세입자는 다음 달에 입주해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "lease": [
+    {
+      "meaning": "임차하다 (동사)",
+      "example": "We lease our office space from a local company.",
+      "exampleKo": "우리는 지역 업체에서 사무실을 임차하고 있어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "임대하다 (동사)",
+      "example": "They lease the building to a small business.",
+      "exampleKo": "그들은 작은 기업에 건물을 임대해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "clogged": [
+    {
+      "meaning": "~ 때문에 막힌 (clogged with)",
+      "example": "The drain is clogged with hair.",
+      "exampleKo": "배수구가 머리카락으로 막혀 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "drain": [
+    {
+      "meaning": "물을 빼다 (동사)",
+      "example": "Drain the pasta before adding the sauce.",
+      "exampleKo": "소스를 넣기 전에 파스타의 물기를 빼세요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "물이나 액체가 빠지다 (동사)",
+      "example": "The water drains slowly from the sink.",
+      "exampleKo": "싱크대의 물이 천천히 빠져요.",
+      "exampleReviewed": true
+    }
+  ],
+  "recycling bin": [
+    {
+      "meaning": "재활용 수거함 위치 묻기",
+      "example": "Where is the nearest recycling bin?",
+      "exampleKo": "가장 가까운 재활용 수거함은 어디에 있나요?",
+      "exampleReviewed": true
+    }
+  ]
+};
+added.forEach(entry => {
+  if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit42Senses, entry.word)) entry.otherSenses.push(...audit42Senses[entry.word]);
+});
+list.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:3,count:added.length});
 }());

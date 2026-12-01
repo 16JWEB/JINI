@@ -11,23 +11,23 @@ waist|weɪst|허리, 허리둘레|This belt is too tight around my waist.|이 �
 hip|hɪp|엉덩이 옆쪽, 고관절 부위|My hip felt stiff after sitting all day.|하루 종일 앉아 있었더니 고관절 부위가 뻣뻣했어요.|초등|noun
 forehead|ˈfɔːrhed|이마|She felt her child's forehead to see if he had a fever.|그녀는 아이에게 열이 있는지 이마를 짚어 봤어요.|초등|noun
 eyebrow|ˈaɪbraʊ|눈썹|He raised one eyebrow when he heard the news.|그는 그 소식을 듣고 한쪽 눈썹을 치켜올렸어요.|초등|noun
-eyelid|ˈaɪlɪd|눈꺼풀|My eyelids felt heavy because I was sleepy.|졸려서 눈꺼풀이 무거웠어요.|중등|noun
+eyelid|ˈaɪlɪd|눈꺼풀|My eyelids felt heavy because I was sleepy.|졸려서 눈꺼풀이 무겁게 느껴졌어요.|중등|noun
 chin|tʃɪn|턱 끝, 아래턱의 앞부분|She rested her chin on her hand.|그녀는 손으로 턱을 괴었어요.|초등|noun
-jaw|dʒɔː|턱, 턱뼈|My jaw hurts when I chew hard food.|딱딱한 음식을 씹으면 턱이 아파요.|중등|noun
+jaw|dʒɔː|턱, 턱뼈; 물건을 물거나 죄는 부분|My jaw hurts when I chew hard food.|딱딱한 음식을 씹으면 턱이 아파요.|중등|noun
 tongue|tʌŋ|혀; 언어|Be careful not to burn your tongue on the hot soup.|뜨거운 수프를 먹다가 혀를 데지 않도록 조심하세요.|초등|noun
-nostril|ˈnɑːstrəl|콧구멍|The cold air made my nostrils sting.|차가운 공기 때문에 콧구멍이 따가웠어요.|중등|noun
+nostril|ˈnɑːstrəl|콧구멍 (한쪽)|The cold air made my nostrils sting.|차가운 공기 때문에 콧구멍이 따가웠어요.|중등|noun
 heel|hiːl|발뒤꿈치; 신발의 굽|My heels hurt after walking all day.|하루 종일 걸었더니 발뒤꿈치가 아팠어요.|초등|noun
 toe|toʊ|발가락; 신발의 앞코|I stubbed my little toe on the door.|문에 새끼발가락을 부딪혔어요.|초등|noun
-blister|ˈblɪstər|물집|I got a blister from my new shoes.|새 신발 때문에 물집이 생겼어요.|중등|noun
+blister|ˈblɪstər|물집; 물집이 생기다 (동사)|I got a blister from my new shoes.|새 신발 때문에 물집이 생겼어요.|중등|noun
 bruise|bruːz|멍 (명사); 멍이 들다, 멍들게 하다 (동사)|I found a bruise on my knee after the game.|경기가 끝난 뒤 무릎에 멍이 든 것을 발견했어요.|초등|noun
-stitches|ˈstɪtʃɪz|봉합 실밥|The doctor removed my stitches after ten days.|의사가 열흘 뒤 제 봉합 실밥을 제거했어요.|중등|noun
+stitches|ˈstɪtʃɪz|봉합 실밥, 꿰맨 자리 (복수형; 단수 stitch)|The doctor removed my stitches after ten days.|의사가 열흘 뒤 제 봉합 실밥을 뽑아 줬어요.|중등|noun
 runny nose|ˌrʌni ˈnoʊz|콧물이 나는 상태, 콧물|I have a runny nose whenever the weather changes.|날씨가 바뀔 때마다 콧물이 나요.|초등|noun
 stuffy nose|ˌstʌfi ˈnoʊz|코가 막힌 상태, 코막힘|A stuffy nose kept me awake last night.|코가 막혀서 어젯밤에 잠을 제대로 못 잤어요.|초등|noun
-congestion|kənˈdʒestʃən|코막힘, 울혈|Steam from a warm shower sometimes helps with my nasal congestion.|따뜻한 샤워에서 나오는 수증기가 가끔 코막힘을 완화해 줘요.|중등|noun
-chills|tʃɪlz|오한|I had chills and went to bed early.|오한이 나서 일찍 잠자리에 들었어요.|중등|noun
-nausea|ˈnɔːziə|메스꺼움|The smell of the food made my nausea worse.|음식 냄새 때문에 메스꺼움이 더 심해졌어요.|중등|noun
-dizziness|ˈdɪzinəs|어지럼증|I sat down until the dizziness passed.|어지럼증이 가실 때까지 앉아 있었어요.|중등|noun
-swelling|ˈswelɪŋ|부기, 붓기|There was some swelling around my ankle.|발목 주변이 조금 부었어요.|중등|noun
+congestion|kənˈdʒestʃən|코막힘, 울혈; 교통 체증, 혼잡|My nasal congestion made it hard to sleep.|코가 막혀서 잠들기 어려웠어요.|중등|noun
+chills|tʃɪlz|오한, 몸이 으슬으슬 떨리는 증상 (주로 복수형)|I had chills and went to bed early.|몸이 으슬으슬 떨려서 일찍 잠자리에 들었어요.|중등|noun
+nausea|ˈnɔːziə|메스꺼움, 구역감 (불가산 명사)|The smell of the food made my nausea worse.|음식 냄새 때문에 속이 더 메스꺼워졌어요.|중등|noun
+dizziness|ˈdɪzinəs|어지럼증, 어지러운 상태 (불가산 명사)|I sat down until the dizziness passed.|어지럼증이 가실 때까지 앉아 있었어요.|중등|noun
+swelling|ˈswelɪŋ|부기, 붓기; 부어오르는 현상|There was some swelling around my ankle.|발목 주변이 조금 부었어요.|중등|noun
 sprain|spreɪn|염좌, 삠|She had a mild ankle sprain after the hike.|그녀는 등산 후 가벼운 발목 염좌가 생겼어요.|중등|noun
 strain|streɪn|근육 손상, 과도한 부담|The doctor said it was a muscle strain.|의사는 그것이 근육 손상이라고 말했어요.|중등|noun
 cramp|kræmp|근육 경련, 쥐; 복부 등의 경련성 통증|I got a cramp in my calf while running.|달리는 도중 종아리에 쥐가 났어요.|초등|noun
@@ -136,6 +136,83 @@ rows.trim().split(/\n/).forEach((line,i)=>{
  if(!["초등","중등","고등"].includes(level)||!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Invalid data "+word);
  known.add(word.toLowerCase());
  added.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:[...(audit18Senses[word] || []), ...(audit19Senses[word] || [])]});
+});
+const audit42Senses = {
+  "jaw": [
+    {
+      "meaning": "턱, 턱뼈",
+      "example": "He clenched his jaw when he was nervous.",
+      "exampleKo": "그는 긴장했을 때 이를 악물었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "nostril": [
+    {
+      "meaning": "한쪽 콧구멍",
+      "example": "My left nostril is blocked.",
+      "exampleKo": "왼쪽 콧구멍이 막혔어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "blister": [
+    {
+      "meaning": "물집이 생기다 (동사)",
+      "example": "My feet blistered after the long walk.",
+      "exampleKo": "오래 걸은 뒤 발에 물집이 생겼어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "stitches": [
+    {
+      "meaning": "봉합이 필요한 상처",
+      "example": "The cut was deep enough to need stitches.",
+      "exampleKo": "상처가 깊어서 꿰매야 했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "congestion": [
+    {
+      "meaning": "교통 체증",
+      "example": "Traffic congestion is worse during rush hour.",
+      "exampleKo": "출퇴근 시간에는 교통 체증이 더 심해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "chills": [
+    {
+      "meaning": "오한을 느끼는 표현",
+      "example": "I have a fever and chills.",
+      "exampleKo": "열이 나고 오한이 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "nausea": [
+    {
+      "meaning": "메스꺼움을 느끼는 표현",
+      "example": "I felt a wave of nausea on the bus.",
+      "exampleKo": "버스에서 갑자기 메스꺼움을 느꼈어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "dizziness": [
+    {
+      "meaning": "어지럼증이 발생하는 표현",
+      "example": "I sometimes experience dizziness when I stand up.",
+      "exampleKo": "가끔 일어설 때 어지럼증을 느껴요.",
+      "exampleReviewed": true
+    }
+  ],
+  "swelling": [
+    {
+      "meaning": "부기가 가라앉다 (go down)",
+      "example": "The swelling went down overnight.",
+      "exampleKo": "밤사이에 부기가 가라앉았어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
+added.forEach(entry => {
+  if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit42Senses, entry.word)) entry.otherSenses.push(...audit42Senses[entry.word]);
 });
 words.push(...added);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:5,count:added.length});

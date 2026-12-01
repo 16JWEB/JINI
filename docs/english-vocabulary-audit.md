@@ -360,3 +360,10 @@
 - 기본 어휘 765~800 (36개), 일상 확장 어휘 801~814 (14개, words-everyday-reviewed-01/02.js) 개별 검수. 뜻풀이 49개, 기존 예문 또는 번역 21개 개선, 실용 다의어·구문 46개 추가.
 - guilty about/for/of, sensible/sensitive, indoor/indoors, loose/lose, refund 명사/동사 강세, checkout, sharp, rare 등 보완. 기존 품사, IPA, 단어 키, 순서, 대상 외 데이터 유지. 범위와 변경 구조 정적 검사 완료. 실제 브라우저 실행·음성·배포 별도 확인 필요.
 - 다음: 중등 815~864 (power strip부터), 전체 2051~2100.
+
+## 42/65 — 중등 815~864 (전체 2051~2100) — 2026-12-01
+
+- 검토: power strip, extension cord, nightstand, pillowcase, duvet, porch, landlord, tenant, lease, clogged, drain, recycling bin, grater, boarding pass, boarding gate, baggage claim, carry-on, checked baggage, immigration, customs, passport control, security check, confirmation, reception, receptionist, housekeeping, cancellation, reschedule, lost and found, travel insurance, currency exchange, exchange rate, foreign currency, duty-free, terminal, aisle seat, overhead bin, airfare, layover, jet lag, eyelid, jaw, nostril, blister, stitches, congestion, chills, nausea, dizziness, swelling.
+- 일상 확장 어휘 50개 개별 검수 (02~05 파일). 뜻풀이 48개, 예문 또는 번역 24개 개선. 실용 다의어·구문 및 상황별 예문 48개 추가.
+- 여행·공항 표현, 숙박·환전 표현, 가정용품 및 증상 어휘 보완. baggage 불가산, aisle의 s 묵음, immigration의 이민/입국 심사, reception의 다양한 뜻 구분. 기존 단어 키·품사·IPA·순서 유지, 대상 외 원본 행 불변 정적 검사 완료. 실제 브라우저 실행·음성·배포 별도 확인 필요.
+- 다음: 중등 865~914 (sprain부터), 전체 2101~2150.

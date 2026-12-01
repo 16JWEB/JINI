@@ -35,8 +35,8 @@
 초등|noun|hair dryer|ˈher draɪər|헤어드라이어|I packed my hair dryer for the trip.|여행 가방에 헤어드라이어를 넣었어요.
 초등|noun|washing machine|ˈwɑːʃɪŋ məʃiːn|세탁기|Our washing machine stopped working yesterday.|우리 집 세탁기가 어제 고장 났어요.
 초등|noun|dryer|ˈdraɪər|건조기 (특히 의류 건조기)|Put the wet towels in the dryer.|젖은 수건을 건조기에 넣으세요.
-중등|noun|power strip|ˈpaʊər strɪp|멀티탭|Don't plug too many devices into one power strip.|멀티탭 하나에 기기를 너무 많이 꽂지 마세요.
-중등|noun|extension cord|ɪkˈstenʃən kɔːrd|연장 코드|We used an extension cord to reach the outlet.|콘센트에 닿도록 연장 코드를 사용했어요.`;
+중등|noun|power strip|ˈpaʊər strɪp|멀티탭, 여러 플러그를 꽂는 전원 장치|Don't plug too many devices into one power strip.|멀티탭 하나에 기기를 너무 많이 꽂지 마세요.
+중등|noun|extension cord|ɪkˈstenʃən kɔːrd|전원 연장선, 연장 코드 (영국식 extension lead)|The lamp won't reach the outlet without an extension cord.|전원 연장선 없이는 램프의 전선이 콘센트까지 닿지 않아요.`;
   const audit17Senses = {
   "discount": [
     {
@@ -220,6 +220,27 @@ const audit18Senses = {
   added.forEach(entry => {
     if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit41Senses, entry.word)) entry.otherSenses.push(...audit41Senses[entry.word]);
   });
-  list.push(...added);
+  const audit42Senses = {
+  "power strip": [
+    {
+      "meaning": "전원 스위치가 있는 멀티탭",
+      "example": "Turn off the power strip before you leave.",
+      "exampleKo": "나가기 전에 멀티탭 전원을 꺼 주세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "extension cord": [
+    {
+      "meaning": "전원 연장선",
+      "example": "Do you have an extension cord I can borrow?",
+      "exampleKo": "빌릴 수 있는 전원 연장선이 있나요?",
+      "exampleReviewed": true
+    }
+  ]
+};
+added.forEach(entry => {
+  if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit42Senses, entry.word)) entry.otherSenses.push(...audit42Senses[entry.word]);
+});
+list.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:2,count:added.length});
 }());
