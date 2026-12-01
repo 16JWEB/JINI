@@ -79,28 +79,28 @@
 중등|adverb|occasionally|əˈkeɪʒənəli|가끔|I occasionally order takeout when I'm too tired to cook.|너무 피곤해서 요리하기 싫을 때는 가끔 음식을 포장 주문해요.
 중등|adverb|particularly|pərˈtɪkjələrli|특히|I particularly enjoyed the seafood on that trip.|그 여행에서는 특히 해산물이 맛있었어요.
 중등|adverb|personally|ˈpɝːsənəli|개인적으로|Personally, I prefer a smaller apartment with a good location.|개인적으로는 위치가 좋은 작은 아파트를 더 선호해요.
-초등|adverb|probably|ˈprɑːbəbli|아마도|I'll probably stay home if it rains tomorrow.|내일 비가 오면 아마 집에 있을 거예요.
-초등|adverb|quickly|ˈkwɪkli|빠르게|I quickly checked the weather before going out.|외출하기 전에 날씨를 빠르게 확인했어요.
-초등|adverb|quietly|ˈkwaɪətli|조용히|I closed the door quietly because everyone was asleep.|모두 자고 있어서 문을 조용히 닫았어요.
+초등|adverb|probably|ˈprɑːbəbli|아마, 아마도 (가능성이 높다고 판단할 때)|I'll probably stay home if it rains tomorrow.|내일 비가 오면 아마 집에 있을 거예요.
+초등|adverb|quickly|ˈkwɪkli|빠르게, 재빨리|I quickly checked the weather before going out.|외출하기 전에 날씨를 재빨리 확인했어요.
+초등|adverb|quietly|ˈkwaɪətli|조용히, 소리 내지 않고|I closed the door quietly because everyone was asleep.|모두 자고 있어서 문을 조용히 닫았어요.
 중등|adverb|rarely|ˈrerli|드물게, 거의 ~하지 않다|I rarely drink soda because it's too sweet for me.|탄산음료는 제게 너무 달아서 거의 마시지 않아요.
-초등|adverb|recently|ˈriːsəntli|최근에|I recently started going to the gym after work.|최근에 퇴근 후 헬스장에 다니기 시작했어요.
+초등|adverb|recently|ˈriːsəntli|최근에, 얼마 전에|I recently started going to the gym after work.|최근에 퇴근 후 헬스장에 다니기 시작했어요.
 초등|adverb|regularly|ˈreɡjələrli|규칙적으로, 정기적으로|I try to exercise regularly, even when I'm busy.|바쁠 때도 규칙적으로 운동하려고 해요.
 중등|adverb|roughly|ˈrʌfli|대략|It takes roughly thirty minutes to get there by bus.|버스로 거기까지 가는 데 대략 30분 걸려요.
-초등|adverb|safely|ˈseɪfli|안전하게|We arrived home safely despite the heavy rain.|폭우가 내렸지만 무사히 집에 도착했어요.
+초등|adverb|safely|ˈseɪfli|안전하게, 무사히|We arrived home safely despite the heavy rain.|폭우가 내렸지만 무사히 집에 도착했어요.
 중등|adverb|separately|ˈsepərətli|따로, 별도로|Can we pay separately, please?|각자 따로 계산할 수 있을까요?
 중등|adverb|sincerely|sɪnˈsɪrli|진심으로|I sincerely appreciate your help with the move.|이사할 때 도와주셔서 진심으로 감사해요.
-초등|adverb|slightly|ˈslaɪtli|약간|The new shoes feel slightly tight.|새 신발이 약간 꽉 끼는 느낌이에요.
+초등|adverb|slightly|ˈslaɪtli|약간, 조금|The new shoes feel slightly tight.|새 신발이 약간 꽉 끼는 느낌이에요.
 초등|adverb|suddenly|ˈsʌdənli|갑자기|It suddenly started raining while we were walking.|걷고 있는데 갑자기 비가 내리기 시작했어요.
 중등|adverb|typically|ˈtɪpɪkli|보통, 일반적으로|I typically finish work around six.|저는 보통 6시쯤 퇴근해요.
-초등|adverb|usually|ˈjuːʒuəli|보통, 대개|I usually make coffee after breakfast.|저는 보통 아침을 먹은 후 커피를 만들어요.
-초등|adverb|honestly|ˈɑːnɪstli|솔직히|Honestly, I was nervous before speaking in front of everyone.|솔직히 사람들 앞에서 말하기 전에 긴장했어요.
-초등|adverb|simply|ˈsɪmpli|그저, 간단히|You can simply tap the button to play the sound.|소리를 재생하려면 버튼을 누르기만 하면 돼요.
-초등|adverb|especially|ɪˈspeʃəli|특히|I love Korean food, especially spicy soups.|저는 한국 음식을 좋아하는데 특히 매운 국을 좋아해요.
-초등|adverb|seriously|ˈsɪriəsli|진지하게, 심각하게|I'm seriously thinking about learning Japanese.|저는 일본어를 배울까 진지하게 생각 중이에요.
+초등|adverb|usually|ˈjuːʒuəli|보통, 대개 (평소의 습관)|I usually make coffee after breakfast.|저는 보통 아침을 먹고 나서 커피를 내려요.
+초등|adverb|honestly|ˈɑːnɪstli|솔직히, 정직하게|Honestly, I was nervous before speaking in front of everyone.|솔직히 말하면 사람들 앞에서 발표하기 전에 긴장했어요.
+초등|adverb|simply|ˈsɪmpli|그저, 단지; 간단하게|You can simply tap the button to play the sound.|소리를 재생하려면 버튼을 누르기만 하면 돼요.
+초등|adverb|especially|ɪˈspeʃəli|특히, 유독|I love Korean food, especially spicy soups.|저는 한국 음식을 좋아하는데 특히 매운 국물 요리를 좋아해요.
+초등|adverb|seriously|ˈsɪriəsli|진지하게; 심각하게|I'm seriously thinking about learning Japanese.|저는 일본어를 배울까 진지하게 생각 중이에요.
 초등|adverb|already|ɔːlˈredi|이미, 벌써|I've already finished my homework.|저는 숙제를 이미 끝냈어요.
-초등|adverb|still|stɪl|아직도, 여전히|I'm still waiting for my package to arrive.|택배가 도착하기를 아직도 기다리고 있어요.
-초등|adverb|almost|ˈɔːlmoʊst|거의|We're almost there, so let's keep walking.|거의 다 왔으니 조금만 더 걸어요.
-초등|adverb|instead|ɪnˈsted|대신에|I took the train instead of driving.|차를 운전하는 대신 기차를 탔어요.`;
+초등|adverb|still|stɪl|아직도, 여전히; 그럼에도 불구하고|I'm still waiting for my package to arrive.|아직도 택배가 오기를 기다리고 있어요.
+초등|adverb|almost|ˈɔːlmoʊst|거의; 하마터면 ~할 뻔|We're almost there, so let's keep walking.|거의 다 왔으니 조금만 더 걸어요.
+초등|adverb|instead|ɪnˈsted|대신에 (instead of: ~ 대신에)|I took the train instead of driving.|운전해서 가는 대신 기차를 탔어요.`;
   const audit22Senses = {
   "expression": [
     {
@@ -275,6 +275,70 @@
     }
   ]
 };
+  const audit23Senses = {
+  "honestly": [
+    {
+      "meaning": "정직하게, 솔직하게",
+      "example": "Please answer the question honestly.",
+      "exampleKo": "질문에 솔직하게 답해 주세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "simply": [
+    {
+      "meaning": "간단하게, 쉽게",
+      "example": "Could you explain it more simply?",
+      "exampleKo": "좀 더 쉽게 설명해 주시겠어요?",
+      "exampleReviewed": true
+    }
+  ],
+  "seriously": [
+    {
+      "meaning": "심각하게, 중하게",
+      "example": "He was seriously injured in the accident.",
+      "exampleKo": "그는 사고로 크게 다쳤어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "already": [
+    {
+      "meaning": "벌써 (예상보다 빠름)",
+      "example": "Is it lunchtime already?",
+      "exampleKo": "벌써 점심시간인가요?",
+      "exampleReviewed": true
+    }
+  ],
+  "still": [
+    {
+      "meaning": "그럼에도, 그래도 (부사)",
+      "example": "It was raining, but we still went for a walk.",
+      "exampleKo": "비가 왔지만 그래도 산책을 나갔어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "움직이지 않는, 가만히 있는 (형용사)",
+      "example": "Please keep still for a moment.",
+      "exampleKo": "잠시 가만히 있어 주세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "almost": [
+    {
+      "meaning": "하마터면 ~할 뻔",
+      "example": "I almost forgot my keys.",
+      "exampleKo": "하마터면 열쇠를 잊고 갈 뻔했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "instead": [
+    {
+      "meaning": "그 대신 (단독 부사)",
+      "example": "The cafe was closed, so we went home instead.",
+      "exampleKo": "카페가 문을 닫아서 대신 집에 갔어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
   const words = window.WORDS;
   if (!Array.isArray(words)) throw Error("JINI main dictionary not found");
   const known = new Set(words.map(item => item.word.trim().toLowerCase()));
@@ -286,7 +350,7 @@
     if (known.has(word.toLowerCase())) throw Error("Duplicated daily word " + word);
     if (!["초등", "중등", "고등"].includes(level) || !["noun", "verb", "adjective", "adverb"].includes(partOfSpeech)) throw Error("Invalid daily word category " + word);
     known.add(word.toLowerCase());
-    added.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: audit22Senses[word] || []});
+    added.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: [...(audit22Senses[word] || []), ...(audit23Senses[word] || [])]});
   });
   if (added.length !== 100) throw Error("Expected 100 everyday English words");
   words.push(...added);

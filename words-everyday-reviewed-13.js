@@ -1,44 +1,44 @@
 /* JINI: 100 useful everyday English words — nouns, verbs, adjectives. Individually written bilingual examples. */
 (function () {
   "use strict";
-  const data = String.raw`초등|noun|apartment|əˈpɑːrtmənt|아파트, 공동주택|I moved into a new apartment last month.|지난달에 새 아파트로 이사했어요.
-초등|noun|amount|əˈmaʊnt|양, 금액|Please check the total amount before you pay.|결제하기 전에 총금액을 확인해 주세요.
+  const data = String.raw`초등|noun|apartment|əˈpɑːrtmənt|아파트, 공동주택의 한 세대 (미국식)|I moved into a new apartment last month.|지난달에 새 아파트로 이사했어요.
+초등|noun|amount|əˈmaʊnt|양, 금액 (주로 셀 수 없는 것의 양)|Please check the total amount before you pay.|결제하기 전에 총금액을 확인해 주세요.
 중등|noun|appearance|əˈpɪrəns|외모, 겉모습|The store has changed its appearance after the renovation.|리모델링 후 가게의 외관이 달라졌어요.
-초등|noun|chance|tʃæns|기회, 가능성|I finally had a chance to visit my hometown.|드디어 고향을 방문할 기회가 생겼어요.
-초등|noun|chat|tʃæt|가벼운 대화|We had a quick chat during our lunch break.|점심시간에 잠깐 이야기를 나눴어요.
+초등|noun|chance|tʃæns|기회, 가능성; 우연|I finally had a chance to visit my hometown.|드디어 고향을 방문할 기회가 생겼어요.
+초등|noun|chat|tʃæt|가벼운 대화 (명사); 이야기를 나누다 (동사)|We had a quick chat during our lunch break.|점심시간에 잠깐 이야기를 나눴어요.
 중등|noun|childhood|ˈtʃaɪldhʊd|어린 시절|I spent most of my childhood in a small town.|어린 시절 대부분을 작은 마을에서 보냈어요.
-초등|noun|clothes|kloʊðz|옷|I need to wash my clothes before the trip.|여행 전에 옷을 빨아야 해요.
-초등|noun|company|ˈkʌmpəni|회사|I work for a large electronics company.|저는 큰 전자제품 회사에서 일해요.
-초등|noun|cost|kɔːst|비용|The cost of living has gone up recently.|최근 생활비가 올랐어요.
-초등|noun|couple|ˈkʌpəl|두어 개, 한 쌍|I'll be there in a couple of minutes.|몇 분 안에 도착할게요.
-초등|noun|excuse|ɪkˈskjuːs|변명, 핑계|He made an excuse for being late.|그는 늦은 이유를 핑계로 둘러댔어요.
-초등|noun|favor|ˈfeɪvər|호의, 부탁|Can I ask you a small favor?|작은 부탁 하나 해도 될까요?
-초등|noun|form|fɔːrm|서식, 신청서|Please fill out this form before your appointment.|예약 시간 전에 이 서식을 작성해 주세요.
-초등|noun|furniture|ˈfɝːnɪtʃər|가구|We're shopping for furniture for our new home.|새집에 놓을 가구를 고르고 있어요.
-초등|noun|gas|ɡæs|휘발유, 가스|I need to get gas before driving to work.|출근길에 차에 기름을 넣어야 해요.
-초등|noun|gift|ɡɪft|선물|I bought a birthday gift for my friend.|친구 생일 선물을 샀어요.
-초등|noun|heater|ˈhiːtər|난방기, 히터|The heater isn't working, so the room is cold.|히터가 작동하지 않아서 방이 추워요.
+초등|noun|clothes|kloʊðz|옷, 의복 (복수형)|I need to wash my clothes before the trip.|여행 전에 옷을 빨아야 해요.
+초등|noun|company|ˈkʌmpəni|회사; 함께 있는 사람, 함께 있음|I work for a large electronics company.|저는 큰 전자제품 회사에서 일해요.
+초등|noun|cost|kɔːst|비용 (명사); 비용이 들다 (동사)|The cost of living has gone up recently.|최근 생활비가 올랐어요.
+초등|noun|couple|ˈkʌpəl|한 쌍, 두 사람; 두어 개 (a couple of)|I'll be there in a couple of minutes.|몇 분 안에 도착할게요.
+초등|noun|excuse|ɪkˈskjuːs|변명, 핑계 (명사); 용서하다, 양해하다 (동사)|He made an excuse for being late.|그는 늦은 것에 대해 변명을 했어요.
+초등|noun|favor|ˈfeɪvər|호의, 부탁; 찬성, 지지|Can I ask you a small favor?|작은 부탁 하나 해도 될까요?
+초등|noun|form|fɔːrm|서식, 양식; 형태 (명사); 형성하다 (동사)|Please fill out this form before your appointment.|예약 시간 전에 이 양식을 작성해 주세요.
+초등|noun|furniture|ˈfɝːnɪtʃər|가구 (불가산명사; a piece of furniture: 가구 하나)|We're shopping for furniture for our new home.|새집에 놓을 가구를 고르고 있어요.
+초등|noun|gas|ɡæs|휘발유 (미국식); 가스, 기체|I need to get gas before driving to work.|차로 출근하기 전에 주유해야 해요.
+초등|noun|gift|ɡɪft|선물; 타고난 재능|I bought a birthday gift for my friend.|친구 생일 선물을 샀어요.
+초등|noun|heater|ˈhiːtər|난방기, 히터; 가열 장치|The heater isn't working, so the room is cold.|히터가 작동하지 않아서 방이 추워요.
 중등|noun|height|haɪt|높이, 키|The height of this shelf is adjustable.|이 선반은 높이를 조절할 수 있어요.
-초등|noun|hometown|ˈhoʊmtaʊn|고향|I visit my hometown during long holidays.|긴 연휴에는 고향에 가요.
+초등|noun|hometown|ˈhoʊmtaʊn|고향, 자라난 동네|I visit my hometown during long holidays.|긴 연휴에는 고향에 가요.
 중등|noun|illness|ˈɪlnəs|질병, 아픔|She missed a week of school because of an illness.|그녀는 아파서 일주일 동안 학교에 가지 못했어요.
 초등|noun|location|loʊˈkeɪʃən|위치, 장소|The hotel's location is perfect for sightseeing.|그 호텔은 관광하기에 위치가 아주 좋아요.
-초등|noun|lock|lɑːk|자물쇠, 잠금장치|The lock on the front door is broken.|현관문의 잠금장치가 고장 났어요.
-초등|noun|noise|nɔɪz|소음, 소리|The noise from the street kept me awake.|거리에서 들리는 소음 때문에 잠을 못 잤어요.
-초등|noun|owner|ˈoʊnər|주인, 소유자|The café owner greeted us at the door.|카페 주인이 문 앞에서 우리를 맞아 줬어요.
-초등|noun|path|pæθ|길, 산책로|There's a walking path behind my apartment.|제 아파트 뒤에는 산책로가 있어요.
-초등|noun|portion|ˈpɔːrʃən|1인분, 부분|The portions at that restaurant are really big.|그 식당은 음식 양이 정말 많아요.
+초등|noun|lock|lɑːk|자물쇠, 잠금장치 (명사); 잠그다 (동사)|The lock on the front door is broken.|현관문의 잠금장치가 고장 났어요.
+초등|noun|noise|nɔɪz|소음, 시끄러운 소리; (정체가 불분명한) 소리|The noise from the street kept me awake.|거리에서 들리는 소음 때문에 잠을 못 잤어요.
+초등|noun|owner|ˈoʊnər|소유자, 주인|The café owner greeted us at the door.|카페 주인이 문 앞에서 우리를 맞아 줬어요.
+초등|noun|path|pæθ|길, 오솔길, 산책로; 진로|There's a walking path behind my apartment.|제 아파트 뒤에는 산책로가 있어요.
+초등|noun|portion|ˈpɔːrʃən|(음식의) 1인분, 분량; 일부|The portions at that restaurant are really big.|그 식당은 1인분의 양이 정말 많아요.
 중등|noun|queue|kjuː|줄, 대기열|There was a long queue outside the bakery.|빵집 밖에 긴 줄이 있었어요.
-초등|noun|road|roʊd|도로, 길|This road gets crowded during rush hour.|이 도로는 출퇴근 시간에 붐벼요.
-초등|noun|seat|siːt|좌석, 자리|Is this seat taken?|이 자리 주인이 있나요?
-초등|noun|size|saɪz|크기, 사이즈|Do you have these shoes in a smaller size?|이 신발 좀 더 작은 사이즈가 있나요?
-초등|noun|situation|ˌsɪtʃuˈeɪʃən|상황|I didn't know what to say in that situation.|그 상황에서 무슨 말을 해야 할지 몰랐어요.
-초등|noun|voice|vɔɪs|목소리|I could barely hear her voice over the phone.|전화로 그녀의 목소리가 거의 들리지 않았어요.
+초등|noun|road|roʊd|도로, 길|This road gets crowded during rush hour.|이 도로는 출퇴근 시간에 차가 많이 막혀요.
+초등|noun|seat|siːt|좌석, 자리 (명사); 앉히다 (동사)|Is this seat taken?|이 자리에 누가 앉나요?
+초등|noun|size|saɪz|크기, 치수, 사이즈|Do you have these shoes in a smaller size?|이 신발 좀 더 작은 사이즈로 있나요?
+초등|noun|situation|ˌsɪtʃuˈeɪʃən|상황, 처지|I didn't know what to say in that situation.|그 상황에서 무슨 말을 해야 할지 몰랐어요.
+초등|noun|voice|vɔɪs|목소리 (명사); 의견을 말하다 (동사)|I could barely hear her voice over the phone.|전화기 너머로 그녀의 목소리가 거의 들리지 않았어요.
 초등|noun|hobby|ˈhɑːbi|취미|My favorite hobby is taking pictures of nature.|제가 가장 좋아하는 취미는 자연 사진을 찍는 거예요.
-초등|noun|subway|ˈsʌbweɪ|지하철|I usually take the subway to work.|저는 보통 지하철로 출근해요.
-초등|noun|menu|ˈmenjuː|메뉴, 메뉴판|Could we see the menu, please?|메뉴판을 볼 수 있을까요?
+초등|noun|subway|ˈsʌbweɪ|지하철 (미국식)|I usually take the subway to work.|저는 보통 지하철로 출근해요.
+초등|noun|menu|ˈmenjuː|메뉴판, 메뉴; 화면의 선택 목록|Could we see the menu, please?|메뉴판을 볼 수 있을까요?
 초등|noun|recipe|ˈresəpi|요리법, 레시피|I found a simple pasta recipe online.|인터넷에서 간단한 파스타 레시피를 찾았어요.
-초등|noun|dessert|dɪˈzɝːt|디저트, 후식|We shared a chocolate cake for dessert.|우리는 후식으로 초콜릿 케이크를 나눠 먹었어요.
-초등|noun|ingredient|ɪnˈɡriːdiənt|재료|I bought all the ingredients for dinner.|저녁을 만들 재료를 전부 샀어요.
+초등|noun|dessert|dɪˈzɝːt|디저트, 후식 (둘째 음절에 강세)|We shared a chocolate cake for dessert.|우리는 후식으로 초콜릿 케이크를 나눠 먹었어요.
+초등|noun|ingredient|ɪnˈɡriːdiənt|(음식 등의) 재료, 성분|I bought all the ingredients for dinner.|저녁 식사를 만들 재료를 전부 샀어요.
 초등|noun|flavor|ˈfleɪvər|맛, 풍미|This ice cream has a rich chocolate flavor.|이 아이스크림은 초콜릿 맛이 진해요.
 초등|noun|corner|ˈkɔːrnər|모퉁이, 구석|There's a convenience store around the corner.|모퉁이를 돌면 편의점이 있어요.
 초등|verb|agree|əˈɡriː|동의하다|I agree with you about taking the earlier train.|더 이른 기차를 타자는 의견에 동의해요.
@@ -101,6 +101,148 @@
 중등|adjective|tough|tʌf|힘든, 어려운|It was a tough week, but I finished everything.|힘든 한 주였지만 할 일을 모두 끝냈어요.
 중등|adjective|urgent|ˈɝːdʒənt|긴급한, 급한|I need to make an urgent phone call.|급하게 전화 한 통 해야 해요.
 초등|adjective|weird|wɪrd|이상한, 낯선|My phone made a weird noise last night.|어젯밤에 휴대전화에서 이상한 소리가 났어요.`;
+  const audit23Senses = {
+  "chance": [
+    {
+      "meaning": "가능성 (명사)",
+      "example": "There's a good chance it'll rain tonight.",
+      "exampleKo": "오늘 밤 비가 올 가능성이 높아요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "우연히 (by chance)",
+      "example": "I met an old friend by chance.",
+      "exampleKo": "옛 친구를 우연히 만났어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "chat": [
+    {
+      "meaning": "가볍게 대화를 나누다 (동사)",
+      "example": "We chatted about our weekend plans.",
+      "exampleKo": "우리는 주말 계획에 대해 이야기를 나눴어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "company": [
+    {
+      "meaning": "함께 있음, 말동무 (명사)",
+      "example": "Thanks for keeping me company.",
+      "exampleKo": "곁에 있어 줘서 고마워요.",
+      "exampleReviewed": true
+    }
+  ],
+  "cost": [
+    {
+      "meaning": "비용이 들다 (동사)",
+      "example": "How much does it cost to repair this phone?",
+      "exampleKo": "이 휴대전화를 수리하는 데 얼마가 드나요?",
+      "exampleReviewed": true
+    }
+  ],
+  "couple": [
+    {
+      "meaning": "한 쌍, 커플 (명사)",
+      "example": "A young couple moved in next door.",
+      "exampleKo": "젊은 커플이 옆집으로 이사 왔어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "excuse": [
+    {
+      "meaning": "양해를 구하다, 용서하다 (동사, /ɪkˈskjuːz/)",
+      "example": "Excuse me, is this the right bus?",
+      "exampleKo": "실례합니다, 이 버스가 맞나요?",
+      "exampleReviewed": true
+    }
+  ],
+  "favor": [
+    {
+      "meaning": "찬성하여, 지지하여 (in favor of)",
+      "example": "I'm in favor of the new plan.",
+      "exampleKo": "저는 새로운 계획에 찬성해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "form": [
+    {
+      "meaning": "형태, 종류 (명사)",
+      "example": "Walking is a simple form of exercise.",
+      "exampleKo": "걷기는 간단한 운동의 한 형태예요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "형성하다, 이루다 (동사)",
+      "example": "The students formed a circle.",
+      "exampleKo": "학생들이 원을 이루었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "gas": [
+    {
+      "meaning": "가스, 기체 (명사)",
+      "example": "Turn off the gas before you leave.",
+      "exampleKo": "나가기 전에 가스를 잠그세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "gift": [
+    {
+      "meaning": "타고난 재능 (명사)",
+      "example": "She has a gift for music.",
+      "exampleKo": "그녀는 음악에 타고난 재능이 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "lock": [
+    {
+      "meaning": "잠그다 (동사)",
+      "example": "Don't forget to lock the door.",
+      "exampleKo": "문 잠그는 걸 잊지 마세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "path": [
+    {
+      "meaning": "진로, 인생의 길 (명사)",
+      "example": "She chose a different career path.",
+      "exampleKo": "그녀는 다른 진로를 선택했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "portion": [
+    {
+      "meaning": "일부, 부분 (명사)",
+      "example": "I save a portion of my income every month.",
+      "exampleKo": "매달 수입의 일부를 저축해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "seat": [
+    {
+      "meaning": "앉히다, 자리를 안내하다 (동사)",
+      "example": "The host seated us by the window.",
+      "exampleKo": "직원이 우리를 창가 자리로 안내했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "voice": [
+    {
+      "meaning": "의견이나 우려를 말하다 (동사)",
+      "example": "She voiced her concerns at the meeting.",
+      "exampleKo": "그녀는 회의에서 우려를 표했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "menu": [
+    {
+      "meaning": "화면의 메뉴, 선택 목록 (명사)",
+      "example": "Select your language from the menu.",
+      "exampleKo": "메뉴에서 사용할 언어를 선택하세요.",
+      "exampleReviewed": true
+    }
+  ]
+};
   const words = window.WORDS;
   if (!Array.isArray(words)) throw Error("JINI vocabulary not loaded");
   const known = new Set(words.map(entry => entry.word.trim().toLowerCase()));
@@ -112,7 +254,7 @@
     if (!["초등", "중등", "고등"].includes(level) || !["noun", "verb", "adjective", "adverb"].includes(partOfSpeech)) throw Error("Invalid word category: " + word);
     if (known.has(word.toLowerCase())) throw Error("Duplicate English vocabulary: " + word);
     known.add(word.toLowerCase());
-    additions.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: []});
+    additions.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: audit23Senses[word] || []});
   });
   if (additions.length !== 100) throw Error("Expected 100 new vocabulary words");
   words.push(...additions);

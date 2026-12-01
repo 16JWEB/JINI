@@ -191,3 +191,12 @@
 - 추가 생활 어휘 11~12 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 1101~1150 (probably부터).
+
+## 23/65 — 초등 1101~1150 — 2026-12-01
+
+- 검토: probably, quickly, quietly, recently, regularly, safely, slightly, suddenly, usually, honestly, simply, especially, seriously, already, still, almost, instead, apartment, amount, chance, chat, clothes, company, cost, couple, excuse, favor, form, furniture, gas, gift, heater, hometown, location, lock, noise, owner, path, portion, road, seat, size, situation, voice, hobby, subway, menu, recipe, dessert, ingredient.
+- 수정: probably, quickly, quietly, recently, safely, slightly, usually, honestly, simply, especially, seriously, already, still, almost, instead, apartment, amount, chance, chat, clothes, company, cost, couple, excuse, favor, form, furniture, gas, gift, heater, hometown, lock, noise, owner, path, portion, road, seat, size, situation, voice, subway, menu, dessert, ingredient (45개).
+- 실용 다의어·구문 26개 추가. still/already/almost/instead 등의 일상 부사와 chance/company/cost/form/gas/seat 등의 다의어 보완. excuse 명사·동사 발음 차이, clothes 복수형 및 furniture 불가산 용법 명시. 실제 회화 예문과 한국어 번역 개선.
+- 추가 생활 어휘 12~13 파일 초등 대상만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 1151~1200 (flavor부터).
