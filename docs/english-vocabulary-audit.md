@@ -353,3 +353,10 @@
 - 실용 다의어·구문 44개 추가. familiar with/to, available, convenient for, tight, negative, regular, daily, classic, allergic to, eager to/for 등 보완.
 - 대상 단어 순서, 기존 원본 및 추가 데이터, 기본 품사, IPA, 단어 키 유지. 대상 범위와 패치 구조 및 변경 범위 정적 검사 완료. 실제 브라우저 실행 및 음성 재생은 별도 확인 필요.
 - 다음: 중등 765~814 (elderly부터), 전체 2001~2050.
+
+## 41/65 — 중등 765~814 (전체 2001~2050) — 2026-12-01
+
+- 검토: elderly, equal, extra, fancy, fierce, fashionable, fuzzy, guilty, innocent, obvious, perfect, plain, rare, selfish, sensible, sharp, strict, various, acceptable, cheap, brilliant, cautious, exhausting, fake, false, faithful, fearless, fertile, harmless, horizontal, humorous, ideal, immediate, indoor, itchy, loose, wardrobe, dustpan, checkout, refund, puddle, raindrop, breeze, squat, grill, username, notification, screenshot, bathrobe, floss.
+- 기본 어휘 765~800 (36개), 일상 확장 어휘 801~814 (14개, words-everyday-reviewed-01/02.js) 개별 검수. 뜻풀이 49개, 기존 예문 또는 번역 21개 개선, 실용 다의어·구문 46개 추가.
+- guilty about/for/of, sensible/sensitive, indoor/indoors, loose/lose, refund 명사/동사 강세, checkout, sharp, rare 등 보완. 기존 품사, IPA, 단어 키, 순서, 대상 외 데이터 유지. 범위와 변경 구조 정적 검사 완료. 실제 브라우저 실행·음성·배포 별도 확인 필요.
+- 다음: 중등 815~864 (power strip부터), 전체 2051~2100.

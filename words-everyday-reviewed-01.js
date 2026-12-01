@@ -12,7 +12,7 @@
 초등|noun|outlet|ˈaʊtlet|전기 콘센트; 판매점|Is there an outlet near the desk?|책상 근처에 콘센트가 있나요?
 초등|noun|cabinet|ˈkæbɪnət|수납장, 찬장|The cups are in the kitchen cabinet.|컵은 주방 찬장에 있어요.
 초등|noun|closet|ˈklɑːzət|옷장, 벽장|I keep my winter clothes in the closet.|겨울옷은 옷장에 보관해요.
-중등|noun|wardrobe|ˈwɔːrdroʊb|옷장, 보유한 옷|My wardrobe is too small for all these coats.|제 옷장은 이 코트들을 모두 넣기에는 너무 작아요.
+중등|noun|wardrobe|ˈwɔːrdroʊb|옷장; 한 사람이 가지고 있는 옷 전체|My wardrobe is too small for all these coats.|제 옷장은 이 코트를 모두 넣기에는 너무 작아요.
 초등|noun|broom|bruːm|빗자루|I use a broom to sweep the kitchen floor.|저는 빗자루로 부엌 바닥을 쓸어요.
 초등|noun|mop|mɑːp|대걸레 (명사); 대걸레로 닦다 (동사)|The mop is behind the bathroom door.|대걸레는 욕실 문 뒤에 있어요.
 초등|noun|bucket|ˈbʌkɪt|양동이|Fill the bucket with warm water.|양동이에 따뜻한 물을 채우세요.
@@ -38,8 +38,8 @@
 초등|noun|receipt|rɪˈsiːt|영수증 (p는 묵음)|Keep the receipt in case you need a refund.|환불해야 할 수도 있으니 영수증을 보관하세요.
 초등|noun|cashier|kæˈʃɪr|계산원, 출납원|The cashier gave me my change.|계산원이 거스름돈을 주었어요.
 초등|noun|counter|ˈkaʊntər|계산대, 카운터, 조리대|Please pay at the counter.|카운터에서 계산해 주세요.
-중등|noun|checkout|ˈtʃekaʊt|계산대, 결제 절차|The checkout is near the exit.|계산대는 출구 근처에 있어요.
-중등|noun|refund|ˈriːfʌnd|환불금|I got a full refund for the broken lamp.|고장 난 램프를 전액 환불받았어요.`;
+중등|noun|checkout|ˈtʃekaʊt|계산대; 결제 절차; 숙박 시설의 퇴실 절차|The checkout is near the exit.|계산대는 출구 근처에 있어요.
+중등|noun|refund|ˈriːfʌnd|환불금 (명사); 환불하다 (동사)|I got a full refund for the broken lamp.|고장 난 램프의 구매 금액을 전액 돌려받았어요.`;
   const audit17Senses = {
   "blanket": [
     {
@@ -158,6 +158,41 @@
     if(word==="floor")entry.otherSenses.push({meaning:"바닥",example:"Please pick up the toys from the floor.",exampleKo:"바닥에 있는 장난감을 치워 주세요.",exampleReviewed:true});
     entry.otherSenses.push(...(audit17Senses[word] || []));
     added.push(entry);
+  });
+  const audit41Senses = {
+  "wardrobe": [
+    {
+      "meaning": "보유한 옷 전체",
+      "example": "I need to update my winter wardrobe.",
+      "exampleKo": "겨울옷을 좀 새로 장만해야겠어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "checkout": [
+    {
+      "meaning": "온라인 결제 절차",
+      "example": "Enter the discount code at checkout.",
+      "exampleKo": "결제할 때 할인 코드를 입력하세요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "호텔 퇴실 절차",
+      "example": "Checkout is at eleven in the morning.",
+      "exampleKo": "체크아웃 시간은 오전 11시예요.",
+      "exampleReviewed": true
+    }
+  ],
+  "refund": [
+    {
+      "meaning": "환불하다 (동사, /rɪˈfʌnd/)",
+      "example": "The store refunded my money.",
+      "exampleKo": "그 가게는 제 돈을 환불해 줬어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
+  added.forEach(entry => {
+    if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit41Senses, entry.word)) entry.otherSenses.push(...audit41Senses[entry.word]);
   });
   list.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:1,count:added.length});

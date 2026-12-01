@@ -12198,5 +12198,492 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit41Middle = {
+  "elderly": {
+    "meaning": "나이가 지긋한, 연세가 많은 (older person도 흔함)",
+    "example": "The bus driver waited until the elderly passenger sat down.",
+    "exampleKo": "버스 기사는 나이가 지긋한 승객이 앉을 때까지 기다렸어요.",
+    "exampleReviewed": true
+  },
+  "equal": {
+    "meaning": "동등한, 같은 양·크기의 (equal to); 평등한",
+    "example": "All team members should have an equal chance to speak.",
+    "exampleKo": "모든 팀원에게 발언할 기회가 똑같이 주어져야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 같은 양·수치의 (equal to)",
+        "example": "Ten millimeters is equal to one centimeter.",
+        "exampleKo": "10밀리미터는 1센티미터와 같아요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "평등한",
+        "example": "Everyone deserves equal treatment.",
+        "exampleKo": "모든 사람은 평등한 대우를 받을 자격이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "extra": {
+    "meaning": "여분의, 추가의; 추가로 (부사)",
+    "example": "I packed an extra pair of socks for the hike.",
+    "exampleKo": "등산을 위해 양말 한 켤레를 여분으로 챙겼어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "추가로 (부사)",
+        "example": "You have to pay extra for delivery.",
+        "exampleKo": "배송비를 추가로 내야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fancy": {
+    "meaning": "화려한, 고급스러운; 정교한",
+    "example": "She wore a fancy dress to the award ceremony.",
+    "exampleKo": "그녀는 시상식에 화려한 드레스를 입고 갔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "고급스러운",
+        "example": "We had dinner at a fancy restaurant.",
+        "exampleKo": "우리는 고급 레스토랑에서 저녁을 먹었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fierce": {
+    "meaning": "사나운, 맹렬한; 치열한",
+    "example": "A fierce dog barked at us from behind the fence.",
+    "exampleKo": "사나운 개가 울타리 뒤에서 우리를 향해 짖었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "치열한",
+        "example": "There is fierce competition for the job.",
+        "exampleKo": "그 일자리를 놓고 경쟁이 치열해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fashionable": {
+    "meaning": "유행하는, 세련된",
+    "example": "That style of jacket is fashionable this season.",
+    "exampleKo": "그런 스타일의 재킷은 이번 시즌에 유행해요.",
+    "exampleReviewed": true
+  },
+  "fuzzy": {
+    "meaning": "보송보송한, 솜털이 있는; 흐릿한, 불분명한",
+    "example": "My new blanket feels fuzzy and warm.",
+    "exampleKo": "새 담요는 보송보송하고 따뜻해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "흐릿한, 불분명한",
+        "example": "My memory of that day is a little fuzzy.",
+        "exampleKo": "그날의 기억이 조금 흐릿해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "guilty": {
+    "meaning": "죄책감을 느끼는 (guilty about/for); 유죄인 (guilty of)",
+    "example": "I felt guilty for forgetting to feed the fish.",
+    "exampleKo": "물고기에게 먹이를 주는 걸 잊어서 죄책감이 들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유죄인 (guilty of)",
+        "example": "He was found guilty of theft.",
+        "exampleKo": "그는 절도죄로 유죄 판결을 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "innocent": {
+    "meaning": "죄가 없는, 무죄인 (innocent of); 순진한, 악의 없는",
+    "example": "The evidence showed that the accused man was innocent.",
+    "exampleKo": "증거를 통해 기소된 남자가 무죄라는 사실이 드러났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "악의 없는",
+        "example": "It was an innocent mistake.",
+        "exampleKo": "그건 악의 없는 실수였어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "obvious": {
+    "meaning": "명백한, 쉽게 알 수 있는 (obvious to)",
+    "example": "It was obvious that the dog wanted to go outside.",
+    "exampleKo": "개가 밖에 나가고 싶어 한다는 것은 분명했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 명백한",
+        "example": "The answer was obvious to everyone but me.",
+        "exampleKo": "나만 빼고 모두에게 답이 분명했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "perfect": {
+    "meaning": "완벽한, 흠이 없는; 딱 알맞은",
+    "example": "This table is the perfect size for our small kitchen.",
+    "exampleKo": "이 식탁은 우리 작은 부엌에 딱 맞는 크기예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "딱 알맞은 (perfect for)",
+        "example": "This bag is perfect for a weekend trip.",
+        "exampleKo": "이 가방은 주말 여행에 딱 좋아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "plain": {
+    "meaning": "무늬 없는, 수수한; 꾸밈없는, 명백한",
+    "example": "He prefers plain white shirts without patterns.",
+    "exampleKo": "그는 무늬 없는 흰 셔츠를 더 좋아해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "꾸밈없는, 알기 쉬운",
+        "example": "Please explain it in plain English.",
+        "exampleKo": "쉬운 영어로 설명해 주세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "아무것도 첨가하지 않은",
+        "example": "I prefer plain yogurt to sweetened yogurt.",
+        "exampleKo": "저는 단맛을 첨가한 요구르트보다 플레인 요구르트를 좋아해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "rare": {
+    "meaning": "드문, 희귀한; (고기가) 거의 익지 않은",
+    "example": "It's rare to see snow in this town in April.",
+    "exampleKo": "이 마을에서 4월에 눈을 보는 일은 드물어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "희귀한",
+        "example": "This is a rare species of bird.",
+        "exampleKo": "이것은 희귀한 새의 한 종이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "거의 익히지 않은 (고기)",
+        "example": "He ordered his steak rare.",
+        "exampleKo": "그는 스테이크를 레어로 주문했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "selfish": {
+    "meaning": "이기적인, 자기 이익만 생각하는",
+    "example": "It was selfish to eat the whole cake without sharing.",
+    "exampleKo": "나눠 주지 않고 케이크를 혼자 다 먹은 건 이기적인 행동이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이기적으로 행동하는 (selfish of)",
+        "example": "It was selfish of me not to think about your feelings.",
+        "exampleKo": "네 감정을 생각하지 않은 건 내 이기적인 행동이었어.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sensible": {
+    "meaning": "분별 있는, 합리적인, 현명한 (sensitive와 구별)",
+    "example": "Wearing a helmet is a sensible choice when cycling.",
+    "exampleKo": "자전거를 탈 때 헬멧을 쓰는 것은 현명한 선택이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "현명한, 현실적인",
+        "example": "Let's find a sensible way to solve this problem.",
+        "exampleKo": "이 문제를 해결할 합리적인 방법을 찾아봐요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sharp": {
+    "meaning": "날카로운; 급격한; 예리한; 정각에 (부사)",
+    "example": "Be careful: this knife has a very sharp blade.",
+    "exampleKo": "조심하세요. 이 칼날은 매우 날카로워요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "급격한",
+        "example": "There was a sharp rise in prices.",
+        "exampleKo": "물가가 급격히 올랐어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "정각에 (부사)",
+        "example": "The meeting starts at nine sharp.",
+        "exampleKo": "회의는 정확히 9시에 시작해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "예리한",
+        "example": "She has a sharp eye for detail.",
+        "exampleKo": "그녀는 세부 사항을 잘 알아차리는 예리한 눈을 가졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "strict": {
+    "meaning": "엄격한 (strict with 사람 / about 규칙·일)",
+    "example": "Our teacher is strict about turning in homework on time.",
+    "exampleKo": "우리 선생님은 숙제 제출 기한을 엄격하게 지키도록 하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 엄격한 (strict with)",
+        "example": "My parents were strict with me when I was young.",
+        "exampleKo": "어렸을 때 부모님은 저에게 엄격하셨어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "various": {
+    "meaning": "여러 가지의, 다양한",
+    "example": "The market sells various kinds of fresh fruit.",
+    "exampleKo": "그 시장에서는 다양한 종류의 신선한 과일을 팔아요.",
+    "exampleReviewed": true
+  },
+  "acceptable": {
+    "meaning": "받아들일 만한, 용인할 수 있는 (acceptable to)",
+    "example": "A short delay is acceptable, but an hour is too long.",
+    "exampleKo": "조금 늦는 건 받아들일 만하지만 한 시간은 너무 길어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 받아들일 만한",
+        "example": "Is this arrangement acceptable to you?",
+        "exampleKo": "이 조건을 받아들일 수 있으세요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cheap": {
+    "meaning": "값이 싼, 저렴한; 질이 낮은 (문맥에 따라)",
+    "example": "I bought a cheap umbrella, but it broke the next day.",
+    "exampleKo": "싼 우산을 샀는데 다음 날 망가졌어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "질이 낮아 보이는",
+        "example": "The plastic handle feels cheap.",
+        "exampleKo": "플라스틱 손잡이가 싸구려처럼 느껴져요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "brilliant": {
+    "meaning": "뛰어난, 훌륭한; 눈부시게 밝은",
+    "example": "She had a brilliant idea for saving water at school.",
+    "exampleKo": "그녀는 학교에서 물을 절약할 기발한 아이디어를 떠올렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "눈부시게 밝은",
+        "example": "The sky was a brilliant blue.",
+        "exampleKo": "하늘은 눈부시게 파랬어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cautious": {
+    "meaning": "조심스러운, 신중한 (cautious about)",
+    "example": "Be cautious when crossing the road in heavy rain.",
+    "exampleKo": "비가 많이 올 때 도로를 건널 때는 조심하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대해 신중한",
+        "example": "Be cautious about sharing personal information online.",
+        "exampleKo": "온라인에서 개인정보를 공유할 때 신중하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exhausting": {
+    "meaning": "몹시 지치게 하는 (exhausted는 지친 상태)",
+    "example": "Moving all those boxes upstairs was exhausting.",
+    "exampleKo": "그 상자들을 전부 위층으로 옮기는 일은 몹시 힘들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "몹시 지치게 하는",
+        "example": "The long flight was exhausting.",
+        "exampleKo": "긴 비행은 몹시 피곤했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fake": {
+    "meaning": "가짜의, 모조의; 가짜로 꾸미다 (동사)",
+    "example": "The shop was fined for selling fake designer bags.",
+    "exampleKo": "그 가게는 가짜 명품 가방을 팔아 벌금을 물었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가짜로 꾸미다 (동사)",
+        "example": "He faked a smile for the camera.",
+        "exampleKo": "그는 카메라 앞에서 억지로 미소를 지었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "false": {
+    "meaning": "사실이 아닌, 틀린; 인조의",
+    "example": "The article contained false information about the event.",
+    "exampleKo": "그 기사에는 그 사건에 관한 잘못된 정보가 담겨 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인조의",
+        "example": "She wore false eyelashes for the performance.",
+        "exampleKo": "그녀는 공연을 위해 인조 속눈썹을 붙였어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "faithful": {
+    "meaning": "충실한, 충성스러운 (faithful to); 원본에 충실한",
+    "example": "The faithful dog waited by the door for its owner.",
+    "exampleKo": "충직한 개는 문 옆에서 주인을 기다렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "원본에 충실한",
+        "example": "The film is faithful to the original novel.",
+        "exampleKo": "그 영화는 원작 소설에 충실해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fearless": {
+    "meaning": "두려움 없는, 겁 없는",
+    "example": "The fearless firefighter entered the burning building.",
+    "exampleKo": "두려움을 모르는 소방관이 불타는 건물에 들어갔어요.",
+    "exampleReviewed": true
+  },
+  "fertile": {
+    "meaning": "비옥한; 번식 능력이 있는",
+    "example": "Vegetables grow well in the fertile soil near the river.",
+    "exampleKo": "강 근처의 비옥한 토양에서는 채소가 잘 자라요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수정된 (알)",
+        "example": "The eggs are fertile and may hatch.",
+        "exampleKo": "그 알들은 수정란이라 부화할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "harmless": {
+    "meaning": "해가 없는, 무해한 (harmless to)",
+    "example": "The spider looks scary, but it's harmless to people.",
+    "exampleKo": "그 거미는 무섭게 생겼지만 사람에게 해가 없어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 해가 없는",
+        "example": "The substance is harmless to plants.",
+        "exampleKo": "그 물질은 식물에 해가 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "horizontal": {
+    "meaning": "수평의, 가로 방향의 (vertical의 반대)",
+    "example": "Draw a horizontal line across the middle of the page.",
+    "exampleKo": "종이 가운데를 가로지르는 수평선을 그리세요.",
+    "exampleReviewed": true
+  },
+  "humorous": {
+    "meaning": "유머가 있는, 재미있는",
+    "example": "His humorous speech made everyone laugh.",
+    "exampleKo": "그의 재치 있는 연설에 모두가 웃었어요.",
+    "exampleReviewed": true
+  },
+  "ideal": {
+    "meaning": "이상적인, 아주 적합한 (ideal for); 이상 (명사)",
+    "example": "A quiet room is ideal for recording clear audio.",
+    "exampleKo": "조용한 방은 깨끗한 음성을 녹음하기에 이상적이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이상, 목표로 삼는 가치 (명사)",
+        "example": "Equality is an ideal we should strive for.",
+        "exampleKo": "평등은 우리가 추구해야 할 이상이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "immediate": {
+    "meaning": "즉각적인, 지체 없는; 바로 인접한",
+    "example": "The problem needs immediate attention.",
+    "exampleKo": "그 문제는 즉시 조치해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "바로 인접한",
+        "example": "There are no stores in the immediate area.",
+        "exampleKo": "바로 근처에는 가게가 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "indoor": {
+    "meaning": "실내의, 실내에서 하는 (주로 명사 앞; indoors는 부사)",
+    "example": "The children played indoor games because it was raining.",
+    "exampleKo": "비가 와서 아이들은 실내에서 게임을 했어요.",
+    "exampleReviewed": true
+  },
+  "itchy": {
+    "meaning": "가려운, 가려움을 느끼는",
+    "example": "This sweater makes my neck itchy.",
+    "exampleKo": "이 스웨터를 입으면 목이 가려워요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가려운",
+        "example": "I have itchy eyes in the spring.",
+        "exampleKo": "봄에는 눈이 가려워요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "loose": {
+    "meaning": "헐렁한, 느슨한; 고정되지 않은 (lose와 철자·발음 구별)",
+    "example": "These pants are too loose around the waist.",
+    "exampleKo": "이 바지는 허리 부분이 너무 헐렁해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "헐겁게 고정된",
+        "example": "One of the screws is loose.",
+        "exampleKo": "나사 하나가 풀려 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit41Middle, item.word)) return;
+    const p = audit41Middle[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
