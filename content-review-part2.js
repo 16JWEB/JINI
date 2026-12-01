@@ -32,17 +32,17 @@ headphones|I put on my headphones to listen to music.|음악을 들으려고 헤
 keyboard|Some keys on my keyboard are broken.|제 키보드에는 고장 난 키가 몇 개 있어요.
 screen|I turned down the brightness of my phone screen.|휴대전화 화면 밝기를 낮췄어요.
 tablet|She uses a tablet to read digital books.|그녀는 태블릿으로 전자책을 읽어요.
-printer|The printer is out of paper.|프린터에 종이가 떨어졌어요.
+printer|The printer is out of paper.|프린터 용지가 다 떨어졌어요.
 camera|Can you take a picture with my camera?|제 카메라로 사진을 찍어 주실 수 있나요?
-photograph|This old photograph shows my grandparents.|이 오래된 사진에는 제 조부모님이 나와요.
-remote|Where is the remote for the television?|텔레비전 리모컨은 어디에 있나요?
-battery|The battery in my flashlight is dead.|손전등 건전지가 다 닳았어요.
+photograph|This old photograph shows my grandparents.|이 오래된 사진에는 할아버지와 할머니가 나와요.
+remote|Have you seen the TV remote?|TV 리모컨 못 보셨어요?
+battery|The battery in my flashlight is dead.|손전등 배터리가 다 됐어요.
 charger|I forgot to bring my phone charger.|휴대전화 충전기를 가져오는 걸 깜빡했어요.
 flashlight|Use a flashlight when the power goes out.|정전이 되면 손전등을 사용하세요.
 lantern|We hung a lantern outside our tent.|텐트 밖에 랜턴을 걸었어요.
 raincoat|Put on your raincoat before going outside.|밖에 나가기 전에 비옷을 입으세요.
 rainbow|A rainbow appeared after the rain.|비가 그친 뒤 무지개가 나타났어요.
-thunder|I heard loud thunder during the storm.|폭풍우가 치는 동안 큰 천둥소리를 들었어요.
+thunder|I heard a loud clap of thunder.|크게 울리는 천둥소리를 들었어요.
 lightning|Lightning lit up the night sky.|번개가 밤하늘을 환하게 밝혔어요.
 storm|The storm knocked down a tree near our house.|폭풍 때문에 우리 집 근처 나무 한 그루가 쓰러졌어요.
 cloud|A dark cloud covered the sun.|먹구름이 해를 가렸어요.
@@ -51,12 +51,12 @@ shade|Let's sit in the shade of that tree.|저 나무 그늘에 앉아요.
 sunshine|We enjoyed the warm sunshine at the beach.|우리는 해변에서 따뜻한 햇살을 즐겼어요.
 temperature|The temperature dropped after sunset.|해가 진 뒤 기온이 내려갔어요.
 springtime|Flowers begin to bloom in springtime.|봄철에는 꽃이 피기 시작해요.
-second|Wait a second while I find my keys.|열쇠를 찾을 동안 잠깐만 기다려 주세요.
-noon|Let's meet in front of the library at noon.|정오에 도서관 앞에서 만나요.
+second|Wait a second. I need to find my keys.|잠깐만 기다려 주세요. 열쇠를 찾아야 해요.
+noon|Let's meet in front of the library at noon.|낮 12시에 도서관 앞에서 만나요.
 midnight|The last train leaves just before midnight.|막차는 자정 직전에 출발해요.
 sunrise|We woke up early to watch the sunrise.|일출을 보려고 일찍 일어났어요.
 sunset|The sky turned orange at sunset.|해 질 무렵 하늘이 주황색으로 변했어요.
-shadow|My shadow looked long in the evening light.|저녁 햇빛에 제 그림자가 길게 보였어요.
+shadow|My shadow looked long in the evening light.|저녁 햇살에 제 그림자가 길게 늘어져 보였어요.
 space|There isn't enough space for another chair.|의자를 하나 더 놓을 공간이 없어요.
 astronaut|The astronaut trained for months before the mission.|우주비행사는 임무를 앞두고 몇 달 동안 훈련했어요.
 telescope|We looked at the moon through a telescope.|망원경으로 달을 바라봤어요.
@@ -64,19 +64,19 @@ satellite|The satellite sends information back to Earth.|인공위성은 지구�
 comet|We saw a bright comet in the night sky.|밤하늘에서 밝은 혜성을 봤어요.
 universe|Scientists still have many questions about the universe.|과학자들은 우주에 대해 여전히 많은 의문을 가지고 있어요.
 continent|Africa is the second-largest continent.|아프리카는 두 번째로 큰 대륙이에요.
-valley|A small river runs through the valley.|작은 강이 계곡을 따라 흘러요.
+valley|A small river runs through the valley.|작은 강이 골짜기 사이로 흘러요.
 hill|We walked up the hill to see the view.|경치를 보려고 언덕을 걸어 올라갔어요.
 cliff|Stay away from the edge of the cliff.|절벽 가장자리에 가까이 가지 마세요.
 cave|Bats were sleeping inside the cave.|동굴 안에서 박쥐들이 잠을 자고 있었어요.
 desert|It can get very cold at night in the desert.|사막은 밤에 매우 추워질 수 있어요.
-jungle|The explorers followed a narrow path through the jungle.|탐험가들은 정글을 가로지르는 좁은 길을 따라갔어요.
-meadow|Wildflowers grow in the meadow every spring.|매년 봄 초원에는 야생화가 피어요.
+jungle|The hikers followed a narrow path through the jungle.|등산객들은 밀림 속 좁은 길을 따라 걸었어요.
+meadow|Wildflowers grow in the meadow every spring.|매년 봄이면 풀밭에 야생화가 자라요.
 field|The children ran across the grassy field.|아이들이 풀밭을 가로질러 달렸어요.
 farm|My uncle grows tomatoes on his farm.|삼촌은 농장에서 토마토를 재배해요.
 barn|The farmer keeps hay in the barn.|농부는 헛간에 건초를 보관해요.
 fence|The dog jumped over the wooden fence.|개가 나무 울타리를 뛰어넘었어요.
 pond|There are frogs in the pond behind our house.|우리 집 뒤 연못에는 개구리들이 있어요.
-stream|We crossed the stream on a small bridge.|작은 다리를 건너 개울을 지나갔어요.
+stream|We crossed the stream on a small bridge.|작은 다리를 이용해 개울을 건넜어요.
 waterfall|We could hear the waterfall before we saw it.|폭포를 보기 전부터 물소리가 들렸어요.
 coast|We drove along the coast and stopped for lunch.|해안을 따라 차를 몰다가 점심을 먹으려고 멈췄어요.
 harbor|Fishing boats returned to the harbor at dawn.|어선들이 새벽에 항구로 돌아왔어요.

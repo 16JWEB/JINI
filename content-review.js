@@ -111,7 +111,7 @@ calendar|I marked the exam date on my calendar.|달력에 시험 날짜를 표�
 folder|Keep your homework in this folder.|숙제한 종이는 이 서류철에 넣어 두세요.
 envelope|I put the letter in an envelope.|편지를 봉투에 넣었어요.
 umbrella|Take an umbrella because it might rain.|비가 올 수도 있으니 우산을 챙기세요.
-weekend|What are you doing this weekend?|이번 주말에 무엇을 할 예정인가요?
+weekend|What are you doing this weekend?|이번 주말에 뭐 할 거예요?
 planet|Earth is the planet we live on.|지구는 우리가 사는 행성이에요.
 rocket|The rocket launched early this morning.|로켓이 오늘 이른 아침에 발사됐어요.
 accident|Nobody was hurt in the accident.|그 사고로 다친 사람은 없었어요.

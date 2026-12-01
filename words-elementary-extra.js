@@ -39,53 +39,53 @@ microphone|ˈmaɪkrəˌfoʊn|마이크
 headphones|ˈhedˌfoʊnz|헤드폰
 keyboard|ˈkiːˌbɔːrd|키보드
 screen|skriːn|화면 (명사); 가리다 (동사)
-tablet|ˈtæblət|태블릿
+tablet|ˈtæblət|태블릿 (휴대용 컴퓨터)
 printer|ˈprɪntər|프린터
 camera|ˈkæmərə|카메라
 photograph|ˈfoʊtəˌɡræf|사진 (명사); 사진을 찍다 (동사)
 remote|rɪˈmoʊt|리모컨
-battery|ˈbætəri|건전지
+battery|ˈbætəri|건전지, 배터리
 charger|ˈtʃɑːrdʒər|충전기
 flashlight|ˈflæʃˌlaɪt|손전등
-lantern|ˈlæntərn|랜턴
+lantern|ˈlæntərn|랜턴, 휴대용 등
 umbrella|ʌmˈbrelə|우산
-raincoat|ˈreɪnˌkoʊt|비옷
+raincoat|ˈreɪnˌkoʊt|비옷, 우비
 rainbow|ˈreɪnˌboʊ|무지개
 thunder|ˈθʌndər|천둥
 lightning|ˈlaɪtnɪŋ|번개
 storm|stɔːrm|폭풍
 cloud|klaʊd|구름 (명사); 흐리게 하다 (동사)
-fog|fɑːɡ|안개 (명사); 안개가 끼다 (동사)
+fog|fɑːɡ|안개 (명사); 김이 서리다, 뿌옇게 하다 (동사)
 shade|ʃeɪd|그늘, 색조 (명사); 그늘지게 하다 (동사)
 sunshine|ˈsʌnˌʃaɪn|햇빛
-temperature|ˈtempərətʃər|온도
+temperature|ˈtempərətʃər|온도, 기온, 체온
 springtime|ˈsprɪŋˌtaɪm|봄철
 weekend|ˈwiːkˌend|주말
-second|ˈsekənd|초
-noon|nuːn|정오
-midnight|ˈmɪdˌnaɪt|자정
-sunrise|ˈsʌnˌraɪz|일출
-sunset|ˈsʌnˌset|일몰
-shadow|ˈʃædoʊ|그림자 (명사); 뒤따라가다 (동사)
+second|ˈsekənd|초 (시간 단위), 잠깐
+noon|nuːn|정오, 낮 12시
+midnight|ˈmɪdˌnaɪt|자정, 밤 12시
+sunrise|ˈsʌnˌraɪz|일출, 해돋이
+sunset|ˈsʌnˌset|일몰, 해넘이
+shadow|ˈʃædoʊ|그림자 (명사); 몰래 뒤따라가다 (동사)
 planet|ˈplænət|행성
-space|speɪs|우주, 공간 (명사); 간격을 두다 (동사)
+space|speɪs|공간, 자리, 우주 (명사); 간격을 두다 (동사)
 rocket|ˈrɑːkət|로켓
 astronaut|ˈæstrəˌnɔːt|우주비행사
 telescope|ˈteləˌskoʊp|망원경
-satellite|ˈsætəˌlaɪt|인공위성
+satellite|ˈsætəˌlaɪt|위성, 인공위성
 comet|ˈkɑːmət|혜성
 universe|ˈjuːnəˌvɝːs|우주
 continent|ˈkɑːntənənt|대륙
-valley|ˈvæli|계곡
+valley|ˈvæli|골짜기, 계곡
 hill|hɪl|언덕
 cliff|klɪf|절벽
 cave|keɪv|동굴
 desert|ˈdezərt|사막
-jungle|ˈdʒʌŋɡəl|정글
-meadow|ˈmedoʊ|초원
-field|fiːld|들판 (명사); 수비하다 (동사)
+jungle|ˈdʒʌŋɡəl|밀림, 정글
+meadow|ˈmedoʊ|풀밭, 초원
+field|fiːld|들판, 경기장, 분야 (명사); 공을 받아 처리하다 (동사)
 farm|fɑːrm|농장 (명사); 농사를 짓다 (동사)
-barn|bɑːrn|헛간
+barn|bɑːrn|헛간, 농장 창고
 fence|fens|울타리 (명사); 울타리를 치다 (동사)
 pond|pɑːnd|연못
 stream|striːm|개울, 흐름 (명사); 흐르다 (동사)

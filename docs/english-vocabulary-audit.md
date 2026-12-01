@@ -40,3 +40,11 @@
 - 실용 다의어 12개 추가 및 개별 예문·번역 작성. 기본 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 201~250 (tablet부터).
+
+## 5/65 — 초등 201~250 — 2026-12-01
+
+- 검토: tablet, printer, camera, photograph, remote, battery, charger, flashlight, lantern, umbrella, raincoat, rainbow, thunder, lightning, storm, cloud, fog, shade, sunshine, temperature, springtime, weekend, second, noon, midnight, sunrise, sunset, shadow, planet, space, rocket, astronaut, telescope, satellite, comet, universe, continent, valley, hill, cliff, cave, desert, jungle, meadow, field, farm, barn, fence, pond, stream.
+- 수정: tablet, printer, photograph, remote, battery, lantern, raincoat, thunder, cloud, fog, shade, temperature, weekend, second, noon, midnight, sunrise, sunset, shadow, space, satellite, valley, jungle, meadow, field, farm, barn, fence, stream (29개).
+- 실용 다의어 19개 추가 및 개별 예문·번역 작성. 기본 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 251~300 (waterfall부터).
