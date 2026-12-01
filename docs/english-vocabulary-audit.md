@@ -120,3 +120,11 @@
 - 실용 다의어·구문 35개 추가, right/early의 기본 형용사 예문과 추가 부사 예문 구분, hot/cold/pretty 등의 다의어 보완. 기존 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 701~750 (awake부터).
+
+## 15/65 — 초등 701~750 — 2026-12-01
+
+- 검토: awake, asleep, deaf, well, crowded, polite, rude, patient, unkind, lonely, jealous, relaxed, foolish, fair, unfair, useless, impossible, busy, free, quick, heavy, thick, thin, wide, shallow, curved, flat, rough, dry, freezing, boiling, stale, ripe, raw, bitter, gigantic, miniature, microscopic, dim, colorful, colorless, striped, spotted, checked, plaid, patterned, dotted, shiny, sparkling, glowing.
+- 수정: awake, asleep, deaf, well, crowded, polite, rude, patient, unkind, jealous, relaxed, fair, unfair, busy, free, quick, heavy, thick, thin, wide, shallow, curved, flat, rough, dry, freezing, boiling, stale, ripe, raw, bitter, miniature, microscopic, dim, colorful, colorless, spotted, checked, plaid, dotted, shiny, sparkling, glowing (43개).
+- 실용 다의어·구문 24개 추가, well/free/flat/rough 등 실용 의미 보완, boiling/dotted/checked/plaid의 뜻 구분과 생활 예문·한국어 해석 개선. 기존 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 751~800 (dull부터).

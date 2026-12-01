@@ -7637,8 +7637,8 @@
   [
     "EN",
     "awake",
-    "Are you still awake at this hour?",
-    "이 시간까지 아직 깨어 있어?"
+    "Are you still awake? It's almost midnight.",
+    "아직도 깨어 있어? 거의 자정이야."
   ],
   [
     "EN",
@@ -7679,14 +7679,14 @@
   [
     "EN",
     "patient",
-    "Our teacher was patient when I asked the same question again.",
-    "제가 같은 질문을 다시 했을 때도 선생님은 참을성 있게 기다려 주셨어요."
+    "Our teacher was patient with me when I asked the same question again.",
+    "제가 같은 질문을 다시 했을 때도 선생님은 참을성 있게 대해 주셨어요."
   ],
   [
     "EN",
     "unkind",
     "It was unkind to laugh at his mistake.",
-    "그의 실수를 비웃은 건 불친절한 행동이었어요."
+    "그의 실수를 비웃은 건 매정한 행동이었어요."
   ],
   [
     "EN",
@@ -7716,7 +7716,7 @@
     "EN",
     "fair",
     "The teacher made sure the rules were fair to everyone.",
-    "선생님은 규칙이 모두에게 공정하도록 신경 쓰셨어요."
+    "선생님은 규칙이 모두에게 공평하게 적용되도록 하셨어요."
   ],
   [
     "EN",
@@ -7764,13 +7764,13 @@
     "EN",
     "thick",
     "The book is thick, but the story is exciting.",
-    "이 책은 두껍지만 이야기가 재미있어요."
+    "이 책은 두껍지만 이야기는 흥미진진해요."
   ],
   [
     "EN",
     "thin",
-    "Wear another jacket; that sweater is too thin.",
-    "스웨터가 너무 얇으니 재킷을 하나 더 입으세요."
+    "Wear a jacket over that sweater. It's too thin.",
+    "그 스웨터는 너무 얇으니 위에 재킷을 입으세요."
   ],
   [
     "EN",
@@ -7782,13 +7782,13 @@
     "EN",
     "shallow",
     "The water is shallow near the shore.",
-    "물가 근처는 수심이 얕아요."
+    "물가 근처는 물이 얕아요."
   ],
   [
     "EN",
     "curved",
     "Follow the curved path around the garden.",
-    "정원을 따라 굽은 길로 가세요."
+    "정원 둘레의 굽은 길을 따라가세요."
   ],
   [
     "EN",
@@ -7818,19 +7818,19 @@
     "EN",
     "boiling",
     "It's boiling in here; could you open a window?",
-    "여기 너무 더운데 창문 좀 열어 줄래요?"
+    "여기 너무 더운데 창문 좀 열어 주실래요?"
   ],
   [
     "EN",
     "stale",
-    "These crackers have gone stale.",
-    "이 과자는 눅눅해져서 신선하지 않아요."
+    "The bread has gone stale.",
+    "빵이 오래돼서 퍽퍽해졌어요."
   ],
   [
     "EN",
     "ripe",
-    "The peaches are ripe enough to eat today.",
-    "복숭아가 잘 익어서 오늘 먹어도 돼요."
+    "These peaches are ripe and ready to eat.",
+    "이 복숭아들은 잘 익어서 바로 먹을 수 있어요."
   ],
   [
     "EN",
@@ -7854,19 +7854,19 @@
     "EN",
     "miniature",
     "She built a miniature model of her house.",
-    "그녀는 자기 집의 축소 모형을 만들었어요."
+    "그녀는 자기 집을 작게 재현한 모형을 만들었어요."
   ],
   [
     "EN",
     "microscopic",
-    "Some organisms are microscopic and cannot be seen without a microscope.",
-    "어떤 생물은 아주 작아서 현미경 없이는 볼 수 없어요."
+    "Some organisms are microscopic and cannot be seen with the naked eye.",
+    "어떤 생물은 아주 작아서 맨눈으로는 볼 수 없어요."
   ],
   [
     "EN",
     "dim",
     "The room was dim, so I turned on a lamp.",
-    "방이 어두침침해서 스탠드를 켰어요."
+    "방이 어둑해서 조명을 켰어요."
   ],
   [
     "EN",
@@ -7890,7 +7890,7 @@
     "EN",
     "spotted",
     "We saw a spotted dog near the park.",
-    "공원 근처에서 점박이 개를 봤어요."
+    "공원 근처에서 반점이 있는 개를 봤어요."
   ],
   [
     "EN",
@@ -7902,7 +7902,7 @@
     "EN",
     "plaid",
     "She chose a red plaid scarf for winter.",
-    "그녀는 겨울용으로 빨간 격자무늬 목도리를 골랐어요."
+    "그녀는 겨울에 쓸 빨간색 체크무늬 목도리를 골랐어요."
   ],
   [
     "EN",
@@ -7913,8 +7913,8 @@
   [
     "EN",
     "dotted",
-    "Her dotted dress has small white circles on it.",
-    "그녀의 물방울무늬 원피스에는 작은 흰 동그라미가 있어요."
+    "She wore a dress dotted with tiny white spots.",
+    "그녀는 작은 흰 점무늬가 있는 원피스를 입었어요."
   ],
   [
     "EN",
@@ -7931,8 +7931,8 @@
   [
     "EN",
     "glowing",
-    "I could see a glowing light through the window.",
-    "창문 너머로 은은하게 빛나는 불빛이 보였어요."
+    "We could see the glowing coals in the fireplace.",
+    "벽난로에서 붉게 빛나는 숯이 보였어요."
   ],
   [
     "EN",

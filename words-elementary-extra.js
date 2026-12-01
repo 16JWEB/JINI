@@ -400,56 +400,56 @@ stumble|ˈstʌmbəl|발이 걸려 휘청거리다
 trip|trɪp|발이 걸려 비틀거리다, 넘어지다
 land|lænd|착지하다, 착륙하다
 balance|ˈbæləns|균형을 잡다, 균형을 유지하다`,
-  adjective: `awake|əˈweɪk|깨어 있는
-asleep|əˈsliːp|잠든
-deaf|def|귀가 들리지 않는
-well|wel|건강한 (형용사); 잘 (부사)
-crowded|ˈkraʊdɪd|붐비는
-polite|pəˈlaɪt|예의 바른
-rude|ruːd|무례한
-patient|ˈpeɪʃənt|참을성 있는
-unkind|ʌnˈkaɪnd|불친절한
+  adjective: `awake|əˈweɪk|깨어 있는, 잠들지 않은
+asleep|əˈsliːp|잠든, 자고 있는
+deaf|def|귀가 들리지 않는, 청각장애가 있는
+well|wel|건강한, 몸 상태가 좋은 (형용사); 잘 (부사)
+crowded|ˈkraʊdɪd|사람이 많아 붐비는
+polite|pəˈlaɪt|예의 바른, 공손한
+rude|ruːd|무례한, 버릇없는
+patient|ˈpeɪʃənt|참을성 있는 (형용사); 환자 (명사)
+unkind|ʌnˈkaɪnd|불친절한, 매정한
 lonely|ˈloʊnli|외로운
-jealous|ˈdʒeləs|질투하는
-relaxed|rɪˈlækst|편안한
+jealous|ˈdʒeləs|질투하는, 시기하는; 부러워하는
+relaxed|rɪˈlækst|긴장이 풀린, 편안한
 foolish|ˈfuːlɪʃ|어리석은
-fair|fer|공정한
-unfair|ʌnˈfer|불공정한
+fair|fer|공정한, 타당한 (형용사); 박람회 (명사)
+unfair|ʌnˈfer|불공정한, 불공평한
 useless|ˈjuːsləs|쓸모없는
 impossible|ɪmˈpɑːsəbəl|불가능한
-busy|ˈbɪzi|바쁜
-free|friː|한가한, 무료의 (형용사); 풀어 주다 (동사)
-quick|kwɪk|빠른
-heavy|ˈhevi|무거운
-thick|θɪk|두꺼운
-thin|θɪn|얇은
-wide|waɪd|넓은 (형용사); 넓게 (부사)
+busy|ˈbɪzi|바쁜, 붐비는
+free|friː|무료의, 한가한, 자유로운 (형용사); 풀어 주다 (동사)
+quick|kwɪk|빠른, 신속한
+heavy|ˈhevi|무거운; (비·교통량 등이) 많은
+thick|θɪk|두꺼운, 굵은; (액체가) 걸쭉한
+thin|θɪn|얇은, 가는, 마른
+wide|waɪd|넓은, 폭이 넓은 (형용사); 넓게 (부사)
 shallow|ˈʃæloʊ|얕은
-curved|kɝːvd|구부러진
-flat|flæt|평평한 (형용사); 아파트 (명사)
-rough|rʌf|거친
-dry|draɪ|마른 (형용사); 말리다 (동사)
-freezing|ˈfriːzɪŋ|몹시 추운
-boiling|ˈbɔɪlɪŋ|몹시 더운
-stale|steɪl|신선하지 않은
-ripe|raɪp|익은
-raw|rɔː|날것의
-bitter|ˈbɪtər|쓴
+curved|kɝːvd|휘어진, 곡선으로 된
+flat|flæt|평평한 (형용사); 아파트 (명사, 영국식)
+rough|rʌf|거친, 울퉁불퉁한
+dry|draɪ|마른, 건조한 (형용사); 말리다, 마르다 (동사)
+freezing|ˈfriːzɪŋ|몹시 추운, 얼 정도로 추운
+boiling|ˈbɔɪlɪŋ|끓고 있는; 몹시 더운
+stale|steɪl|신선하지 않은, (빵·과자 등이) 오래되어 맛이 떨어진
+ripe|raɪp|(과일 등이) 잘 익은
+raw|rɔː|날것의, 익히지 않은
+bitter|ˈbɪtər|(맛이) 쓴
 gigantic|dʒaɪˈɡæntɪk|거대한
-miniature|ˈmɪniətʃər|축소된
-microscopic|ˌmaɪkrəˈskɑːpɪk|현미경으로 봐야 할 만큼 작은
-dim|dɪm|어두침침한
-colorful|ˈkʌlərfəl|다채로운
-colorless|ˈkʌlərləs|무색의
+miniature|ˈmɪniətʃər|소형의, 아주 작은, 축소된
+microscopic|ˌmaɪkrəˈskɑːpɪk|현미경으로 봐야 할 만큼 작은, 극미한
+dim|dɪm|어둑한, 희미한
+colorful|ˈkʌlərfəl|알록달록한, 다채로운
+colorless|ˈkʌlərləs|색이 없는, 무색의
 striped|straɪpt|줄무늬가 있는
-spotted|ˈspɑːtɪd|점박이의
-checked|tʃekt|체크무늬의
-plaid|plæd|격자무늬의
+spotted|ˈspɑːtɪd|반점이 있는, 점박이의
+checked|tʃekt|체크무늬의, 바둑판무늬의
+plaid|plæd|여러 색의 격자무늬가 있는
 patterned|ˈpætərnd|무늬가 있는
-dotted|ˈdɑːtɪd|물방울무늬의
-shiny|ˈʃaɪni|빛나는
-sparkling|ˈspɑːrkəlɪŋ|반짝이는
-glowing|ˈɡloʊɪŋ|빛을 내는
+dotted|ˈdɑːtɪd|점무늬가 있는, 점이 찍힌
+shiny|ˈʃaɪni|반짝이는, 윤이 나는
+sparkling|ˈspɑːrkəlɪŋ|반짝이는; 탄산이 든
+glowing|ˈɡloʊɪŋ|빛을 내는, 빛나는
 dull|dʌl|윤기가 없는
 golden|ˈɡoʊldən|금빛의
 silvery|ˈsɪlvəri|은빛의
