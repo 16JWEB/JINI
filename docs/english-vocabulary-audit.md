@@ -56,3 +56,11 @@
 - 실용 다의어 12개 추가 및 개별 예문·번역 작성. bloom의 기본 명사 분류와 예문 일치, stone의 동사 뜻 오류 수정, 동식물 명칭 정확화. 기본 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 301~350 (penguin부터).
+
+## 7/65 — 초등 301~350 — 2026-12-01
+
+- 검토: penguin, owl, eagle, parrot, peacock, rooster, hen, turkey, goose, duckling, puppy, kitten, hamster, parakeet, donkey, lamb, calf, piglet, squirrel, chipmunk, raccoon, fox, wolf, deer, moose, zebra, giraffe, gorilla, panda, koala, kangaroo, camel, hippo, rhino, cheetah, leopard, beak, feather, wing, tail, fin, claw, paw, whisker, fur, scale, shellfish, nest, web, den.
+- 수정: penguin, owl, eagle, parrot, peacock, turkey, goose, puppy, hamster, parakeet, donkey, lamb, calf, piglet, squirrel, chipmunk, panda, hippo, rhino, wing, tail, paw, whisker, fur, scale, shellfish, nest, web, den (29개).
+- 실용 다의어 14개 추가 및 개별 예문·번역 작성. paw, shellfish, peacock 등 뜻의 범위와 번역 정확화. 기본 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 351~400 (burrow부터).

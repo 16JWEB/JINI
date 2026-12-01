@@ -140,25 +140,25 @@ crab|kræb|게
 lobster|ˈlɑːbstər|바닷가재
 seahorse|ˈsiːˌhɔːrs|해마
 penguin|ˈpeŋɡwɪn|펭귄
-owl|aʊl|올빼미
-eagle|ˈiːɡəl|독수리
+owl|aʊl|올빼미류, 부엉이
+eagle|ˈiːɡəl|수리류 (일반적으로 독수리)
 parrot|ˈperət|앵무새
-peacock|ˈpiːˌkɑːk|공작
+peacock|ˈpiːˌkɑːk|수컷 공작
 rooster|ˈruːstər|수탉
 hen|hen|암탉
-turkey|ˈtɝːki|칠면조
+turkey|ˈtɝːki|칠면조, 칠면조 고기
 goose|ɡuːs|거위
 duckling|ˈdʌklɪŋ|새끼 오리
-puppy|ˈpʌpi|강아지
+puppy|ˈpʌpi|강아지, 새끼 개
 kitten|ˈkɪtən|새끼 고양이
 hamster|ˈhæmstər|햄스터
-parakeet|ˈperəˌkiːt|잉꼬
+parakeet|ˈperəˌkiːt|잉꼬, 작은 앵무새의 한 종류
 donkey|ˈdɑːŋki|당나귀
-lamb|læm|새끼 양
-calf|kæf|송아지
+lamb|læm|새끼 양, 어린 양의 고기
+calf|kæf|송아지, 종아리
 piglet|ˈpɪɡlət|새끼 돼지
-squirrel|ˈskwɝːəl|다람쥐
-chipmunk|ˈtʃɪpˌmʌŋk|얼룩다람쥐
+squirrel|ˈskwɝːəl|다람쥐류 (청설모 등 포함)
+chipmunk|ˈtʃɪpˌmʌŋk|줄무늬가 있는 다람쥐
 raccoon|ræˈkuːn|너구리
 fox|fɑːks|여우
 wolf|wʊlf|늑대
@@ -171,8 +171,8 @@ panda|ˈpændə|판다
 koala|koʊˈɑːlə|코알라
 kangaroo|ˌkæŋɡəˈruː|캥거루
 camel|ˈkæməl|낙타
-hippo|ˈhɪpoʊ|하마
-rhino|ˈraɪnoʊ|코뿔소
+hippo|ˈhɪpoʊ|하마 (hippopotamus의 줄임말)
+rhino|ˈraɪnoʊ|코뿔소 (rhinoceros의 줄임말)
 cheetah|ˈtʃiːtə|치타
 leopard|ˈlepərd|표범
 beak|biːk|부리
@@ -181,14 +181,14 @@ wing|wɪŋ|날개
 tail|teɪl|꼬리
 fin|fɪn|지느러미
 claw|klɔː|발톱
-paw|pɔː|앞발
-whisker|ˈwɪskər|수염
-fur|fɝː|털
-scale|skeɪl|비늘, 저울 (명사); 크기를 조정하다 (동사)
-shellfish|ˈʃelˌfɪʃ|조개류
+paw|pɔː|동물의 발 (발톱이 있는 발)
+whisker|ˈwɪskər|동물의 수염 (감각털)
+fur|fɝː|동물의 털, 모피
+scale|skeɪl|비늘, 저울, 규모, 눈금 (명사); 크기를 조정하다 (동사)
+shellfish|ˈʃelˌfɪʃ|조개류, 갑각류 등 껍데기가 있는 수산물
 nest|nest|둥지 (명사); 둥지를 틀다 (동사)
-web|web|거미줄, 웹 (명사); 웹으로 연결하다 (동사)
-den|den|굴
+web|web|거미줄, 웹 (인터넷의 정보 서비스)
+den|den|동물이 사는 굴, 은신처
 burrow|ˈbɝːoʊ|굴
 hive|haɪv|벌집
 pondweed|ˈpɑːndˌwiːd|연못풀

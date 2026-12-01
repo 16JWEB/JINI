@@ -1272,6 +1272,20 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "He reads in the den after dinner.": "그는 저녁 식사 후 작은 거실에서 책을 읽어요.",
+    "I found the recipe on the web.": "웹에서 그 요리법을 찾았어요.",
+    "Swallows often nest under the eaves of houses.": "제비는 흔히 집 처마 밑에 둥지를 틀어요.",
+    "Scale the image to fit the screen.": "이미지 크기를 화면에 맞게 조정하세요.",
+    "Rate your pain on a scale of one to ten.": "통증의 정도를 1부터 10까지의 척도로 평가해 주세요.",
+    "The project grew in scale over time.": "시간이 지나면서 프로젝트의 규모가 커졌어요.",
+    "Step on the scale, please.": "체중계에 올라가 주세요.",
+    "The detective tailed the car through town.": "형사는 시내에서 그 차를 미행했어요.",
+    "The hospital added a new wing last year.": "병원은 지난해 새 병동을 증축했어요.",
+    "We ordered some chicken wings to share.": "나눠 먹으려고 닭 날개 요리를 주문했어요.",
+    "My calves were sore after the long walk.": "오랫동안 걸었더니 종아리가 뻐근했어요.",
+    "We had grilled lamb for dinner.": "저녁으로 구운 양고기를 먹었어요.",
+    "I ordered a turkey sandwich for lunch.": "점심으로 칠면조 고기 샌드위치를 주문했어요.",
+    "Don't just parrot what you hear on TV.": "TV에서 들은 말을 그대로 따라 하기만 하지 마세요.",
     "The cherry trees bloom in early spring.": "벚나무는 이른 봄에 꽃을 피워요.",
     "She held the coin in her palm.": "손바닥에 동전을 올려놓고 있었어요.",
     "The problem stems from a lack of communication.": "그 문제는 소통 부족에서 비롯돼요.",
@@ -1933,6 +1947,16 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    den: [{"meaning":"집 안의 아늑한 휴식 공간 (미국식)","example":"He reads in the den after dinner."}],
+    web: [{"meaning":"웹, 인터넷 정보망","example":"I found the recipe on the web."}],
+    nest: [{"meaning":"둥지를 틀다 (동사)","example":"Swallows often nest under the eaves of houses."}],
+    scale: [{"meaning":"저울, 체중계","example":"Step on the scale, please."},{"meaning":"규모","example":"The project grew in scale over time."},{"meaning":"눈금, 척도","example":"Rate your pain on a scale of one to ten."},{"meaning":"크기를 조정하다 (동사)","example":"Scale the image to fit the screen."}],
+    tail: [{"meaning":"미행하다 (동사)","example":"The detective tailed the car through town."}],
+    wing: [{"meaning":"닭 날개 요리","example":"We ordered some chicken wings to share."},{"meaning":"건물의 별관, 한쪽 부분","example":"The hospital added a new wing last year."}],
+    calf: [{"meaning":"종아리","example":"My calves were sore after the long walk."}],
+    lamb: [{"meaning":"어린 양의 고기","example":"We had grilled lamb for dinner."}],
+    turkey: [{"meaning":"칠면조 고기","example":"I ordered a turkey sandwich for lunch."}],
+    parrot: [{"meaning":"남의 말을 그대로 따라 하다 (동사)","example":"Don't just parrot what you hear on TV."}],
     bloom: [{"meaning":"꽃이 피다 (동사)","example":"The cherry trees bloom in early spring."}],
     palm: [{"meaning":"손바닥","example":"She held the coin in her palm."}],
     stem: [{"meaning":"~에서 비롯되다 (stem from)","example":"The problem stems from a lack of communication."}],

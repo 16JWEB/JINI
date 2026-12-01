@@ -12,7 +12,7 @@
     "EN",
     "chipmunk",
     "A chipmunk ran across the trail and disappeared.",
-    "얼룩다람쥐 한 마리가 산책로를 가로질러 달아났어요."
+    "줄무늬 다람쥐 한 마리가 산책로를 가로질러 달려가더니 사라졌어요."
   ],
   [
     "EN",
@@ -66,7 +66,7 @@
     "EN",
     "panda",
     "The panda spent most of the afternoon eating bamboo.",
-    "판다는 오후 대부분을 대나무를 먹으며 보냈어요."
+    "판다는 오후 내내 거의 대나무만 먹었어요."
   ],
   [
     "EN",
@@ -150,13 +150,13 @@
     "EN",
     "paw",
     "The puppy put its muddy paw on my shoe.",
-    "강아지가 진흙 묻은 앞발을 제 신발 위에 올렸어요."
+    "강아지가 진흙이 묻은 발을 제 신발 위에 올렸어요."
   ],
   [
     "EN",
     "whisker",
-    "The kitten's whiskers moved as it sniffed the bowl.",
-    "새끼 고양이는 그릇 냄새를 맡으며 수염을 움직였어요."
+    "The kitten's whiskers twitched as it sniffed the bowl.",
+    "새끼 고양이가 그릇의 냄새를 맡자 수염이 살짝 움직였어요."
   ],
   [
     "EN",
@@ -167,8 +167,8 @@
   [
     "EN",
     "shellfish",
-    "He cannot eat shellfish because he is allergic to it.",
-    "그는 조개류 알레르기가 있어서 조개류를 먹지 못해요."
+    "He is allergic to shellfish, including shrimp and crab.",
+    "그는 새우와 게를 포함한 조개류·갑각류 등 해산물에 알레르기가 있어요."
   ],
   [
     "EN",

@@ -127,24 +127,24 @@ octopus|The octopus hid between the rocks.|문어가 바위 사이에 숨었어�
 crab|A small crab ran sideways across the sand.|작은 게 한 마리가 모래 위를 옆걸음으로 빠르게 움직였어요.
 lobster|The restaurant serves lobster with melted butter.|그 식당에서는 녹인 버터를 곁들인 바닷가재 요리를 내놓아요.
 seahorse|We saw a seahorse at the aquarium.|수족관에서 해마를 봤어요.
-penguin|The penguin slid across the ice on its belly.|펭귄이 배를 대고 얼음 위를 미끄러졌어요.
-owl|An owl was calling from a tree at night.|밤에 나무 위에서 올빼미가 울고 있었어요.
-eagle|An eagle circled high above the mountains.|독수리 한 마리가 산 위 높은 곳을 빙빙 돌았어요.
-parrot|The parrot learned to copy a few words.|앵무새가 몇몇 단어를 흉내 내는 법을 배웠어요.
-peacock|The peacock spread its colorful tail feathers.|공작이 화려한 꼬리깃을 펼쳤어요.
+penguin|The penguin slid across the ice on its belly.|펭귄이 배를 얼음에 대고 미끄러져 갔어요.
+owl|An owl was hooting in a tree at night.|밤에 나무 위에서 올빼미가 울고 있었어요.
+eagle|An eagle circled high above the mountains.|독수리 한 마리가 산 위 높은 하늘을 빙빙 날았어요.
+parrot|The parrot learned to imitate a few words.|앵무새가 단어 몇 개를 따라 하는 법을 배웠어요.
+peacock|The peacock spread its colorful tail feathers.|수컷 공작이 화려한 꼬리깃을 펼쳤어요.
 rooster|The rooster crowed before sunrise.|수탉이 해 뜨기 전에 울었어요.
 hen|The hen laid an egg this morning.|암탉이 오늘 아침에 알을 낳았어요.
 turkey|We saw wild turkeys near the forest.|우리는 숲 근처에서 야생 칠면조를 봤어요.
-goose|A goose hissed when we came too close.|우리가 너무 가까이 가자 거위가 쉭쉭 소리를 냈어요.
+goose|A goose hissed when we came too close.|우리가 너무 가까이 다가가자 거위가 쉭쉭 소리를 냈어요.
 duckling|The ducklings followed their mother into the pond.|새끼 오리들이 어미를 따라 연못으로 들어갔어요.
-puppy|Our new puppy sleeps in a small basket.|우리 집 새 강아지는 작은 바구니에서 자요.
+puppy|Our new puppy sleeps in a small basket.|새로 데려온 강아지는 작은 바구니에서 자요.
 kitten|The kitten played with a ball of yarn.|새끼 고양이가 털실 뭉치를 가지고 놀았어요.
-hamster|My hamster likes running on its wheel.|제 햄스터는 쳇바퀴에서 달리는 걸 좋아해요.
+hamster|My hamster likes running on its wheel.|우리 집 햄스터는 쳇바퀴를 돌리는 걸 좋아해요.
 parakeet|The green parakeet sat quietly on its perch.|초록 잉꼬가 횃대에 조용히 앉아 있었어요.
-donkey|A donkey carried supplies up the narrow path.|당나귀가 좁은 길을 따라 물품을 실어 날랐어요.
-lamb|A young lamb stood beside its mother.|어린 양 한 마리가 어미 곁에 서 있었어요.
+donkey|A donkey carried supplies up the narrow path.|당나귀가 좁은 길을 따라 물품을 싣고 올라갔어요.
+lamb|A lamb stood beside its mother.|새끼 양 한 마리가 어미 곁에 서 있었어요.
 calf|The calf drank milk from its mother.|송아지가 어미 소의 젖을 먹었어요.
-piglet|The piglets followed the farmer across the yard.|새끼 돼지들이 마당을 가로지르는 농부를 따라갔어요.
+piglet|The piglets followed the farmer across the yard.|새끼 돼지들이 농부를 따라 마당을 가로질러 갔어요.
 activity|The teacher planned a fun activity for the class.|선생님은 수업 시간에 할 재미있는 활동을 계획하셨어요.
 actor|The actor answered questions after the movie.|배우가 영화가 끝난 뒤 질문에 답했어요.
 album|Their new album comes out next month.|그들의 새 앨범은 다음 달에 나와요.
