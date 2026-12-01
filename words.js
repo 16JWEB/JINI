@@ -11551,5 +11551,652 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit40Middle = {
+  "considerate": {
+    "meaning": "사려 깊은, 남을 배려하는 (considerate of)",
+    "example": "It was considerate of you to save me a seat.",
+    "exampleKo": "나를 위해 자리를 맡아 주다니 정말 배려심이 깊네요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 배려하는 (considerate of)",
+        "example": "Please be considerate of other passengers.",
+        "exampleKo": "다른 승객들을 배려해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cooperative": {
+    "meaning": "협조적인, 기꺼이 협력하는; 공동의",
+    "example": "The students were cooperative during the group project.",
+    "exampleKo": "학생들은 조별 과제를 하는 동안 협조적인 태도를 보였어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공동의, 협력에 의한",
+        "example": "It took a cooperative effort to finish the project on time.",
+        "exampleKo": "과제를 제시간에 끝내려면 모두의 협력이 필요했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "energetic": {
+    "meaning": "활기찬, 에너지가 넘치는",
+    "example": "Our puppy is most energetic early in the morning.",
+    "exampleKo": "우리 강아지는 이른 아침에 가장 활기차요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "힘이 넘치는",
+        "example": "She gave an energetic performance on stage.",
+        "exampleKo": "그녀는 무대에서 활기찬 공연을 펼쳤어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enthusiastic": {
+    "meaning": "열정적인, 열의가 있는 (enthusiastic about)",
+    "example": "The new students were enthusiastic about joining the club.",
+    "exampleKo": "신입생들은 동아리에 들어가는 일에 큰 열의를 보였어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 열의를 보이는",
+        "example": "He's enthusiastic about learning to cook.",
+        "exampleKo": "그는 요리를 배우는 데 열의를 보이고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exact": {
+    "meaning": "정확한, 꼭 맞는",
+    "example": "Please tell me the exact time the train leaves.",
+    "exampleKo": "기차가 출발하는 정확한 시간을 알려 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "바로 그, 정확히 그",
+        "example": "That's the exact same bag I bought yesterday.",
+        "exampleKo": "그건 내가 어제 산 것과 똑같은 가방이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fascinating": {
+    "meaning": "매우 흥미로운, 매혹적인",
+    "example": "I watched a fascinating documentary about deep-sea animals.",
+    "exampleKo": "심해 동물에 관한 매우 흥미로운 다큐멘터리를 봤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "매우 흥미를 끄는 (fascinated는 흥미를 느끼는)",
+        "example": "I found her explanation of the stars fascinating.",
+        "exampleKo": "별에 관한 그녀의 설명이 정말 흥미로웠어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "flexible": {
+    "meaning": "융통성 있는, 조정 가능한; 잘 휘어지는",
+    "example": "My work schedule is flexible, so we can meet in the afternoon.",
+    "exampleKo": "근무 일정을 조정할 수 있어서 오후에 만날 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잘 휘어지는, 유연한",
+        "example": "This hose is flexible enough to bend around the corner.",
+        "exampleKo": "이 호스는 모퉁이를 돌아갈 만큼 잘 휘어져요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fortunate": {
+    "meaning": "운이 좋은, 다행인 (fortunate to do/that)",
+    "example": "We were fortunate to catch the last bus home.",
+    "exampleKo": "운 좋게 집으로 가는 막차를 탔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~해서 다행인 (fortunate that)",
+        "example": "We were fortunate that nobody was injured.",
+        "exampleKo": "아무도 다치지 않아서 다행이었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "frustrated": {
+    "meaning": "답답해하는, 좌절감을 느끼는 (frustrated with/at)",
+    "example": "She felt frustrated because the app kept crashing.",
+    "exampleKo": "앱이 계속 오류로 종료돼서 그녀는 답답했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 답답함을 느끼는",
+        "example": "I'm frustrated with how slowly the repairs are going.",
+        "exampleKo": "수리가 너무 느리게 진행돼서 답답해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "graceful": {
+    "meaning": "우아한, 동작이 부드럽고 아름다운",
+    "example": "The dancer made a graceful turn on stage.",
+    "exampleKo": "무용수는 무대에서 우아하게 몸을 돌렸어요.",
+    "exampleReviewed": true
+  },
+  "hopeful": {
+    "meaning": "희망을 품은, 기대하는; 희망을 주는",
+    "example": "I'm hopeful that my ankle will heal before the race.",
+    "exampleKo": "경기 전에 발목이 나을 거라는 희망을 품고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "희망을 주는, 긍정적인",
+        "example": "There are some hopeful signs of recovery.",
+        "exampleKo": "회복을 기대하게 하는 징후가 몇 가지 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "imaginative": {
+    "meaning": "상상력이 풍부한, 창의적인",
+    "example": "Her imaginative stories always surprise the class.",
+    "exampleKo": "그녀의 상상력이 풍부한 이야기는 늘 반 친구들을 놀라게 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "독창적인",
+        "example": "They came up with an imaginative solution to the problem.",
+        "exampleKo": "그들은 문제를 해결할 창의적인 방법을 생각해 냈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "impressive": {
+    "meaning": "인상적인, 감탄할 만한",
+    "example": "Your improvement in pronunciation is impressive.",
+    "exampleKo": "발음 실력이 눈에 띄게 좋아졌네요. 정말 인상적이에요.",
+    "exampleReviewed": true
+  },
+  "inexpensive": {
+    "meaning": "값이 비싸지 않은, 저렴한",
+    "example": "We found an inexpensive restaurant near the station.",
+    "exampleKo": "역 근처에서 가격이 저렴한 식당을 찾았어요.",
+    "exampleReviewed": true
+  },
+  "invisible": {
+    "meaning": "눈에 보이지 않는 (invisible to)",
+    "example": "The marks are almost invisible under this light.",
+    "exampleKo": "이 조명 아래에서는 자국이 거의 보이지 않아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 눈에 보이지 않는",
+        "example": "These tiny organisms are invisible to the naked eye.",
+        "exampleKo": "이 작은 생물들은 맨눈으로는 볼 수 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "memorable": {
+    "meaning": "기억에 남는, 인상 깊은",
+    "example": "Our first camping trip was a memorable experience.",
+    "exampleKo": "첫 캠핑 여행은 기억에 남는 경험이었어요.",
+    "exampleReviewed": true
+  },
+  "mysterious": {
+    "meaning": "신비로운, 수수께끼 같은; 설명하기 어려운",
+    "example": "A mysterious letter arrived without a sender's name.",
+    "exampleKo": "보낸 사람 이름이 없는 수수께끼 같은 편지가 도착했어요.",
+    "exampleReviewed": true
+  },
+  "neat": {
+    "meaning": "깔끔한, 단정한; 멋진 (비격식)",
+    "example": "Please keep your desk neat so you can find your books.",
+    "exampleKo": "책을 쉽게 찾을 수 있도록 책상을 깔끔하게 정리하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "멋진, 근사한 (비격식)",
+        "example": "That's a neat trick for remembering new words.",
+        "exampleKo": "새 단어를 기억하는 데 정말 좋은 방법이네요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "negative": {
+    "meaning": "부정적인; 음수의; 음성의 (검사 결과)",
+    "example": "Try not to let one negative comment ruin your day.",
+    "exampleKo": "부정적인 댓글 하나 때문에 하루를 망치지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "음성인 (검사 결과)",
+        "example": "The test result was negative.",
+        "exampleKo": "검사 결과는 음성이었어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "0보다 작은, 음수의",
+        "example": "The temperature fell to negative five degrees Celsius.",
+        "exampleKo": "기온이 영하 5도까지 떨어졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "optimistic": {
+    "meaning": "낙관적인, 좋은 결과를 기대하는 (optimistic about)",
+    "example": "Despite the delay, the team remained optimistic.",
+    "exampleKo": "일정이 지연됐지만 팀은 여전히 낙관적이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 낙관하는",
+        "example": "I'm optimistic about our chances of success.",
+        "exampleKo": "저는 우리가 성공할 가능성을 낙관적으로 보고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "powerful": {
+    "meaning": "힘이 센, 강력한; 영향력이 큰",
+    "example": "The storm brought powerful winds to the coast.",
+    "exampleKo": "폭풍이 해안 지역에 강한 바람을 몰고 왔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "영향력이 큰, 강렬한",
+        "example": "The film delivers a powerful message about friendship.",
+        "exampleKo": "그 영화는 우정에 관한 강렬한 메시지를 전달해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "precious": {
+    "meaning": "소중한, 귀중한; 값진 (보석 등)",
+    "example": "This photo is precious because it's the last one with my grandmother.",
+    "exampleKo": "이 사진은 할머니와 함께 찍은 마지막 사진이라 소중해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "귀중한, 값비싼",
+        "example": "The museum displays precious stones from around the world.",
+        "exampleKo": "박물관은 세계 각지의 귀한 보석들을 전시해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reasonable": {
+    "meaning": "합리적인, 타당한; 가격이 적당한",
+    "example": "The repair shop offered a reasonable price.",
+    "exampleKo": "수리점에서 적당한 가격을 제시했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "타당한, 무리하지 않은",
+        "example": "That's a reasonable request.",
+        "exampleKo": "그건 충분히 타당한 요청이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "respectful": {
+    "meaning": "존중하는, 예의 바른 (respectful of/toward)",
+    "example": "Please be respectful when someone else is speaking.",
+    "exampleKo": "다른 사람이 말할 때는 예의를 지켜 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 존중하는",
+        "example": "We should be respectful of other people's beliefs.",
+        "exampleKo": "우리는 다른 사람들의 신념을 존중해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "romantic": {
+    "meaning": "낭만적인; 연애의, 사랑에 관한",
+    "example": "They planned a romantic dinner by the lake.",
+    "exampleKo": "그들은 호숫가에서 낭만적인 저녁 식사를 계획했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연애의, 사랑에 관한",
+        "example": "They have a romantic relationship.",
+        "exampleKo": "두 사람은 연인 관계예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "skillful": {
+    "meaning": "능숙한, 숙련된 (미국식 skillful, 영국식 skilful)",
+    "example": "The skillful carpenter fixed the broken chair in minutes.",
+    "exampleKo": "능숙한 목수가 몇 분 만에 부서진 의자를 고쳤어요.",
+    "exampleReviewed": true
+  },
+  "thoughtful": {
+    "meaning": "사려 깊은, 세심한; 생각에 잠긴",
+    "example": "That was a thoughtful gift. You remembered my favorite book.",
+    "exampleKo": "제가 가장 좋아하는 책을 기억해 주셨네요. 정말 세심한 선물이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "생각에 잠긴",
+        "example": "He looked thoughtful for a moment before answering.",
+        "exampleKo": "그는 대답하기 전에 잠시 생각에 잠긴 듯했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "tight": {
+    "meaning": "꽉 끼는, 단단히 조여진; 빠듯한",
+    "example": "These shoes are too tight around my toes.",
+    "exampleKo": "이 신발은 발가락 부분이 너무 꽉 끼어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "빠듯한 (시간·예산)",
+        "example": "We're working on a tight budget.",
+        "exampleKo": "우리는 빠듯한 예산으로 일하고 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "단단히 닫힌, 꽉 조여진",
+        "example": "Make sure the lid is tight before you shake the bottle.",
+        "exampleKo": "병을 흔들기 전에 뚜껑이 꽉 닫혀 있는지 확인하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "uncomfortable": {
+    "meaning": "몸이 불편한; 마음이 불편한, 어색한",
+    "example": "The chair was uncomfortable during the long lecture.",
+    "exampleKo": "긴 강의 동안 의자가 불편했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "마음이 불편한 (uncomfortable with/about)",
+        "example": "I felt uncomfortable with the personal questions.",
+        "exampleKo": "개인적인 질문들이 불편하게 느껴졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "unforgettable": {
+    "meaning": "잊을 수 없는, 오래 기억에 남는",
+    "example": "Seeing the northern lights was an unforgettable moment.",
+    "exampleKo": "오로라를 본 것은 잊을 수 없는 순간이었어요.",
+    "exampleReviewed": true
+  },
+  "ancient": {
+    "meaning": "고대의; 아주 오래된",
+    "example": "We visited the ruins of an ancient temple.",
+    "exampleKo": "우리는 고대 사원의 유적을 방문했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "아주 오래된 (비격식·과장)",
+        "example": "My laptop is ancient, but it still works.",
+        "exampleKo": "내 노트북은 아주 오래됐지만 아직 작동해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "annual": {
+    "meaning": "매년 열리는, 연례의; 1년간의",
+    "example": "The school holds an annual science fair in October.",
+    "exampleKo": "학교는 매년 10월에 과학 전시회를 열어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연간의",
+        "example": "My annual income increased last year.",
+        "exampleKo": "지난해 제 연간 소득이 늘었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "available": {
+    "meaning": "이용할 수 있는, 구할 수 있는; 시간이 되는",
+    "example": "Is this meeting room available after three o'clock?",
+    "exampleKo": "이 회의실은 세 시 이후에 사용할 수 있나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시간이 되는",
+        "example": "Are you available for a call this afternoon?",
+        "exampleKo": "오늘 오후에 통화할 시간 되세요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "구할 수 있는, 구매 가능한",
+        "example": "This jacket is available in three colors.",
+        "exampleKo": "이 재킷은 세 가지 색상으로 나와요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "convenient": {
+    "meaning": "편리한, 이용하기 좋은 (convenient for)",
+    "example": "Online check-in is convenient when you're in a hurry.",
+    "exampleKo": "시간이 촉박할 때 온라인 체크인은 편리해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시간이나 장소가 편한",
+        "example": "Would Friday afternoon be convenient for you?",
+        "exampleKo": "금요일 오후가 편하신가요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "daily": {
+    "meaning": "매일의, 일상적인; 매일 (부사)",
+    "example": "A short daily walk can help clear your mind.",
+    "exampleKo": "매일 잠깐 산책하면 머리를 맑게 하는 데 도움이 될 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "매일 (부사)",
+        "example": "The store is open daily from nine to six.",
+        "exampleKo": "그 가게는 매일 9시부터 6시까지 문을 열어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "expensive": {
+    "meaning": "값이 비싼, 비용이 많이 드는",
+    "example": "That coat looks nice, but it's too expensive for me.",
+    "exampleKo": "그 코트는 멋지지만 내게는 너무 비싸요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "비용이 많이 드는",
+        "example": "Repairing the roof could be expensive.",
+        "exampleKo": "지붕을 수리하는 데 돈이 많이 들 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "familiar": {
+    "meaning": "익숙한, 친숙한 (familiar with: ~을 잘 아는; familiar to: ~에게 익숙한)",
+    "example": "Her voice sounded familiar, but I couldn't remember her name.",
+    "exampleKo": "그녀의 목소리는 익숙했지만 이름이 기억나지 않았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 잘 아는 (familiar with)",
+        "example": "Are you familiar with this software?",
+        "exampleKo": "이 소프트웨어를 잘 아시나요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에게 익숙한 (familiar to)",
+        "example": "This song is familiar to many people.",
+        "exampleKo": "이 노래는 많은 사람에게 익숙해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "international": {
+    "meaning": "국제적인, 여러 국가가 관련된",
+    "example": "Students from ten countries joined the international event.",
+    "exampleKo": "열 개 나라에서 온 학생들이 국제 행사에 참가했어요.",
+    "exampleReviewed": true
+  },
+  "lucky": {
+    "meaning": "운이 좋은, 다행인; 행운을 가져다주는",
+    "example": "We were lucky to find two empty seats on the train.",
+    "exampleKo": "운 좋게 기차에서 빈자리 두 개를 찾았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "행운을 가져다준다고 여겨지는",
+        "example": "This is my lucky charm.",
+        "exampleKo": "이건 제 행운의 부적이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "peaceful": {
+    "meaning": "평화로운, 조용하고 평온한; 비폭력적인",
+    "example": "The park is peaceful before the crowds arrive.",
+    "exampleKo": "사람들이 몰려오기 전에는 공원이 평화로워요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "평화적인, 비폭력적인",
+        "example": "The protest remained peaceful throughout the day.",
+        "exampleKo": "시위는 하루 종일 평화적으로 진행됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "regular": {
+    "meaning": "규칙적인, 정기적인; 평소의, 일반적인",
+    "example": "Regular exercise helps me sleep better at night.",
+    "exampleKo": "규칙적인 운동은 밤에 숙면하는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "평소의, 보통의",
+        "example": "I'll have a regular coffee, please.",
+        "exampleKo": "일반 커피 한 잔 주세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "단골의, 정기적으로 오는",
+        "example": "She's a regular customer at this café.",
+        "exampleKo": "그녀는 이 카페의 단골손님이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "adorable": {
+    "meaning": "사랑스러운, 매우 귀여운",
+    "example": "The kitten looked adorable sleeping in the basket.",
+    "exampleKo": "바구니 안에서 자는 새끼 고양이가 정말 사랑스러워 보였어요.",
+    "exampleReviewed": true
+  },
+  "allergic": {
+    "meaning": "알레르기가 있는 (be allergic to)",
+    "example": "My brother is allergic to peanuts, so please check the ingredients.",
+    "exampleKo": "제 남동생은 땅콩 알레르기가 있으니 원재료를 확인해 주세요.",
+    "exampleReviewed": true
+  },
+  "blank": {
+    "meaning": "비어 있는, 아무것도 적혀 있지 않은; 멍한",
+    "example": "Leave this box blank if you don't have a phone number.",
+    "exampleKo": "전화번호가 없으면 이 칸을 비워 두세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "멍한, 무표정한",
+        "example": "She gave me a blank look when I asked the question.",
+        "exampleKo": "내가 질문하자 그녀는 멍한 표정으로 나를 바라봤어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "빈칸 (명사)",
+        "example": "Fill in the blanks with the correct words.",
+        "exampleKo": "빈칸에 알맞은 단어를 채우세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "blurry": {
+    "meaning": "흐릿한, 초점이 맞지 않는",
+    "example": "The photo is blurry because my hand moved.",
+    "exampleKo": "손이 움직여서 사진이 흐릿하게 나왔어요.",
+    "exampleReviewed": true
+  },
+  "bulky": {
+    "meaning": "부피가 큰, 크고 다루기 불편한",
+    "example": "This bulky suitcase won't fit in the overhead compartment.",
+    "exampleKo": "이 부피가 큰 여행 가방은 머리 위 짐칸에 들어가지 않아요.",
+    "exampleReviewed": true
+  },
+  "central": {
+    "meaning": "중심에 있는, 중앙의; 핵심적인",
+    "example": "The library is in a central location near the bus terminal.",
+    "exampleKo": "도서관은 버스 터미널 근처의 중심지에 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "핵심적인, 가장 중요한",
+        "example": "Trust is central to a good relationship.",
+        "exampleKo": "신뢰는 좋은 관계의 핵심이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "classic": {
+    "meaning": "고전적인, 오랫동안 인정받는; 전형적인; 고전 명작 (명사)",
+    "example": "My father still enjoys classic movies from the 1960s.",
+    "exampleKo": "아버지는 아직도 1960년대 고전 영화를 즐겨 보세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전형적인, 대표적인",
+        "example": "That's a classic example of poor communication.",
+        "exampleKo": "그건 의사소통이 원활하지 않은 전형적인 사례예요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "고전 명작 (명사)",
+        "example": "This novel is considered a classic.",
+        "exampleKo": "이 소설은 고전 명작으로 여겨져요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "dizzy": {
+    "meaning": "어지러운, 현기증이 나는",
+    "example": "I felt dizzy after spinning around too many times.",
+    "exampleKo": "너무 많이 빙빙 돈 뒤에 어지러웠어요.",
+    "exampleReviewed": true
+  },
+  "eager": {
+    "meaning": "간절히 원하는, 몹시 ~하고 싶어 하는 (eager to do/for)",
+    "example": "The children were eager to open their presents.",
+    "exampleKo": "아이들은 선물을 빨리 열어 보고 싶어 안달이 났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 간절히 원하는 (eager for)",
+        "example": "The team is eager for another chance to compete.",
+        "exampleKo": "팀은 다시 경기에 나설 기회를 간절히 원해요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "중등" || !Object.prototype.hasOwnProperty.call(audit40Middle, item.word)) return;
+    const p = audit40Middle[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());

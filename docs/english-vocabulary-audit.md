@@ -345,3 +345,11 @@
 - content-curated 50개 개별 예문을 기준으로 반영. 기존 단어 키, 기본 품사, IPA, 순서 유지. 원본+추가 어휘 실행 및 대상 외 데이터 불변 검사 통과. 캐시 갱신.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 중등 715~764 (considerate부터), 전체 1951~2000.
+
+## 40/65 — 중등 715~764 (전체 1951~2000) — 2026-12-01
+
+- 검토: considerate, cooperative, energetic, enthusiastic, exact, fascinating, flexible, fortunate, frustrated, graceful, hopeful, imaginative, impressive, inexpensive, invisible, memorable, mysterious, neat, negative, optimistic, powerful, precious, reasonable, respectful, romantic, skillful, thoughtful, tight, uncomfortable, unforgettable, ancient, annual, available, convenient, daily, expensive, familiar, international, lucky, peaceful, regular, adorable, allergic, blank, blurry, bulky, central, classic, dizzy, eager.
+- 50개 개별 검수 예문 반영. content-curated 기존 예문 대비 18개 문장 또는 번역 개선, 뜻풀이 50개 개선.
+- 실용 다의어·구문 44개 추가. familiar with/to, available, convenient for, tight, negative, regular, daily, classic, allergic to, eager to/for 등 보완.
+- 대상 단어 순서, 기존 원본 및 추가 데이터, 기본 품사, IPA, 단어 키 유지. 대상 범위와 패치 구조 및 변경 범위 정적 검사 완료. 실제 브라우저 실행 및 음성 재생은 별도 확인 필요.
+- 다음: 중등 765~814 (elderly부터), 전체 2001~2050.
