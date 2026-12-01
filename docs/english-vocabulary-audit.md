@@ -96,3 +96,11 @@
 - 실용 다의어·구문 29개 추가, board/present 중복 의미 예문 교체, record/present/experiment 품사별 발음 명시. 기본 IPA 및 품사 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 551~600 (scrub부터).
+
+## 12/65 — 초등 551~600 — 2026-12-01
+
+- 검토: scrub, rinse, pour, spill, stir, mix, slice, chop, peel, grate, spread, sprinkle, serve, chew, swallow, fry, roast, freeze, weed, harvest, dig, bury, sprout, blossom, bathe, adopt, fetch, guard, hide, whisper, yell, cheer, giggle, frown, chuckle, sob, cough, sneeze, yawn, breathe, blink, wink, sniff, stare, peek, glance, notice, imagine, invent, sketch.
+- 수정: scrub, pour, spill, stir, mix, slice, chop, peel, grate, spread, serve, swallow, fry, roast, freeze, weed, harvest, dig, sprout, blossom, bathe, adopt, fetch, guard, hide, whisper, yell, cheer, frown, chuckle, cough, sneeze, yawn, breathe, blink, wink, sniff, glance, notice, invent, sketch (41개).
+- 실용 다의어·구문 29개 추가. hide의 타동사 뜻 누락 보완, wink/glance의 동사 예문 교체, pour의 부정확한 명사 뜻 제거, 생활 회화 및 번역 개선. 기본 IPA 및 품사 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 601~650 (doodle부터).

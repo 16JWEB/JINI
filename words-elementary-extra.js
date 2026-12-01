@@ -309,56 +309,56 @@ scratch|skrætʃ|긁다 (동사); 긁힌 자국 (명사)
 rub|rʌb|문지르다 (동사); 문지르기 (명사)
 wipe|waɪp|닦다 (동사); 닦는 행위, 닦는 데 쓰는 천·물티슈 (명사)
 polish|ˈpɑːlɪʃ|닦아 윤을 내다, 다듬다 (동사); 광택제 (명사)
-scrub|skrʌb|박박 문지르다
+scrub|skrʌb|박박 문질러 닦다
 rinse|rɪns|헹구다
-pour|pɔːr|붓다 (동사); 붓기 (명사)
-spill|spɪl|쏟다 (동사); 쏟은 것 (명사)
-stir|stɝː|젓다 (동사); 젓기 (명사)
+pour|pɔːr|붓다, 따르다; 쏟아지다
+spill|spɪl|쏟다, 쏟아지다 (동사); 유출, 쏟아진 액체 (명사)
+stir|stɝː|젓다, 휘젓다; 감정을 불러일으키다
 mix|mɪks|섞다 (동사); 혼합물 (명사)
-slice|slaɪs|얇게 썰다 (동사); 조각 (명사)
-chop|tʃɑːp|잘게 썰다 (동사); 토막 (명사)
+slice|slaɪs|얇게 썰다 (동사); 얇은 조각 (명사)
+chop|tʃɑːp|잘게 썰다, 토막 내다 (동사); 뼈가 붙은 고기 조각 (명사)
 peel|piːl|껍질을 벗기다 (동사); 껍질 (명사)
-grate|ɡreɪt|갈다
-spread|spred|펴 바르다
+grate|ɡreɪt|강판에 갈다
+spread|spred|펴 바르다, 펼치다, 퍼지다, 퍼뜨리다
 sprinkle|ˈsprɪŋkəl|뿌리다
-serve|sɝːv|차려 주다 (동사); 서브 (명사)
+serve|sɝːv|음식을 내다, 제공하다, 봉사하다 (동사); 서브 (명사)
 chew|tʃuː|씹다 (동사); 씹기 (명사)
 swallow|ˈswɑːloʊ|삼키다 (동사); 제비 (명사)
-fry|fraɪ|튀기다, 볶다
-roast|roʊst|굽다
-freeze|friːz|얼리다
-weed|wiːd|잡초를 뽑다
-harvest|ˈhɑːrvəst|수확하다
-dig|dɪɡ|파다
+fry|fraɪ|기름에 튀기다, 지지다, 볶다
+roast|roʊst|오븐이나 불에 굽다
+freeze|friːz|얼다, 얼리다; 동작을 멈추다
+weed|wiːd|잡초를 뽑다 (동사); 잡초 (명사)
+harvest|ˈhɑːrvəst|수확하다 (동사); 수확 (명사)
+dig|dɪɡ|땅을 파다
 bury|ˈberi|묻다
-sprout|spraʊt|싹트다
-blossom|ˈblɑːsəm|꽃이 피다
-bathe|beɪð|목욕시키다
-adopt|əˈdɑːpt|입양하다
-fetch|fetʃ|가져오다
-guard|ɡɑːrd|지키다
-hide|haɪd|숨다
+sprout|spraʊt|싹이 트다 (동사); 싹 (명사)
+blossom|ˈblɑːsəm|꽃이 피다, 발전하다 (동사); 꽃 (명사)
+bathe|beɪð|목욕하다, 목욕시키다
+adopt|əˈdɑːpt|입양하다, 채택하다
+fetch|fetʃ|가서 가져오다
+guard|ɡɑːrd|지키다, 경비하다 (동사); 경비원 (명사)
+hide|haɪd|숨다, 숨기다
 whisper|ˈwɪspər|속삭이다
 yell|jel|소리치다
-cheer|tʃɪr|응원하다
+cheer|tʃɪr|응원하다, 환호하다; 기운을 북돋우다
 giggle|ˈɡɪɡəl|킥킥 웃다
 frown|fraʊn|얼굴을 찌푸리다
-chuckle|ˈtʃʌkəl|낄낄 웃다
+chuckle|ˈtʃʌkəl|작게 소리 내어 웃다
 sob|sɑːb|흐느껴 울다
 cough|kɔːf|기침하다
 sneeze|sniːz|재채기하다
 yawn|jɔn|하품하다
-breathe|briːð|숨 쉬다
-blink|blɪŋk|눈을 깜박이다
+breathe|briːð|숨을 쉬다
+blink|blɪŋk|눈을 깜박이다; 불빛이 깜박이다
 wink|wɪŋk|윙크하다
-sniff|snɪf|킁킁거리다
+sniff|snɪf|코를 킁킁거리다, 냄새를 맡다
 stare|ster|빤히 바라보다
 peek|piːk|살짝 엿보다
-glance|ɡlæns|힐끗 보다
-notice|ˈnoʊtɪs|알아차리다
+glance|ɡlæns|힐끗 보다 (동사); 흘끗 봄 (명사)
+notice|ˈnoʊtɪs|알아차리다 (동사); 공지, 통지 (명사)
 imagine|ɪˈmædʒɪn|상상하다
-invent|ɪnˈvent|발명하다
-sketch|sketʃ|스케치하다
+invent|ɪnˈvent|발명하다, 새로 만들어 내다
+sketch|sketʃ|간단히 그리다 (동사); 스케치, 밑그림 (명사)
 doodle|ˈduːdəl|낙서하다
 wrap|ræp|포장하다
 unwrap|ʌnˈræp|포장을 풀다

@@ -5238,7 +5238,7 @@
     "EN",
     "scrub",
     "Scrub the dirty pan with a sponge and warm water.",
-    "스펀지와 따뜻한 물로 더러워진 냄비를 박박 닦으세요."
+    "스펀지와 따뜻한 물로 더러워진 팬을 문질러 닦으세요."
   ],
   [
     "EN",
@@ -5268,7 +5268,7 @@
     "EN",
     "mix",
     "Mix the flour and water in a large bowl.",
-    "큰 그릇에 밀가루와 물을 섞으세요."
+    "큰 그릇에 밀가루와 물을 넣고 섞으세요."
   ],
   [
     "EN",
@@ -5321,14 +5321,14 @@
   [
     "EN",
     "swallow",
-    "It hurts when I swallow water.",
-    "물을 삼킬 때 아파요."
+    "It hurts when I swallow.",
+    "무언가를 삼킬 때 아파요."
   ],
   [
     "EN",
     "fry",
     "We usually fry eggs for breakfast on Sundays.",
-    "우리는 보통 일요일 아침에 달걀을 프라이해서 먹어요."
+    "우리는 보통 일요일 아침 식사로 달걀프라이를 해 먹어요."
   ],
   [
     "EN",
@@ -5394,7 +5394,7 @@
     "EN",
     "fetch",
     "Could you fetch my jacket from the bedroom?",
-    "침실에서 내 재킷을 가져다줄래요?"
+    "침실에 있는 제 재킷을 가져다주실래요?"
   ],
   [
     "EN",
@@ -5406,7 +5406,7 @@
     "EN",
     "hide",
     "Let's hide the birthday present in the closet.",
-    "생일 선물을 옷장에 숨기자."
+    "생일 선물을 옷장에 숨겨 두자."
   ],
   [
     "EN",
@@ -5418,7 +5418,7 @@
     "EN",
     "yell",
     "Don't yell across the library; walk over and talk quietly.",
-    "도서관에서 멀리 대고 소리치지 말고 다가가서 조용히 이야기하세요."
+    "도서관에서 멀리 있는 사람에게 소리치지 말고 가까이 가서 조용히 이야기하세요."
   ],
   [
     "EN",
@@ -5435,14 +5435,14 @@
   [
     "EN",
     "frown",
-    "Mom began to frown when she saw the messy room.",
-    "엄마는 어질러진 방을 보고 얼굴을 찌푸리기 시작했어요."
+    "Mom frowned when she saw the messy room.",
+    "엄마는 어질러진 방을 보고 얼굴을 찌푸렸어요."
   ],
   [
     "EN",
     "chuckle",
-    "Grandpa likes to chuckle at his own jokes.",
-    "할아버지는 자기 농담을 하며 낮게 웃는 걸 좋아하세요."
+    "Grandpa chuckled at his own joke.",
+    "할아버지는 자신이 한 농담에 작게 웃으셨어요."
   ],
   [
     "EN",
@@ -5460,7 +5460,7 @@
     "EN",
     "sneeze",
     "I always sneeze when there's too much dust in the room.",
-    "방에 먼지가 너무 많으면 나는 항상 재채기를 해요."
+    "방에 먼지가 너무 많으면 저는 꼭 재채기를 해요."
   ],
   [
     "EN",
@@ -6306,7 +6306,7 @@
     "EN",
     "yawn",
     "I always yawn when I stay up too late.",
-    "나는 너무 늦게 자면 꼭 하품이 나요."
+    "저는 너무 늦게까지 깨어 있으면 꼭 하품이 나요."
   ],
   [
     "EN",
@@ -6323,8 +6323,8 @@
   [
     "EN",
     "wink",
-    "Dad gave me a wink when our surprise worked.",
-    "깜짝 이벤트가 성공하자 아빠가 나에게 윙크했어요."
+    "Dad winked at me to let me know it was our secret.",
+    "아빠는 우리만의 비밀이라는 뜻으로 저에게 윙크하셨어요."
   ],
   [
     "EN",
@@ -6347,14 +6347,14 @@
   [
     "EN",
     "glance",
-    "I took a quick glance at the clock before leaving.",
-    "나가기 전에 시계를 잠깐 힐끗 봤어요."
+    "I glanced at the clock before leaving.",
+    "나가기 전에 시계를 힐끗 봤어요."
   ],
   [
     "EN",
     "notice",
     "Did you notice the new painting on the wall?",
-    "벽에 걸린 새 그림을 알아차렸나요?"
+    "벽에 새로 걸린 그림 봤어요?"
   ],
   [
     "EN",
@@ -6366,13 +6366,13 @@
     "EN",
     "invent",
     "Our class tried to invent a game using paper cups.",
-    "우리 반은 종이컵을 이용한 놀이를 발명해 보려고 했어요."
+    "우리 반은 종이컵을 이용해 새로운 놀이를 만들어 보려고 했어요."
   ],
   [
     "EN",
     "sketch",
     "I like to sketch the trees in the park.",
-    "나는 공원의 나무들을 간단히 스케치하는 걸 좋아해요."
+    "저는 공원에 있는 나무들을 간단히 그리는 걸 좋아해요."
   ],
   [
     "EN",
