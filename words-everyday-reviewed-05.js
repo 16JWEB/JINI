@@ -28,26 +28,26 @@ chills|tʃɪlz|오한, 몸이 으슬으슬 떨리는 증상 (주로 복수형)|I
 nausea|ˈnɔːziə|메스꺼움, 구역감 (불가산 명사)|The smell of the food made my nausea worse.|음식 냄새 때문에 속이 더 메스꺼워졌어요.|중등|noun
 dizziness|ˈdɪzinəs|어지럼증, 어지러운 상태 (불가산 명사)|I sat down until the dizziness passed.|어지럼증이 가실 때까지 앉아 있었어요.|중등|noun
 swelling|ˈswelɪŋ|부기, 붓기; 부어오르는 현상|There was some swelling around my ankle.|발목 주변이 조금 부었어요.|중등|noun
-sprain|spreɪn|염좌, 삠|She had a mild ankle sprain after the hike.|그녀는 등산 후 가벼운 발목 염좌가 생겼어요.|중등|noun
-strain|streɪn|근육 손상, 과도한 부담|The doctor said it was a muscle strain.|의사는 그것이 근육 손상이라고 말했어요.|중등|noun
+sprain|spreɪn|염좌, 관절 인대가 늘어나거나 손상된 상태; (관절을) 삐다 (동사)|She had a mild ankle sprain after the hike.|그녀는 등산을 마친 뒤 가벼운 발목 염좌를 겪었어요.|중등|noun
+strain|streɪn|근육·힘줄 손상; 부담, 긴장; 무리하게 쓰다 (동사)|The doctor said it was a muscle strain.|의사는 근육이 늘어나 손상된 것이라고 했어요.|중등|noun
 cramp|kræmp|근육 경련, 쥐; 복부 등의 경련성 통증|I got a cramp in my calf while running.|달리는 도중 종아리에 쥐가 났어요.|초등|noun
 muscle|ˈmʌsəl|근육 (c는 묵음)|Stretch your leg muscles gently after exercising.|운동 후 다리 근육을 가볍게 스트레칭하세요.|초등|noun
-joint|dʒɔɪnt|관절|My knee joints feel stiff on cold mornings.|추운 아침에는 무릎 관절이 뻣뻣하게 느껴져요.|중등|noun
-posture|ˈpɑːstʃər|자세|Good posture makes it easier to sit comfortably.|바른 자세를 유지하면 더 편안하게 앉을 수 있어요.|중등|noun
-fatigue|fəˈtiːɡ|피로|I felt fatigue after working several late nights.|며칠 연속 늦게까지 일한 뒤 피로를 느꼈어요.|중등|noun
+joint|dʒɔɪnt|관절; 접합부; 공동의 (형용사)|My knee joints feel stiff on cold mornings.|추운 아침에는 무릎 관절이 뻣뻣하게 느껴져요.|중등|noun
+posture|ˈpɑːstʃər|몸의 자세; 특정 문제에 대한 태도|Good posture makes it easier to sit comfortably.|바른 자세를 유지하면 더 편안하게 앉을 수 있어요.|중등|noun
+fatigue|fəˈtiːɡ|피로, 심한 피로감 (주로 불가산)|I was experiencing fatigue after working late several nights in a row.|며칠 연속 야근을 한 뒤 피로감을 느꼈어요.|중등|noun
 snore|snɔːr|코를 골다 (동사); 코 고는 소리 (명사)|I tend to snore when I sleep on my back.|저는 똑바로 누워 자면 코를 고는 편이에요.|초등|verb
 sore|sɔːr|아픈, 욱신거리는, 쓰라린|My legs are sore after yesterday's workout.|어제 운동해서 다리가 뻐근하고 아파요.|초등|adjective
-stiff|stɪf|뻣뻣한|My neck feels stiff after a long flight.|장시간 비행 후 목이 뻣뻣해요.|중등|adjective
-swollen|ˈswoʊlən|부어오른|Her ankle was swollen after the fall.|넘어진 뒤 그녀의 발목이 부었어요.|중등|adjective
-prescription|prɪˈskrɪpʃən|처방전|I took my prescription to the pharmacy.|처방전을 약국에 가져갔어요.|중등|noun
-pharmacist|ˈfɑːrməsɪst|약사|The pharmacist explained how to take the medicine.|약사가 약 복용 방법을 설명해 줬어요.|중등|noun
-first aid|ˌfɝːst ˈeɪd|응급처치|She learned first aid at a weekend class.|그녀는 주말 수업에서 응급처치를 배웠어요.|중등|noun
-emergency room|ɪˈmɝːdʒənsi ruːm|응급실|They took him to the emergency room after the accident.|사고 후 그를 응급실로 데려갔어요.|중등|noun
-side effect|ˈsaɪd ɪfekt|부작용|A mild headache can be a side effect of this medicine.|가벼운 두통은 이 약의 부작용일 수 있어요.|중등|noun
-injection|ɪnˈdʒekʃən|주사|The nurse gave me an injection in my arm.|간호사가 제 팔에 주사를 놓았어요.|중등|noun
+stiff|stɪf|뻣뻣한, 잘 움직이지 않는; 딱딱한; 엄격하거나 강한|My neck feels stiff after a long flight.|오랜 비행을 하고 나니 목이 뻣뻣해요.|중등|adjective
+swollen|ˈswoʊlən|부어오른, 부은 (swell의 과거분사)|Her ankle was swollen after the fall.|넘어진 뒤 그녀의 발목이 부었어요.|중등|adjective
+prescription|prɪˈskrɪpʃən|처방전; 처방 (for); 처방 의약품은 prescription medicine|I took my prescription to the pharmacy.|처방전을 약국에 가져갔어요.|중등|noun
+pharmacist|ˈfɑːrməsɪst|약사, 의약품 조제·복약 안내 전문가|The pharmacist explained how to take the medicine.|약사가 약 복용 방법을 설명해 줬어요.|중등|noun
+first aid|ˌfɝːst ˈeɪd|응급처치 (first aid kit: 구급상자)|She learned first aid at a weekend class.|그녀는 주말에 열린 수업에서 응급처치를 배웠어요.|중등|noun
+emergency room|ɪˈmɝːdʒənsi ruːm|병원 응급실 (미국식 ER; 영국식 A&E)|They took him to the emergency room after the accident.|사고 후 그를 응급실로 데려갔어요.|중등|noun
+side effect|ˈsaɪd ɪfekt|부작용; 의도하지 않은 부수적 결과|A mild headache can be a side effect of this medicine.|가벼운 두통은 이 약의 부작용일 수 있어요.|중등|noun
+injection|ɪnˈdʒekʃən|주사, 주입|The nurse gave me an injection in my arm.|간호사가 제 팔에 주사를 놓았어요.|중등|noun
 sore throat|ˌsɔːr ˈθroʊt|인후통, 목이 아픈 증상|I stayed home because I had a sore throat.|목이 아파서 집에서 쉬었어요.|초등|noun
-medical record|ˈmedɪkəl ˈrekərd|진료 기록|I asked the hospital for a copy of my medical record.|병원에 제 진료 기록 사본을 요청했어요.|중등|noun
-insurance|ɪnˈʃʊrəns|보험|Please check whether your insurance covers the visit.|이번 진료가 보험 적용 대상인지 확인해 주세요.|중등|noun`;
+medical record|ˈmedɪkəl ˈrekərd|의무기록, 진료 기록|I asked the hospital for a copy of my medical record.|병원에 제 진료 기록 사본을 요청했어요.|중등|noun
+insurance|ɪnˈʃʊrəns|보험, 보험 보장 (주로 불가산)|Please check whether your insurance covers the visit.|이번 진료에 보험이 적용되는지 확인해 주세요.|중등|noun`;
 const audit18Senses = {
   "elbow": [
     {
@@ -213,6 +213,141 @@ const audit42Senses = {
 };
 added.forEach(entry => {
   if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit42Senses, entry.word)) entry.otherSenses.push(...audit42Senses[entry.word]);
+});
+const audit43Senses = {
+  "sprain": [
+    {
+      "meaning": "관절을 삐다 (동사)",
+      "example": "I sprained my ankle while playing basketball.",
+      "exampleKo": "농구를 하다가 발목을 삐었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "strain": [
+    {
+      "meaning": "부담, 긴장 (명사)",
+      "example": "The extra work put a strain on the team.",
+      "exampleKo": "추가 업무가 팀에 부담을 줬어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "무리하게 쓰다, 손상시키다 (동사)",
+      "example": "I strained a muscle in my back.",
+      "exampleKo": "등 근육을 무리하게 써서 다쳤어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "joint": [
+    {
+      "meaning": "공동의 (형용사)",
+      "example": "The two companies launched a joint project.",
+      "exampleKo": "두 회사는 공동 프로젝트를 시작했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "posture": [
+    {
+      "meaning": "바른 자세를 유지하다 (maintain good posture)",
+      "example": "Try to maintain good posture while sitting at your desk.",
+      "exampleKo": "책상에 앉아 있을 때 바른 자세를 유지해 보세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "fatigue": [
+    {
+      "meaning": "심한 피로를 호소하는 표현",
+      "example": "I've been experiencing fatigue lately.",
+      "exampleKo": "최근에 피로감을 느끼고 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "stiff": [
+    {
+      "meaning": "뻣뻣하고 단단한",
+      "example": "The material is too stiff to fold easily.",
+      "exampleKo": "그 재질은 너무 뻣뻣해서 쉽게 접히지 않아요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "강한, 치열한",
+      "example": "We faced stiff competition for the contract.",
+      "exampleKo": "계약을 따내기 위해 치열한 경쟁을 벌였어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "swollen": [
+    {
+      "meaning": "부은 상태를 설명하는 표현",
+      "example": "My fingers are swollen this morning.",
+      "exampleKo": "오늘 아침 손가락이 부었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "prescription": [
+    {
+      "meaning": "~에 대한 처방 (prescription for)",
+      "example": "The doctor wrote a prescription for antibiotics.",
+      "exampleKo": "의사가 항생제 처방전을 써 줬어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "처방전을 조제받다 (fill a prescription, 미국식)",
+      "example": "I'd like to get this prescription filled.",
+      "exampleKo": "이 처방전대로 약을 조제받고 싶어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "pharmacist": [
+    {
+      "meaning": "복약 방법을 문의하는 표현",
+      "example": "I asked the pharmacist how often to take the medicine.",
+      "exampleKo": "약사에게 약을 얼마나 자주 먹어야 하는지 물어봤어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "first aid": [
+    {
+      "meaning": "구급상자 (first aid kit)",
+      "example": "There's a first aid kit in the kitchen.",
+      "exampleKo": "주방에 구급상자가 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "emergency room": [
+    {
+      "meaning": "응급실 위치 묻기",
+      "example": "Where is the nearest emergency room?",
+      "exampleKo": "가장 가까운 응급실은 어디인가요?",
+      "exampleReviewed": true
+    }
+  ],
+  "side effect": [
+    {
+      "meaning": "부수적 결과",
+      "example": "One side effect of the new policy was longer waiting times.",
+      "exampleKo": "새 정책의 부수적 결과 중 하나는 대기 시간이 길어진 것이었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "injection": [
+    {
+      "meaning": "주사를 맞다 (get an injection)",
+      "example": "I got an injection at the clinic.",
+      "exampleKo": "의원에서 주사를 맞았어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "insurance": [
+    {
+      "meaning": "보험 보장 여부 (cover)",
+      "example": "Does your insurance cover dental care?",
+      "exampleKo": "가입하신 보험은 치과 진료도 보장하나요?",
+      "exampleReviewed": true
+    }
+  ]
+};
+added.forEach(entry => {
+  if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit43Senses, entry.word)) entry.otherSenses.push(...audit43Senses[entry.word]);
 });
 words.push(...added);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:5,count:added.length});

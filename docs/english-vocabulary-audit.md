@@ -367,3 +367,10 @@
 - 일상 확장 어휘 50개 개별 검수 (02~05 파일). 뜻풀이 48개, 예문 또는 번역 24개 개선. 실용 다의어·구문 및 상황별 예문 48개 추가.
 - 여행·공항 표현, 숙박·환전 표현, 가정용품 및 증상 어휘 보완. baggage 불가산, aisle의 s 묵음, immigration의 이민/입국 심사, reception의 다양한 뜻 구분. 기존 단어 키·품사·IPA·순서 유지, 대상 외 원본 행 불변 정적 검사 완료. 실제 브라우저 실행·음성·배포 별도 확인 필요.
 - 다음: 중등 865~914 (sprain부터), 전체 2101~2150.
+
+## 43/65 — 중등 865~914 (전체 2101~2150) — 2026-12-01
+
+- 검토: sprain, strain, joint, posture, fatigue, stiff, swollen, prescription, pharmacist, first aid, emergency room, side effect, injection, medical record, insurance, colleague, supervisor, employee, employer, workload, shift work, payslip, promotion, performance review, assignment, minutes, spreadsheet, invoice, budget, purchase order, teamwork, collaboration, feedback, follow-up, remote work, conference call, headquarters, branch office, client, complaint, proposal, summary, priority, search engine, verification code, alert, privacy, backup, reset, uninstall.
+- 일상 확장 어휘 50개 개별 검수 (05~07 파일). 뜻풀이 49개, 예문 또는 번역 20개 개선. 실용 다의어·구문 및 상황별 예문 52개 추가.
+- 건강·병원 15개, 직장·업무 28개, 디지털 기기 7개. sprain/strain, employee/employer, invoice/receipt, feedback 불가산, follow-up/follow up, backup/back up, alert의 품사별 용법 보완. 기존 키·품사·IPA·순서 유지, 대상 외 원본 행 불변 정적 검사 완료. 실제 브라우저 실행·음성·배포 별도 확인 필요.
+- 다음: 중등 915~964 (screen recording부터), 전체 2151~2200.

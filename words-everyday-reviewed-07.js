@@ -2,19 +2,19 @@
 (function(){"use strict";
 const data = `tab|tæb|브라우저 탭; (식당 등에서의) 외상·계산서|I opened the recipe in a new tab.|새 탭에서 요리법을 열었어요.|초등|noun
 search bar|sɝːtʃ bɑːr|검색창, 검색 입력란|Type the restaurant name in the search bar.|검색창에 식당 이름을 입력하세요.|초등|noun
-search engine|sɝːtʃ ˈendʒɪn|검색 엔진|I used a search engine to find the address.|주소를 찾으려고 검색 엔진을 사용했어요.|중등|noun
+search engine|sɝːtʃ ˈendʒɪn|검색 엔진, 인터넷 정보 검색 서비스|I used a search engine to find the address.|주소를 찾으려고 검색 엔진을 사용했어요.|중등|noun
 nickname|ˈnɪkneɪm|별명, 애칭, 닉네임|My nickname is shorter than my real name.|제 별명은 본명보다 짧아요.|초등|noun
 passcode|ˈpæskoʊd|잠금 해제·접근용 암호 (숫자 또는 문자)|Enter your passcode to unlock the phone.|휴대전화 잠금을 해제하려면 암호를 입력하세요.|초등|noun
-verification code|ˌverəfɪˈkeɪʃən koʊd|인증 코드|The app sent a verification code to my phone.|앱에서 제 휴대전화로 인증 코드를 보냈어요.|중등|noun
+verification code|ˌverəfɪˈkeɪʃən koʊd|인증 코드, 본인 확인용 코드|The app sent a verification code to my phone.|앱에서 제 휴대전화로 인증 코드를 보냈어요.|중등|noun
 pop-up|ˈpɑːp ʌp|팝업 창 (명사); 일시적으로 운영되는 (형용사)|A pop-up appeared when I opened the website.|웹사이트를 열자 팝업 창이 떴어요.|초등|noun
 reminder|rɪˈmaɪndər|미리 알림, 잊지 않도록 하는 것|I set a reminder for my dentist appointment.|치과 예약을 잊지 않도록 알림을 설정했어요.|초등|noun
-alert|əˈlɝːt|경고 알림|I received an alert about a missed call.|부재중 전화가 있다는 알림을 받았어요.|중등|noun
-privacy|ˈpraɪvəsi|개인정보 보호, 사생활|I checked the app's privacy settings.|앱의 개인정보 보호 설정을 확인했어요.|중등|noun
-backup|ˈbækʌp|백업, 예비 사본|I made a backup of my photos.|사진을 백업해 뒀어요.|중등|noun
+alert|əˈlɝːt|경고, 알림 (명사); 경계하는 (형용사); 경고하다 (동사)|I received an alert about a missed call.|부재중 전화 알림을 받았어요.|중등|noun
+privacy|ˈpraɪvəsi|사생활, 사생활 보호, 개인정보 보호 (주로 불가산)|I checked the app's privacy settings.|앱의 개인정보 보호 설정을 확인했어요.|중등|noun
+backup|ˈbækʌp|백업, 예비 사본; 지원, 예비 인력|I made a backup of my photos.|사진을 백업해 뒀어요.|중등|noun
 restart|ˌriːˈstɑːrt|다시 시작하다, 재시작하다; 재부팅하다|Try restarting your phone if the app stops working.|앱이 작동하지 않으면 휴대전화를 재시작해 보세요.|초등|verb
-reset|ˌriːˈset|초기화하다, 재설정하다|I had to reset my forgotten password.|잊어버린 비밀번호를 재설정해야 했어요.|중등|verb
+reset|ˌriːˈset|재설정하다, 초기 상태로 되돌리다; 재설정 (명사)|I had to reset my password because I'd forgotten it.|비밀번호를 잊어서 재설정해야 했어요.|중등|verb
 install|ɪnˈstɔːl|설치하다 (프로그램·기기 등)|Please install the update before using the app.|앱을 사용하기 전에 업데이트를 설치해 주세요.|초등|verb
-uninstall|ˌʌnɪnˈstɔːl|삭제하다 (설치된 프로그램을)|I decided to uninstall an app I never use.|사용하지 않는 앱을 삭제하기로 했어요.|중등|verb
+uninstall|ˌʌnɪnˈstɔːl|설치된 프로그램이나 앱을 제거하다|I decided to uninstall an app I never use.|전혀 사용하지 않는 앱을 제거하기로 했어요.|중등|verb
 screen recording|skriːn rɪˈkɔːrdɪŋ|화면 녹화|I made a screen recording to show the bug.|오류를 보여 주려고 화면 녹화를 했어요.|중등|noun
 double tap|ˌdʌbəl ˈtæp|두 번 연속 터치하기 (명사)|A double tap zooms in on the photo.|사진을 두 번 연속 터치하면 확대돼요.|초등|noun
 long press|lɔːŋ pres|길게 누르기 (명사)|Use a long press to open more options.|더 많은 옵션을 열려면 길게 누르세요.|초등|noun
@@ -177,6 +177,71 @@ if(seen.has(word.toLowerCase()))throw Error("Duplicate word "+word);
 if(!["초등","중등","고등"].includes(level)||!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Invalid classification "+word);
 seen.add(word.toLowerCase());
 additions.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:[...(audit19Senses[word] || []), ...(audit20Senses[word] || [])]});
+});
+const audit43Senses = {
+  "verification code": [
+    {
+      "meaning": "인증 코드를 입력하다",
+      "example": "Enter the six-digit verification code.",
+      "exampleKo": "여섯 자리 인증 코드를 입력하세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "alert": [
+    {
+      "meaning": "경계하는, 정신이 또렷한 (형용사)",
+      "example": "Stay alert while driving at night.",
+      "exampleKo": "야간 운전 중에는 주의를 기울이세요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "~에게 경고하다 (동사)",
+      "example": "The system alerted us to a problem.",
+      "exampleKo": "시스템이 우리에게 문제가 생겼다고 경고했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "privacy": [
+    {
+      "meaning": "사생활을 존중하다",
+      "example": "Please respect other people's privacy.",
+      "exampleKo": "다른 사람의 사생활을 존중해 주세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "backup": [
+    {
+      "meaning": "예비 지원, 대체 인력",
+      "example": "We need a backup in case someone is absent.",
+      "exampleKo": "누군가 결근할 경우에 대비해 대체 인력이 필요해요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "백업하다 (back up, 동사로는 띄어 씀)",
+      "example": "Remember to back up your files.",
+      "exampleKo": "파일을 백업하는 것을 잊지 마세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "reset": [
+    {
+      "meaning": "초기화하다",
+      "example": "Resetting the device will erase its settings.",
+      "exampleKo": "기기를 초기화하면 설정이 지워져요.",
+      "exampleReviewed": true
+    }
+  ],
+  "uninstall": [
+    {
+      "meaning": "프로그램을 제거하다",
+      "example": "Uninstall the old version before installing the new one.",
+      "exampleKo": "새 버전을 설치하기 전에 이전 버전을 제거하세요.",
+      "exampleReviewed": true
+    }
+  ]
+};
+additions.forEach(entry => {
+  if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit43Senses, entry.word)) entry.otherSenses.push(...audit43Senses[entry.word]);
 });
 words.push(...additions);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:7,count:additions.length});
