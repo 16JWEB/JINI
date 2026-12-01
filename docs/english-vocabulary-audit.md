@@ -72,3 +72,11 @@
 - 실용 다의어 12개 추가 및 개별 예문·번역 작성. butcher의 사람 의미, pitcher의 용기·투수 의미, 생활용품 뜻과 자연스러운 해석 개선. 기본 품사 및 IPA 유지.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 401~450 (comb부터).
+
+## 9/65 — 초등 401~450 — 2026-12-01
+
+- 검토: comb, hairbrush, soap, sponge, towel, bathtub, shower, faucet, sink, toilet, laundry, be, have, do, go, come, see, look, like, love, want, eat, drink, make, play, read, write, run, walk, talk, say, listen, hear, help, open, close, give, take, get, know, think, learn, study, work, sleep, sit, stand, buy, find, live.
+- 수정: comb, hairbrush, shower, sink, toilet, laundry, be, have, do, go, come, see, look, like, love, want, drink, make, play, read, walk, talk, listen, hear, help, close, give, take, get, think, learn, study, work, sleep, sit, stand, buy, find, live (39개).
+- 실용 다의어·구문 30개 추가. sleep의 표제어 누락 예문 교체, read 현재형/과거형 발음 구별, close/live의 품사별 발음을 뜻풀이에 명시, look/see 및 listen/hear 뜻 보완. 기본 표제어 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 451~500 (call부터).

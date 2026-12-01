@@ -240,16 +240,16 @@ straw|strɔː|빨대, 짚
 toothbrush|ˈtuːθˌbrʌʃ|칫솔
 toothpaste|ˈtuːθˌpeɪst|치약
 comb|koʊm|빗
-hairbrush|ˈherˌbrʌʃ|머리빗
+hairbrush|ˈherˌbrʌʃ|머리 빗는 솔, 헤어브러시
 soap|soʊp|비누
 sponge|spʌndʒ|스펀지
 towel|ˈtaʊəl|수건
 bathtub|ˈbæθˌtʌb|욕조
-shower|ˈʃaʊər|샤워기
+shower|ˈʃaʊər|샤워, 샤워기
 faucet|ˈfɔːsət|수도꼭지
-sink|sɪŋk|싱크대
-toilet|ˈtɔɪlət|변기
-laundry|ˈlɔːndri|세탁물`,
+sink|sɪŋk|싱크대, 세면대
+toilet|ˈtɔɪlət|변기, 화장실 (주로 영국식)
+laundry|ˈlɔːndri|빨래, 세탁물; 세탁`,
   verb: `lend|lend|빌려주다
 unpack|ʌnˈpæk|짐을 풀다
 unfold|ʌnˈfoʊld|펴다

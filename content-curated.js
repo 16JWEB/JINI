@@ -2538,13 +2538,13 @@
     "EN",
     "comb",
     "Do you have a comb I can borrow?",
-    "제가 잠깐 빌릴 수 있는 빗이 있나요?"
+    "빗 좀 빌릴 수 있을까요?"
   ],
   [
     "EN",
     "hairbrush",
-    "She cleaned the hairbrush after brushing her hair.",
-    "그녀는 머리를 빗은 뒤 머리빗을 깨끗이 닦았어요."
+    "She removed the loose hair from her hairbrush.",
+    "헤어브러시에 붙어 있는 머리카락을 떼어 냈어요."
   ],
   [
     "EN",
@@ -2573,8 +2573,8 @@
   [
     "EN",
     "shower",
-    "The shower isn't working, so I called the hotel desk.",
-    "샤워기가 작동하지 않아서 호텔 프런트에 연락했어요."
+    "The shower isn't working, so I called the front desk.",
+    "샤워기가 고장 나서 호텔 프런트에 연락했어요."
   ],
   [
     "EN",
@@ -2586,13 +2586,13 @@
     "EN",
     "sink",
     "There are a few dirty dishes in the sink.",
-    "싱크대에 더러운 그릇이 몇 개 있어요."
+    "싱크대에 설거지할 그릇이 몇 개 있어요."
   ],
   [
     "EN",
     "toilet",
     "The toilet won't flush, so I called a plumber.",
-    "변기의 물이 내려가지 않아서 배관 수리공을 불렀어요."
+    "변기 물이 내려가지 않아서 배관 수리 기사님을 불렀어요."
   ],
   [
     "EN",

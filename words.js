@@ -167,36 +167,36 @@ kitchen|ˈkɪtʃən|부엌
 bathroom|ˈbæθruːm|욕실, 화장실
 `,
       verb: `
-be|biː|이다, 있다
-have|hæv|가지다
-do|duː|하다
+be|biː|이다, 있다; ~한 상태이다
+have|hæv|가지다, 가지고 있다; 먹다, 경험하다
+do|duː|하다, 수행하다
 go|ɡoʊ|가다
 come|kʌm|오다
-see|siː|보다
-look|lʊk|보다
+see|siː|보다, 보이다; 만나다, 이해하다
+look|lʊk|보다, 바라보다; ~해 보이다
 like|laɪk|좋아하다
-love|lʌv|사랑하다
-want|wɑːnt|원하다
+love|lʌv|사랑하다, 아주 좋아하다
+want|wɑːnt|원하다, ~하고 싶다
 eat|iːt|먹다
 drink|drɪŋk|마시다
 make|meɪk|만들다
-play|pleɪ|놀다, 경기하다
-read|riːd|읽다
+play|pleɪ|놀다, 경기하다; 연주하다
+read|riːd|읽다 (과거형·과거분사 read /red/)
 write|raɪt|쓰다
 run|rʌn|달리다
 walk|wɔːk|걷다
-talk|tɔːk|말하다
+talk|tɔːk|이야기하다, 대화하다
 say|seɪ|말하다
-listen|ˈlɪsən|듣다
-hear|hɪr|듣다
+listen|ˈlɪsən|귀 기울여 듣다 (listen to)
+hear|hɪr|소리가 들리다, 듣다
 help|help|돕다
 open|ˈoʊpən|열다
 close|kloʊz|닫다
 give|ɡɪv|주다
-take|teɪk|가져가다
-get|ɡet|얻다
+take|teɪk|가져가다, 데려가다; 타다, (시간이) 걸리다
+get|ɡet|얻다, 받다; 도착하다, ~해지다
 know|noʊ|알다
-think|θɪŋk|생각하다
+think|θɪŋk|생각하다, ~라고 생각하다
 learn|lɝːn|배우다
 study|ˈstʌdi|공부하다
 work|wɝːk|일하다
@@ -204,8 +204,8 @@ sleep|sliːp|자다
 sit|sɪt|앉다
 stand|stænd|서다
 buy|baɪ|사다
-find|faɪnd|찾다
-live|lɪv|살다
+find|faɪnd|찾다, 발견하다
+live|lɪv|살다, 거주하다
 call|kɔːl|부르다, 전화하다
 cook|kʊk|요리하다
 wash|wɑːʃ|씻다
@@ -1272,6 +1272,36 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "We watched the game live on TV.": "TV로 경기를 생중계로 봤어요.",
+    "I found the book easy to read.": "그 책이 읽기 쉽다는 것을 알게 됐어요.",
+    "I have a lot of work to finish today.": "오늘 끝내야 할 일이 많아요.",
+    "The study looked at people's sleep habits.": "그 연구는 사람들의 수면 습관을 조사했어요.",
+    "I learned about the change yesterday.": "어제 그 변경 사항을 알게 됐어요.",
+    "I think we should leave now.": "이제 출발하는 게 좋을 것 같아요.",
+    "It's getting dark outside.": "밖이 점점 어두워지고 있어요.",
+    "What time did you get to the hotel?": "몇 시에 호텔에 도착했어요?",
+    "Could you take a picture of us?": "우리 사진 좀 찍어 주실래요?",
+    "It takes ten minutes to walk there.": "거기까지 걸어가는 데 10분 걸려요.",
+    "I take the bus to work every morning.": "매일 아침 버스를 타고 출근해요.",
+    "Let's go for a walk after dinner.": "저녁 먹고 산책하러 가요.",
+    "Can you play that song again?": "그 노래를 다시 틀어 주실래요?",
+    "This song makes me happy.": "이 노래를 들으면 기분이 좋아져요.",
+    "Would you like a cold drink?": "차가운 음료 한 잔 드릴까요?",
+    "You look tired today.": "오늘 피곤해 보여요.",
+    "I see what you mean.": "무슨 말인지 알겠어요.",
+    "I'm going to see a doctor tomorrow.": "내일 병원에 가서 진료를 받을 거예요.",
+    "Where do you come from?": "어디 출신이세요?",
+    "The milk went bad overnight.": "하룻밤 사이에 우유가 상했어요.",
+    "Do you speak English?": "영어를 하시나요?",
+    "I have to leave by seven.": "일곱 시까지는 출발해야 해요.",
+    "We had a great time at the festival.": "축제에서 즐거운 시간을 보냈어요.",
+    "Let's have lunch together tomorrow.": "내일 함께 점심을 먹어요.",
+    "My keys are on the kitchen counter.": "제 열쇠는 주방 조리대 위에 있어요.",
+    "I need to do the laundry this weekend.": "이번 주말에 빨래를 해야 해요.",
+    "The stone sank to the bottom of the pond.": "돌이 연못 바닥으로 가라앉았어요.",
+    "A sudden shower interrupted our picnic.": "갑자기 소나기가 내려서 소풍을 중단했어요.",
+    "I take a shower after my workout.": "운동 후에 샤워를 해요.",
+    "Comb your hair before the photo.": "사진을 찍기 전에 머리를 빗으세요.",
     "The farmer spread straw on the ground.": "농부가 바닥에 짚을 깔았어요.",
     "The pitcher threw a fastball.": "투수가 빠른 공을 던졌어요.",
     "Whisk the eggs and milk together.": "달걀과 우유를 함께 거품기로 섞어 주세요.",
@@ -1525,43 +1555,43 @@ park|We walked through the park and watched the ducks near the pond.|공원을 �
 city|The city added a new bus route to connect the library and the hospital.|시는 도서관과 병원을 잇는 새 버스 노선을 만들었습니다.
 garden|Grandma grows herbs in the garden and uses them in her cooking.|할머니는 정원에서 허브를 길러 요리에 사용하십니다.
 street|Look both ways before you cross the street, even at the crosswalk.|횡단보도에서도 길을 건너기 전에 양쪽을 살펴보세요.
-be|The room was quiet, but the children were excited about the science show.|방은 조용했지만 아이들은 과학 공연을 기대하며 신이 나 있었습니다.
-have|We have enough chairs for everyone who is coming to dinner.|저녁 식사에 오는 모든 사람이 앉을 의자가 충분히 있습니다.
+be|I want to be a teacher someday.|언젠가 선생님이 되고 싶어요.
+have|We have enough chairs for everyone.|모두가 앉을 의자가 충분히 있어요.
 do|I do my science homework at the kitchen table after dinner.|저는 저녁 식사 후 식탁에서 과학 숙제를 합니다.
-go|Let's go to the library before it closes at six.|도서관이 여섯 시에 문을 닫기 전에 같이 갑시다.
-come|Come inside and warm up; the wind is getting colder.|안으로 들어와 몸을 녹이세요. 바람이 점점 차가워지고 있어요.
+go|Let's go to the library before it closes at six.|도서관이 여섯 시에 문을 닫기 전에 같이 가요.
+come|Come inside and warm up. It's getting cold out here.|안으로 들어와서 몸을 녹이세요. 밖이 점점 추워지고 있어요.
 see|From the top of the hill, we could see the river winding through town.|언덕 꼭대기에서 강이 마을 사이로 굽이쳐 흐르는 모습이 보였습니다.
-look|Look at the label before you add the medicine to the water.|약을 물에 넣기 전에 라벨을 확인하세요.
-like|I like making paper airplanes and testing which one flies farthest.|저는 종이비행기를 만들어 어느 것이 가장 멀리 나는지 시험하는 것을 좋아합니다.
+look|Look at the map before we leave.|출발하기 전에 지도를 보세요.
+like|I like making paper airplanes and seeing how far they fly.|저는 종이비행기를 만들어 얼마나 멀리 나는지 보는 것을 좋아해요.
 love|They love visiting their grandparents and hearing stories from the past.|그들은 조부모님을 찾아뵙고 옛날이야기를 듣는 것을 무척 좋아합니다.
 want|I want to learn how to bake bread for the weekend picnic.|주말 소풍을 위해 빵 굽는 법을 배우고 싶습니다.
 eat|We eat dinner together whenever everyone's schedule allows.|모두의 일정이 맞을 때마다 함께 저녁을 먹습니다.
-drink|Drink some water before the race begins, not just after it ends.|경주가 끝난 뒤뿐 아니라 시작하기 전에 물을 마시세요.
+drink|Drink some water before the race begins, not just after it ends.|경주가 끝난 뒤에만 물을 마시지 말고 시작 전에도 마시세요.
 make|We used cardboard and tape to make a model of the solar system.|우리는 판지와 테이프를 사용해 태양계 모형을 만들었습니다.
 play|The children played outside until the streetlights came on.|아이들은 가로등이 켜질 때까지 밖에서 놀았습니다.
-read|I read the recipe twice so I would not miss an important step.|중요한 순서를 놓치지 않으려고 조리법을 두 번 읽었습니다.
+read|I read a few pages every night before bed.|저는 매일 밤 자기 전에 책을 몇 쪽씩 읽어요.
 write|Please write your answer in a complete sentence, not just one word.|한 단어만 쓰지 말고 완전한 문장으로 답을 쓰세요.
 run|We run around the track twice to warm up before practice.|우리는 연습 전에 몸을 풀려고 트랙을 두 바퀴 뜁니다.
-walk|We walked home together because the weather was clear and mild.|날씨가 맑고 온화해서 함께 걸어서 집에 갔습니다.
+walk|We walked home together because the weather was nice.|날씨가 좋아서 함께 걸어서 집에 갔어요.
 talk|The two friends talked about their plans while they waited for the bus.|두 친구는 버스를 기다리며 앞으로의 계획에 관해 이야기했습니다.
 say|Please say the new word slowly so everyone can hear it clearly.|모두 잘 들을 수 있도록 새 단어를 천천히 말해 주세요.
 listen|Listen to the instructions first, then open the envelope on your desk.|먼저 안내를 들은 다음 책상 위 봉투를 여세요.
-hear|I could hear the school band practicing from the playground.|운동장에서 학교 악단이 연습하는 소리가 들렸습니다.
-help|Could you help me carry these books to the classroom?|이 책들을 교실까지 옮기는 것을 도와줄 수 있나요?
+hear|From the playground, I could hear the school band practicing.|운동장에서 학교 밴드가 연습하는 소리를 들을 수 있었어요.
+help|Could you help me carry these books to the classroom?|이 책들을 교실까지 옮기는 것 좀 도와주실래요?
 open|Open the window a little if the room feels too warm.|방이 너무 더우면 창문을 조금 여세요.
-close|Close the gate behind you so the dog stays in the yard.|개가 마당에 있도록 뒤에서 대문을 닫아 주세요.
-give|Please give your permission slip to the teacher by Friday.|금요일까지 동의서를 선생님께 제출하세요.
-take|Take an umbrella in case the weather changes this afternoon.|오늘 오후 날씨가 바뀔 수 있으니 우산을 가져가세요.
-get|We got to the station early and bought snacks for the ride.|역에 일찍 도착해 기차에서 먹을 간식을 샀습니다.
+close|Close the gate behind you so the dog doesn't get out.|개가 밖으로 나가지 못하도록 지나간 뒤 대문을 닫아 주세요.
+give|Could you give me a few more minutes?|몇 분만 더 주실 수 있을까요?
+take|Take an umbrella in case it rains this afternoon.|오늘 오후에 비가 올 수도 있으니 우산을 가져가세요.
+get|I got a message from my friend this morning.|오늘 아침 친구에게서 메시지를 받았어요.
 know|I know the answer because we studied this example yesterday.|어제 이 예문을 공부해서 정답을 알고 있습니다.
 think|Think carefully before you choose which topic to research.|조사할 주제를 고르기 전에 신중하게 생각하세요.
-learn|We learned how bees help flowers grow during our garden lesson.|텃밭 수업에서 벌이 꽃의 성장을 돕는 방법을 배웠습니다.
+learn|We learned how bees help plants make seeds.|벌이 식물의 씨앗 형성을 어떻게 돕는지 배웠어요.
 study|Nora studies in short sessions and takes a quick break between them.|노라는 짧게 나누어 공부하고 중간마다 잠깐씩 쉽니다.
 work|My parents work at different hospitals, but they ride the bus together.|부모님은 서로 다른 병원에서 일하시지만 버스는 함께 타십니다.
-sleep|The baby fell asleep as soon as the car started moving.|차가 움직이기 시작하자 아기는 곧 잠들었습니다.
-sit|We sat near the window so we could watch the rain.|비를 볼 수 있도록 창가 근처에 앉았습니다.
-stand|Please stand behind the yellow line while the train arrives.|기차가 들어오는 동안 노란 선 뒤에 서 주세요.
-buy|We bought fresh peaches at the farmers' market on Saturday.|토요일에 농산물 시장에서 신선한 복숭아를 샀습니다.
+sleep|I usually sleep for seven hours a night.|저는 보통 하루에 일곱 시간씩 자요.
+sit|We sat by the window so we could watch the rain.|비가 내리는 모습을 보려고 창가에 앉았어요.
+stand|Please stand behind the yellow line as the train arrives.|기차가 들어올 때 노란 선 뒤에 서 주세요.
+buy|We bought fresh peaches at the farmers' market on Saturday.|토요일에 농산물 직거래 장터에서 신선한 복숭아를 샀어요.
 find|I found my missing key under the notebook on my desk.|책상 위 공책 아래에서 잃어버린 열쇠를 찾았습니다.
 live|My cousins live near the coast, so they can walk to the beach.|사촌들은 해안 근처에 살아서 해변까지 걸어갈 수 있습니다.
 call|Call me when you reach the library, and I will meet you outside.|도서관에 도착하면 전화하세요. 밖에서 만날게요.
@@ -1959,6 +1989,27 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    live: [{"meaning":"생방송의, 생방송으로 (형용사·부사, 발음 /laɪv/)","example":"We watched the game live on TV."}],
+    find: [{"meaning":"~라는 것을 알게 되다","example":"I found the book easy to read."}],
+    study: [{"meaning":"연구 (명사)","example":"The study looked at people's sleep habits."}],
+    learn: [{"meaning":"알게 되다","example":"I learned about the change yesterday."}],
+    think: [{"meaning":"~라고 생각하다","example":"I think we should leave now."}],
+    get: [{"meaning":"도착하다 (get to)","example":"What time did you get to the hotel?"},{"meaning":"~해지다","example":"It's getting dark outside."}],
+    take: [{"meaning":"교통수단을 타다","example":"I take the bus to work every morning."},{"meaning":"시간이 걸리다","example":"It takes ten minutes to walk there."},{"meaning":"사진을 찍다 (take a picture)","example":"Could you take a picture of us?"}],
+    walk: [{"meaning":"산책 (명사)","example":"Let's go for a walk after dinner."}],
+    make: [{"meaning":"~하게 만들다 (make + 목적어 + 형용사)","example":"This song makes me happy."}],
+    drink: [{"meaning":"음료 (명사)","example":"Would you like a cold drink?"}],
+    look: [{"meaning":"~해 보이다","example":"You look tired today."}],
+    see: [{"meaning":"만나다","example":"I'm going to see a doctor tomorrow."},{"meaning":"이해하다","example":"I see what you mean."}],
+    come: [{"meaning":"~에서 오다, 출신이다 (come from)","example":"Where do you come from?"}],
+    go: [{"meaning":"~해지다, 변하다","example":"The milk went bad overnight."}],
+    do: [{"meaning":"의문문·부정문을 만드는 조동사","example":"Do you speak English?"}],
+    have: [{"meaning":"먹다, 마시다","example":"Let's have lunch together tomorrow."},{"meaning":"겪다, 경험하다","example":"We had a great time at the festival."},{"meaning":"~해야 하다 (have to)","example":"I have to leave by seven."}],
+    be: [{"meaning":"~에 있다 (위치)","example":"My keys are on the kitchen counter."}],
+    laundry: [{"meaning":"빨래하기, 세탁","example":"I need to do the laundry this weekend."}],
+    sink: [{"meaning":"가라앉다 (동사)","example":"The stone sank to the bottom of the pond."}],
+    shower: [{"meaning":"샤워 (씻는 행위)","example":"I take a shower after my workout."},{"meaning":"소나기","example":"A sudden shower interrupted our picnic."}],
+    comb: [{"meaning":"빗다 (동사)","example":"Comb your hair before the photo."}],
     straw: [{"meaning":"짚","example":"The farmer spread straw on the ground."}],
     pitcher: [{"meaning":"투수 (야구)","example":"The pitcher threw a fastball."}],
     whisk: [{"meaning":"거품기로 휘젓다 (동사)","example":"Whisk the eggs and milk together."}],
@@ -2035,7 +2086,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     ball: [{ meaning: "무도회", example: "They danced together at the school ball." }],
     call: [{ meaning: "전화하다, 부르다", example: "I'll call you after the meeting." }],
     change: [{ meaning: "잔돈, 거스름돈", example: "Keep the change, please." }],
-    close: [{ meaning: "가까운 (형용사)", example: "The station is close to my house." }],
+    close: [{ meaning: "가까운 (형용사, 발음 /kloʊs/)", example: "The station is close to my house." }],
     cool: [{ meaning: "멋진, 근사한", example: "Your new jacket looks cool." }],
     country: [{ meaning: "시골, 전원", example: "They moved to the country last year." }],
     date: [{ meaning: "데이트하다 (동사)", example: "They have been dating for a year." }],
@@ -2071,7 +2122,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     patient: [{ meaning: "환자 (명사)", example: "The doctor spoke kindly to each patient." }],
     park: [{ meaning: "주차하다 (동사)", example: "You can park your car behind the building." }],
     part: [{ meaning: "참여하다 (동사)", example: "Everyone can take part in the school play." }],
-    play: [{ meaning: "악기를 연주하다", example: "She plays the piano after dinner." }, { meaning: "연극", example: "Our class is putting on a play next week." }],
+    play: [{ meaning: "악기를 연주하다", example: "She plays the piano after dinner." }, { meaning: "연극", example: "Our class is putting on a play next week." }, {"meaning":"재생하다","example":"Can you play that song again?"}],
     plant: [{ meaning: "공장, 시설", example: "The new plant makes electric cars." }, { meaning: "심다 (동사)", example: "We planted flowers along the path." }],
     point: [{ meaning: "요점, 핵심", example: "He made an important point during the discussion." }],
     present: [{ meaning: "선물 (명사)", example: "I wrapped a present for my sister." }, { meaning: "제시하다, 발표하다 (동사)", example: "He will present his idea to the class." }, { meaning: "현재의", example: "Please describe the present situation." }],
@@ -2096,7 +2147,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     watch: [{ meaning: "보다, 지켜보다 (동사)", example: "We watched the birds from the window." }],
     wave: [{ meaning: "손을 흔들다 (동사)", example: "She waved goodbye from the train." }],
     well: [{ meaning: "우물 (명사)", example: "The villagers get water from a deep well." }],
-    work: [{ meaning: "작동하다, 기능하다", example: "The lights work perfectly after the repair." }],
+    work: [{ meaning: "작동하다, 기능하다", example: "The lights work perfectly after the repair." }, {"meaning":"일, 업무 (명사)","example":"I have a lot of work to finish today."}],
     word: [{ meaning: "약속", example: "You have my word that I will help." }],
     number: [{ meaning: "번호를 매기다 (동사)", example: "Please number each page of your report." }],
     answer: [{ meaning: "대답하다 (동사)", example: "She answered every question clearly." }],
