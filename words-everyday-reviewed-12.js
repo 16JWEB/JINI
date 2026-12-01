@@ -6,48 +6,48 @@
 중등|noun|concern|kənˈsɝːn|걱정, 우려|My main concern is the cost of moving.|제가 가장 걱정하는 건 이사 비용이에요.
 중등|noun|distraction|dɪˈstrækʃən|집중을 방해하는 것|I turned off notifications to avoid distractions while studying.|공부하는 동안 집중을 방해받지 않으려고 알림을 껐어요.
 중등|noun|encouragement|ɪnˈkɝːɪdʒmənt|격려|A little encouragement helped me speak up in English class.|작은 격려 덕분에 영어 수업에서 용기 내어 말할 수 있었어요.
-초등|noun|expression|ɪkˈspreʃən|표현|I learned a useful English expression today.|오늘 유용한 영어 표현 하나를 배웠어요.
+초등|noun|expression|ɪkˈspreʃən|표현, 말이나 구절; 표정|I learned a useful English expression today.|오늘 유용한 영어 표현 하나를 배웠어요.
 중등|noun|guidance|ˈɡaɪdəns|안내, 지도|I asked a coworker for guidance on the new system.|새 시스템에 대해 동료에게 사용 안내를 부탁했어요.
-초등|noun|improvement|ɪmˈpruːvmənt|개선, 향상|I noticed a big improvement in my pronunciation.|제 발음이 크게 향상된 걸 느꼈어요.
-초등|noun|laughter|ˈlæftər|웃음소리, 웃음|The room was full of laughter during dinner.|저녁 식사 내내 방 안에 웃음소리가 가득했어요.
+초등|noun|improvement|ɪmˈpruːvmənt|개선, 향상; 개선된 점|I noticed a big improvement in my pronunciation.|제 발음이 크게 좋아졌다는 걸 느꼈어요.
+초등|noun|laughter|ˈlæftər|웃음, 웃음소리|The room was full of laughter during dinner.|저녁 식사 내내 방 안에 웃음소리가 가득했어요.
 중등|noun|lifestyle|ˈlaɪfstaɪl|생활 방식|Working from home changed my lifestyle.|재택근무를 하면서 제 생활 방식이 달라졌어요.
-초등|noun|loss|lɔːs|손실, 상실|I reported the loss of my wallet at the station.|역에서 지갑을 잃어버린 사실을 신고했어요.
+초등|noun|loss|lɔːs|분실, 상실, 손실|The company suffered a huge financial loss last year.|그 회사는 지난해 큰 금전적 손실을 입었어요.
 중등|noun|manner|ˈmænər|방식, 태도|He explained the problem in a calm manner.|그는 차분한 태도로 문제를 설명했어요.
 중등|noun|motivation|ˌmoʊtɪˈveɪʃən|동기, 의욕|Seeing my progress gives me motivation to keep studying.|실력이 느는 걸 보면 계속 공부할 의욕이 생겨요.
-초등|noun|option|ˈɑːpʃən|선택지, 선택 사항|The cheaper option includes breakfast too.|더 저렴한 선택지에도 아침 식사가 포함돼 있어요.
+초등|noun|option|ˈɑːpʃən|선택지, 선택할 수 있는 방법|The cheaper option includes breakfast too.|더 저렴한 옵션에도 아침 식사가 포함돼 있어요.
 중등|noun|outcome|ˈaʊtkʌm|결과|We were happy with the outcome of the project.|우리는 프로젝트 결과에 만족했어요.
 중등|noun|personality|ˌpɝːsəˈnæləti|성격|My brother has a friendly personality.|제 남동생은 성격이 친근해요.
 중등|noun|preference|ˈprefərəns|선호, 취향|Do you have a preference for window or aisle seats?|창가 좌석과 통로 좌석 중 선호하는 쪽이 있나요?
 중등|noun|recommendation|ˌrekəmenˈdeɪʃən|추천|I chose the restaurant based on a friend's recommendation.|친구의 추천을 받아 그 식당을 골랐어요.
-초등|noun|relief|rɪˈliːf|안도감|I felt a sense of relief when I found my phone.|휴대전화를 찾았을 때 안도감이 들었어요.
+초등|noun|relief|rɪˈliːf|안도감; 고통·증상의 완화|I felt a sense of relief when I found my phone.|휴대전화를 찾고 나서 마음이 놓였어요.
 중등|noun|risk|rɪsk|위험, 위험 가능성|There's a risk of missing the train if we leave late.|늦게 출발하면 기차를 놓칠 위험이 있어요.
 중등|noun|satisfaction|ˌsætɪsˈfækʃən|만족감|Finishing a difficult task gives me a sense of satisfaction.|어려운 일을 끝내면 뿌듯한 만족감이 들어요.
-초등|noun|suggestion|səɡˈdʒestʃən|제안|Thanks for your suggestion about the weekend trip.|주말 여행에 관한 제안 고마워요.
+초등|noun|suggestion|səɡˈdʒestʃən|제안, 권유|Thanks for your suggestion about the weekend trip.|주말 여행에 대해 좋은 의견을 줘서 고마워요.
 중등|noun|tension|ˈtenʃən|긴장감|There was some tension before the interview began.|면접이 시작되기 전에 긴장감이 조금 있었어요.
 중등|noun|understanding|ˌʌndərˈstændɪŋ|이해|Listening to podcasts has improved my understanding of spoken English.|팟캐스트를 들으면서 영어 듣기 이해력이 좋아졌어요.
-초등|noun|worry|ˈwɝːi|걱정|My biggest worry is forgetting something important.|제가 가장 걱정하는 건 중요한 걸 깜빡하는 거예요.
-초등|verb|bother|ˈbɑːðər|방해하다, 귀찮게 하다|Sorry to bother you, but could I ask a quick question?|방해해서 죄송한데 질문 하나만 해도 될까요?
+초등|noun|worry|ˈwɝːi|걱정, 걱정거리 (명사); 걱정하다 (동사)|My biggest worry is forgetting something important.|제가 가장 걱정하는 건 중요한 걸 깜빡하는 거예요.
+초등|verb|bother|ˈbɑːðər|귀찮게 하다, 방해하다; 일부러 수고하다|Sorry to bother you, but could I ask a quick question?|귀찮게 해서 죄송한데 질문 하나만 해도 될까요?
 중등|verb|cope|koʊp|어려운 상황에 대처하다|I go for a walk to cope with stress.|저는 스트레스에 대처하려고 산책을 해요.
-초등|verb|deal|diːl|다루다, 처리하다|I usually deal with emails after breakfast.|저는 보통 아침을 먹고 나서 이메일을 처리해요.
+초등|verb|deal|diːl|(deal with) 다루다, 처리하다; 거래하다 (동사); 거래, 좋은 조건의 상품 (명사)|I usually deal with emails after breakfast.|저는 보통 아침을 먹고 나서 이메일을 처리해요.
 중등|verb|impress|ɪmˈpres|좋은 인상을 주다, 감동시키다|Her clear presentation impressed everyone in the room.|그녀의 명확한 발표는 참석자 모두에게 좋은 인상을 줬어요.
-초등|verb|mind|maɪnd|꺼리다, 싫어하다|Would you mind opening the window?|창문 좀 열어 주시겠어요?
+초등|verb|mind|maɪnd|꺼리다, 신경 쓰다 (동사); 마음, 정신 (명사)|Would you mind opening the window?|창문 좀 열어 주시겠어요?
 중등|verb|pretend|prɪˈtend|~인 척하다|He pretended not to hear his alarm.|그는 알람 소리를 못 들은 척했어요.
 중등|verb|reassure|ˌriːəˈʃʊr|안심시키다|The staff reassured us that our reservation was confirmed.|직원이 예약이 확정됐다고 말해 우리를 안심시켰어요.
 고등|verb|suspect|səˈspekt|의심하다, 짐작하다|I suspect the battery is causing the problem.|배터리가 문제의 원인인 것 같아요.
-초등|verb|sip|sɪp|조금씩 마시다|I like to sip warm tea while reading.|책을 읽으면서 따뜻한 차를 조금씩 마시는 걸 좋아해요.
-초등|verb|shave|ʃeɪv|면도하다|I usually shave before going to work.|저는 보통 출근하기 전에 면도해요.
-초등|verb|grab|ɡræb|재빨리 집다, 간단히 먹다|Let's grab a sandwich before the movie starts.|영화 시작하기 전에 샌드위치 하나 먹어요.
+초등|verb|sip|sɪp|홀짝홀짝 마시다 (동사); 한 모금 (명사)|I like to sip warm tea while reading.|책을 읽으면서 따뜻한 차를 조금씩 마시는 걸 좋아해요.
+초등|verb|shave|ʃeɪv|면도하다, 털을 밀다 (동사)|I usually shave before going to work.|저는 보통 출근하기 전에 면도해요.
+초등|verb|grab|ɡræb|재빨리 잡다, 집다; 간단히 먹거나 마시다 (구어)|Let's grab a sandwich before the movie starts.|영화 시작하기 전에 샌드위치로 간단히 요기해요.
 중등|verb|swap|swɑːp|서로 바꾸다|Can we swap seats so I can sit next to my friend?|친구 옆에 앉을 수 있게 자리 좀 바꿔도 될까요?
-초등|verb|refresh|rɪˈfreʃ|새로고침하다, 상쾌하게 하다|Refresh the page if the new words don't appear.|새 단어가 보이지 않으면 페이지를 새로고침하세요.
+초등|verb|refresh|rɪˈfreʃ|새로고침하다; 상쾌하게 하다|Refresh the page if the new words don't appear.|새 단어가 보이지 않으면 페이지를 새로고침하세요.
 중등|verb|subscribe|səbˈskraɪb|구독하다|I subscribed to a podcast to practice English.|영어를 연습하려고 팟캐스트를 구독했어요.
 중등|verb|submit|səbˈmɪt|제출하다|Please submit your application by Friday.|금요일까지 신청서를 제출해 주세요.
-초등|adjective|affordable|əˈfɔːrdəbəl|가격이 부담스럽지 않은|We found an affordable hotel near the station.|역 근처에서 가격이 부담스럽지 않은 호텔을 찾았어요.
-초등|adjective|annoyed|əˈnɔɪd|짜증 난|I was annoyed because the bus was late again.|버스가 또 늦어서 짜증이 났어요.
-초등|adjective|exhausted|ɪɡˈzɔːstɪd|완전히 지친|I was exhausted after walking all day.|하루 종일 걸어서 완전히 지쳤어요.
+초등|adjective|affordable|əˈfɔːrdəbəl|가격이 부담스럽지 않은, 감당할 수 있는|We found an affordable hotel near the station.|역 근처에서 가격이 부담스럽지 않은 호텔을 찾았어요.
+초등|adjective|annoyed|əˈnɔɪd|짜증이 난, 성가신 일을 겪어 불쾌한|I was annoyed because the bus was late again.|버스가 또 늦어서 짜증이 났어요.
+초등|adjective|exhausted|ɪɡˈzɔːstɪd|기진맥진한, 몹시 지친|I was exhausted after walking all day.|하루 종일 걸어서 완전히 지쳤어요.
 중등|adjective|impatient|ɪmˈpeɪʃənt|참을성이 없는, 조급한|I get impatient when a website takes too long to load.|웹사이트가 너무 오래 로딩되면 답답하고 조급해져요.
-초등|adjective|interested|ˈɪntrəstɪd|관심이 있는|I'm interested in learning how to cook Korean food.|저는 한국 음식을 만드는 법을 배우는 데 관심이 있어요.
-초등|adjective|satisfied|ˈsætɪsfaɪd|만족한|I'm satisfied with the new refrigerator.|새 냉장고가 마음에 들어요.
-초등|adjective|stressed|strest|스트레스를 받는|I feel stressed when I have too many things to do.|할 일이 너무 많으면 스트레스를 받아요.
+초등|adjective|interested|ˈɪntrəstɪd|관심이 있는, 흥미를 느끼는|I'm interested in learning how to cook Korean food.|저는 한국 음식을 만드는 법을 배우는 데 관심이 있어요.
+초등|adjective|satisfied|ˈsætɪsfaɪd|만족한, 흡족한|I'm satisfied with the new refrigerator.|새 냉장고가 마음에 들어요.
+초등|adjective|stressed|strest|스트레스를 받는, 긴장한|I feel stressed when I have too many things to do.|할 일이 너무 많으면 스트레스를 받아요.
 중등|adjective|typical|ˈtɪpɪkəl|전형적인, 보통의|This is a typical weekday for me.|이게 제 평범한 평일 일과예요.
 중등|adjective|uncertain|ʌnˈsɝːtən|확신이 없는, 불확실한|I'm still uncertain about which apartment to choose.|어느 아파트를 선택할지 아직 확신이 없어요.
 중등|adjective|unexpected|ˌʌnɪkˈspektɪd|예상치 못한|We had an unexpected delay on the way to the airport.|공항으로 가는 길에 예상치 못한 지연이 생겼어요.
@@ -55,27 +55,27 @@
 중등|adjective|willing|ˈwɪlɪŋ|기꺼이 ~할 마음이 있는|I'm willing to try a different way of studying.|다른 공부 방법도 기꺼이 시도해 볼 생각이에요.
 중등|adjective|worthwhile|ˌwɝːθˈwaɪl|시간과 노력을 들일 만한 가치가 있는|The early morning hike was tiring but worthwhile.|이른 아침 등산은 힘들었지만 그럴 만한 가치가 있었어요.
 중등|adjective|productive|prəˈdʌktɪv|생산적인, 효율적으로 일한|I had a productive morning and finished three tasks.|오전에 집중해서 일 세 가지를 끝냈어요.
-초등|adjective|clumsy|ˈklʌmzi|서투른, 덤벙대는|I'm clumsy when I try to cook in a small kitchen.|좁은 주방에서 요리할 때는 손이 좀 서툴러져요.
-초등|adjective|cozy|ˈkoʊzi|아늑한|The little café near my house is cozy and quiet.|집 근처의 작은 카페는 아늑하고 조용해요.
+초등|adjective|clumsy|ˈklʌmzi|동작이 서투른, 덤벙대는|I'm so clumsy that I keep dropping things.|저는 덤벙대서 자꾸 물건을 떨어뜨려요.
+초등|adjective|cozy|ˈkoʊzi|아늑한, 편안하고 따뜻한|The little café near my house is cozy and quiet.|집 근처의 작은 카페는 아늑하고 조용해요.
 중등|adjective|stubborn|ˈstʌbərn|고집이 센|My dad can be stubborn about changing his routine.|아버지는 일과를 바꾸는 일에 꽤 고집이 세세요.
-초등|adjective|prepared|prɪˈperd|준비된|I felt prepared for the interview after practicing.|연습하고 나니 면접 준비가 된 기분이었어요.
+초등|adjective|prepared|prɪˈperd|준비된, 대비가 된|I felt prepared for the interview after practicing.|연습하고 나니 면접을 볼 준비가 됐다는 느낌이 들었어요.
 중등|adjective|required|rɪˈkwaɪərd|필수인, 요구되는|A passport is required for international travel.|해외여행에는 여권이 필요해요.
 중등|adjective|sensitive|ˈsensətɪv|민감한, 예민한|My skin is sensitive to strong fragrances.|제 피부는 강한 향에 민감해요.
-초등|adverb|actually|ˈæktʃuəli|사실은, 실제로는|I actually enjoy studying at home more than at a café.|사실 저는 카페보다 집에서 공부하는 걸 더 좋아해요.
-초등|adverb|basically|ˈbeɪsɪkli|기본적으로, 쉽게 말하면|Basically, the app helps you review words every day.|쉽게 말하면 그 앱은 매일 단어를 복습하도록 도와줘요.
-초등|adverb|carefully|ˈkerfəli|조심스럽게, 주의 깊게|Please read the instructions carefully before starting.|시작하기 전에 안내문을 주의 깊게 읽어 주세요.
-초등|adverb|clearly|ˈklɪrli|분명하게, 명확히|Could you speak more clearly so I can understand?|제가 이해할 수 있게 좀 더 분명하게 말씀해 주시겠어요?
-초등|adverb|completely|kəmˈpliːtli|완전히|I completely forgot about the appointment.|그 약속을 완전히 잊고 있었어요.
+초등|adverb|actually|ˈæktʃuəli|사실은, 실제로; (앞말을 정정할 때) 실은|I actually enjoy studying at home more than at a café.|사실 저는 카페보다 집에서 공부하는 걸 더 좋아해요.
+초등|adverb|basically|ˈbeɪsɪkli|기본적으로, 요컨대, 쉽게 말하면|Basically, the app helps you review words every day.|쉽게 말하면 그 앱은 매일 단어를 복습하도록 도와줘요.
+초등|adverb|carefully|ˈkerfəli|주의 깊게, 조심스럽게|Please read the instructions carefully before starting.|시작하기 전에 안내문을 주의 깊게 읽어 주세요.
+초등|adverb|clearly|ˈklɪrli|분명하게, 알아듣기 쉽게; 명백히|Could you speak more clearly so I can understand?|제가 알아들을 수 있게 좀 더 또렷하게 말씀해 주시겠어요?
+초등|adverb|completely|kəmˈpliːtli|완전히, 전적으로|I completely forgot about the appointment.|그 약속을 완전히 잊어버렸어요.
 중등|adverb|currently|ˈkɝːəntli|현재|I'm currently working on a new project.|저는 현재 새 프로젝트를 진행하고 있어요.
-초등|adverb|definitely|ˈdefɪnətli|분명히, 확실히|I'll definitely visit that restaurant again.|그 식당에는 분명 다시 갈 거예요.
+초등|adverb|definitely|ˈdefɪnətli|확실히, 틀림없이|I'll definitely visit that restaurant again.|그 식당에는 분명 다시 갈 거예요.
 중등|adverb|eventually|ɪˈventʃuəli|결국, 마침내|I eventually found my keys under the sofa.|결국 소파 아래에서 열쇠를 찾았어요.
-초등|adverb|exactly|ɪɡˈzæktli|정확히, 바로 그거야|That's exactly what I wanted to say.|제가 하고 싶었던 말이 바로 그거예요.
+초등|adverb|exactly|ɪɡˈzæktli|정확히, 꼭; (맞장구) 맞아요, 바로 그거예요|That's exactly what I wanted to say.|제가 하고 싶었던 말이 바로 그거예요.
 중등|adverb|frequently|ˈfriːkwəntli|자주, 빈번하게|I frequently use the subway when I travel.|여행할 때 지하철을 자주 이용해요.
 중등|adverb|generally|ˈdʒenərəli|일반적으로, 대체로|I generally avoid crowded places on weekends.|주말에는 대체로 사람이 붐비는 곳을 피해요.
-초등|adverb|immediately|ɪˈmiːdiətli|즉시|Call me immediately if the schedule changes.|일정이 바뀌면 즉시 전화해 주세요.
+초등|adverb|immediately|ɪˈmiːdiətli|즉시, 바로|Call me immediately if the schedule changes.|일정이 바뀌면 즉시 전화해 주세요.
 초등|adverb|mostly|ˈmoʊstli|주로, 대부분|I mostly watch movies at home these days.|요즘은 주로 집에서 영화를 봐요.
 중등|adverb|naturally|ˈnætʃərəli|자연스럽게|After some practice, the words came out naturally.|조금 연습하고 나니 말이 자연스럽게 나왔어요.
-초등|adverb|nearly|ˈnɪrli|거의|I nearly missed the bus this morning.|오늘 아침에 버스를 거의 놓칠 뻔했어요.
+초등|adverb|nearly|ˈnɪrli|거의, 하마터면 ~할 뻔|I nearly missed the bus this morning.|오늘 아침에 하마터면 버스를 놓칠 뻔했어요.
 중등|adverb|occasionally|əˈkeɪʒənəli|가끔|I occasionally order takeout when I'm too tired to cook.|너무 피곤해서 요리하기 싫을 때는 가끔 음식을 포장 주문해요.
 중등|adverb|particularly|pərˈtɪkjələrli|특히|I particularly enjoyed the seafood on that trip.|그 여행에서는 특히 해산물이 맛있었어요.
 중등|adverb|personally|ˈpɝːsənəli|개인적으로|Personally, I prefer a smaller apartment with a good location.|개인적으로는 위치가 좋은 작은 아파트를 더 선호해요.
@@ -101,6 +101,180 @@
 초등|adverb|still|stɪl|아직도, 여전히|I'm still waiting for my package to arrive.|택배가 도착하기를 아직도 기다리고 있어요.
 초등|adverb|almost|ˈɔːlmoʊst|거의|We're almost there, so let's keep walking.|거의 다 왔으니 조금만 더 걸어요.
 초등|adverb|instead|ɪnˈsted|대신에|I took the train instead of driving.|차를 운전하는 대신 기차를 탔어요.`;
+  const audit22Senses = {
+  "expression": [
+    {
+      "meaning": "표정 (명사)",
+      "example": "She had a surprised expression on her face.",
+      "exampleKo": "그녀는 놀란 표정을 지었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "loss": [
+    {
+      "meaning": "분실, 잃어버림 (명사)",
+      "example": "I reported the loss of my wallet at the station.",
+      "exampleKo": "역에서 지갑을 잃어버렸다고 신고했어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "감량, 감소 (weight loss)",
+      "example": "Regular exercise can help with weight loss.",
+      "exampleKo": "규칙적인 운동은 체중 감량에 도움이 될 수 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "relief": [
+    {
+      "meaning": "완화, 경감 (명사)",
+      "example": "The medicine gave me some relief from the pain.",
+      "exampleKo": "약을 먹고 통증이 어느 정도 가라앉았어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "worry": [
+    {
+      "meaning": "걱정하다 (동사)",
+      "example": "Don't worry about being late.",
+      "exampleKo": "늦는 건 걱정하지 마세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "bother": [
+    {
+      "meaning": "굳이 ~하다, 애써 ~하다 (bother to do)",
+      "example": "Don't bother to print the document.",
+      "exampleKo": "굳이 그 문서를 인쇄하지 않아도 돼요.",
+      "exampleReviewed": true
+    }
+  ],
+  "deal": [
+    {
+      "meaning": "거래, 합의 (명사)",
+      "example": "They finally reached a deal.",
+      "exampleKo": "그들은 마침내 합의에 도달했어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "좋은 거래, 좋은 구매 조건 (명사)",
+      "example": "I got a great deal on my new laptop.",
+      "exampleKo": "새 노트북을 아주 좋은 가격에 샀어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "대처하다 (deal with)",
+      "example": "I'll deal with the problem tomorrow.",
+      "exampleKo": "그 문제는 내일 처리할게요.",
+      "exampleReviewed": true
+    }
+  ],
+  "mind": [
+    {
+      "meaning": "마음, 정신 (명사)",
+      "example": "I've changed my mind.",
+      "exampleKo": "마음이 바뀌었어요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "꺼리지 않다 (not mind)",
+      "example": "I don't mind waiting a few minutes.",
+      "exampleKo": "몇 분 기다리는 건 괜찮아요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "신경 쓰다, 조심하다 (동사)",
+      "example": "Mind your head when you get out of the car.",
+      "exampleKo": "차에서 내릴 때 머리를 부딪히지 않게 조심하세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "sip": [
+    {
+      "meaning": "한 모금 (명사)",
+      "example": "She took a sip of water.",
+      "exampleKo": "그녀는 물을 한 모금 마셨어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "grab": [
+    {
+      "meaning": "재빨리 잡다, 집다 (동사)",
+      "example": "Grab your bag and let's go.",
+      "exampleKo": "가방 챙기고 가자.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "간단히 마시다 (grab a coffee)",
+      "example": "Do you want to grab a coffee after work?",
+      "exampleKo": "퇴근하고 커피 한잔할래요?",
+      "exampleReviewed": true
+    }
+  ],
+  "refresh": [
+    {
+      "meaning": "상쾌하게 하다 (동사)",
+      "example": "A short nap can refresh you.",
+      "exampleKo": "잠깐 낮잠을 자면 한결 개운해질 수 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "interested": [
+    {
+      "meaning": "~에 관심이 있는 (interested in)",
+      "example": "Are you interested in joining our team?",
+      "exampleKo": "우리 팀에 합류하는 데 관심이 있나요?",
+      "exampleReviewed": true
+    }
+  ],
+  "satisfied": [
+    {
+      "meaning": "~에 만족한 (satisfied with)",
+      "example": "Are you satisfied with the service?",
+      "exampleKo": "서비스에 만족하시나요?",
+      "exampleReviewed": true
+    }
+  ],
+  "prepared": [
+    {
+      "meaning": "~에 대비된 (prepared for)",
+      "example": "We're prepared for any changes to the schedule.",
+      "exampleKo": "일정이 바뀌더라도 대응할 준비가 되어 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "actually": [
+    {
+      "meaning": "실은, 사실은 (앞말의 정정)",
+      "example": "Actually, I'm free on Friday, not Thursday.",
+      "exampleKo": "실은 목요일이 아니라 금요일에 시간이 돼요.",
+      "exampleReviewed": true
+    }
+  ],
+  "clearly": [
+    {
+      "meaning": "명백히, 분명히 (부사)",
+      "example": "She was clearly upset by the news.",
+      "exampleKo": "그녀는 그 소식에 분명 속상해했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "exactly": [
+    {
+      "meaning": "맞아요, 바로 그거예요 (단독 응답)",
+      "example": "Exactly! That's what I mean.",
+      "exampleKo": "맞아요! 제 말이 바로 그거예요.",
+      "exampleReviewed": true
+    }
+  ],
+  "nearly": [
+    {
+      "meaning": "거의 (수량이나 상태)",
+      "example": "The bottle is nearly empty.",
+      "exampleKo": "병이 거의 비었어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
   const words = window.WORDS;
   if (!Array.isArray(words)) throw Error("JINI main dictionary not found");
   const known = new Set(words.map(item => item.word.trim().toLowerCase()));
@@ -112,7 +286,7 @@
     if (known.has(word.toLowerCase())) throw Error("Duplicated daily word " + word);
     if (!["초등", "중등", "고등"].includes(level) || !["noun", "verb", "adjective", "adverb"].includes(partOfSpeech)) throw Error("Invalid daily word category " + word);
     known.add(word.toLowerCase());
-    added.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: []});
+    added.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: audit22Senses[word] || []});
   });
   if (added.length !== 100) throw Error("Expected 100 everyday English words");
   words.push(...added);

@@ -182,3 +182,12 @@
 - 추가 생활 어휘 09~11 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 1051~1100 (water filter부터).
+
+## 22/65 — 초등 1051~1100 — 2026-12-01
+
+- 검토: water filter, commuter, rest area, ticket machine, shuttle bus, train fare, carry-on bag, front desk, out of stock, payment method, membership fee, screen time, software update, checklist, stressful, free time, expression, improvement, laughter, loss, option, relief, suggestion, worry, bother, deal, mind, sip, shave, grab, refresh, affordable, annoyed, exhausted, interested, satisfied, stressed, clumsy, cozy, prepared, actually, basically, carefully, clearly, completely, definitely, exactly, immediately, mostly, nearly.
+- 수정: water filter, commuter, rest area, ticket machine, train fare, carry-on bag, front desk, out of stock, membership fee, screen time, checklist, stressful, free time, expression, improvement, laughter, loss, option, relief, suggestion, worry, bother, deal, mind, sip, shave, grab, refresh, affordable, annoyed, exhausted, interested, satisfied, stressed, clumsy, cozy, prepared, actually, basically, carefully, clearly, completely, definitely, exactly, immediately, nearly (46개).
+- 실용 다의어·구문 23개 추가. deal with/deal, mind, bother, grab, relief 등의 일상적 용법 보완. stressful(스트레스 유발)과 stressed(스트레스를 받는) 구별, nearly의 아슬아슬한 상황과 수량 용법 분리. 교통·호텔·쇼핑 및 일상 표현 예문과 한국어 번역 개선.
+- 추가 생활 어휘 11~12 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 1101~1150 (probably부터).

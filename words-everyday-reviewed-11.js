@@ -25,42 +25,42 @@
 초등|noun|ironing board|ˈaɪərnɪŋ bɔːrd|다리미판, 다림질판|I set up the ironing board in the living room.|거실에 다리미판을 펼쳤어요.
 중등|verb|declutter|diːˈklʌtər|불필요한 물건을 정리하다|I try to declutter my desk every Friday.|매주 금요일 책상 위의 불필요한 물건을 정리하려고 해요.
 초등|noun|soap dispenser|soʊp dɪˈspensər|비누 디스펜서, 비누를 일정량씩 내주는 용기|The soap dispenser in the bathroom is empty.|욕실의 비누 디스펜서에 비누가 다 떨어졌어요.
-초등|noun|water filter|ˈwɔːtər ˈfɪltər|정수 필터|It's time to replace the water filter.|정수 필터를 교체할 때가 됐어요.
-초등|noun|commuter|kəˈmjuːtər|통근자, 출퇴근하는 사람|The train was full of commuters this morning.|오늘 아침 기차는 출퇴근하는 사람들로 가득했어요.
+초등|noun|water filter|ˈwɔːtər ˈfɪltər|정수 필터, 물을 거르는 필터|It's time to replace the water filter.|정수 필터를 교체할 때가 됐어요.
+초등|noun|commuter|kəˈmjuːtər|정기적으로 통근·통학하는 사람|The train was full of commuters this morning.|오늘 아침 기차는 출퇴근하는 사람들로 가득했어요.
 중등|noun|security checkpoint|sɪˈkjʊrəti ˈtʃekpɔɪnt|보안 검색대|We waited twenty minutes at the security checkpoint.|보안 검색대에서 20분을 기다렸어요.
 중등|verb|carpool|ˈkɑːrpuːl|차를 함께 타고 이동하다|I carpool with a coworker twice a week.|일주일에 두 번 동료와 차를 함께 타고 출근해요.
-초등|noun|rest area|rest ˈeriə|고속도로 휴게소|We stopped at a rest area to get some coffee.|커피를 사려고 고속도로 휴게소에 들렀어요.
+초등|noun|rest area|rest ˈeriə|도로변 휴게소, 휴식 시설|We stopped at a rest area to get some coffee.|커피를 사려고 고속도로 휴게소에 들렀어요.
 중등|noun|parking garage|ˈpɑːrkɪŋ ɡəˈrɑːʒ|실내 주차장, 주차 건물|The parking garage is behind the shopping mall.|주차장은 쇼핑몰 뒤에 있어요.
 중등|noun|travel adapter|ˈtrævəl əˈdæptər|여행용 플러그 어댑터|I packed a travel adapter for my trip to Japan.|일본 여행을 위해 여행용 플러그 어댑터를 챙겼어요.
 중등|noun|transfer station|ˈtrænsfɝː ˈsteɪʃən|환승역|Get off at the transfer station and take Line Two.|환승역에서 내려 2호선을 타세요.
-초등|noun|ticket machine|ˈtɪkɪt məˈʃiːn|발권기|You can buy a train ticket from that ticket machine.|저 발권기에서 기차표를 살 수 있어요.
+초등|noun|ticket machine|ˈtɪkɪt məˈʃiːn|자동 발권기, 표를 판매하는 기계|You can buy a train ticket from that ticket machine.|저 발권기에서 기차표를 살 수 있어요.
 중등|noun|connecting flight|kəˈnektɪŋ flaɪt|환승 항공편|Our connecting flight leaves in two hours.|환승 항공편이 두 시간 후에 출발해요.
 초등|noun|shuttle bus|ˈʃʌtəl bʌs|셔틀버스|The hotel runs a free shuttle bus to the airport.|그 호텔은 공항까지 무료 셔틀버스를 운행해요.
 고등|noun|traffic congestion|ˈtræfɪk kənˈdʒestʃən|교통 혼잡|Traffic congestion is worst around six in the evening.|교통 혼잡은 저녁 6시쯤 가장 심해요.
-초등|noun|train fare|treɪn fer|기차 요금|The train fare is cheaper if you book early.|기차 요금은 일찍 예약하면 더 저렴해요.
-초등|noun|carry-on bag|ˈkæri ɑːn bæɡ|기내 반입 가방|I keep my passport in my carry-on bag.|여권을 기내 반입 가방에 넣어 둬요.
-초등|noun|front desk|frʌnt desk|호텔 프런트, 안내 데스크|Please ask the front desk for an extra towel.|수건이 더 필요하면 호텔 프런트에 요청하세요.
+초등|noun|train fare|treɪn fer|기차 운임, 기차표 요금|You can save on train fares by booking early.|일찍 예약하면 기차 요금을 아낄 수 있어요.
+초등|noun|carry-on bag|ˈkæri ɑːn bæɡ|기내 반입용 가방|I keep my passport in my carry-on bag.|여권을 기내 반입 가방에 넣어 둬요.
+초등|noun|front desk|frʌnt desk|호텔 등의 프런트, 안내·접수 데스크|Please ask the front desk for an extra towel.|수건이 더 필요하면 호텔 프런트에 요청하세요.
 중등|adjective|refundable|rɪˈfʌndəbəl|환불 가능한|I chose a refundable hotel room in case my plans change.|일정이 바뀔 수도 있어서 환불 가능한 호텔 객실을 골랐어요.
-초등|adjective|out of stock|aʊt əv stɑːk|품절된, 재고가 없는|The blue jacket is out of stock in my size.|파란 재킷은 제 사이즈가 품절됐어요.
+초등|adjective|out of stock|aʊt əv stɑːk|재고가 없는, 품절된|The blue jacket is out of stock in my size.|파란색 재킷은 제 사이즈가 품절됐어요.
 중등|verb|restock|riːˈstɑːk|재입고하다, 재고를 채우다|The store will restock this item next week.|그 가게는 다음 주에 이 상품을 재입고할 거예요.
 초등|noun|payment method|ˈpeɪmənt ˈmeθəd|결제 수단|You can change your payment method before checkout.|결제하기 전에 결제 수단을 변경할 수 있어요.
 중등|noun|auto-renewal|ˌɔːtoʊ rɪˈnuːəl|자동 갱신|I turned off auto-renewal for my subscription.|구독이 자동 갱신되지 않도록 설정을 껐어요.
-초등|noun|membership fee|ˈmembərʃɪp fiː|회원비|The gym's monthly membership fee is affordable.|그 헬스장의 월 회원비는 부담 없는 편이에요.
+초등|noun|membership fee|ˈmembərʃɪp fiː|회비, 회원 가입·이용에 내는 요금|The gym's monthly membership fee is affordable.|그 헬스장의 월 이용료는 부담 없는 편이에요.
 중등|noun|customer support|ˈkʌstəmər səˈpɔːrt|고객 지원|I contacted customer support about the missing package.|도착하지 않은 택배 때문에 고객 지원팀에 문의했어요.
 중등|noun|delivery tracking|dɪˈlɪvəri ˈtrækɪŋ|배송 조회|The delivery tracking page says my package will arrive tomorrow.|배송 조회 페이지에 제 택배가 내일 도착한다고 나와요.
-초등|noun|screen time|skriːn taɪm|화면 사용 시간|I'm trying to reduce my screen time before bed.|잠자기 전에는 화면 사용 시간을 줄이려고 해요.
+초등|noun|screen time|skriːn taɪm|화면을 보는 시간, 기기 화면 사용 시간|I'm trying to reduce my screen time before bed.|잠자리에 들기 전에 휴대전화나 컴퓨터 화면을 보는 시간을 줄이려고 해요.
 중등|noun|mobile hotspot|ˈmoʊbəl ˈhɑːtspɑːt|모바일 핫스팟|I turned on my mobile hotspot so my laptop could connect.|노트북을 연결하려고 모바일 핫스팟을 켰어요.
 초등|noun|software update|ˈsɔːftwer ˈʌpdeɪt|소프트웨어 업데이트|The software update fixed the app's sound problem.|소프트웨어 업데이트로 앱의 소리 문제가 해결됐어요.
 중등|noun|calendar invite|ˈkæləndər ˈɪnvaɪt|일정 초대|I sent a calendar invite for our team meeting.|팀 회의 일정 초대를 보냈어요.
 중등|verb|brainstorm|ˈbreɪnstɔːrm|아이디어를 함께 생각해 내다|Let's brainstorm some ideas for the new project.|새 프로젝트에 쓸 아이디어를 함께 생각해 봅시다.
 중등|noun|training session|ˈtreɪnɪŋ ˈseʃən|교육 시간, 교육 세션|I learned how to use the tool during the training session.|교육 시간에 그 도구를 사용하는 방법을 배웠어요.
 중등|noun|onboarding|ˈɑːnbɔːrdɪŋ|신입 직원 적응 교육, 온보딩|The onboarding process helped me understand my new role.|온보딩 과정 덕분에 새로운 업무를 이해할 수 있었어요.
-초등|noun|checklist|ˈtʃeklɪst|확인 목록, 체크리스트|I use a checklist so I don't forget anything when I travel.|여행할 때 빠뜨리는 물건이 없도록 체크리스트를 사용해요.
+초등|noun|checklist|ˈtʃeklɪst|확인할 항목을 적은 목록, 체크리스트|I use a checklist so I don't forget anything when I travel.|여행할 때 빠뜨리는 것이 없도록 체크리스트를 사용해요.
 고등|verb|prioritize|praɪˈɔːrətaɪz|우선순위를 정하다|I prioritize urgent tasks before checking my email.|이메일을 확인하기 전에 급한 업무부터 우선순위를 정해요.
 중등|verb|postpone|poʊstˈpoʊn|미루다, 연기하다|We had to postpone the picnic because of the rain.|비 때문에 소풍을 미뤄야 했어요.
 고등|adjective|overwhelmed|ˌoʊvərˈwelmd|감당하기 벅찬, 압도된|I felt overwhelmed when three deadlines fell on the same day.|마감일 세 개가 같은 날에 겹쳐서 감당하기 벅찼어요.
-초등|adjective|stressful|ˈstresfəl|스트레스가 많은|Moving to a new apartment can be stressful.|새 아파트로 이사하는 일은 스트레스가 많을 수 있어요.
-초등|noun|free time|friː taɪm|여가 시간, 자유 시간|I like to take a walk in my free time.|여가 시간에는 산책하는 것을 좋아해요.`;
+초등|adjective|stressful|ˈstresfəl|스트레스를 유발하는, 부담이 큰|Moving to a new apartment can be stressful.|새 아파트로 이사하는 일은 스트레스를 많이 줄 수 있어요.
+초등|noun|free time|friː taɪm|자유 시간, 여가 시간|I like to take a walk in my free time.|여가 시간에는 산책하는 것을 좋아해요.`;
 const audit21Senses = {
   "remote control": [
     {
