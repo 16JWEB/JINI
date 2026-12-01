@@ -1,39 +1,39 @@
 window.JINI_EXTRA_VOCABULARY = window.JINI_EXTRA_VOCABULARY || {};
 window.JINI_EXTRA_VOCABULARY["초등"] = {
-  noun: `backpack|ˈbækˌpæk|배낭
+  noun: `backpack|ˈbækˌpæk|배낭, 등에 메는 가방
 chalk|tʃɔːk|분필
-crayon|ˈkreɪˌɑːn|크레용
+crayon|ˈkreɪˌɑːn|크레용, 색칠용 크레파스
 scissors|ˈsɪzərz|가위
 glue|ɡluː|풀, 접착제 (명사); 붙이다 (동사)
-marker|ˈmɑːrkər|마커
-workbook|ˈwɝːkˌbʊk|연습장
+marker|ˈmɑːrkər|마커, 굵은 펜
+workbook|ˈwɝːkˌbʊk|문제집, 학습용 연습책
 textbook|ˈtekstˌbʊk|교과서
 dictionary|ˈdɪkʃəˌneri|사전
 calculator|ˈkælkjəˌleɪtər|계산기
 globe|ɡloʊb|지구본
 calendar|ˈkæləndər|달력
-folder|ˈfoʊldər|폴더
-envelope|ˈenvəˌloʊp|봉투
+folder|ˈfoʊldər|서류철, 폴더
+envelope|ˈenvəˌloʊp|편지 봉투
 stamp|stæmp|우표, 도장 (명사); 도장을 찍다 (동사)
 paintbrush|ˈpeɪntˌbrʌʃ|붓
-watercolor|ˈwɔːtərˌkʌlər|수채화 물감
-sculpture|ˈskʌlptʃər|조각상
+watercolor|ˈwɔːtərˌkʌlər|수채화 물감, 수채화
+sculpture|ˈskʌlptʃər|조각 작품, 조각상
 poster|ˈpoʊstər|포스터
-schedule|ˈskedʒuːl|일정표 (명사); 일정을 잡다 (동사)
+schedule|ˈskedʒuːl|일정, 일정표 (명사); 일정을 잡다 (동사)
 recess|ˈriːses|쉬는 시간
-assembly|əˈsembli|조회, 모임
-principal|ˈprɪnsəpəl|교장
+assembly|əˈsembli|집회, 모임, 학교 조회
+principal|ˈprɪnsəpəl|교장 선생님
 coach|koʊtʃ|코치 (명사); 지도하다 (동사)
-classmate|ˈklæsˌmeɪt|반 친구
+classmate|ˈklæsˌmeɪt|같은 반 친구
 playground|ˈpleɪˌɡraʊnd|운동장, 놀이터
-cafeteria|ˌkæfəˈtɪriə|구내식당
+cafeteria|ˌkæfəˈtɪriə|구내식당, 급식실
 gymnasium|dʒɪmˈneɪziəm|체육관
 laboratory|ˈlæbrəˌtɔːri|실험실
 hallway|ˈhɔːlˌweɪ|복도
-locker|ˈlɑːkər|사물함
-backboard|ˈbækˌbɔːrd|농구 골대 판
-blackboard|ˈblækˌbɔːrd|칠판
-whiteboard|ˈwaɪtˌbɔːrd|화이트보드
+locker|ˈlɑːkər|사물함, 잠금장치가 있는 보관함
+backboard|ˈbækˌbɔːrd|농구 골대 뒤의 판, 백보드
+blackboard|ˈblækˌbɔːrd|분필로 쓰는 칠판
+whiteboard|ˈwaɪtˌbɔːrd|화이트보드, 흰색 칠판
 projector|prəˈdʒektər|프로젝터
 microphone|ˈmaɪkrəˌfoʊn|마이크
 headphones|ˈhedˌfoʊnz|헤드폰

@@ -8,22 +8,22 @@
 globe|We used a globe to find Brazil.|우리는 지구본을 이용해 브라질을 찾았어요.
 stamp|I need a stamp to mail this letter.|이 편지를 보내려면 우표가 필요해요.
 paintbrush|Rinse your paintbrush when you finish painting.|그림 그리기를 마치면 붓을 헹구세요.
-watercolor|She painted the sky with blue watercolor.|그녀는 파란 수채화 물감으로 하늘을 그렸어요.
+watercolor|She painted the sky with blue watercolor paint.|파란 수채화 물감으로 하늘을 그렸어요.
 sculpture|There is a stone sculpture in the park.|공원에 돌로 만든 조각상이 있어요.
 poster|We put a concert poster on the wall.|우리는 콘서트 포스터를 벽에 붙였어요.
 schedule|I checked my schedule before making plans.|약속을 잡기 전에 일정표를 확인했어요.
 recess|The children played outside during recess.|아이들은 쉬는 시간에 밖에서 놀았어요.
-assembly|All the students gathered for the school assembly.|학생들이 모두 학교 조회를 위해 모였어요.
+assembly|All the students gathered for the school assembly.|학생들이 학교 전체 모임에 참석하려고 한곳에 모였어요.
 principal|The principal greeted us at the school gate.|교장 선생님이 학교 정문에서 우리에게 인사하셨어요.
 coach|Our coach taught us how to pass the ball.|코치가 공을 패스하는 방법을 가르쳐 주셨어요.
-classmate|My classmate helped me with the homework.|같은 반 친구가 숙제를 도와줬어요.
+classmate|My classmate helped me with my homework.|같은 반 친구가 제 숙제를 도와줬어요.
 playground|The playground is wet after the rain.|비가 온 뒤 놀이터가 젖어 있어요.
 cafeteria|We have lunch in the school cafeteria.|우리는 학교 급식실에서 점심을 먹어요.
 gymnasium|The basketball game is in the gymnasium.|농구 경기가 체육관에서 열려요.
 laboratory|We wore safety glasses in the laboratory.|우리는 실험실에서 보안경을 썼어요.
 hallway|Please don't run in the hallway.|복도에서는 뛰지 마세요.
-locker|I left my gym clothes in my locker.|체육복을 사물함에 두었어요.
-backboard|The basketball hit the backboard and went in.|농구공이 백보드에 맞고 골대 안으로 들어갔어요.
+locker|I left my gym clothes in my locker.|체육복을 사물함에 두고 왔어요.
+backboard|The basketball hit the backboard and went in.|농구공이 골대 뒤의 판에 맞고 링 안으로 들어갔어요.
 blackboard|Our teacher wrote the answer on the blackboard.|선생님이 칠판에 답을 적으셨어요.
 whiteboard|Please write your name on the whiteboard.|화이트보드에 이름을 적어 주세요.
 projector|The teacher used a projector to show the video.|선생님이 프로젝터로 영상을 보여 주셨어요.

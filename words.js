@@ -164,7 +164,7 @@ snake|sneɪk|뱀
 bee|biː|벌
 butterfly|ˈbʌtərflaɪ|나비
 kitchen|ˈkɪtʃən|부엌
-bathroom|ˈbæθruːm|욕실
+bathroom|ˈbæθruːm|욕실, 화장실
 `,
       verb: `
 be|biː|이다, 있다
@@ -1272,6 +1272,18 @@ widespread|ˈwaɪdspred|널리 퍼진
   ];
 
   const alternateExampleTranslations = {
+    "The clinic screens patients for diabetes.": "그 병원은 환자들의 당뇨병 여부를 검사해요.",
+    "The trees screen the house from the road.": "나무들이 도로에서 집이 보이지 않도록 가려 줘요.",
+    "He plays the keyboard in a band.": "그는 밴드에서 건반을 연주해요.",
+    "She coaches a children's soccer team.": "그녀는 어린이 축구팀을 지도해요.",
+    "Cost is the principal reason for the delay.": "비용이 지연의 주된 이유예요.",
+    "Some assembly is required.": "일부 조립이 필요해요.",
+    "Can we schedule a meeting for Friday?": "금요일로 회의 일정을 잡을 수 있을까요?",
+    "Please stamp this document.": "이 서류에 도장을 찍어 주세요.",
+    "The document needs an official stamp.": "그 서류에는 공식 도장이 필요해요.",
+    "Save the photos in a new folder.": "사진을 새 폴더에 저장하세요.",
+    "People from around the globe joined the event.": "세계 각지에서 온 사람들이 행사에 참여했어요.",
+    "Glue the paper to the cardboard.": "종이를 두꺼운 판지에 풀로 붙이세요.",
     "I can't bear this heat.": "이 더위를 견딜 수 없어요.",
     "He ducked under the low doorway.": "낮은 문을 지나려고 몸을 숙였어요.",
     "Click the button with your mouse.": "마우스로 버튼을 클릭하세요.",
@@ -1890,6 +1902,16 @@ derivative|The artist created a derivative work that acknowledged the original d
   });
 
   const alternateSenses = {
+    screen: [{"meaning":"가리다, 차단하다 (동사)","example":"The trees screen the house from the road."},{"meaning":"검사하다, 선별하다 (동사)","example":"The clinic screens patients for diabetes."}],
+    keyboard: [{"meaning":"건반 악기","example":"He plays the keyboard in a band."}],
+    coach: [{"meaning":"지도하다, 코치하다 (동사)","example":"She coaches a children's soccer team."}],
+    principal: [{"meaning":"주된, 주요한 (형용사)","example":"Cost is the principal reason for the delay."}],
+    assembly: [{"meaning":"조립","example":"Some assembly is required."}],
+    schedule: [{"meaning":"일정을 잡다, 예정하다 (동사)","example":"Can we schedule a meeting for Friday?"}],
+    stamp: [{"meaning":"도장","example":"The document needs an official stamp."},{"meaning":"도장을 찍다 (동사)","example":"Please stamp this document."}],
+    folder: [{"meaning":"컴퓨터 폴더","example":"Save the photos in a new folder."}],
+    globe: [{"meaning":"지구, 세계","example":"People from around the globe joined the event."}],
+    glue: [{"meaning":"풀로 붙이다, 접착하다 (동사)","example":"Glue the paper to the cardboard."}],
     bear: [{ meaning: "참다, 견디다 (동사)", example: "I can't bear this heat." }],
     duck: [{ meaning: "몸을 숙이다 (동사)", example: "He ducked under the low doorway." }],
     mouse: [{ meaning: "마우스 (컴퓨터 입력 장치)", example: "Click the button with your mouse." }],

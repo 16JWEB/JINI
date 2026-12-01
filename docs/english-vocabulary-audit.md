@@ -32,3 +32,11 @@
 - 기존의 자연스러운 예문 유지. 실용 다의어 10개 추가 및 개별 예문/번역 작성.
 - 기본 품사 및 IPA 유지. 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 151~200 (lion부터).
+
+## 4/65 — 초등 151~200 — 2026-12-01
+
+- 검토: lion, tiger, monkey, elephant, frog, turtle, snake, bee, butterfly, kitchen, bathroom, backpack, chalk, crayon, scissors, glue, marker, workbook, textbook, dictionary, calculator, globe, calendar, folder, envelope, stamp, paintbrush, watercolor, sculpture, poster, schedule, recess, assembly, principal, coach, classmate, playground, cafeteria, gymnasium, laboratory, hallway, locker, backboard, blackboard, whiteboard, projector, microphone, headphones, keyboard, screen.
+- 수정: elephant, kitchen, bathroom, backpack, crayon, glue, marker, workbook, globe, folder, envelope, stamp, watercolor, sculpture, schedule, assembly, principal, coach, classmate, cafeteria, locker, backboard, blackboard, whiteboard, keyboard, screen (26개).
+- 실용 다의어 12개 추가 및 개별 예문·번역 작성. 기본 품사 및 IPA 유지.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 201~250 (tablet부터).

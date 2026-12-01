@@ -89,13 +89,13 @@ bear|We saw a bear from a safe distance.|우리는 안전한 거리에서 곰을
 lion|The lion was resting in the shade.|사자가 그늘에서 쉬고 있었어요.
 tiger|A tiger has black stripes.|호랑이는 검은 줄무늬가 있어요.
 monkey|The monkey climbed to the top of the tree.|원숭이가 나무 꼭대기까지 올라갔어요.
-elephant|An elephant uses its trunk to pick up food.|코끼리는 코를 사용해서 먹이를 집어요.
+elephant|An elephant uses its trunk to pick up food.|코끼리는 긴 코로 먹이를 집어요.
 frog|A frog jumped into the pond.|개구리 한 마리가 연못으로 뛰어들었어요.
 turtle|The turtle moved slowly across the sand.|거북이가 모래 위를 천천히 지나갔어요.
 snake|We saw a snake near the river.|우리는 강 근처에서 뱀을 봤어요.
 bee|A bee landed on the flower.|벌 한 마리가 꽃 위에 내려앉았어요.
 butterfly|A butterfly flew into our garden.|나비 한 마리가 우리 정원으로 날아왔어요.
-kitchen|Mom is cooking dinner in the kitchen.|엄마가 부엌에서 저녁을 만들고 있어요.
+kitchen|Mom is cooking dinner in the kitchen.|엄마가 부엌에서 저녁 식사를 준비하고 있어요.
 bathroom|The bathroom is at the end of the hall.|화장실은 복도 끝에 있어요.
 backpack|My backpack is full of schoolbooks.|제 배낭에는 교과서가 가득해요.
 chalk|The teacher wrote on the board with chalk.|선생님이 분필로 칠판에 글을 쓰셨어요.
@@ -103,12 +103,12 @@ crayon|The child drew a rainbow with crayons.|아이가 크레용으로 무지�
 scissors|Be careful when using scissors.|가위를 사용할 때 조심하세요.
 glue|I need glue to finish this project.|이 과제를 끝내려면 풀이 필요해요.
 marker|Use a black marker to write the title.|검은색 마커로 제목을 적으세요.
-workbook|Please open your workbook to page ten.|연습장 10쪽을 펼쳐 주세요.
+workbook|Please open your workbook to page ten.|문제집 10쪽을 펼쳐 주세요.
 textbook|I forgot my science textbook at home.|과학 교과서를 집에 두고 왔어요.
 dictionary|Look up the word in a dictionary.|사전에서 그 단어를 찾아보세요.
 calculator|You can use a calculator on this test.|이 시험에서는 계산기를 사용해도 돼요.
 calendar|I marked the exam date on my calendar.|달력에 시험 날짜를 표시했어요.
-folder|Keep your homework in this folder.|숙제는 이 폴더에 넣어 두세요.
+folder|Keep your homework in this folder.|숙제한 종이는 이 서류철에 넣어 두세요.
 envelope|I put the letter in an envelope.|편지를 봉투에 넣었어요.
 umbrella|Take an umbrella because it might rain.|비가 올 수도 있으니 우산을 챙기세요.
 weekend|What are you doing this weekend?|이번 주말에 무엇을 할 예정인가요?
