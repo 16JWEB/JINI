@@ -1,37 +1,37 @@
 /* Digital-life vocabulary with individual reviewed bilingual examples, batch 07. */
 (function(){"use strict";
-const data = `tab|tæb|브라우저 탭|I opened the recipe in a new tab.|새 탭에서 요리법을 열었어요.|초등|noun
-search bar|sɝːtʃ bɑːr|검색창|Type the restaurant name in the search bar.|검색창에 식당 이름을 입력하세요.|초등|noun
+const data = `tab|tæb|브라우저 탭; (식당 등에서의) 외상·계산서|I opened the recipe in a new tab.|새 탭에서 요리법을 열었어요.|초등|noun
+search bar|sɝːtʃ bɑːr|검색창, 검색 입력란|Type the restaurant name in the search bar.|검색창에 식당 이름을 입력하세요.|초등|noun
 search engine|sɝːtʃ ˈendʒɪn|검색 엔진|I used a search engine to find the address.|주소를 찾으려고 검색 엔진을 사용했어요.|중등|noun
-nickname|ˈnɪkneɪm|별명, 닉네임|My nickname is shorter than my real name.|제 별명은 본명보다 짧아요.|초등|noun
-passcode|ˈpæskoʊd|암호 번호|Enter your passcode to unlock the phone.|휴대전화를 잠금 해제하려면 암호 번호를 입력하세요.|초등|noun
+nickname|ˈnɪkneɪm|별명, 애칭, 닉네임|My nickname is shorter than my real name.|제 별명은 본명보다 짧아요.|초등|noun
+passcode|ˈpæskoʊd|잠금 해제·접근용 암호 (숫자 또는 문자)|Enter your passcode to unlock the phone.|휴대전화 잠금을 해제하려면 암호를 입력하세요.|초등|noun
 verification code|ˌverəfɪˈkeɪʃən koʊd|인증 코드|The app sent a verification code to my phone.|앱에서 제 휴대전화로 인증 코드를 보냈어요.|중등|noun
-pop-up|ˈpɑːp ʌp|팝업 창|A pop-up appeared when I opened the website.|웹사이트를 열자 팝업 창이 떴어요.|초등|noun
-reminder|rɪˈmaɪndər|알림, 미리 알림|I set a reminder for my dentist appointment.|치과 예약에 맞춰 미리 알림을 설정했어요.|초등|noun
+pop-up|ˈpɑːp ʌp|팝업 창 (명사); 일시적으로 운영되는 (형용사)|A pop-up appeared when I opened the website.|웹사이트를 열자 팝업 창이 떴어요.|초등|noun
+reminder|rɪˈmaɪndər|미리 알림, 잊지 않도록 하는 것|I set a reminder for my dentist appointment.|치과 예약을 잊지 않도록 알림을 설정했어요.|초등|noun
 alert|əˈlɝːt|경고 알림|I received an alert about a missed call.|부재중 전화가 있다는 알림을 받았어요.|중등|noun
 privacy|ˈpraɪvəsi|개인정보 보호, 사생활|I checked the app's privacy settings.|앱의 개인정보 보호 설정을 확인했어요.|중등|noun
 backup|ˈbækʌp|백업, 예비 사본|I made a backup of my photos.|사진을 백업해 뒀어요.|중등|noun
-restart|ˌriːˈstɑːrt|다시 시작하다|Try to restart your phone if the app stops working.|앱이 작동하지 않으면 휴대전화를 다시 시작해 보세요.|초등|verb
+restart|ˌriːˈstɑːrt|다시 시작하다, 재시작하다; 재부팅하다|Try restarting your phone if the app stops working.|앱이 작동하지 않으면 휴대전화를 재시작해 보세요.|초등|verb
 reset|ˌriːˈset|초기화하다, 재설정하다|I had to reset my forgotten password.|잊어버린 비밀번호를 재설정해야 했어요.|중등|verb
-install|ɪnˈstɔːl|설치하다|Please install the update before using the app.|앱을 사용하기 전에 업데이트를 설치해 주세요.|초등|verb
+install|ɪnˈstɔːl|설치하다 (프로그램·기기 등)|Please install the update before using the app.|앱을 사용하기 전에 업데이트를 설치해 주세요.|초등|verb
 uninstall|ˌʌnɪnˈstɔːl|삭제하다 (설치된 프로그램을)|I decided to uninstall an app I never use.|사용하지 않는 앱을 삭제하기로 했어요.|중등|verb
 screen recording|skriːn rɪˈkɔːrdɪŋ|화면 녹화|I made a screen recording to show the bug.|오류를 보여 주려고 화면 녹화를 했어요.|중등|noun
-double tap|ˌdʌbəl ˈtæp|두 번 터치하기|A double tap zooms in on the photo.|사진을 두 번 터치하면 확대돼요.|초등|noun
-long press|lɔːŋ pres|길게 누르기|Use a long press to open more options.|더 많은 옵션을 보려면 길게 누르세요.|초등|noun
-zoom|zuːm|확대하다, 줌인하다|You can zoom in to read the small text.|작은 글씨를 읽으려면 화면을 확대할 수 있어요.|초등|verb
+double tap|ˌdʌbəl ˈtæp|두 번 연속 터치하기 (명사)|A double tap zooms in on the photo.|사진을 두 번 연속 터치하면 확대돼요.|초등|noun
+long press|lɔːŋ pres|길게 누르기 (명사)|Use a long press to open more options.|더 많은 옵션을 열려면 길게 누르세요.|초등|noun
+zoom|zuːm|빠르게 움직이다; 화면을 확대·축소하다 (zoom in/out)|Zoom in to read the small text.|작은 글씨를 읽으려면 화면을 확대하세요.|초등|verb
 unmute|ˌʌnˈmjuːt|음소거를 해제하다|Please unmute your microphone when you speak.|말할 때 마이크 음소거를 해제해 주세요.|중등|verb
-speaker|ˈspiːkər|스피커|The speaker on my laptop is too quiet.|제 노트북 스피커 소리가 너무 작아요.|초등|noun
-earbuds|ˈɪrbʌdz|무선 이어버드, 이어폰|I use earbuds on the train.|기차에서 이어버드를 사용해요.|초등|noun
-earphones|ˈɪrfoʊnz|이어폰|I forgot my earphones at home.|집에 이어폰을 두고 왔어요.|초등|noun
+speaker|ˈspiːkər|스피커, 확성기; 말하는 사람, 연설자|The speaker on my laptop is too quiet.|제 노트북 스피커 소리가 너무 작아요.|초등|noun
+earbuds|ˈɪrbʌdz|귓속이나 귓바퀴에 꽂는 이어폰 (유선·무선)|I use earbuds on the train.|저는 기차에서 이어폰을 사용해요.|초등|noun
+earphones|ˈɪrfoʊnz|귀에 착용하는 이어폰 (복수형)|I forgot my earphones at home.|집에 이어폰을 두고 왔어요.|초등|noun
 Bluetooth|ˈbluːtuːθ|블루투스|Turn on Bluetooth to connect your headphones.|헤드폰을 연결하려면 블루투스를 켜세요.|중등|noun
-Wi-Fi|ˈwaɪ faɪ|와이파이, 무선 인터넷|Is free Wi-Fi available in this café?|이 카페에서 무료 와이파이를 사용할 수 있나요?|초등|noun
-mobile data|ˈmoʊbəl ˈdeɪtə|모바일 데이터|I turned off mobile data to save money.|요금을 아끼려고 모바일 데이터를 껐어요.|초등|noun
-airplane mode|ˈerpleɪn moʊd|비행기 모드|Please turn on airplane mode before takeoff.|이륙하기 전에 비행기 모드를 켜 주세요.|초등|noun
+Wi-Fi|ˈwaɪ faɪ|와이파이, 무선 네트워크|Is free Wi-Fi available in this café?|이 카페에서 무료 와이파이를 이용할 수 있나요?|초등|noun
+mobile data|ˈmoʊbəl ˈdeɪtə|모바일 데이터, 이동통신망 데이터|I turned off mobile data to save money.|요금을 아끼려고 모바일 데이터를 껐어요.|초등|noun
+airplane mode|ˈerpleɪn moʊd|비행기 모드, 비행 모드|Please turn on airplane mode before takeoff.|이륙하기 전에 비행기 모드를 켜 주세요.|초등|noun
 storage|ˈstɔːrɪdʒ|저장 공간|My phone is running out of storage.|휴대전화 저장 공간이 거의 다 찼어요.|중등|noun
 sync|sɪŋk|동기화하다|I sync my contacts between my phone and laptop.|휴대전화와 노트북의 연락처를 동기화해요.|중등|verb
-offline|ˌɔːfˈlaɪn|오프라인의|I saved the map so I can use it offline.|인터넷 없이 쓰려고 지도를 저장했어요.|초등|adjective
-loading|ˈloʊdɪŋ|불러오는 중|The page was still loading when I closed the tab.|제가 탭을 닫을 때도 페이지가 계속 로딩 중이었어요.|초등|noun
-error|ˈerər|오류|An error appeared when I tried to sign in.|로그인하려고 하자 오류가 떴어요.|초등|noun
+offline|ˌɔːfˈlaɪn|인터넷에 연결되지 않은 (형용사); 오프라인으로 (부사)|The app works even when your phone is offline.|휴대전화가 인터넷에 연결되지 않아도 앱이 작동해요.|초등|adjective
+loading|ˈloʊdɪŋ|데이터를 불러오는 과정; 적재 (명사)|The loading of large files can take a few minutes.|큰 파일을 불러오는 데 몇 분이 걸릴 수 있어요.|초등|noun
+error|ˈerər|오류, 실수|An error appeared when I tried to sign in.|로그인하려고 하자 오류가 떴어요.|초등|noun
 bug|bʌɡ|프로그램 오류, 벌레|I reported a bug in the new version of the app.|앱의 새 버전에서 발견한 오류를 신고했어요.|초등|noun
 glitch|ɡlɪtʃ|일시적인 기술 오류|The video froze because of a small glitch.|일시적인 오류 때문에 영상이 멈췄어요.|중등|noun
 lag|læɡ|화면 반응 지연|There is some lag when I play games on this phone.|이 휴대전화로 게임을 하면 반응이 조금 늦어요.|중등|noun
@@ -40,6 +40,94 @@ webpage|ˈwebpeɪdʒ|웹페이지|The webpage took a long time to open.|웹페�
 log out|lɔːɡ aʊt|로그아웃하다|Remember to log out on a shared computer.|공용 컴퓨터에서는 로그아웃하는 것을 잊지 마세요.|초등|verb
 sign in|saɪn ɪn|로그인하다|You need to sign in to see your saved notes.|저장한 메모를 보려면 로그인해야 해요.|초등|verb
 password manager|ˈpæswɝːd ˈmænɪdʒər|비밀번호 관리자|I use a password manager to keep my accounts organized.|비밀번호 관리자를 사용해 계정을 관리해요.|중등|noun`;
+const audit19Senses = {
+  "tab": [
+    {
+      "meaning": "계산서, 외상값 (명사, 비격식)",
+      "example": "Could you put this drink on my tab?",
+      "exampleKo": "이 음료를 제 계산서에 추가해 주시겠어요?",
+      "exampleReviewed": true
+    }
+  ],
+  "pop-up": [
+    {
+      "meaning": "갑자기 나타나다 (동사: pop up)",
+      "example": "A message popped up on my screen.",
+      "exampleKo": "화면에 메시지가 갑자기 떴어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "reminder": [
+    {
+      "meaning": "무언가를 떠올리게 하는 것 (명사)",
+      "example": "This photo is a reminder of our trip.",
+      "exampleKo": "이 사진을 보면 우리 여행이 떠올라요.",
+      "exampleReviewed": true
+    }
+  ],
+  "restart": [
+    {
+      "meaning": "재시작, 재부팅 (명사, /ˈriːˌstɑːrt/)",
+      "example": "The update requires a restart.",
+      "exampleKo": "업데이트하려면 재시작해야 해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "install": [
+    {
+      "meaning": "장비를 설치하다 (동사)",
+      "example": "We're going to install a new air conditioner.",
+      "exampleKo": "새 에어컨을 설치할 예정이에요.",
+      "exampleReviewed": true
+    }
+  ],
+  "zoom": [
+    {
+      "meaning": "축소하다 (zoom out)",
+      "example": "Zoom out to see the whole map.",
+      "exampleKo": "지도 전체를 보려면 축소하세요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "빠르게 움직이다 (동사)",
+      "example": "A motorcycle zoomed past us.",
+      "exampleKo": "오토바이 한 대가 우리 옆을 빠르게 지나갔어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "speaker": [
+    {
+      "meaning": "말하는 사람, 연설자 (명사)",
+      "example": "The speaker answered questions after the talk.",
+      "exampleKo": "연설자는 강연 후 질문에 답했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "offline": [
+    {
+      "meaning": "인터넷 연결 없이 (부사)",
+      "example": "I saved the map so I can use it offline.",
+      "exampleKo": "인터넷 연결 없이 사용하려고 지도를 저장했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "loading": [
+    {
+      "meaning": "짐을 싣는 작업, 적재 (명사)",
+      "example": "The loading of the truck took an hour.",
+      "exampleKo": "트럭에 짐을 싣는 데 한 시간이 걸렸어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "error": [
+    {
+      "meaning": "실수 (명사)",
+      "example": "I made an error in the calculation.",
+      "exampleKo": "계산에서 실수를 했어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
 const words=window.WORDS;if(!Array.isArray(words))throw Error("Missing dictionary");
 const seen=new Set(words.map(x=>x.word.trim().toLowerCase()));
 const additions=[];
@@ -50,7 +138,7 @@ const [word,ipa,meaning,example,exampleKo,level,partOfSpeech]=c;
 if(seen.has(word.toLowerCase()))throw Error("Duplicate word "+word);
 if(!["초등","중등","고등"].includes(level)||!["noun","verb","adjective","adverb"].includes(partOfSpeech))throw Error("Invalid classification "+word);
 seen.add(word.toLowerCase());
-additions.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:[]});
+additions.push({word,ipa:"/"+ipa+"/",meaning,example,exampleKo,level,partOfSpeech,exampleReviewed:true,otherSenses:audit19Senses[word] || []});
 });
 words.push(...additions);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:7,count:additions.length});

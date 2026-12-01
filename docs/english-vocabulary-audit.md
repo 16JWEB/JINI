@@ -155,3 +155,12 @@
 - 추가 생활 어휘 02~05 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
 - 실제 기기 음성 및 배포는 별도 확인 필요.
 - 다음: 초등 원본 순서 901~950 (wrist부터).
+
+## 19/65 — 초등 901~950 — 2026-12-01
+
+- 검토: wrist, shoulder, waist, hip, forehead, eyebrow, chin, tongue, heel, toe, bruise, runny nose, stuffy nose, cramp, muscle, snore, sore, sore throat, coworker, manager, workplace, overtime, shift, paycheck, salary, bonus, attachment, signature, video call, business trip, tab, search bar, nickname, passcode, pop-up, reminder, restart, install, double tap, long press, zoom, speaker, earbuds, earphones, Wi-Fi, mobile data, airplane mode, offline, loading, error.
+- 수정: wrist, shoulder, waist, hip, forehead, chin, tongue, heel, toe, bruise, runny nose, stuffy nose, cramp, muscle, snore, sore, sore throat, coworker, manager, workplace, overtime, shift, paycheck, salary, bonus, attachment, signature, video call, tab, search bar, nickname, passcode, pop-up, reminder, restart, install, double tap, long press, zoom, speaker, earbuds, earphones, Wi-Fi, mobile data, airplane mode, offline, loading, error (48개).
+- 실용 다의어·구문 25개 추가. 신체·직장·디지털 기기 관련 뜻 및 예문·번역 보완. earbuds는 유선/무선 모두 포함하도록 수정, overtime/offline/loading 기본 품사와 예문 일치, shift/attachment/speaker 등의 실용 뜻 추가. wrist/muscle 묵음 안내 추가.
+- 추가 생활 어휘 05~07 파일의 초등 대상 항목만 수정. 기존 단어 키, 품사, IPA 및 순서 유지. 대상 외 데이터 불변 및 JS 실행 검사 통과.
+- 실제 기기 음성 및 배포는 별도 확인 필요.
+- 다음: 초등 원본 순서 951~1000 (bug부터).
