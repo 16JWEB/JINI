@@ -135,3 +135,21 @@
 .eg-term.eg-speaking-audio-card{font-size:clamp(17px,2.5vw,25px);overflow-wrap:anywhere}
 @media(max-width:740px){.eg-term.eg-speaking-audio-card{padding-left:52px;padding-right:52px;font-size:18px}}
 
+/* JINI vocabulary audit65 usability — long choices and mobile text entry. */
+#english-game-root .eg-term,
+#english-game-root .eg-term-text,
+#english-game-root .eg-option,
+#english-game-root .eg-sentence-option,
+#english-game-root .eg-feedback { min-width: 0; overflow-wrap: anywhere; }
+#english-game-root .eg-number { flex-shrink: 0; }
+#english-game-root #eg-answer,
+#english-game-root #eg-word-typing { min-width: 0; max-width: 100%; box-sizing: border-box; }
+@media (max-width: 740px) {
+  #english-game-root #eg-answer, #english-game-root #eg-word-typing { font-size: 16px; }
+  #english-game-root .eg-word-card-play,
+  #english-game-root .eg-example-listen { min-width: 44px; min-height: 44px; }
+}
+@media (max-width: 390px) {
+  #english-game-root .eg-sentence-choices { grid-template-columns: minmax(0,1fr); }
+  #english-game-root .eg-term.eg-word-audio-card { padding-left: 12px; padding-right: 60px; }
+}
