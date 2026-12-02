@@ -20537,5 +20537,780 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit59High = {
+  "compile": {
+    "meaning": "편집·편찬하다, 자료를 모아 정리하다 (타동사; compile A from B); (컴퓨터) 컴파일하다",
+    "example": "The researchers compiled a database from several national surveys.",
+    "exampleKo": "연구자들은 여러 전국 단위 설문 조사 자료를 모아 데이터베이스를 구축했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "소스 코드를 컴파일하다",
+        "example": "The compiler compiles the source code into machine code.",
+        "exampleKo": "컴파일러는 소스 코드를 기계어로 변환한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "complement": {
+    "meaning": "보완하다, 서로 어울려 완성도를 높이다 (타동사); 보완하는 것 (명사); compliment는 칭찬하다/칭찬",
+    "example": "The interviews complement the statistical analysis by providing personal perspectives.",
+    "exampleKo": "인터뷰는 개인의 관점을 제공해 통계 분석을 보완한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "서로 잘 어울리다",
+        "example": "The two colors complement each other.",
+        "exampleKo": "두 색은 서로 잘 어울린다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "칭찬과 보완의 구분",
+        "example": "She complimented the designer on a color scheme that complemented the furniture.",
+        "exampleKo": "그녀는 가구와 잘 어울리는 색상 조합을 만든 디자이너를 칭찬했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "comprehend": {
+    "meaning": "충분히 이해하다, 파악하다 (타동사; comprehend + 명사/의문절/that절); understand보다 격식 있는 표현",
+    "example": "It is difficult to comprehend the scale of the disaster from photographs alone.",
+    "exampleKo": "사진만으로는 재난의 규모를 충분히 파악하기 어렵다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "어떻게 또는 왜 그런지 이해하다",
+        "example": "The students struggled to comprehend how the system worked.",
+        "exampleKo": "학생들은 그 시스템이 어떻게 작동하는지 이해하는 데 어려움을 겪었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "comprise": {
+    "meaning": "~로 구성되다, ~을 포함하다 (타동사; 전체 comprise 부분; consist of와 유사)",
+    "example": "The study comprises three experiments and a follow-up survey.",
+    "exampleKo": "그 연구는 세 가지 실험과 후속 설문 조사로 구성된다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전체와 부분의 방향 (constitute와 대비)",
+        "example": "The committee comprises ten members, five of whom are teachers.",
+        "exampleKo": "위원회는 열 명으로 구성되며 그중 다섯 명은 교사다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conceive": {
+    "meaning": "생각해 내다, 구상하다 (타동사); 상상하다 (conceive of A as B); 임신하다 (자동사·타동사)",
+    "example": "The architect conceived a design that would reduce energy consumption.",
+    "exampleKo": "건축가는 에너지 소비를 줄일 설계를 구상했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …로 생각하다",
+        "example": "We can conceive of language as a system of shared conventions.",
+        "exampleKo": "언어를 사회적으로 공유된 관습의 체계로 생각할 수 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "임신하다",
+        "example": "They had been trying to conceive for over a year.",
+        "exampleKo": "그들은 1년 넘게 임신을 시도해 왔다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conclude": {
+    "meaning": "결론짓다 (타동사; conclude that/from); 끝내다, 끝나다 (타동사·자동사); 협정 등을 체결하다",
+    "example": "The authors concluded that the evidence was insufficient to support the claim.",
+    "exampleKo": "저자들은 그 주장을 뒷받침할 증거가 부족하다고 결론지었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~로 끝나다 (conclude with)",
+        "example": "The lecture concluded with a discussion of future research.",
+        "exampleKo": "강의는 향후 연구에 관한 토론으로 끝났다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "협정을 체결하다",
+        "example": "The two countries concluded a trade agreement.",
+        "exampleKo": "두 나라는 무역 협정을 체결했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "condense": {
+    "meaning": "압축하다, 요약하다 (타동사; condense A into B); 응결하다·응결시키다 (자동사·타동사)",
+    "example": "The editor condensed the lengthy report into a two-page summary.",
+    "exampleKo": "편집자는 긴 보고서를 두 쪽짜리 요약문으로 압축했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "응결하다 (condense into)",
+        "example": "Water vapor condenses into droplets as it cools.",
+        "exampleKo": "수증기는 식으면서 물방울로 응결된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "confer": {
+    "meaning": "수여하다 (타동사; confer A on/upon B); 협의하다 (자동사; confer with A about B)",
+    "example": "The university conferred an honorary degree on the scientist.",
+    "exampleKo": "대학은 그 과학자에게 명예 학위를 수여했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 …에 관해 협의하다",
+        "example": "The engineers conferred with the safety team about the proposed changes.",
+        "exampleKo": "기술자들은 제안된 변경 사항에 대해 안전팀과 협의했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "혜택·권리를 부여하다",
+        "example": "The new law confers additional rights on tenants.",
+        "exampleKo": "새 법은 임차인에게 추가적인 권리를 부여한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "configure": {
+    "meaning": "설정하다, 구성하다 (타동사; configure A for B / configure A to do)",
+    "example": "The technician configured the network to restrict unauthorized access.",
+    "exampleKo": "기술자는 무단 접근을 제한하도록 네트워크를 설정했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "특정 목적에 맞게 설정하다",
+        "example": "The software can be configured for individual users.",
+        "exampleKo": "그 소프트웨어는 사용자별로 설정할 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conform": {
+    "meaning": "규칙·기준에 따르다, 부합하다 (자동사; conform to); 집단 규범에 순응하다",
+    "example": "All laboratory equipment must conform to national safety standards.",
+    "exampleKo": "모든 실험실 장비는 국가 안전 기준에 부합해야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사회적 규범에 순응하다",
+        "example": "Teenagers may feel pressure to conform to their peers' expectations.",
+        "exampleKo": "청소년은 또래의 기대에 맞춰 행동해야 한다는 압박을 느낄 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "confront": {
+    "meaning": "직면하다, 맞서다 (타동사; confront A); ~에게 …을 제시하며 추궁하다 (confront A with B)",
+    "example": "The city must confront the growing problem of water scarcity.",
+    "exampleKo": "그 도시는 심각해지는 물 부족 문제에 맞서야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 직면하다 (be confronted with)",
+        "example": "Researchers were confronted with conflicting results.",
+        "exampleKo": "연구자들은 서로 상충하는 결과에 직면했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "consolidate": {
+    "meaning": "통합하다, 공고히 하다 (주로 타동사; consolidate A into B); 통합되다 (자동사)",
+    "example": "The agency consolidated several databases into a single system.",
+    "exampleKo": "그 기관은 여러 데이터베이스를 하나의 시스템으로 통합했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지식·입지를 공고히 하다",
+        "example": "Regular practice helps students consolidate what they have learned.",
+        "exampleKo": "꾸준한 연습은 학생들이 배운 내용을 확실히 익히도록 돕는다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "constitute": {
+    "meaning": "~을 구성하다, ~에 해당하다 (타동사; 부분 constitute 전체); 설립하다 (격식)",
+    "example": "Renewable sources constitute a growing share of the country's electricity supply.",
+    "exampleKo": "재생 에너지원은 그 나라 전력 공급에서 점점 더 큰 비중을 차지한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 해당하다",
+        "example": "The disclosure of private records may constitute a breach of confidentiality.",
+        "exampleKo": "개인 기록의 공개는 비밀 유지 의무 위반에 해당할 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "constrain": {
+    "meaning": "제약하다, 제한하다 (타동사; constrain A / constrain A to B); be constrained by ~에 의해 제약되다",
+    "example": "Limited funding constrained the scope of the study.",
+    "exampleKo": "제한된 연구비 때문에 연구 범위가 제약되었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 의해 제한되다",
+        "example": "The model is constrained by the assumptions on which it is based.",
+        "exampleKo": "그 모형은 바탕이 되는 가정에 의해 제약된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "construct": {
+    "meaning": "건설하다, 구축하다 (타동사; construct A from B); 구성 개념 (명사, /ˈkɑːnstrʌkt/)",
+    "example": "The team constructed a model to explain the observed changes.",
+    "exampleKo": "연구팀은 관찰된 변화를 설명하기 위한 모형을 구축했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "논증을 구성하다",
+        "example": "Students must construct an argument based on reliable evidence.",
+        "exampleKo": "학생들은 신뢰할 수 있는 증거를 바탕으로 논증을 구성해야 한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "이론적 구성 개념 (명사)",
+        "example": "Motivation is a psychological construct that cannot be observed directly.",
+        "exampleKo": "동기는 직접 관찰할 수 없는 심리학적 구성 개념이다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "contemplate": {
+    "meaning": "숙고하다, 고려하다 (타동사; contemplate + 명사/동명사/의문절); 응시하다",
+    "example": "The council is contemplating introducing stricter environmental regulations.",
+    "exampleKo": "의회는 더 엄격한 환경 규제를 도입할 것을 고려하고 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가능성을 숙고하다",
+        "example": "She contemplated whether the benefits outweighed the risks.",
+        "exampleKo": "그녀는 이점이 위험보다 큰지 숙고했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "contradict": {
+    "meaning": "~와 모순되다, ~을 부정·반박하다 (타동사; contradict A); 서로 모순되다 (contradict each other)",
+    "example": "The new findings contradict the widely accepted theory.",
+    "exampleKo": "새로운 연구 결과는 널리 받아들여진 이론과 모순된다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "진술을 반박하다",
+        "example": "The witness's account contradicted his earlier statement.",
+        "exampleKo": "목격자의 설명은 그의 이전 진술과 상충했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "correlate": {
+    "meaning": "상관관계가 있다 (자동사; correlate with); 상관관계를 분석하다 (타동사; correlate A with B); 인과관계를 뜻하지 않음",
+    "example": "Higher temperatures correlate with increased electricity consumption.",
+    "exampleKo": "더 높은 기온은 전력 소비 증가와 상관관계가 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "변수 사이의 상관관계를 분석하다",
+        "example": "Researchers correlated sleep duration with test performance.",
+        "exampleKo": "연구자들은 수면 시간과 시험 성적 사이의 상관관계를 분석했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "상관과 인과의 구분",
+        "example": "Two variables can correlate without one causing the other.",
+        "exampleKo": "두 변수는 한쪽이 다른 쪽의 원인이 아니더라도 상관관계를 보일 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deduce": {
+    "meaning": "근거·전제로부터 추론하다, 연역하다 (타동사; deduce A from B / deduce that)",
+    "example": "From the pattern of the footprints, the investigators deduced that two people had entered.",
+    "exampleKo": "조사관들은 발자국의 형태를 통해 두 사람이 들어왔다고 추론했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전제에서 결론을 도출하다",
+        "example": "Students were asked to deduce the conclusion from the given premises.",
+        "exampleKo": "학생들은 주어진 전제에서 결론을 연역적으로 도출하라는 요청을 받았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "define": {
+    "meaning": "정의하다, 규정하다, 경계를 설정하다 (타동사; define A as B / define A in terms of B)",
+    "example": "The study defines social mobility as movement between socioeconomic groups.",
+    "exampleKo": "그 연구는 사회 이동성을 사회경제적 집단 간 이동으로 정의한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "범위를 규정하다",
+        "example": "The agreement clearly defines the responsibilities of each party.",
+        "exampleKo": "그 합의서는 각 당사자의 책임을 명확히 규정한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "derive": {
+    "meaning": "얻다, 도출하다 (타동사; derive A from B); 유래하다 (자동사; derive from)",
+    "example": "The researchers derived a mathematical equation from the experimental data.",
+    "exampleKo": "연구자들은 실험 자료에서 수학 방정식을 도출했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에서 유래하다",
+        "example": "The English word derives from Latin.",
+        "exampleKo": "그 영어 단어는 라틴어에서 유래한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에서 이익·즐거움을 얻다",
+        "example": "Many participants derived satisfaction from helping others.",
+        "exampleKo": "많은 참가자가 다른 사람들을 돕는 일에서 만족감을 얻었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "designate": {
+    "meaning": "지정하다, 지명하다 (타동사; designate A as B / designate A for B / designate A to do)",
+    "example": "The government designated the wetland as a protected area.",
+    "exampleKo": "정부는 그 습지를 보호 구역으로 지정했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "특정 용도로 지정하다",
+        "example": "Several rooms were designated for emergency use.",
+        "exampleKo": "몇 개의 방이 비상용으로 지정되었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "detect": {
+    "meaning": "감지하다, 발견하다, 탐지하다 (타동사; detect A); 감지되지 않다 (go undetected)",
+    "example": "The instrument can detect extremely small changes in air pressure.",
+    "exampleKo": "그 기기는 기압의 극히 작은 변화를 감지할 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문제·질환을 발견하다",
+        "example": "Early screening can help doctors detect the disease before symptoms appear.",
+        "exampleKo": "조기 검진은 증상이 나타나기 전에 의사가 질병을 발견하도록 돕는다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "differentiate": {
+    "meaning": "구별하다 (자동사·타동사; differentiate between A and B / differentiate A from B); (수학) 미분하다",
+    "example": "Students must differentiate between evidence and opinion.",
+    "exampleKo": "학생들은 증거와 의견을 구별해야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …와 구별하다",
+        "example": "The species is differentiated from related species by its distinctive markings.",
+        "exampleKo": "그 종은 독특한 무늬로 근연종과 구별된다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "세포가 분화하다",
+        "example": "Stem cells can differentiate into specialized cell types.",
+        "exampleKo": "줄기세포는 특수한 기능을 가진 세포 유형으로 분화할 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "discriminate": {
+    "meaning": "차별하다 (자동사; discriminate against A); 식별·구별하다 (자동사; discriminate between A and B)",
+    "example": "Employers must not discriminate against applicants on the basis of age.",
+    "exampleKo": "고용주는 나이를 이유로 지원자를 차별해서는 안 된다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~ 사이를 식별하다",
+        "example": "The device can discriminate between speech and background noise.",
+        "exampleKo": "그 장치는 음성과 배경 소음을 구별할 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "elaborate": {
+    "meaning": "상세히 설명하다 (자동사; elaborate on/upon); 상세히 발전시키다 (타동사); 정교한 (형용사 /ɪˈlæbərət/)",
+    "example": "Could you elaborate on the limitations of your research method?",
+    "exampleKo": "연구 방법의 한계에 대해 좀 더 자세히 설명해 주시겠어요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정교한, 복잡한 (형용사)",
+        "example": "The researchers developed an elaborate system for tracking changes.",
+        "exampleKo": "연구자들은 변화를 추적하기 위한 정교한 시스템을 개발했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "eliminate": {
+    "meaning": "제거하다, 없애다, 탈락시키다 (타동사; eliminate A from B); 가능성을 배제하다",
+    "example": "The researchers repeated the test to eliminate potential sources of error.",
+    "exampleKo": "연구자들은 잠재적 오류 원인을 제거하기 위해 실험을 반복했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "경쟁에서 탈락시키다",
+        "example": "Two teams were eliminated from the tournament in the first round.",
+        "exampleKo": "두 팀은 대회 첫 라운드에서 탈락했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "encompass": {
+    "meaning": "포괄하다, 아우르다, 포함하다 (타동사; encompass A)",
+    "example": "The course encompasses history, politics, and economic theory.",
+    "exampleKo": "그 강좌는 역사, 정치, 경제 이론을 아우른다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "범위에 포함하다",
+        "example": "The conservation plan encompasses several distinct ecosystems.",
+        "exampleKo": "그 보전 계획은 서로 다른 여러 생태계를 포함한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enhance": {
+    "meaning": "향상시키다, 강화하다, 가치를 높이다 (타동사; enhance A); improve와 유사하나 기존 특성의 증진을 강조할 때 자주 사용",
+    "example": "Visual aids can enhance students' understanding of complex concepts.",
+    "exampleKo": "시각 자료는 학생들이 복잡한 개념을 더 잘 이해하도록 도울 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기존 특성을 강화하다",
+        "example": "The coating enhances the material's resistance to corrosion.",
+        "exampleKo": "그 코팅은 소재의 부식 저항성을 높인다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enumerate": {
+    "meaning": "하나씩 열거하다, 항목별로 세다 (타동사; enumerate A)",
+    "example": "The report enumerates the main causes of urban air pollution.",
+    "exampleKo": "그 보고서는 도시 대기 오염의 주요 원인을 하나씩 열거한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수량을 세어 기록하다",
+        "example": "Survey workers enumerated the households in each district.",
+        "exampleKo": "조사원들은 각 구역의 가구 수를 세어 기록했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exaggerate": {
+    "meaning": "과장하다, 실제보다 크게 말하다 (자동사·타동사; exaggerate A)",
+    "example": "The headline exaggerated the significance of the preliminary findings.",
+    "exampleKo": "그 기사 제목은 예비 연구 결과의 중요성을 과장했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 효과를 과장하다",
+        "example": "It would be misleading to exaggerate the benefits of the treatment.",
+        "exampleKo": "그 치료법의 효과를 과장하면 오해를 불러일으킬 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exemplify": {
+    "meaning": "~의 전형적인 사례가 되다, 예시하다 (타동사; exemplify A; be exemplified by)",
+    "example": "This case exemplifies the difficulties of applying theory to practice.",
+    "exampleKo": "이 사례는 이론을 실제에 적용하는 어려움을 잘 보여 준다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 의해 예증되다",
+        "example": "The trend is exemplified by the rapid growth of renewable energy investment.",
+        "exampleKo": "그 추세는 재생 에너지 투자의 급속한 증가에서 잘 드러난다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exclude": {
+    "meaning": "제외하다, 배제하다 (타동사; exclude A from B); 가능성을 배제하다",
+    "example": "The study excluded participants who had incomplete medical records.",
+    "exampleKo": "그 연구는 의료 기록이 불완전한 참가자를 제외했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가능성을 배제하다",
+        "example": "The evidence does not exclude the possibility of measurement error.",
+        "exampleKo": "그 증거만으로는 측정 오류의 가능성을 배제할 수 없다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exhibit": {
+    "meaning": "전시하다, 드러내다, 특성을 보이다 (타동사; exhibit A); 전시품·전시회 (명사)",
+    "example": "The material exhibits unusual properties at low temperatures.",
+    "exampleKo": "그 소재는 낮은 온도에서 특이한 성질을 보인다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "작품을 전시하다",
+        "example": "The museum will exhibit works by several contemporary artists.",
+        "exampleKo": "박물관은 현대 예술가 여러 명의 작품을 전시할 예정이다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "전시품 (명사)",
+        "example": "Visitors examined an exhibit of early scientific instruments.",
+        "exampleKo": "관람객들은 초기 과학 기기 전시품들을 살펴보았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "facilitate": {
+    "meaning": "촉진하다, 용이하게 하다 (타동사; facilitate + 명사/동명사); help A (to) do와 달리 보통 사람 목적어 + to부정사를 쓰지 않음",
+    "example": "The new platform facilitates communication between researchers in different countries.",
+    "exampleKo": "새 플랫폼은 여러 나라 연구자들 간의 소통을 촉진한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "절차를 수월하게 하다",
+        "example": "Standardized forms facilitate collecting and comparing data.",
+        "exampleKo": "표준화된 양식은 자료 수집과 비교를 수월하게 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "formulate": {
+    "meaning": "체계적으로 세우다, 수립하다, 명확히 표현하다 (타동사; formulate A)",
+    "example": "The team formulated a hypothesis based on earlier observations.",
+    "exampleKo": "연구팀은 앞선 관찰을 바탕으로 가설을 세웠다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정책·전략을 수립하다",
+        "example": "Officials are formulating a strategy to reduce traffic congestion.",
+        "exampleKo": "관계자들은 교통 혼잡을 줄이기 위한 전략을 수립하고 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "postulate": {
+    "meaning": "가정하다, 전제로 상정하다 (타동사; postulate that / postulate A); 공준·기본 가정 (명사 /ˈpɑːstʃələt/)",
+    "example": "The theory postulates that changes in temperature influence the reaction rate.",
+    "exampleKo": "그 이론은 온도 변화가 반응 속도에 영향을 준다고 가정한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공준, 기본 전제 (명사)",
+        "example": "The proof relies on a fundamental postulate of geometry.",
+        "exampleKo": "그 증명은 기하학의 기본 공준에 의존한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "illustrate": {
+    "meaning": "예를 들어 설명하다, 명확히 보여 주다; 삽화를 넣다 (타동사; illustrate A with B / illustrate how)",
+    "example": "The graph illustrates how household spending changes with income.",
+    "exampleKo": "그 그래프는 소득에 따라 가계 지출이 어떻게 변하는지 보여 준다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사례로 설명하다",
+        "example": "The author illustrates the concept with examples from everyday life.",
+        "exampleKo": "저자는 일상생활의 사례로 그 개념을 설명한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "implement": {
+    "meaning": "실행하다, 시행하다, 구현하다 (타동사; implement A); 도구·기구 (명사, /ˈɪmpləmənt/)",
+    "example": "The school implemented a new policy to reduce food waste.",
+    "exampleKo": "학교는 음식물 쓰레기를 줄이기 위한 새 정책을 시행했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "알고리즘을 구현하다",
+        "example": "The developers implemented the algorithm in Python.",
+        "exampleKo": "개발자들은 그 알고리즘을 파이썬으로 구현했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "incorporate": {
+    "meaning": "포함시키다, 통합하다 (타동사; incorporate A into B); 법인으로 설립하다 (자동사·타동사)",
+    "example": "The revised plan incorporates feedback from local residents.",
+    "exampleKo": "수정된 계획은 지역 주민의 의견을 반영한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …에 포함시키다",
+        "example": "The teacher incorporated real-world examples into the lesson.",
+        "exampleKo": "교사는 실제 사례를 수업에 포함시켰다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "infer": {
+    "meaning": "근거로부터 추론하다 (타동사; infer A from B / infer that; inferred, inferring); imply는 암시·함의하다",
+    "example": "From the available evidence, we can infer that the population declined.",
+    "exampleKo": "입수 가능한 증거로부터 개체 수가 감소했다고 추론할 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "imply와 infer 구별",
+        "example": "The report implied that demand was falling, and investors inferred that prices might decline.",
+        "exampleKo": "보고서는 수요가 감소하고 있음을 시사했고 투자자들은 가격이 하락할 수 있다고 추론했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "integrate": {
+    "meaning": "통합하다, 융합하다 (자동사·타동사; integrate A into/with B); 사회에 융화되다 (integrate into)",
+    "example": "The project integrates satellite data with ground-based observations.",
+    "exampleKo": "그 프로젝트는 위성 자료와 지상 관측 자료를 통합한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 융화되다",
+        "example": "New students need time to integrate into the school community.",
+        "exampleKo": "신입생은 학교 공동체에 융화될 시간이 필요하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "hypothesize": {
+    "meaning": "가설을 세우다 (자동사·타동사; hypothesize that); 잠정적 설명을 제시하다",
+    "example": "The scientists hypothesized that the decline was linked to habitat loss.",
+    "exampleKo": "과학자들은 개체 수 감소가 서식지 손실과 관련 있다는 가설을 세웠다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가설을 검증 가능한 형태로 제시하다",
+        "example": "The researchers hypothesized that increased light exposure would accelerate plant growth.",
+        "exampleKo": "연구자들은 빛에 더 많이 노출되면 식물의 성장이 빨라질 것이라는 가설을 세웠다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "justify": {
+    "meaning": "정당화하다, 타당한 이유를 제시하다 (타동사; justify + 명사/동명사); be justified in doing",
+    "example": "The potential benefits do not justify the cost of the project.",
+    "exampleKo": "잠재적 이점만으로는 그 프로젝트의 비용을 정당화할 수 없다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 타당한 이유가 있다",
+        "example": "The investigators were justified in questioning the reliability of the data.",
+        "exampleKo": "조사관들이 자료의 신뢰성에 의문을 제기한 데에는 타당한 이유가 있었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "manipulate": {
+    "meaning": "능숙하게 다루다, 조작하다 (타동사); 사람·정보를 의도대로 통제하다 (부정적 의미 가능)",
+    "example": "The researchers manipulated the temperature while keeping other variables constant.",
+    "exampleKo": "연구자들은 다른 변수는 일정하게 유지하면서 온도를 조작했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정보를 왜곡하여 조작하다",
+        "example": "The company was accused of manipulating financial records.",
+        "exampleKo": "그 회사는 재무 기록을 조작했다는 혐의를 받았다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "기구를 능숙하게 다루다",
+        "example": "The surgeon manipulated the instrument with great precision.",
+        "exampleKo": "외과 의사는 그 기구를 매우 정밀하게 조작했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "mediate": {
+    "meaning": "중재하다 (자동사·타동사; mediate between A and B / mediate a dispute); (연구) 매개하다",
+    "example": "An independent organization mediated between the two parties.",
+    "exampleKo": "독립 기관이 양측 사이에서 중재했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "변수 사이의 관계를 매개하다",
+        "example": "Sleep quality may mediate the relationship between stress and academic performance.",
+        "exampleKo": "수면의 질은 스트레스와 학업 성취도 사이의 관계를 매개할 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "modify": {
+    "meaning": "수정하다, 일부 변경하다 (타동사); (문법) 수식하다",
+    "example": "The engineers modified the design to improve energy efficiency.",
+    "exampleKo": "기술자들은 에너지 효율을 높이기 위해 설계를 수정했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문법적으로 수식하다",
+        "example": "In this sentence, the adverb modifies the verb.",
+        "exampleKo": "이 문장에서 부사는 동사를 수식한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "monitor": {
+    "meaning": "지속적으로 관찰하다, 감시하다, 점검하다 (타동사); 감시 장치·모니터 (명사)",
+    "example": "Scientists monitor air quality throughout the year.",
+    "exampleKo": "과학자들은 연중 대기 질을 지속적으로 관찰한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "변화·진행 상황을 점검하다",
+        "example": "Teachers monitor students' progress through regular assessments.",
+        "exampleKo": "교사들은 정기 평가를 통해 학생들의 학습 진도를 점검한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "negotiate": {
+    "meaning": "협상하다 (자동사·타동사; negotiate with A over/about B / negotiate an agreement); 어려운 길을 통과하다 (타동사)",
+    "example": "The union negotiated with management over working conditions.",
+    "exampleKo": "노동조합은 근무 조건을 놓고 경영진과 협상했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "협상을 통해 합의를 이끌어 내다",
+        "example": "The two sides negotiated a new contract.",
+        "exampleKo": "양측은 협상을 통해 새 계약을 체결했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "어려운 길을 통과하다",
+        "example": "The driver carefully negotiated the sharp bend.",
+        "exampleKo": "운전자는 급커브를 조심스럽게 통과했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "omit": {
+    "meaning": "생략하다, 빠뜨리다 (타동사; omit A from B / omit to do는 ~하는 것을 빠뜨리다; omitted, omitting)",
+    "example": "The editor omitted irrelevant details from the final version of the report.",
+    "exampleKo": "편집자는 보고서 최종본에서 관련 없는 세부 내용을 생략했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것을 빠뜨리다",
+        "example": "The author omitted to mention an important limitation of the study.",
+        "exampleKo": "저자는 연구의 중요한 한계를 언급하는 것을 빠뜨렸다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit59High, item.word)) return;
+    const p = audit59High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
