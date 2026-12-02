@@ -86,20 +86,20 @@
 초등|adverb|anymore|ˌeniˈmɔːr|더 이상 (주로 부정문에서)|I don't use that old phone anymore.|저는 이제 그 오래된 휴대전화를 쓰지 않아요.
 중등|adverb|otherwise|ˈʌðərwaɪz|그렇지 않으면; 그 외에는, 다른 점에서는; 다르게|Take an umbrella; otherwise, you might get wet.|우산을 챙기세요. 그렇지 않으면 비를 맞을 수도 있어요.
 초등|adverb|either|ˈiːðər|~도 역시 아니다 (부정문에서); 둘 중 어느 하나|I don't like the cold weather either.|저도 추운 날씨를 좋아하지 않아요.
-중등|adverb|neither|ˈniːðər|또한 ~않다|I don't like horror movies, and neither does my sister.|저는 공포 영화를 좋아하지 않고 제 여동생도 마찬가지예요.
+중등|adverb|neither|ˈniːðər|~도 또한 아니다 (부사, neither + 조동사 + 주어); 둘 다 아닌 (한정사·대명사); neither A nor B: A도 B도 아닌 (미국식 /ˈniːðər/, /ˈnaɪðər/ 모두 가능)|I don't like horror movies, and neither does my younger sister.|저는 공포 영화를 좋아하지 않고 제 여동생도 마찬가지예요.
 초등|adverb|anywhere|ˈeniwer|어디든지; (부정문) 어디에도; (의문문) 어디에든|I couldn't find my keys anywhere.|열쇠를 어디에서도 찾을 수 없었어요.
 초등|adverb|somewhere|ˈsʌmwer|어딘가에, 어딘가로|Let's go somewhere quiet to talk.|조용한 곳에 가서 이야기해요.
 초등|adverb|anyway|ˈeniweɪ|어쨌든; 그래도, 그럼에도|It was raining, but we went for a walk anyway.|비가 왔지만 그래도 산책을 나갔어요.
-중등|adverb|meanwhile|ˈmiːnwaɪl|그동안, 한편|I cooked dinner; meanwhile, my brother set the table.|제가 저녁을 만드는 동안 남동생은 식탁을 차렸어요.
+중등|adverb|meanwhile|ˈmiːnwaɪl|그동안, 그 사이에 (동시에 진행되는 상황); 한편 (다른 상황과 대비하거나 화제를 전환할 때)|I cooked dinner; meanwhile, my brother set the table.|제가 저녁을 만드는 동안 남동생은 식탁을 차렸어요.
 초등|adverb|finally|ˈfaɪnəli|마침내, 드디어; 마지막으로|My package finally arrived this afternoon.|택배가 오늘 오후에 드디어 도착했어요.
 초등|adverb|upstairs|ˌʌpˈsterz|위층에, 위층으로 (부사)|My bedroom is upstairs.|제 침실은 위층에 있어요.
 초등|adverb|downstairs|ˌdaʊnˈsterz|아래층에, 아래층으로 (부사)|The laundry room is downstairs.|세탁실은 아래층에 있어요.
 초등|adverb|nearby|ˌnɪrˈbaɪ|근처에 (부사); 근처의 (형용사)|There's a pharmacy nearby.|근처에 약국이 있어요.
 초등|adverb|abroad|əˈbrɔːd|외국에, 해외로|I want to travel abroad next year.|내년에는 해외여행을 가고 싶어요.
-중등|adverb|overnight|ˌoʊvərˈnaɪt|하룻밤 사이에, 밤새|I charged my tablet overnight.|밤새 태블릿을 충전했어요.
-중등|adverb|beforehand|bɪˈfɔːrhænd|미리, 사전에|Book your tickets beforehand to avoid a long wait.|오래 기다리지 않으려면 표를 미리 예약하세요.
+중등|adverb|overnight|ˌoʊvərˈnaɪt|밤새, 하룻밤 동안; 하룻밤 사이에, 매우 갑작스럽게 (부사); 하룻밤 동안의 (형용사)|I charged my tablet overnight.|밤새 태블릿을 충전했어요.
+중등|adverb|beforehand|bɪˈfɔːrhænd|미리, 사전에 (어떤 일이 일어나기 전에 준비하거나 행동할 때)|Book your tickets beforehand to avoid a long wait.|오래 기다리지 않으려면 표를 미리 예약하세요.
 초등|adverb|aloud|əˈlaʊd|소리 내어 (반드시 큰 소리라는 뜻은 아님)|Try reading the sentence aloud three times.|그 문장을 소리 내어 세 번 읽어 보세요.
-중등|adverb|perhaps|pərˈhæps|아마, 어쩌면|Perhaps we should leave a little earlier.|조금 더 일찍 출발하는 게 좋을지도 몰라요.
+중등|adverb|perhaps|pərˈhæps|아마, 어쩌면, ~일지도 모르는 (확실하지 않은 가능성이나 조심스러운 제안을 나타내는 부사; maybe와 유사)|Perhaps we should leave a little earlier.|조금 더 일찍 출발하는 게 좋을지도 몰라요.
 초등|adverb|luckily|ˈlʌkəli|운 좋게도, 다행히|Luckily, we arrived just before the train left.|다행히 열차가 출발하기 직전에 도착했어요.`;
   const audit24Senses = {
   "attraction": [
@@ -765,6 +765,81 @@
 };
   added.forEach(entry => {
     if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit47Senses, entry.word)) entry.otherSenses.push(...audit47Senses[entry.word]);
+  });
+  const audit48Senses = {
+  "neither": [
+    {
+      "meaning": "~도 아니다 (neither + 조동사 + 주어)",
+      "example": "I haven't seen that movie. Neither has my friend.",
+      "exampleKo": "저는 그 영화를 본 적이 없어요. 제 친구도 마찬가지예요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "둘 중 어느 것도 아닌 (neither of)",
+      "example": "Neither of these jackets fits me.",
+      "exampleKo": "이 재킷 두 벌 모두 제게 맞지 않아요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "A도 B도 아닌 (neither A nor B)",
+      "example": "The room has neither a desk nor a chair.",
+      "exampleKo": "방에는 책상도 의자도 없어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "meanwhile": [
+    {
+      "meaning": "그 사이에 (in the meantime과 유사)",
+      "example": "The repair will take an hour. Meanwhile, you can wait in the lobby.",
+      "exampleKo": "수리에는 한 시간이 걸릴 거예요. 그동안 로비에서 기다리셔도 돼요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "한편 (서로 다른 상황의 대비)",
+      "example": "Sales rose in Seoul. Meanwhile, sales in Busan fell.",
+      "exampleKo": "서울에서는 매출이 증가했어요. 한편 부산에서는 매출이 감소했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "overnight": [
+    {
+      "meaning": "하룻밤 사이에, 갑자기",
+      "example": "Good habits don't develop overnight.",
+      "exampleKo": "좋은 습관은 하루아침에 생기지 않아요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "하룻밤 동안의 (형용사)",
+      "example": "We packed a small bag for an overnight stay.",
+      "exampleKo": "하룻밤 묵을 때 쓸 작은 가방을 챙겼어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "beforehand": [
+    {
+      "meaning": "사전에 확인하다",
+      "example": "Check the opening hours beforehand so you don't waste a trip.",
+      "exampleKo": "헛걸음하지 않도록 운영 시간을 미리 확인하세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "perhaps": [
+    {
+      "meaning": "불확실한 가능성을 나타내다",
+      "example": "Perhaps she forgot about the meeting.",
+      "exampleKo": "어쩌면 그녀가 회의 일정을 잊었을지도 몰라요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "조심스럽게 제안하다",
+      "example": "Perhaps we could try a different approach.",
+      "exampleKo": "다른 방법을 시도해 보는 것도 좋을 것 같아요.",
+      "exampleReviewed": true
+    }
+  ]
+};
+  added.forEach(entry => {
+    if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit48Senses, entry.word)) entry.otherSenses.push(...audit48Senses[entry.word]);
   });
   list.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES = window.JINI_ADDED_VOCAB_BATCHES || []).push({batch:14,count:100});
