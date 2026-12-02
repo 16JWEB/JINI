@@ -298,6 +298,71 @@ const audit21Senses = {
   added.forEach(entry => {
     if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit45Senses, entry.word)) entry.otherSenses.push(...audit45Senses[entry.word]);
   });
+  const audit65High = {
+  "traffic congestion": {
+    "meaning": "교통 혼잡, 차량 정체 (불가산 명사구; heavy/severe traffic congestion; traffic jam은 개별 정체 상황을 가리키는 가산명사)",
+    "addSenses": [
+      {
+        "meaning": "교통 혼잡을 완화하다",
+        "example": "Expanding public transport may help reduce traffic congestion in urban areas.",
+        "exampleKo": "대중교통을 확충하면 도시 지역의 교통 혼잡을 줄이는 데 도움이 될 수 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "교통 혼잡으로 인한 지연",
+        "example": "Traffic congestion during rush hour often delays deliveries.",
+        "exampleKo": "출퇴근 시간의 교통 혼잡은 흔히 배송을 지연시킨다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "prioritize": {
+    "meaning": "우선순위를 정하다, ~을 우선시하다 (타동사·자동사; prioritize A over B; 영국식 철자 prioritise)",
+    "addSenses": [
+      {
+        "meaning": "~보다 …을 우선하다",
+        "example": "The committee prioritized safety over speed when selecting the new system.",
+        "exampleKo": "위원회는 새 시스템을 선정할 때 속도보다 안전을 우선시했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "우선순위를 정하다 (자동사)",
+        "example": "When resources are limited, managers need to prioritize carefully.",
+        "exampleKo": "자원이 제한되어 있을 때 관리자는 신중하게 우선순위를 정해야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "overwhelmed": {
+    "meaning": "감당하기 벅찬, 압도된; 감정에 휩싸인 (형용사·과거분사; 주로 서술적 be/feel overwhelmed by/with A); overwhelming은 압도하는·감당하기 힘든",
+    "addSenses": [
+      {
+        "meaning": "~에 압도되다",
+        "example": "Many students feel overwhelmed by the amount of information they must process.",
+        "exampleKo": "많은 학생은 처리해야 하는 정보의 양에 압도감을 느낀다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "긍정적인 감정에 벅차다",
+        "example": "She was overwhelmed with gratitude for the support she received.",
+        "exampleKo": "그녀는 받은 도움에 대한 감사함으로 가슴이 벅찼다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "overwhelmed와 overwhelming 구별",
+        "example": "The workload was overwhelming, and the new employees felt overwhelmed.",
+        "exampleKo": "업무량이 감당하기 힘들어서 신입 직원들은 벅차다고 느꼈다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  added.forEach(entry => {
+    if (entry.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit65High, entry.word)) return;
+    const p = audit65High[entry.word];
+    entry.meaning = p.meaning;
+    entry.otherSenses.push(...p.addSenses);
+  });
   words.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES = window.JINI_ADDED_VOCAB_BATCHES || []).push({batch: 11, count: added.length});
 }());
