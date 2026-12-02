@@ -18158,5 +18158,798 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit56High = {
+  "prosperity": {
+    "meaning": "번영, 경제적 풍요와 성공을 누리는 상태 (불가산)",
+    "example": "The port helped bring prosperity to the small coastal town.",
+    "exampleKo": "그 항구는 작은 해안 마을의 번영에 기여했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "경제적 번영 (economic prosperity)",
+        "example": "Investment in education can contribute to long-term economic prosperity.",
+        "exampleKo": "교육에 대한 투자는 장기적인 경제적 번영에 기여할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "revenue": {
+    "meaning": "수익, 매출액, 정부 등의 세입 (비용을 차감하기 전의 수입; profit은 이익)",
+    "example": "Ticket sales provide most of the museum's annual revenue.",
+    "exampleKo": "입장권 판매는 박물관 연간 수입의 대부분을 차지해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "매출액과 이익 구분",
+        "example": "Revenue increased, but profit fell because operating costs rose.",
+        "exampleKo": "매출액은 늘었지만 운영 비용이 증가해 이익은 감소했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "expenditure": {
+    "meaning": "지출, 비용의 지급 또는 그 금액 (가산·불가산); 에너지 소비",
+    "example": "The report lists monthly expenditure on rent and utilities.",
+    "exampleKo": "그 보고서에는 월세와 공과금에 대한 월별 지출이 나와 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대한 지출 (expenditure on)",
+        "example": "Public expenditure on education increased last year.",
+        "exampleKo": "지난해 교육에 대한 공공 지출이 증가했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deficit": {
+    "meaning": "적자, 수입보다 지출이 많을 때의 부족액; 결핍, 부족분",
+    "example": "The city reduced its budget deficit by cutting unnecessary costs.",
+    "exampleKo": "시는 불필요한 비용을 줄여 예산 적자를 축소했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "무역 적자 (trade deficit)",
+        "example": "A trade deficit occurs when the value of imports exceeds the value of exports.",
+        "exampleKo": "수입액이 수출액을 초과하면 무역 적자가 발생해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "surplus": {
+    "meaning": "잉여, 필요량을 초과한 양; 흑자, 수입이 지출보다 많은 금액; 잉여의 (형용사)",
+    "example": "A budget surplus allowed the school to buy new computers.",
+    "exampleKo": "예산 흑자 덕분에 학교는 새 컴퓨터를 살 수 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잉여 재고 (surplus stock)",
+        "example": "The retailer donated its surplus stock to a local charity.",
+        "exampleKo": "소매업체는 남는 재고를 지역 자선단체에 기부했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "commodity": {
+    "meaning": "상품, 거래되는 물품; 특히 원유·곡물·금속 등의 표준화된 원자재나 농산물",
+    "example": "Coffee is an important agricultural commodity in many countries.",
+    "exampleKo": "커피는 여러 나라에서 거래되는 중요한 농산물이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "원자재 가격 (commodity prices)",
+        "example": "Commodity prices can fluctuate with changes in global supply and demand.",
+        "exampleKo": "원자재 가격은 세계 수요와 공급의 변화에 따라 변동할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "transaction": {
+    "meaning": "거래, 상품·서비스·금전 등의 교환; 전산 처리 단위",
+    "example": "Check the transaction details before confirming the payment.",
+    "exampleKo": "결제를 확정하기 전에 거래 내역을 확인하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "거래를 완료하다 (complete a transaction)",
+        "example": "The payment terminal displayed a message confirming that the transaction was complete.",
+        "exampleKo": "결제 단말기에 거래가 완료됐다는 메시지가 표시됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "investment": {
+    "meaning": "투자, 미래의 수익·편익을 기대하고 자원이나 자금을 투입하는 행위; 투자 자산",
+    "example": "Buying equipment was a major investment for the small bakery.",
+    "exampleKo": "장비 구입은 작은 빵집에 큰 투자였어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대한 투자 (investment in)",
+        "example": "Investment in new equipment can improve production efficiency.",
+        "exampleKo": "새로운 장비에 대한 투자는 생산 효율을 높일 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "portfolio": {
+    "meaning": "포트폴리오, 투자 자산의 구성; 작품·성과 자료 모음; 담당 업무 영역",
+    "example": "She reviewed her investment portfolio after the market fell.",
+    "exampleKo": "그녀는 시장이 하락한 뒤 자신의 투자 포트폴리오를 점검했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "작품 모음집 (design portfolio)",
+        "example": "The designer included her best projects in her portfolio.",
+        "exampleKo": "그 디자이너는 가장 뛰어난 프로젝트들을 포트폴리오에 담았어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "투자 자산의 구성",
+        "example": "A diversified portfolio contains different types of investments.",
+        "exampleKo": "분산된 포트폴리오는 여러 종류의 투자 자산으로 구성돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "equity": {
+    "meaning": "자기자본, 자산에서 부채를 뺀 잔여 지분; 주식·소유 지분; 공정성",
+    "example": "The founder invested more money to increase the company's equity.",
+    "exampleKo": "창업자는 회사의 자기자본을 늘리려고 추가 자금을 투자했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공정성 (equity in)",
+        "example": "The program promotes equity in access to education.",
+        "exampleKo": "그 프로그램은 교육 기회의 공정성을 증진해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "자기자본의 회계적 의미",
+        "example": "In accounting, equity equals assets minus liabilities.",
+        "exampleKo": "회계에서 자기자본은 자산에서 부채를 뺀 금액이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "dividend": {
+    "meaning": "배당금, 기업이 주주에게 지급하는 이익 등의 분배액; 수학의 피제수",
+    "example": "The company paid a dividend to shareholders after a profitable year.",
+    "exampleKo": "그 회사는 수익이 좋았던 한 해를 마친 뒤 주주들에게 배당금을 지급했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "배당금 지급 (pay a dividend)",
+        "example": "The board decided not to pay a dividend this quarter.",
+        "exampleKo": "이사회는 이번 분기에 배당금을 지급하지 않기로 결정했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "수학의 피제수",
+        "example": "In twelve divided by three, twelve is the dividend.",
+        "exampleKo": "12를 3으로 나누는 식에서 12는 피제수예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "monopoly": {
+    "meaning": "독점, 특정 시장에서 단일 공급자가 지배하는 구조; 독점권, 독점 기업",
+    "example": "A monopoly can leave consumers with fewer choices.",
+    "exampleKo": "독점 기업이 시장을 지배하면 소비자들의 선택지가 줄어들 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "독점권을 갖다 (have a monopoly on)",
+        "example": "No company should have a monopoly on essential information.",
+        "exampleKo": "어떤 회사도 필수적인 정보를 독점해서는 안 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "consumer": {
+    "meaning": "소비자, 상품이나 서비스를 구매·이용하는 사람; 생태학의 소비자",
+    "example": "Consumers should compare prices before making a purchase.",
+    "exampleKo": "소비자는 물건을 사기 전에 가격을 비교하는 것이 좋아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "소비자 보호 (consumer protection)",
+        "example": "Consumer protection laws aim to prevent unfair business practices.",
+        "exampleKo": "소비자 보호법은 불공정한 영업 관행을 방지하는 데 목적이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enterprise": {
+    "meaning": "기업, 사업체; 어렵거나 중요한 사업·활동; 진취성",
+    "example": "The enterprise expanded its operations into two new markets.",
+    "exampleKo": "그 기업은 두 개의 새로운 시장으로 사업을 확장했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사회적 기업 (social enterprise)",
+        "example": "The social enterprise uses its profits to support local employment.",
+        "exampleKo": "그 사회적 기업은 이익을 활용하여 지역 고용을 지원해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "entrepreneur": {
+    "meaning": "기업가, 사업 기회를 발견하고 위험을 감수하여 사업을 시작·운영하는 사람",
+    "example": "The young entrepreneur started a business from her garage.",
+    "exampleKo": "그 젊은 기업가는 차고에서 사업을 시작했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기업가와 사업 기회",
+        "example": "An entrepreneur often needs to identify an unmet customer need.",
+        "exampleKo": "기업가는 흔히 아직 충족되지 않은 고객의 필요를 파악해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "labor": {
+    "meaning": "노동, 일, 노동력 (불가산); 분만 과정; 힘들게 일하다 (동사; 영국식 labour)",
+    "example": "The project requires skilled labor to install the equipment safely.",
+    "exampleKo": "그 프로젝트에서 장비를 안전하게 설치하려면 숙련된 노동력이 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "분만 중인 (in labor)",
+        "example": "The nurse stayed with the patient while she was in labor.",
+        "exampleKo": "간호사는 환자가 분만하는 동안 곁에 있었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "productivity": {
+    "meaning": "생산성, 투입된 자원이나 노동에 비해 생산되는 산출량의 정도 (불가산)",
+    "example": "Short breaks can improve productivity during a long workday.",
+    "exampleKo": "긴 근무 시간 동안 짧게 쉬면 생산성이 높아질 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "노동 생산성 (labor productivity)",
+        "example": "Labor productivity can be measured as output per hour worked.",
+        "exampleKo": "노동 생산성은 노동 시간당 산출량으로 측정할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "incentive": {
+    "meaning": "유인, 동기를 부여하는 보상이나 조건; 장려책 (가산; incentive to do)",
+    "example": "The company offered an incentive for employees who completed the training.",
+    "exampleKo": "회사는 교육을 마친 직원들에게 장려금을 제공했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 동기를 제공하다",
+        "example": "Lower energy bills give households an incentive to conserve electricity.",
+        "exampleKo": "전기요금 절감은 가정이 전기를 아낄 동기를 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "subsidy": {
+    "meaning": "보조금, 정부·기관 등이 비용 부담을 줄이거나 활동을 지원하기 위해 제공하는 재정 지원 (복수 subsidies)",
+    "example": "The government provided a subsidy to help farmers buy equipment.",
+    "exampleKo": "정부는 농민들이 장비를 구입하도록 보조금을 지원했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "보조금을 받다 (receive a subsidy)",
+        "example": "The transport operator received a subsidy to maintain rural bus services.",
+        "exampleKo": "운송업체는 농촌 버스 운행을 유지하기 위한 보조금을 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "tariff": {
+    "meaning": "관세, 주로 수입품에 부과하는 세금; 서비스 요금표·요율",
+    "example": "A higher tariff may increase the price of imported goods.",
+    "exampleKo": "관세가 높아지면 수입품 가격이 오를 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 관세를 부과하다 (impose a tariff on)",
+        "example": "The country imposed a tariff on certain imported products.",
+        "exampleKo": "그 나라는 특정 수입품에 관세를 부과했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "achieve": {
+    "meaning": "달성하다, 노력하여 목표·성과를 이루다 (타동사; achieve a goal, achieve success)",
+    "example": "She achieved her goal by practicing a little every day instead of cramming.",
+    "exampleKo": "그녀는 벼락치기 대신 매일 조금씩 연습해 목표를 이루었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "목표 달성 (achieve an objective)",
+        "example": "The team achieved its objective ahead of schedule.",
+        "exampleKo": "팀은 예정된 일정보다 일찍 목표를 달성했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "affect": {
+    "meaning": "~에 영향을 미치다 (타동사, affect + 목적어; effect는 주로 영향·결과를 뜻하는 명사); 감동시키다",
+    "example": "Using screens late at night can affect how easily you fall asleep.",
+    "exampleKo": "늦은 밤에 화면을 보면 쉽게 잠드는 데 영향을 줄 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "영향을 미치다 (affect + 목적어)",
+        "example": "Changes in exchange rates can affect the cost of imported goods.",
+        "exampleKo": "환율 변동은 수입품 가격에 영향을 줄 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "allow": {
+    "meaning": "허락하다, 가능하게 하다 (타동사; allow A to do, allow doing); 고려하다 (allow for)",
+    "example": "The pass allows visitors to enter the garden more than once on the same day.",
+    "exampleKo": "이 이용권으로 방문객은 같은 날 정원에 여러 번 들어갈 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 고려하다 (allow for)",
+        "example": "Allow for possible delays when planning your journey.",
+        "exampleKo": "여행 일정을 계획할 때 지연 가능성을 고려하세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~가 …하도록 허용하다",
+        "example": "The software allows users to customize their settings.",
+        "exampleKo": "그 소프트웨어는 사용자가 설정을 직접 변경할 수 있게 해 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "appear": {
+    "meaning": "나타나다, 모습을 드러내다 (자동사); ~처럼 보이다 (연결동사: appear + 형용사 / to do)",
+    "example": "A rainbow appeared over the field after the afternoon shower.",
+    "exampleKo": "오후에 소나기가 내린 뒤 들판 위로 무지개가 나타났습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~인 것처럼 보이다 (appear to do)",
+        "example": "The results appear to support the original hypothesis.",
+        "exampleKo": "그 결과는 처음의 가설을 뒷받침하는 것으로 보여요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "avoid": {
+    "meaning": "피하다, 회피하다 (타동사; avoid + 명사·동명사, 일반적으로 to부정사 불가)",
+    "example": "We took a side street to avoid the traffic near the stadium.",
+    "exampleKo": "경기장 근처의 교통 체증을 피하려고 골목길로 갔습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것을 피하다 (avoid doing)",
+        "example": "Try to avoid making the same mistake again.",
+        "exampleKo": "같은 실수를 반복하지 않도록 하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cause": {
+    "meaning": "~의 원인이 되다, 초래하다 (타동사; cause A to do); 원인·대의명분 (명사)",
+    "example": "Leaving the freezer door open can cause the food inside to thaw.",
+    "exampleKo": "냉동실 문을 열어 두면 안에 있는 음식이 녹을 수 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~이 …하도록 만들다 (cause A to do)",
+        "example": "The power outage caused the system to shut down.",
+        "exampleKo": "정전으로 시스템이 종료됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "compare": {
+    "meaning": "비교하다 (타동사; compare A with/to B); 비유하다 (compare A to B); 비교되다 (자동사)",
+    "example": "The class compared two maps to see how the coastline had changed.",
+    "exampleKo": "반 학생들은 해안선이 어떻게 달라졌는지 알아보려고 지도 두 장을 비교했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …에 비유하다 (compare A to B)",
+        "example": "The teacher compared the human brain to a complex network.",
+        "exampleKo": "선생님은 인간의 뇌를 복잡한 네트워크에 비유했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "consider": {
+    "meaning": "고려하다, 숙고하다 (타동사; consider doing); ~을 …로 여기다 (consider A (to be) B)",
+    "example": "Before choosing a college, consider the courses and the cost of living.",
+    "exampleKo": "대학을 고르기 전에 전공 수업과 생활비를 고려하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것을 고려하다",
+        "example": "We're considering moving the meeting to Friday.",
+        "exampleKo": "회의를 금요일로 옮기는 것을 고려하고 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 …로 여기다",
+        "example": "Many researchers consider the evidence insufficient.",
+        "exampleKo": "많은 연구자는 그 증거가 불충분하다고 여겨요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "create": {
+    "meaning": "창조하다, 만들다, 새로운 상황·기회를 만들어 내다 (타동사)",
+    "example": "The students created a short video to explain how to sort household waste.",
+    "exampleKo": "학생들은 가정 쓰레기 분리배출 방법을 설명하는 짧은 영상을 만들었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일자리를 창출하다 (create jobs)",
+        "example": "The new facility is expected to create hundreds of jobs.",
+        "exampleKo": "새 시설은 수백 개의 일자리를 창출할 것으로 예상돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "describe": {
+    "meaning": "묘사하다, 설명하다 (타동사; describe A to B, describe A as B)",
+    "example": "Use specific details to describe what you observed during the experiment.",
+    "exampleKo": "실험 중 관찰한 내용을 묘사할 때는 구체적인 세부 정보를 사용하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …라고 묘사하다 (describe A as B)",
+        "example": "The report describes the situation as a serious challenge.",
+        "exampleKo": "보고서는 그 상황을 심각한 과제로 묘사해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "develop": {
+    "meaning": "개발하다, 발전시키다, 형성하다 (타동사); 발전하다, 생기다 (자동사)",
+    "example": "The team is developing a low-cost filter for communities without clean water.",
+    "exampleKo": "그 팀은 깨끗한 물이 부족한 지역을 위해 저렴한 필터를 개발하고 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~이 생기다 (타동사 develop + 증상·질환)",
+        "example": "She developed a cough a few days after the trip.",
+        "exampleKo": "그녀는 여행 며칠 뒤 기침 증상이 생겼어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "발전하다 (자동사)",
+        "example": "The town developed rapidly after the railway opened.",
+        "exampleKo": "철도가 개통된 뒤 그 마을은 빠르게 발전했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "discover": {
+    "meaning": "발견하다, 알아내다 (타동사; discover + 명사 / that / 의문사절; invent는 전에 없던 것을 발명하다)",
+    "example": "Researchers discovered a new nesting site while tracking the birds.",
+    "exampleKo": "연구진은 새들의 이동을 추적하다 새로운 번식지를 발견했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라는 사실을 알아내다 (discover that)",
+        "example": "We discovered that the file had been saved in another folder.",
+        "exampleKo": "파일이 다른 폴더에 저장되어 있다는 사실을 알아냈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "encourage": {
+    "meaning": "격려하다, 장려하다, 촉진하다 (타동사; encourage A to do)",
+    "example": "Her coach encouraged her to try again after the first attempt failed.",
+    "exampleKo": "첫 시도가 실패한 뒤 코치는 그녀에게 다시 도전하라고 격려했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "참여를 장려하다",
+        "example": "The program encourages students to ask questions.",
+        "exampleKo": "그 프로그램은 학생들이 질문하도록 장려해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "establish": {
+    "meaning": "설립하다, 확립하다, 관계를 맺다; 사실을 입증하다 (타동사)",
+    "example": "The town established a fund to help families after the flood.",
+    "exampleKo": "마을은 홍수 피해를 입은 가족을 돕기 위한 기금을 마련했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사실·원인을 규명하다 (establish whether)",
+        "example": "The investigators tried to establish whether the equipment had failed.",
+        "exampleKo": "조사관들은 장비가 고장 났는지 규명하려고 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exist": {
+    "meaning": "존재하다, 실재하다, 생존하다 (자동사; 수동태로 쓰지 않음)",
+    "example": "Several species of wild orchids exist only in this mountain region.",
+    "exampleKo": "야생 난초 몇 종은 이 산악 지역에만 서식합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "존재 여부 (exist in)",
+        "example": "Similar patterns exist in several unrelated languages.",
+        "exampleKo": "비슷한 패턴이 서로 관련 없는 여러 언어에 존재해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "improve": {
+    "meaning": "개선하다, 향상시키다 (타동사); 개선되다, 나아지다 (자동사)",
+    "example": "Adding short breaks helped improve the students' focus during long lessons.",
+    "exampleKo": "짧은 휴식 시간을 넣자 긴 수업 동안 학생들의 집중력이 향상되었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~보다 개선하다 (improve on)",
+        "example": "The engineers improved on the original design.",
+        "exampleKo": "기술자들은 기존 설계를 개선했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "향상되다 (자동사)",
+        "example": "Her pronunciation improved with regular practice.",
+        "exampleKo": "꾸준한 연습으로 그녀의 발음이 향상됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "include": {
+    "meaning": "포함하다, 구성 요소로 넣다 (타동사; include는 일부·전체 포함 가능, consist of는 전체 구성 명시)",
+    "example": "Please include the source of each photograph in your report.",
+    "exampleKo": "보고서에 사진마다 출처를 표시하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~이 포함되다 (be included in)",
+        "example": "Breakfast is included in the room rate.",
+        "exampleKo": "객실 요금에 아침 식사가 포함되어 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "increase": {
+    "meaning": "증가하다 (자동사), 증가시키다 (타동사); 증가 (명사 /ˈɪnkriːs/; 동사 /ɪnˈkriːs/)",
+    "example": "The city planted shade trees to reduce the heat as summer temperatures increase.",
+    "exampleKo": "여름 기온이 오르자 시는 더위를 줄이려고 그늘 나무를 심었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~만큼 증가하다 (increase by)",
+        "example": "Sales increased by ten percent over the previous year.",
+        "exampleKo": "매출이 전년보다 10% 증가했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~으로 증가하다 (increase to)",
+        "example": "The number of participants increased to two hundred.",
+        "exampleKo": "참가자 수가 200명으로 늘었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "influence": {
+    "meaning": "~에 영향을 미치다 (타동사); 영향, 영향력 (명사: influence on)",
+    "example": "Friends can influence the music we listen to and the hobbies we try.",
+    "exampleKo": "친구들은 우리가 듣는 음악과 새로 해 보는 취미에 영향을 줄 수 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "영향을 받다 (be influenced by)",
+        "example": "Consumer decisions are often influenced by online reviews.",
+        "exampleKo": "소비자의 결정은 흔히 온라인 후기에 영향을 받아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "involve": {
+    "meaning": "포함하다, 수반하다; ~을 참여시키다·관련시키다 (타동사; involve doing, involve A in B)",
+    "example": "The project will involve students, teachers, and families from the neighborhood.",
+    "exampleKo": "그 프로젝트에는 동네의 학생, 교사, 가족들이 참여할 예정입니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 일을 수반하다 (involve doing)",
+        "example": "The job involves working with people from different backgrounds.",
+        "exampleKo": "그 일은 다양한 배경을 가진 사람들과 함께 일하는 것을 수반해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 …에 참여시키다",
+        "example": "The organizers involved local residents in the planning process.",
+        "exampleKo": "주최 측은 지역 주민들을 계획 과정에 참여시켰어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "manage": {
+    "meaning": "관리하다, 운영하다 (타동사); 어려운 일을 해내다 (manage to do); 그럭저럭 해 나가다",
+    "example": "She manages the community garden and keeps a schedule for watering.",
+    "exampleKo": "그녀는 공동체 텃밭을 관리하며 물 주는 일정을 정리합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "어렵게 ~해내다 (manage to do)",
+        "example": "We managed to finish the report before the deadline.",
+        "exampleKo": "우리는 마감일 전에 간신히 보고서를 완성했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "offer": {
+    "meaning": "제공하다, 제안하다 (타동사; offer A B / offer B to A / offer to do); 제안·제공 (명사)",
+    "example": "The library offers free computer classes for adults on Saturday mornings.",
+    "exampleKo": "도서관은 토요일 아침마다 성인을 위한 무료 컴퓨터 수업을 제공합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자발적으로 ~하겠다고 제안하다 (offer to do)",
+        "example": "She offered to drive us to the station.",
+        "exampleKo": "그녀는 우리를 역까지 태워 주겠다고 했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에게 …을 제공하다 (offer A B)",
+        "example": "The company offered its employees flexible working hours.",
+        "exampleKo": "회사는 직원들에게 유연한 근무 시간을 제공했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "produce": {
+    "meaning": "생산하다, 만들어 내다, 결과를 낳다 (타동사 /prəˈduːs/); 농산물 (명사 /ˈproʊduːs/)",
+    "example": "This farm produces enough vegetables to supply three local schools.",
+    "exampleKo": "이 농장은 지역 학교 세 곳에 공급할 만큼의 채소를 생산합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "농산물 (명사, 불가산)",
+        "example": "The market sells fresh local produce.",
+        "exampleKo": "그 시장은 지역에서 생산된 신선한 농산물을 판매해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "protect": {
+    "meaning": "보호하다, 지키다 (타동사; protect A from/against B)",
+    "example": "A fence protects the young trees from animals and passing bicycles.",
+    "exampleKo": "울타리는 어린 나무를 동물과 자전거로부터 보호합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~로부터 보호하다 (protect A against B)",
+        "example": "Regular backups help protect your files against data loss.",
+        "exampleKo": "정기적인 백업은 데이터 손실로부터 파일을 보호하는 데 도움이 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "provide": {
+    "meaning": "제공하다, 공급하다 (타동사; provide A with B / provide B for A)",
+    "example": "The guide provided each hiker with a map and an emergency contact number.",
+    "exampleKo": "안내자는 등산객마다 지도와 비상 연락처를 제공했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 …을 제공하다 (provide A with B)",
+        "example": "The course provides beginners with practical learning materials.",
+        "exampleKo": "그 강좌는 초보자에게 실용적인 학습 자료를 제공해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 …에게 제공하다 (provide B for A)",
+        "example": "The organization provides meals for families in need.",
+        "exampleKo": "그 단체는 도움이 필요한 가정에 식사를 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "realize": {
+    "meaning": "깨닫다, 알아차리다; 목표·꿈을 실현하다; 자산을 현금화하다 (타동사; 영국식 realise도 사용)",
+    "example": "I realized I had taken the wrong bus when we reached the airport.",
+    "exampleKo": "공항에 도착해서야 버스를 잘못 탔다는 것을 깨달았습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "꿈을 실현하다 (realize a dream)",
+        "example": "After years of training, she realized her dream of becoming a pilot.",
+        "exampleKo": "수년간 훈련한 끝에 그녀는 조종사가 되겠다는 꿈을 실현했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reduce": {
+    "meaning": "줄이다, 감소시키다 (타동사; reduce A by 감소량 / to 결과값); 단순화하다",
+    "example": "Using both sides of each sheet can reduce the amount of paper we waste.",
+    "exampleKo": "종이의 양면을 모두 사용하면 낭비되는 종이를 줄일 수 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~만큼 줄이다 (reduce by)",
+        "example": "The factory reduced energy consumption by fifteen percent.",
+        "exampleKo": "공장은 에너지 소비량을 15% 줄였어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~으로 줄이다 (reduce to)",
+        "example": "The new process reduced waiting time to five minutes.",
+        "exampleKo": "새 절차는 대기 시간을 5분으로 줄였어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "remain": {
+    "meaning": "남아 있다, 계속 ~인 상태이다 (자동사·연결동사; remain + 형용사/명사); 남은 것 (복수 remains)",
+    "example": "Only a few seats remain, so please reserve yours before Friday.",
+    "exampleKo": "남은 자리가 몇 개뿐이니 금요일 전에 예약해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "계속 ~한 상태이다",
+        "example": "The cause of the problem remains unclear.",
+        "exampleKo": "문제의 원인은 여전히 불분명해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "require": {
+    "meaning": "요구하다, 필요로 하다 (타동사; require A to do, require that A + 동사원형)",
+    "example": "The application will require your address and a contact phone number.",
+    "exampleKo": "신청서에는 주소와 연락 가능한 전화번호가 필요합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 …하도록 요구하다 (require A to do)",
+        "example": "The policy requires employees to complete annual safety training.",
+        "exampleKo": "그 방침은 직원들이 매년 안전 교육을 이수하도록 요구해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~이 …할 것을 요구하다 (require that)",
+        "example": "The rules require that every participant sign a consent form.",
+        "exampleKo": "규정에 따라 모든 참가자는 동의서에 서명해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "respond": {
+    "meaning": "응답하다, 반응하다 (주로 자동사; respond to + 명사, respond that + 절; answer는 직접 목적어 가능)",
+    "example": "The company responded to customers' questions within one business day.",
+    "exampleKo": "회사는 영업일 기준 하루 안에 고객 문의에 답변했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 반응하다 (respond to)",
+        "example": "The system responds quickly to changes in temperature.",
+        "exampleKo": "그 시스템은 온도 변화에 빠르게 반응해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "응답하다 (respond that)",
+        "example": "He responded that he needed more time.",
+        "exampleKo": "그는 시간이 더 필요하다고 답했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit56High, item.word)) return;
+    const p = audit56High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
