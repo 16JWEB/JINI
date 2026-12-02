@@ -172,7 +172,11 @@
     const el = root.querySelector("#om-status");
     if (el) el.textContent = message;
   }
+  let interviewerPause=0;
+  const interviewer=window.JINI_OPIC_INTERVIEWER;
+  function quietInterviewer(){clearTimeout(interviewerPause);interviewer?.stop();}
   function stopSpeech() {
+    quietInterviewer();
     speechToken += 1;
     if (synth) synth.cancel();
   }
@@ -198,10 +202,20 @@
     const voices = synth.getVoices();
     const voice = voices.find(v => /^en-US$/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
     if (voice) utterance.voice = voice;
-    utterance.onend = () => { if (speechToken === token) setStatus("영어 음성 재생을 마쳤어요."); };
-    utterance.onerror = event => { if (speechToken === token) setStatus("음성 재생에 실패했어요. 기기의 영어 음성 설정을 확인해 주세요."); };
+    utterance.onstart=()=>{if(speechToken===token&&limitQuestion)interviewer?.play();};
+    utterance.onboundary=e=>{
+      if(speechToken!==token||!limitQuestion)return;
+      clearTimeout(interviewerPause);
+      interviewer?.play();
+      const word=text.slice(e.charIndex).match(/^\S+/)?.[0]||"";
+      interviewerPause=setTimeout(()=>interviewer?.stop(),Math.max(100,word.length*48));
+    };
+    utterance.onpause=()=>{if(speechToken===token&&limitQuestion)quietInterviewer();};
+    utterance.onresume=()=>{if(speechToken===token&&limitQuestion)interviewer?.play();};
+    utterance.onend = () => { if (speechToken === token) {quietInterviewer();setStatus("영어 음성 재생을 마쳤어요.");} };
+    utterance.onerror = event => { if (speechToken === token) {quietInterviewer();setStatus("음성 재생에 실패했어요. 기기의 영어 음성 설정을 확인해 주세요.");} };
     try { synth.speak(utterance); setStatus("영어 음성을 재생하고 있어요."); }
-    catch (_) { setStatus("음성을 시작하지 못했어요."); }
+    catch (_) { quietInterviewer();setStatus("음성을 시작하지 못했어요."); }
   }
   function stopMediaTracks() {
     if (stream) stream.getTracks().forEach(t => t.stop());
@@ -392,6 +406,7 @@
     const answered=state.answered[i], revealed=visible("revealed",i), meaning=visible("meanings",i), hint=visible("hints",i), hasHint=!!hintPanel(q);
     const canRepeat = canSpeak && !listenLimitReached(i);
     root.innerHTML = header() +
+      '<div class="opic-usagi-stage" data-usagi-stage hidden><p hidden>우사기 면접관</p><canvas width="508" height="508" role="img" aria-label="우사기 면접관" hidden></canvas><img alt="우사기 면접관" width="508" height="508" hidden></div>' +
       '<article class="om-panel"><div class="om-panel-top"><span class="om-pill">' + (i < 7 ? "SESSION 1" : "SESSION 2") + (assisted()?' · '+escape(q.topic):'') + '</span><span id="om-replays" class="om-note">질문 듣기 ' + state.listens[i] + ' / 2회</span></div><h3>Question ' + (i + 1) + '</h3><p class="om-prompt" lang="en">' + escape(promptFor(q)) + '</p><div class="om-controls"><button type="button" class="om-button om-primary" data-mock="listen"' + (!canRepeat ? " disabled" : "") + '>' + listenLabel(i) + '</button>' + (assisted()?'<button type="button" class="om-button" data-mock="meaning" aria-expanded="'+meaning+'">'+(meaning?"한국어 질문 숨기기":"한국어 질문 보기")+'</button>':'') + '</div>'+(meaning?'<p class="om-meaning" id="om-meaning">'+escape(questionText(q,i)[1])+'</p>':'')+'</article>' +
       (assisted()?'<div class="om-controls om-help-controls">'+(hasHint?'<button type="button" class="om-button" data-mock="hint" aria-expanded="'+hint+'">'+(hint?"표현 힌트 숨기기":"표현 힌트 보기")+'</button>':'')+'<button type="button" class="om-button" data-mock="example" aria-expanded="'+revealed+'">'+(revealed?"예시 답변 숨기기":"예시 답변 보기")+'</button></div>'+(hint?hintPanel(q):"")+'<div id="om-example-wrap"'+(!revealed?" hidden":"")+'>'+(revealed?example(q,displayLevel):"")+'</div>':"") +
       '<article class="om-panel"><h3>나의 답변</h3><p class="om-note">영어로 직접 말해 보세요. 글로 적는 답변은 선택 사항이며 실제 오픽에서는 말하기로 평가해요.</p><div class="om-controls"><button type="button" class="om-button' + (recorder && recorder.state === "recording" ? " is-recording" : "") + '" data-mock="record"' + (!canRecord || state.pausedAt ? " disabled" : "") + '>' + (recorder && recorder.state === "recording" ? "■ 녹음 종료" : "🎤 답변 녹음") + '</button><span class="om-note">' + (canRecord ? "녹음 파일은 현재 화면에만 임시 보관돼요." : "현재 브라우저는 녹음을 지원하지 않아요.") + '</span></div>' +
