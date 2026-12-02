@@ -342,7 +342,7 @@
     {
       "meaning": "개인적 한계를 정하다 (set boundaries)",
       "example": "It's important to set boundaries at work.",
-      "exampleKo": "직장에서 자신이 감당할 수 있는 한계를 정하는 것이 중요해요.",
+      "exampleKo": "직장에서 자신이 어디까지 받아들일 수 있는지 명확히 정하는 것이 중요해요.",
       "exampleReviewed": true
     }
   ],
@@ -420,7 +420,7 @@
     {
       "meaning": "직책, 일자리",
       "example": "She applied for a position at a local bank.",
-      "exampleKo": "그녀는 지역 은행의 채용에 지원했어요.",
+      "exampleKo": "그녀는 지역 은행의 일자리에 지원했어요.",
       "exampleReviewed": true
     },
     {
@@ -472,7 +472,7 @@
   ],
   "packaging": [
     {
-      "meaning": "친환경 포장재 (eco-friendly packaging)",
+      "meaning": "재활용 가능한 포장재 (recyclable packaging)",
       "example": "The company uses recyclable packaging.",
       "exampleKo": "그 회사는 재활용 가능한 포장재를 사용해요.",
       "exampleReviewed": true
@@ -552,7 +552,7 @@
     {
       "meaning": "감긴 것을 풀다",
       "example": "She unwound the string from the spool.",
-      "exampleKo": "그녀는 실패에 감긴 실을 풀었어요.",
+      "exampleKo": "그녀는 실감개에 감긴 실을 풀었어요.",
       "exampleReviewed": true
     }
   ],
