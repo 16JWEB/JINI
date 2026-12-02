@@ -317,6 +317,31 @@ const audit43Senses = {
 added.forEach(entry => {
   if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit43Senses, entry.word)) entry.otherSenses.push(...audit43Senses[entry.word]);
 });
+  const audit65High = {
+  "reimbursement": {
+    "meaning": "비용 상환, 지출한 비용의 환급·변제 (가산·불가산 명사; reimbursement for A / reimbursement of expenses); refund는 구매 대금 등의 반환에 초점",
+    "addSenses": [
+      {
+        "meaning": "~에 대한 비용 상환 (reimbursement for)",
+        "example": "Employees can claim reimbursement for approved travel expenses.",
+        "exampleKo": "직원들은 승인된 출장 경비의 상환을 청구할 수 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "비용을 상환하다 (reimburse A for B)",
+        "example": "The company reimbursed her for the cost of the train ticket.",
+        "exampleKo": "회사는 그녀에게 기차표 비용을 상환했다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  added.forEach(entry => {
+    if (entry.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit65High, entry.word)) return;
+    const p = audit65High[entry.word];
+    entry.meaning = p.meaning;
+    entry.otherSenses.push(...p.addSenses);
+  });
 words.push(...added);
 (window.JINI_ADDED_VOCAB_BATCHES=window.JINI_ADDED_VOCAB_BATCHES||[]).push({batch:6,count:added.length});
 }());
