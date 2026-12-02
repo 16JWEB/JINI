@@ -12685,5 +12685,774 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit49High = {
+  "ability": {
+    "meaning": "능력, 역량 (ability to + 동사원형); 타고난 재능이나 습득한 능력",
+    "example": "Her ability to explain complex ideas in simple terms makes her an effective teacher.",
+    "exampleKo": "복잡한 개념을 쉽게 설명하는 능력 덕분에 그녀는 훌륭한 교사예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "능력의 한도 (to the best of one's ability)",
+        "example": "I'll carry out my duties to the best of my ability.",
+        "exampleKo": "제 능력이 닿는 한 맡은 일을 최선을 다해 수행하겠습니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "advantage": {
+    "meaning": "장점, 이점; 경쟁에서의 유리한 조건 (advantage over)",
+    "example": "One advantage of taking the train is that you can read during the journey.",
+    "exampleKo": "기차를 타는 장점 중 하나는 이동 중에 책을 읽을 수 있다는 점이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기회를 활용하다 (take advantage of)",
+        "example": "We took advantage of the free training program.",
+        "exampleKo": "우리는 무료 교육 프로그램을 활용했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~보다 유리한 점 (have an advantage over)",
+        "example": "Experience gives her an advantage over other applicants.",
+        "exampleKo": "경험 덕분에 그녀는 다른 지원자들보다 유리해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "attention": {
+    "meaning": "주의, 관심, 집중 (불가산); 돌봄, 조치",
+    "example": "The teacher asked the students to pay attention to the instructions.",
+    "exampleKo": "선생님은 학생들에게 지시 사항에 주의를 기울이라고 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "즉각적인 조치가 필요하다 (require immediate attention)",
+        "example": "This issue requires immediate attention.",
+        "exampleKo": "이 문제는 즉시 조치해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "behavior": {
+    "meaning": "행동, 행실; 물질·시스템 등이 특정 조건에서 보이는 양상 (주로 불가산, 영국식 behaviour)",
+    "example": "The teacher praised the class for its respectful behavior during the guest's talk.",
+    "exampleKo": "선생님은 초청 강연 중 학생들이 예의 바르게 행동한 것을 칭찬했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "소비자 행동 (consumer behavior)",
+        "example": "Online reviews can influence consumer behavior.",
+        "exampleKo": "온라인 후기는 소비자 행동에 영향을 미칠 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "challenge": {
+    "meaning": "도전, 해결하기 어려운 과제; 이의 제기; 도전하다, 이의를 제기하다 (동사)",
+    "example": "Learning to speak in front of a crowd was a challenge, but she kept practicing.",
+    "exampleKo": "많은 사람 앞에서 말하는 것은 어려운 과제였지만 그녀는 계속 연습했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기존 견해에 이의를 제기하다 (동사)",
+        "example": "The new findings challenge the traditional explanation.",
+        "exampleKo": "새로운 연구 결과는 기존 설명에 의문을 제기해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "choice": {
+    "meaning": "선택, 선택권; 선택 가능한 대상 (choice between A and B)",
+    "example": "You have a choice between joining the art club and helping with the school newspaper.",
+    "exampleKo": "미술 동아리에 가입하거나 학교 신문 제작을 돕는 것 중 선택할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 수밖에 없다 (have no choice but to)",
+        "example": "We had no choice but to cancel the trip.",
+        "exampleKo": "우리는 여행을 취소할 수밖에 없었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "community": {
+    "meaning": "공동체, 지역 사회; 공통 관심사를 가진 집단",
+    "example": "The community came together to repair the playground after the storm.",
+    "exampleKo": "폭풍이 지나간 뒤 지역 주민들이 힘을 모아 놀이터를 수리했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학계, 과학자 공동체 (scientific community)",
+        "example": "The discovery attracted attention from the scientific community.",
+        "exampleKo": "그 발견은 과학계의 관심을 끌었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "condition": {
+    "meaning": "상태, 상황; 조건; 질환; (복수형) 환경·여건",
+    "example": "The old bridge is still in good condition because workers inspect it every year.",
+    "exampleKo": "작업자들이 매년 점검하기 때문에 오래된 다리는 아직 상태가 좋아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라는 조건으로 (on condition that)",
+        "example": "You can borrow the car on condition that you return it by six.",
+        "exampleKo": "6시까지 돌려준다는 조건으로 차를 빌려도 돼요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "질환 (medical condition)",
+        "example": "He has a medical condition that requires regular checkups.",
+        "exampleKo": "그는 정기 검진이 필요한 질환이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "culture": {
+    "meaning": "문화, 생활양식; 조직의 문화; 세균·세포의 배양",
+    "example": "The festival introduced visitors to the music and culture of the island.",
+    "exampleKo": "축제는 방문객들에게 그 섬의 음악과 문화를 소개했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "조직 문화 (workplace culture)",
+        "example": "A supportive workplace culture encourages employees to share ideas.",
+        "exampleKo": "서로 돕는 직장 문화는 직원들이 아이디어를 공유하도록 장려해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "decision": {
+    "meaning": "결정, 판단, 결단 (make a decision; decision to + 동사원형)",
+    "example": "After reviewing the costs, the committee made a decision to repair the roof.",
+    "exampleKo": "비용을 검토한 뒤 위원회는 지붕을 수리하기로 결정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결정에 이르다 (reach a decision)",
+        "example": "The committee reached a decision after a lengthy discussion.",
+        "exampleKo": "위원회는 오랜 논의 끝에 결정을 내렸어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "development": {
+    "meaning": "발달, 발전, 개발; 새로운 전개나 사건",
+    "example": "The development of a new battery made the electric bus cheaper to operate.",
+    "exampleKo": "새 배터리의 개발로 전기 버스의 운행 비용이 줄었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "새로운 전개 (a new development)",
+        "example": "There has been an unexpected development in the negotiations.",
+        "exampleKo": "협상에서 예상치 못한 새 상황이 발생했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "education": {
+    "meaning": "교육, 학습 과정; 받은 교육 (주로 불가산)",
+    "example": "A good education can help people make informed choices throughout their lives.",
+    "exampleKo": "좋은 교육은 사람들이 평생 충분한 정보를 바탕으로 선택하도록 도울 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "고등 교육 (higher education)",
+        "example": "Access to higher education can expand career opportunities.",
+        "exampleKo": "고등 교육을 받을 기회는 진로 선택의 폭을 넓힐 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "effect": {
+    "meaning": "영향, 결과, 효과 (명사; affect는 주로 영향을 미치다라는 동사); 시행·효력",
+    "example": "The new lights had an immediate effect on how safe the path felt at night.",
+    "exampleKo": "새 조명은 밤에 그 길을 더 안전하게 느끼도록 즉각적인 영향을 주었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시행되다 (take effect)",
+        "example": "The new policy will take effect next month.",
+        "exampleKo": "새 정책은 다음 달부터 시행돼요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "영향을 미치다 (have an effect on)",
+        "example": "Lack of sleep can have a negative effect on concentration.",
+        "exampleKo": "수면 부족은 집중력에 부정적인 영향을 미칠 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "environment": {
+    "meaning": "환경; 자연환경; 생활·업무를 둘러싼 조건",
+    "example": "Carrying a reusable bottle is a simple way to help protect the environment.",
+    "exampleKo": "재사용 물병을 가지고 다니는 것은 환경 보호에 도움이 되는 간단한 방법이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학습 환경 (learning environment)",
+        "example": "A quiet learning environment can improve concentration.",
+        "exampleKo": "조용한 학습 환경은 집중력을 높이는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "experience": {
+    "meaning": "경험, 경력 (불가산); 개별적으로 겪은 일 (가산); 경험하다 (동사)",
+    "example": "Volunteering at the animal shelter was an experience that changed how he saw pets.",
+    "exampleKo": "동물 보호소 봉사는 그가 반려동물을 바라보는 방식을 바꾼 경험이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대한 경험·경력 (experience in)",
+        "example": "She has five years of experience in software development.",
+        "exampleKo": "그녀는 소프트웨어 개발 경력이 5년이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "경험하다, 겪다 (동사)",
+        "example": "Customers may experience delays during the holiday season.",
+        "exampleKo": "고객들은 연휴 기간에 지연을 겪을 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fact": {
+    "meaning": "사실, 실제로 확인된 내용 (의견 opinion과 구별)",
+    "example": "Before sharing the article, check each fact against a reliable source.",
+    "exampleKo": "기사를 공유하기 전에 각각의 사실을 신뢰할 수 있는 출처와 대조해 확인하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라는 사실에도 불구하고 (despite the fact that)",
+        "example": "We continued the project despite the fact that funding was limited.",
+        "exampleKo": "자금이 부족했음에도 프로젝트를 계속했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "freedom": {
+    "meaning": "자유, 자유롭게 행동할 권리; 제약이나 억압이 없는 상태",
+    "example": "The students had the freedom to choose a topic that mattered to them.",
+    "exampleKo": "학생들은 자신에게 중요한 주제를 자유롭게 선택할 수 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~로부터의 자유 (freedom from)",
+        "example": "Everyone deserves freedom from discrimination.",
+        "exampleKo": "모든 사람은 차별받지 않을 자유를 누릴 자격이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "government": {
+    "meaning": "정부, 통치 기관; 통치 체제·행위",
+    "example": "The government announced a plan to make public buses more accessible.",
+    "exampleKo": "정부는 대중교통 버스를 더 쉽게 이용할 수 있도록 하는 계획을 발표했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지방 정부 (local government)",
+        "example": "The local government is investing in public libraries.",
+        "exampleKo": "지방 정부는 공공도서관에 투자하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "knowledge": {
+    "meaning": "지식, 이해 (불가산); 특정 분야에 대한 지식 (knowledge of)",
+    "example": "Her knowledge of local birds helped the group identify the call in the trees.",
+    "exampleKo": "그 지역의 새에 대한 그녀의 지식 덕분에 일행은 나무에서 들리는 울음소리가 어느 새의 것인지 알아냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "아는 한 (to the best of my knowledge)",
+        "example": "To the best of my knowledge, the report has not been published yet.",
+        "exampleKo": "제가 아는 한 그 보고서는 아직 발표되지 않았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "memory": {
+    "meaning": "기억력 (불가산); 개별 기억·추억 (가산); 컴퓨터의 메모리",
+    "example": "The smell of cinnamon brought back a memory of baking with my grandmother.",
+    "exampleKo": "계피 향을 맡으니 할머니와 함께 빵을 굽던 기억이 떠올랐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 추모하여 (in memory of)",
+        "example": "A tree was planted in memory of the former teacher.",
+        "exampleKo": "예전에 근무하던 선생님을 추모하여 나무 한 그루를 심었어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "메모리 (컴퓨터)",
+        "example": "The laptop needs more memory to run the software smoothly.",
+        "exampleKo": "이 노트북에서 소프트웨어를 원활하게 실행하려면 메모리가 더 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "opportunity": {
+    "meaning": "기회, 좋은 가능성 (opportunity to do / for)",
+    "example": "The summer program gave him an opportunity to study marine life up close.",
+    "exampleKo": "여름 프로그램은 그에게 해양 생물을 가까이서 연구할 기회를 주었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기회를 잡다 (seize an opportunity)",
+        "example": "She seized the opportunity to work abroad.",
+        "exampleKo": "그녀는 해외에서 일할 기회를 잡았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "opinion": {
+    "meaning": "의견, 견해, 판단 (사실 fact와 구별)",
+    "example": "In my opinion, the city should add more trees along busy streets.",
+    "exampleKo": "제 생각에는 시에서 번화한 거리 주변에 나무를 더 심어야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대한 의견 (opinion on)",
+        "example": "I'd like to hear your opinion on the proposed changes.",
+        "exampleKo": "제안된 변경 사항에 대한 의견을 듣고 싶어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "population": {
+    "meaning": "인구, 주민 전체; 특정 생물의 개체군",
+    "example": "The population of the coastal town has grown steadily over the past decade.",
+    "exampleKo": "지난 10년 동안 그 해안 마을의 인구는 꾸준히 늘었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "야생 동물의 개체군",
+        "example": "The local bird population declined after the forest was cleared.",
+        "exampleKo": "숲이 사라진 뒤 그 지역의 새 개체 수가 줄었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "purpose": {
+    "meaning": "목적, 의도, 용도 (purpose of + 명사·동명사)",
+    "example": "The purpose of the survey was to learn how students travel to school.",
+    "exampleKo": "설문 조사의 목적은 학생들이 어떻게 통학하는지 알아보는 것이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일부러, 고의로 (on purpose)",
+        "example": "I didn't delete the file on purpose.",
+        "exampleKo": "파일을 일부러 삭제한 건 아니에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "quality": {
+    "meaning": "질, 품질, 우수성; 성질, 자질 (가산)",
+    "example": "We checked the quality of the water before opening the beach to swimmers.",
+    "exampleKo": "해수욕장을 개방하기 전에 수질을 확인했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "개인의 자질 (personal quality)",
+        "example": "Patience is an important quality in a good teacher.",
+        "exampleKo": "인내심은 좋은 교사에게 중요한 자질이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "relationship": {
+    "meaning": "관계, 관련성; 인간관계, 연애 관계",
+    "example": "The researchers examined the relationship between sleep and concentration.",
+    "exampleKo": "연구진은 수면과 집중력 사이의 관계를 조사했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 관계를 맺다 (build a relationship with)",
+        "example": "It takes time to build a good relationship with new colleagues.",
+        "exampleKo": "새로운 동료들과 좋은 관계를 맺는 데에는 시간이 걸려요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "research": {
+    "meaning": "연구, 조사 (보통 불가산; do/conduct research); 연구하다 (동사)",
+    "example": "The team conducted research on water quality in the river and the lake.",
+    "exampleKo": "연구팀은 강과 호수의 수질을 조사했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대해 연구하다 (동사)",
+        "example": "She is researching the history of the town.",
+        "exampleKo": "그녀는 그 마을의 역사를 연구하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "responsibility": {
+    "meaning": "책임, 의무; 책임져야 할 일 (가산·불가산)",
+    "example": "Taking care of the class plants is a responsibility we share each week.",
+    "exampleKo": "교실의 식물을 돌보는 일은 우리가 매주 나누어 맡는 책임이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 책임을 지다 (take responsibility for)",
+        "example": "The manager took responsibility for the mistake.",
+        "exampleKo": "관리자는 그 실수에 대한 책임을 졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "society": {
+    "meaning": "사회, 사회 구성원 전체; 특정 목적의 협회·단체 (가산)",
+    "example": "A fair society gives people a chance to participate in decisions that affect them.",
+    "exampleKo": "공정한 사회는 사람들에게 자신에게 영향을 미치는 결정에 참여할 기회를 줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학회·협회 (a society)",
+        "example": "She joined a local historical society.",
+        "exampleKo": "그녀는 지역 역사 연구회에 가입했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "technology": {
+    "meaning": "기술, 과학 지식의 실용적 적용; 개별 기술 (가산)",
+    "example": "The museum uses technology to let visitors explore a virtual version of the ancient city.",
+    "exampleKo": "박물관은 기술을 활용해 관람객이 고대 도시를 가상으로 둘러볼 수 있게 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "첨단 기술 (advanced technology)",
+        "example": "Advanced technology can make medical equipment more precise.",
+        "exampleKo": "첨단 기술은 의료 장비의 정밀도를 높일 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "tradition": {
+    "meaning": "전통, 오랫동안 이어 온 관습 (custom은 관습·관례 전반)",
+    "example": "It is a family tradition to make dumplings together before the new year.",
+    "exampleKo": "새해 전에 가족이 함께 만두를 빚는 것은 우리 집의 전통이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전통을 이어 가다 (carry on a tradition)",
+        "example": "The children decided to carry on the family tradition.",
+        "exampleKo": "아이들은 가족의 전통을 이어 가기로 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "value": {
+    "meaning": "가치, 가격·수치; (복수형) 가치관; 소중히 여기다, 평가하다 (동사)",
+    "example": "The old camera has little market value, but it is valuable to our family.",
+    "exampleKo": "그 오래된 카메라는 시장 가치는 낮지만 우리 가족에게는 소중해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "소중히 여기다 (동사)",
+        "example": "We value honest feedback from our customers.",
+        "exampleKo": "우리는 고객의 솔직한 의견을 소중히 여겨요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "가치관 (복수형 values)",
+        "example": "Their shared values helped them build a strong partnership.",
+        "exampleKo": "공통된 가치관은 그들이 탄탄한 협력 관계를 구축하는 데 도움이 됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "violence": {
+    "meaning": "폭력, 물리적 폭력 행위 (불가산); 격렬함",
+    "example": "The school teaches students how to settle disagreements without violence.",
+    "exampleKo": "학교에서는 학생들에게 폭력 없이 의견 충돌을 해결하는 법을 가르쳐요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "폭력에 의존하다 (resort to violence)",
+        "example": "Disagreements can be resolved without resorting to violence.",
+        "exampleKo": "폭력에 의존하지 않고도 의견 충돌을 해결할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "wildlife": {
+    "meaning": "야생 동물 (집합·불가산; 문맥에 따라 야생 생물 전반)",
+    "example": "The new road includes a tunnel so wildlife can cross beneath it safely.",
+    "exampleKo": "야생 동물이 도로 아래로 안전하게 이동할 수 있도록 새 도로에 터널을 만들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "야생 동물 보호 (wildlife conservation)",
+        "example": "The organization supports wildlife conservation projects.",
+        "exampleKo": "그 단체는 야생 동물 보호 사업을 지원해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "resource": {
+    "meaning": "자원, 활용 가능한 수단; 자료, 재원 (주로 가산)",
+    "example": "Clean water is a limited resource, so the town asks residents not to waste it.",
+    "exampleKo": "깨끗한 물은 한정된 자원이므로 마을은 주민들에게 물을 낭비하지 말아 달라고 요청해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학습 자료 (learning resource)",
+        "example": "The library offers free learning resources for adults.",
+        "exampleKo": "도서관은 성인을 위한 무료 학습 자료를 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "economy": {
+    "meaning": "경제, 경제 체제; 절약; 일반석 (economy class)",
+    "example": "Tourism supports the local economy by creating jobs at hotels and restaurants.",
+    "exampleKo": "관광업은 호텔과 식당에 일자리를 만들어 지역 경제를 뒷받침해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일반석 (economy class)",
+        "example": "We booked economy class to keep travel costs down.",
+        "exampleKo": "여행 비용을 줄이려고 일반석을 예약했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "industry": {
+    "meaning": "산업, 업계 (가산); 산업 활동 전반 (불가산)",
+    "example": "The fishing industry changed after new rules were introduced to protect young fish.",
+    "exampleKo": "어린 물고기를 보호하는 새 규정이 도입된 뒤 어업이 달라졌어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "업계 기준 (industry standard)",
+        "example": "The software meets current industry standards.",
+        "exampleKo": "그 소프트웨어는 현재 업계 기준을 충족해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "material": {
+    "meaning": "재료, 소재; 자료, 교재; 물질적인 (형용사)",
+    "example": "The artist chose a lightweight material that would be easy to carry to the exhibition.",
+    "exampleKo": "작가는 전시장까지 옮기기 쉬운 가벼운 재료를 골랐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "교육용 자료 (teaching materials)",
+        "example": "The teacher prepared additional teaching materials for the lesson.",
+        "exampleKo": "선생님은 수업을 위한 추가 교육 자료를 준비했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "method": {
+    "meaning": "방법, 방식, 일정한 절차 (method of / for + 동명사)",
+    "example": "This method saves water by delivering it directly to the roots of each plant.",
+    "exampleKo": "이 방법은 식물의 뿌리에 물을 직접 공급해 물을 절약해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연구 방법 (research method)",
+        "example": "The researchers used a different method to collect the data.",
+        "exampleKo": "연구진은 데이터를 수집하기 위해 다른 방법을 사용했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "opposite": {
+    "meaning": "정반대인 것 (명사); 반대의, 맞은편의 (형용사); ~의 맞은편에 (전치사)",
+    "example": "The opposite of success is not always failure.",
+    "exampleKo": "성공의 반대가 언제나 실패인 것은 아니에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "반대의, 맞은편의 (형용사)",
+        "example": "The pharmacy is on the opposite side of the street from the bus stop.",
+        "exampleKo": "약국은 버스 정류장 맞은편에 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~의 맞은편에 (전치사)",
+        "example": "The bank is opposite the station.",
+        "exampleKo": "은행은 역 맞은편에 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "achievement": {
+    "meaning": "성취, 업적; 노력해서 목표를 이루는 일",
+    "example": "Finishing the marathon was a major achievement after months of training.",
+    "exampleKo": "몇 달간 훈련한 끝에 마라톤을 완주한 것은 큰 성취였어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "성취감 (a sense of achievement)",
+        "example": "Completing the course gave me a real sense of achievement.",
+        "exampleKo": "과정을 마치고 나니 정말 큰 성취감을 느꼈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "argument": {
+    "meaning": "논쟁, 말다툼; 근거를 갖춘 주장·논거 (argument for/against)",
+    "example": "Their argument ended when they checked the instructions and found the answer.",
+    "exampleKo": "설명서를 확인해 답을 찾자 두 사람의 논쟁이 끝났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 지지하는 논거 (argument for)",
+        "example": "She presented a convincing argument for reducing plastic waste.",
+        "exampleKo": "그녀는 플라스틱 폐기물을 줄여야 한다는 설득력 있는 논거를 제시했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "communication": {
+    "meaning": "의사소통, 정보 전달 (주로 불가산); 통신",
+    "example": "Clear communication helped the rescue team coordinate its search.",
+    "exampleKo": "명확한 의사소통 덕분에 구조대는 수색 작업을 조율할 수 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "의사소통 능력 (communication skills)",
+        "example": "Strong communication skills are essential in this role.",
+        "exampleKo": "이 직무에는 뛰어난 의사소통 능력이 필수적이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "competition": {
+    "meaning": "경쟁 (불가산); 대회, 경연 (가산); 경쟁자·경쟁 업체 (the competition)",
+    "example": "She entered the science competition with a model of a water filter.",
+    "exampleKo": "그녀는 정수기 모형을 만들어 과학 경연 대회에 참가했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 차지하기 위한 경쟁 (competition for)",
+        "example": "Competition for affordable housing is intense in the city.",
+        "exampleKo": "그 도시에서는 저렴한 주택을 구하기 위한 경쟁이 치열해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "consequence": {
+    "meaning": "결과, 여파 (특히 좋지 않은 결과); 중요성",
+    "example": "One consequence of cutting down the trees was that the hillside began to erode.",
+    "exampleKo": "나무를 베어 낸 결과 중 하나로 언덕의 흙이 침식되기 시작했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 결과로 (as a consequence of)",
+        "example": "Several flights were canceled as a consequence of the storm.",
+        "exampleKo": "폭풍으로 인해 여러 항공편이 취소됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "solution": {
+    "meaning": "해결책, 해법 (solution to + 문제); 용액",
+    "example": "The class found a solution by sharing the equipment instead of buying more.",
+    "exampleKo": "반 학생들은 장비를 더 사는 대신 함께 사용해 해결책을 찾았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "용액 (화학)",
+        "example": "Dissolve the salt in water to make a salt solution.",
+        "exampleKo": "소금을 물에 녹여 소금물 용액을 만드세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에 대한 해결책 (solution to)",
+        "example": "We need a practical solution to the parking problem.",
+        "exampleKo": "주차 문제에 대한 실용적인 해결책이 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "standard": {
+    "meaning": "기준, 표준; 수준 (명사); 표준적인, 일반적인 (형용사)",
+    "example": "The safety standard requires every cyclist to wear a helmet on the course.",
+    "exampleKo": "안전 기준에 따라 코스에 있는 모든 자전거 이용자는 헬멧을 착용해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기준을 충족하다 (meet a standard)",
+        "example": "All products must meet the required safety standards.",
+        "exampleKo": "모든 제품은 요구되는 안전 기준을 충족해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "treatment": {
+    "meaning": "치료, 처치; 대우, 취급; 처리·가공 (문맥에 따라)",
+    "example": "The doctor explained the treatment and answered the family's questions.",
+    "exampleKo": "의사는 치료 방법을 설명하고 가족들의 질문에 답했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공정한 대우 (fair treatment)",
+        "example": "All employees are entitled to fair treatment.",
+        "exampleKo": "모든 직원은 공정한 대우를 받을 권리가 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "수처리 (water treatment)",
+        "example": "The town invested in a new water treatment facility.",
+        "exampleKo": "그 마을은 새로운 수처리 시설에 투자했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "wealth": {
+    "meaning": "부, 재산, 풍부함 (불가산); 풍부한 양 (a wealth of)",
+    "example": "The country's wealth comes partly from the natural resources beneath its land.",
+    "exampleKo": "그 나라의 부는 일부가 지하에 있는 천연자원에서 나와요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "풍부한 정보 (a wealth of information)",
+        "example": "The museum website provides a wealth of information about local history.",
+        "exampleKo": "박물관 웹사이트는 지역 역사에 관한 풍부한 정보를 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "feature": {
+    "meaning": "특징, 기능, 특집 기사 (명사); ~을 주요 요소로 포함하다 (동사)",
+    "example": "The best feature of the new app is that it works without an internet connection.",
+    "exampleKo": "새 앱의 가장 좋은 기능은 인터넷 연결 없이도 작동한다는 점이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "주요 요소로 포함하다 (동사)",
+        "example": "The exhibition features works by local artists.",
+        "exampleKo": "그 전시회는 지역 예술가들의 작품을 주요 전시물로 선보여요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "특집 기사 (명사)",
+        "example": "The magazine published a feature on sustainable architecture.",
+        "exampleKo": "그 잡지는 지속 가능한 건축에 관한 특집 기사를 실었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit49High, item.word)) return;
+    const p = audit49High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
