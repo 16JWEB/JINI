@@ -504,3 +504,11 @@
 - entail doing, equate with/to, extrapolate from, inhibit/prohibit A from doing, invoke 법률·컴퓨터 용법, portray A as B, prevail over/in/on, proliferate 자동사, reiterate that, underpin/undermine, uphold–upheld, aware 서술적 용법과 제한적 한정 용법, certain의 위치별 의미, common to/among, effective in/from 및 efficient 차이, essential that, likely to/that, positive for, serious about, similar to/in 등 보완.
 - 전체 기본·확장 어휘 스크립트 4개를 격리 JavaScript 환경에서 실행하여 수정 전후 2,400개 비교: 대상 50개만 변경, 나머지 2,350개 유지, 기존 단어·IPA·레벨·품사·배열 순서 유지. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 62차 고등 651~700 (specific부터 widespread까지, 형용사 50개), 전체 검수 순번 3006~3055.
+
+## 62/65 — 고등 651~700 (전체 검수 순번 3006~3055) — 2026-12-02
+
+- 검토: specific, successful, traditional, valuable, accurate, additional, appropriate, beneficial, broad, capable, chief, civil, commercial, competitive, considerable, constant, cultural, deliberate, dependent, direct, distinct, domestic, dramatic, educational, efficient, enormous, financial, former, formal, frequent, fundamental, initial, limited, overall, particular, political, professional, proper, relevant, reliable, remarkable, significant, slight, sufficient, technical, temporary, theoretical, unique, urban, widespread.
+- 고등 형용사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 및 한국어 번역 각각 46개 개선 (공통 예문 46개 교체), 적절한 기존 예문 4개 유지. 다의어·문법·연어·학술 용례 예문 66개 추가.
+- specific to/about, successful in, capable of, dependent on, distinct from, fundamental to, limited to, particular about, relevant to, sufficient for/to, unique to, widespread among; chief/former/initial/overall의 주로 한정적 용법, proper의 후치 수식, civil/particular의 의미별 용법, deliberate/frequent/appropriate의 품사별 용법·발음, accurate/precise, efficient/effective, considerable/considerate, distinct/distinctive, reliable/valid, statistically significant와 효과 크기 등 보완.
+- 전체 기본·확장 어휘 스크립트 4개를 격리 JavaScript 환경에서 실행하여 수정 전후 2,400개 비교: 대상 50개만 변경, 나머지 2,350개 유지, 기존 단어·IPA·레벨·품사·배열 순서 유지. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포·독립 원어민 감수는 별도 확인 필요.
+- 다음: 63차 고등 701~750 (academic부터 objective까지, 형용사 50개), 전체 검수 순번 3056~3105.
