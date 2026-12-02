@@ -24487,5 +24487,762 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit64High = {
+  "observational": {
+    "meaning": "관찰의, 관찰에 근거한 (형용사; 주로 한정적); observational study는 연구자가 노출·처치를 배정하지 않고 관찰하는 연구",
+    "example": "The researchers conducted an observational study of children's reading habits.",
+    "exampleKo": "연구자들은 아동의 독서 습관에 관한 관찰 연구를 수행했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관찰 연구와 인과 추론",
+        "example": "An observational study can identify associations, but causal conclusions require additional assumptions and evidence.",
+        "exampleKo": "관찰 연구는 관련성을 확인할 수 있지만 인과적 결론에는 추가 가정과 증거가 필요하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "operational": {
+    "meaning": "운영상의, 작동 중인·사용 가능한 (형용사; 한정·서술 가능); 연구에서 operational definition은 측정·관찰 절차로 정한 조작적 정의",
+    "example": "The new monitoring system will be fully operational by the end of the month.",
+    "exampleKo": "새 관측 시스템은 이달 말까지 완전히 가동될 예정이다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "조작적 정의",
+        "example": "The researchers used an operational definition of academic achievement based on test scores.",
+        "exampleKo": "연구자들은 시험 점수를 기준으로 학업 성취도의 조작적 정의를 사용했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "original": {
+    "meaning": "원래의, 최초의; 독창적인 (형용사; 한정·서술 가능); 원본·원작 (가산명사)",
+    "example": "The revised model retains the main assumptions of the original theory.",
+    "exampleKo": "수정된 모형은 원래 이론의 주요 가정을 유지한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "독창적인",
+        "example": "Her essay presents an original interpretation of the novel.",
+        "exampleKo": "그녀의 글은 소설에 대한 독창적인 해석을 제시한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "원본 (명사)",
+        "example": "The museum displays a copy while the original is being restored.",
+        "exampleKo": "박물관은 원본이 복원되는 동안 복제품을 전시한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "paradoxical": {
+    "meaning": "역설적인, 겉보기에는 모순되거나 상식에 어긋나는 (형용사; 한정·서술 가능); contradictory는 실제로 양립하지 않는 진술 등에 사용",
+    "example": "It may seem paradoxical that taking a short break can improve productivity.",
+    "exampleKo": "짧게 휴식을 취하면 생산성이 높아질 수 있다는 점은 역설적으로 보일 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "겉보기와 다른 결과",
+        "example": "The study produced a paradoxical finding: adding more choices sometimes reduced satisfaction.",
+        "exampleKo": "그 연구는 선택지를 늘리면 때로 만족도가 낮아진다는 역설적인 결과를 내놓았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "parallel": {
+    "meaning": "평행한; 병행하는, 유사한 (형용사; parallel to/with A); 유사점·평행선 (명사), ~와 유사하다 (동사)",
+    "example": "In Euclidean geometry, two distinct parallel lines in the same plane never intersect.",
+    "exampleKo": "유클리드 기하학에서 같은 평면에 있는 서로 다른 두 평행선은 만나지 않는다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "병행하는",
+        "example": "The two teams conducted parallel experiments using different samples.",
+        "exampleKo": "두 연구팀은 서로 다른 표본으로 실험을 병행했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "유사점 (명사)",
+        "example": "The author draws a parallel between the two historical events.",
+        "exampleKo": "저자는 두 역사적 사건의 유사점을 제시한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "perceptual": {
+    "meaning": "지각의, 감각 정보를 해석하는 과정과 관련된 (형용사; 주로 한정적); cognitive는 기억·추론 등 더 넓은 인지 과정에도 사용",
+    "example": "The experiment examined perceptual differences in the way people recognize faces.",
+    "exampleKo": "그 실험은 사람들이 얼굴을 인식하는 방식의 지각적 차이를 조사했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지각적 착각",
+        "example": "The illustration demonstrates how perceptual illusions can arise from surrounding visual cues.",
+        "exampleKo": "그 그림은 주변 시각 단서에서 지각적 착각이 어떻게 생길 수 있는지 보여 준다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "plausible": {
+    "meaning": "그럴듯한, 이치에 맞아 사실일 수 있는 (형용사; 한정·서술 가능; plausible explanation); probable는 실제로 일어날 가능성이 높다는 판단에 초점",
+    "example": "The researchers proposed a plausible explanation for the unexpected results.",
+    "exampleKo": "연구자들은 예상 밖의 결과에 대해 그럴듯한 설명을 제시했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "그럴듯함과 입증의 차이",
+        "example": "Although the hypothesis is plausible, it has not yet been tested.",
+        "exampleKo": "그 가설은 그럴듯하지만 아직 검증되지 않았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "precise": {
+    "meaning": "정확히 명시된, 정밀한, 세밀한 (형용사; 한정·서술 가능); 측정에서 precision은 반복 측정값 사이의 일치 정도, accuracy는 실제 값과의 근접성",
+    "example": "The instructions give precise measurements for each ingredient.",
+    "exampleKo": "설명서는 각 재료의 양을 정확히 명시한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "측정의 정밀도",
+        "example": "The measurements were precise but inaccurate because the scale was poorly calibrated.",
+        "exampleKo": "저울이 잘못 보정되어 측정값들은 정밀했지만 정확하지 않았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "predictable": {
+    "meaning": "예측할 수 있는, 예상대로인; 뻔한 (형용사; 한정·서술 가능); predictable은 반드시 바람직하다는 뜻은 아님",
+    "example": "The seasonal changes in daylight are relatively predictable.",
+    "exampleKo": "계절에 따른 일조 시간의 변화는 비교적 예측할 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "뻔한",
+        "example": "The film was enjoyable, although its ending was rather predictable.",
+        "exampleKo": "그 영화는 결말이 다소 뻔했지만 재미있었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "preliminary": {
+    "meaning": "예비의, 사전의, 본격적인 단계에 앞서는 (형용사; 주로 명사 앞이나 서술적도 가능); 예비 단계·예선 (명사)",
+    "example": "Preliminary findings suggest that the new teaching method may improve reading skills.",
+    "exampleKo": "예비 연구 결과는 새 교수법이 독해력을 향상시킬 가능성을 시사한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "아직 확정되지 않은",
+        "example": "These results are preliminary and should not be treated as final.",
+        "exampleKo": "이 결과는 예비 결과이므로 최종 결과로 취급해서는 안 된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "probable": {
+    "meaning": "일어날 가능성이 높은, 개연성이 있는 (형용사; a probable cause / It is probable that); 사람 주어에는 보통 likely to do가 자연스러움",
+    "example": "The investigators identified overheating as the probable cause of the failure.",
+    "exampleKo": "조사관들은 과열을 고장의 유력한 원인으로 지목했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~일 가능성이 높다",
+        "example": "It is probable that the actual cost will exceed the initial estimate.",
+        "exampleKo": "실제 비용이 최초 추정치를 초과할 가능성이 높다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "procedural": {
+    "meaning": "절차상의, 절차와 관련된 (형용사; 주로 한정적); procedural knowledge는 방법을 아는 지식",
+    "example": "The committee identified several procedural errors in the review process.",
+    "exampleKo": "위원회는 심사 과정에서 여러 절차상 오류를 발견했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "절차적 지식",
+        "example": "Learning to ride a bicycle involves acquiring procedural knowledge.",
+        "exampleKo": "자전거 타기를 배우는 데에는 절차적 지식의 습득이 포함된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "qualitative": {
+    "meaning": "질적인, 질적 특성·의미를 다루는 (형용사; qualitative research/data); quantitative와 대비되나 질적 연구도 수치 자료를 보조적으로 활용할 수 있음",
+    "example": "The researchers used qualitative interviews to explore patients' experiences.",
+    "exampleKo": "연구자들은 환자의 경험을 탐색하기 위해 질적 면접을 활용했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "질적 차이",
+        "example": "The reform produced a qualitative change in the way services were delivered.",
+        "exampleKo": "그 개혁은 서비스 제공 방식에 질적인 변화를 가져왔다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "quantitative": {
+    "meaning": "양적인, 정량적인, 수량으로 측정·분석하는 (형용사; quantitative data/analysis); qualitative와 대비",
+    "example": "The report combines quantitative data on employment with interviews about working conditions.",
+    "exampleKo": "그 보고서는 고용에 관한 정량적 자료와 근무 조건에 관한 면접 내용을 결합한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정량 분석",
+        "example": "Quantitative analysis can reveal patterns in large numerical datasets.",
+        "exampleKo": "정량 분석은 대규모 수치 자료에 나타나는 규칙성을 밝혀낼 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "rational": {
+    "meaning": "합리적인, 이성적인 (형용사; 한정·서술 가능); 수학에서 rational number는 정수의 비로 나타낼 수 있는 수",
+    "example": "A rational decision takes relevant evidence and potential costs into account.",
+    "exampleKo": "합리적인 결정은 관련 증거와 잠재적 비용을 고려한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유리수",
+        "example": "Every rational number can be expressed as a ratio of two integers with a nonzero denominator.",
+        "exampleKo": "모든 유리수는 분모가 0이 아닌 두 정수의 비로 나타낼 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "recurrent": {
+    "meaning": "반복되는, 재발하는 (형용사; 주로 명사 앞이나 서술적도 가능); recurring과 유사, continuous는 중단 없이 지속되는",
+    "example": "Recurrent power outages disrupted the laboratory's work.",
+    "exampleKo": "반복되는 정전으로 실험실의 업무에 차질이 생겼다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "재발하는",
+        "example": "The patient sought medical advice for recurrent headaches.",
+        "exampleKo": "환자는 반복되는 두통 때문에 의료 상담을 받았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "representative": {
+    "meaning": "대표적인, 전형적인, 전체 특성을 잘 반영하는 (형용사; representative of A); 대표자 (가산명사)",
+    "example": "The sample should be representative of the population the researchers wish to study.",
+    "exampleKo": "표본은 연구자들이 조사하려는 모집단의 특성을 잘 반영해야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "대표자 (명사)",
+        "example": "Each department sent a representative to the meeting.",
+        "exampleKo": "각 부서는 회의에 대표자 한 명을 보냈다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reproducible": {
+    "meaning": "재현할 수 있는, 다시 만들어 낼 수 있는 (형용사; 한정·서술 가능); 연구 분야별 용어 차이가 있으나 계산 연구에서는 동일 자료·방법으로 결과를 재현하는 뜻에 자주 사용",
+    "example": "The analysis is reproducible because the authors provide the original data and code.",
+    "exampleKo": "저자들이 원자료와 코드를 제공하므로 그 분석을 재현할 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "재현성과 독립 반복 연구",
+        "example": "A reproducible analysis does not by itself show that a new study with independent data will replicate the finding.",
+        "exampleKo": "재현 가능한 분석이라고 해서 독립적인 새 자료로 수행한 연구에서도 같은 결과가 확인된다는 뜻은 아니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "rigorous": {
+    "meaning": "엄밀한, 철저한, 엄격한 (형용사; 한정·서술 가능); vigorous는 활발한·힘찬",
+    "example": "The conclusions are based on a rigorous evaluation of the available evidence.",
+    "exampleKo": "그 결론은 확보된 증거에 대한 엄밀한 평가에 근거한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "엄밀한 검증",
+        "example": "The proposed method must undergo rigorous testing before it is widely adopted.",
+        "exampleKo": "제안된 방법은 널리 채택되기 전에 철저한 검증을 거쳐야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "scientific": {
+    "meaning": "과학의, 과학적인, 과학적 방법에 근거한 (형용사; 한정·서술 가능)",
+    "example": "Scientific explanations should be evaluated against relevant evidence.",
+    "exampleKo": "과학적 설명은 관련 증거에 비추어 평가해야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "과학적 방법",
+        "example": "Scientific research requires transparent methods and careful interpretation of results.",
+        "exampleKo": "과학 연구에는 투명한 방법과 신중한 결과 해석이 필요하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "statistical": {
+    "meaning": "통계의, 통계적인 (형용사; 주로 한정적); statistical significance는 효과 크기나 실질적 중요성과 구별",
+    "example": "The statistical analysis controlled for age and location before comparing the survey results.",
+    "exampleKo": "통계 분석에서는 설문 결과를 비교하기 전에 나이와 지역의 영향을 통제했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통계적으로 유의한 결과",
+        "example": "Statistical significance does not necessarily imply practical importance.",
+        "exampleKo": "통계적 유의성이 반드시 실질적 중요성을 뜻하는 것은 아니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "structural": {
+    "meaning": "구조의, 구조적인 (형용사; 주로 한정적); 물리적 구조뿐 아니라 사회·경제 체계의 구조에도 사용",
+    "example": "Inspectors found structural damage in the bridge supports after the heavy storm.",
+    "exampleKo": "점검관들은 큰 폭풍이 지나간 뒤 다리 지지대에서 구조적 손상을 발견했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사회 구조에 관련된",
+        "example": "The report examines structural barriers to equal access to education.",
+        "exampleKo": "그 보고서는 교육에 대한 평등한 접근을 가로막는 구조적 장벽을 살펴본다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "subjective": {
+    "meaning": "주관적인, 개인의 경험·판단에 의존하는 (형용사; 한정·서술 가능); objective와 대비; 주관적이라고 반드시 틀린 것은 아님",
+    "example": "The evaluation of artistic merit is partly subjective because reviewers may value different qualities.",
+    "exampleKo": "예술적 가치에 대한 평가는 심사위원들이 서로 다른 특성을 중시할 수 있으므로 부분적으로 주관적이다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "주관적 경험",
+        "example": "Pain intensity is often assessed using patients' subjective reports.",
+        "exampleKo": "통증의 강도는 흔히 환자의 주관적 보고를 이용해 평가한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "subsequent": {
+    "meaning": "후속의, 그 뒤에 일어나는 (형용사; 주로 명사 앞; subsequent to A는 A 이후의); consequent는 결과로 생기는",
+    "example": "Subsequent tests confirmed that the new filter removed more particles from the water.",
+    "exampleKo": "후속 검사에서 새 필터가 물속의 입자를 더 많이 제거한다는 사실이 확인되었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~이후의",
+        "example": "Events subsequent to the initial survey were recorded separately.",
+        "exampleKo": "최초 설문 조사 이후에 발생한 사건은 별도로 기록되었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "substantial": {
+    "meaning": "상당한, 규모·정도가 큰; 실질적인, 견고한 (형용사; 한정·서술 가능); substantive는 내용·본질에 관한",
+    "example": "The charity received substantial donations, allowing it to reopen the neighborhood clinic.",
+    "exampleKo": "그 자선 단체는 상당한 기부금을 받아 동네 진료소를 다시 열 수 있었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "실질적인, 의미 있는",
+        "example": "The committee made substantial changes rather than merely correcting typographical errors.",
+        "exampleKo": "위원회는 단순히 오탈자를 수정하는 데 그치지 않고 실질적인 변경을 했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "systematic": {
+    "meaning": "체계적인, 계획과 일정한 방법에 따른 (형용사; 한정·서술 가능); systemic은 체계 전체에 관련된",
+    "example": "The team took a systematic approach, checking each machine against the same safety list.",
+    "exampleKo": "팀은 같은 안전 점검표에 따라 기계를 하나씩 확인하는 체계적인 접근법을 택했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "체계적 문헌 고찰",
+        "example": "A systematic review uses predefined methods to identify and evaluate relevant studies.",
+        "exampleKo": "체계적 문헌 고찰은 관련 연구를 찾아 평가하기 위해 사전에 정한 방법을 사용한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "체계적 오차",
+        "example": "A faulty instrument may introduce a systematic error into the measurements.",
+        "exampleKo": "결함이 있는 기기는 측정에 계통 오차를 발생시킬 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "valid": {
+    "meaning": "유효한, 효력이 있는 (valid for/until); 타당한, 정당한 (형용사; 한정·서술 가능); 논리에서 valid는 전제가 참이면 결론이 참이어야 함을 뜻함",
+    "example": "Your ticket is valid for any train that leaves before midnight.",
+    "exampleKo": "이 표는 자정 전에 출발하는 모든 열차에서 유효합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "측정의 타당성",
+        "example": "The questionnaire must be valid for the purpose for which it is used.",
+        "exampleKo": "그 설문지는 사용 목적에 비추어 타당해야 한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "논리적으로 타당한",
+        "example": "A deductive argument can be valid even when one of its premises is false.",
+        "exampleKo": "연역 논증은 전제 중 하나가 거짓이더라도 논리적으로 타당할 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "verifiable": {
+    "meaning": "검증할 수 있는, 사실 여부를 확인할 수 있는 (형용사; 한정·서술 가능); verified는 이미 검증된",
+    "example": "The article relies on verifiable records rather than anonymous online claims.",
+    "exampleKo": "그 기사는 익명의 온라인 주장 대신 검증 가능한 기록을 근거로 삼습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "독립적으로 확인할 수 있는",
+        "example": "The report should include independently verifiable sources for its main claims.",
+        "exampleKo": "그 보고서는 주요 주장을 독립적으로 확인할 수 있는 출처를 포함해야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "versatile": {
+    "meaning": "다재다능한 (사람); 여러 용도로 사용할 수 있는, 다용도의 (사물) (형용사; 한정·서술 가능)",
+    "example": "A versatile camera lens let the photographer capture both portraits and wide landscapes.",
+    "exampleKo": "다용도 카메라 렌즈 덕분에 사진작가는 인물 사진과 넓은 풍경을 모두 촬영할 수 있었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "다재다능한 사람",
+        "example": "She is a versatile researcher who works across several disciplines.",
+        "exampleKo": "그녀는 여러 학문 분야에서 활동하는 다재다능한 연구자이다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "visible": {
+    "meaning": "눈에 보이는, 가시적인; 뚜렷한 (형용사; visible to A / visible from A; 한정·서술 가능)",
+    "example": "The lighthouse remained visible from the boat even after the coastline disappeared in the fog.",
+    "exampleKo": "해안선이 안개에 가려진 뒤에도 배에서는 등대가 보였습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 보이는",
+        "example": "The bacteria are not visible to the naked eye.",
+        "exampleKo": "그 세균은 맨눈으로 볼 수 없다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "abstracted": {
+    "meaning": "추상화된, 구체적 세부에서 분리·추출된 (형용사·과거분사; abstracted from A); 딴생각에 잠긴, 멍한 (형용사)",
+    "example": "The abstracted diagram shows the main stages without including every technical detail.",
+    "exampleKo": "추상화된 도표는 모든 기술적 세부 사항을 담지 않고 주요 단계를 보여 줍니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에서 추상화된",
+        "example": "The model contains features abstracted from observations of real systems.",
+        "exampleKo": "그 모형에는 실제 시스템의 관찰에서 추상화한 특징이 포함되어 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "딴생각에 잠긴",
+        "example": "He gave an abstracted smile and returned to his thoughts.",
+        "exampleKo": "그는 딴생각에 잠긴 듯 미소를 짓고 다시 생각에 빠졌다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ambiguous": {
+    "meaning": "모호한, 둘 이상의 해석이 가능한 (형용사; 한정·서술 가능); vague는 세부나 경계가 불명확한 데 초점",
+    "example": "The directions were ambiguous, so we called the museum to confirm which entrance to use.",
+    "exampleKo": "안내가 모호해서 어느 입구를 이용해야 하는지 박물관에 전화해 확인했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "둘 이상의 해석이 가능한",
+        "example": "The sentence is ambiguous because the pronoun could refer to either person.",
+        "exampleKo": "그 문장은 대명사가 두 사람 중 누구든 가리킬 수 있어 모호하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "approximate": {
+    "meaning": "대략적인, 근사한 (형용사 /əˈprɑːksəmət/; 주로 한정적); 근사하다, 대략 계산하다 (동사 /əˈprɑːksəˌmeɪt/)",
+    "example": "The map gives an approximate travel time, but traffic may add another twenty minutes.",
+    "exampleKo": "지도에는 대략적인 이동 시간이 표시되어 있지만 교통 상황에 따라 20분 더 걸릴 수 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "근사값",
+        "example": "The approximate value of pi is 3.14.",
+        "exampleKo": "원주율의 근삿값은 3.14이다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "근사하다 (동사)",
+        "example": "The simplified model approximates the behavior of the real system.",
+        "exampleKo": "단순화된 모형은 실제 시스템의 거동을 근사한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assertive": {
+    "meaning": "자기 의견·요구를 자신 있게 분명히 표현하는, 단호한 (형용사; 한정·서술 가능; assertive about A); aggressive와 달리 타인을 공격한다는 뜻은 아님",
+    "example": "Her assertive response made it clear that the team needed more time to finish the work safely.",
+    "exampleKo": "그녀는 단호하게 답하며 팀이 안전하게 일을 마치려면 시간이 더 필요하다고 분명히 밝혔습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "적절하게 자기주장을 하는",
+        "example": "Assertive communication allows people to express their needs without disregarding others.",
+        "exampleKo": "자기주장을 분명히 하는 의사소통은 타인을 무시하지 않고 자신의 요구를 표현할 수 있게 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "authoritative": {
+    "meaning": "권위 있는, 전문성과 신뢰성을 갖춘; 권위가 느껴지는 (형용사; 한정·서술 가능); authoritarian은 복종을 강조하는 권위주의적 태도",
+    "example": "The guide is an authoritative source because its recommendations are based on years of field research.",
+    "exampleKo": "그 안내서는 수년간의 현장 연구를 바탕으로 권고 사항을 제시하므로 신뢰할 만한 자료입니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "권위 있는 목소리",
+        "example": "The lecturer spoke in an authoritative tone without discouraging questions.",
+        "exampleKo": "강연자는 질문을 막지 않으면서도 권위 있는 어조로 말했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "autocratic": {
+    "meaning": "독단적인, 전제적인 (형용사; autocratic leadership/rule); 한 사람에게 의사 결정 권력이 집중되고 참여가 제한되는 방식에 초점; authoritarian과 의미가 겹침",
+    "example": "The autocratic director made every decision alone and discouraged staff from questioning the plan.",
+    "exampleKo": "독재적인 책임자는 모든 결정을 혼자 내리고 직원들이 계획에 의문을 제기하지 못하게 했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "독단적 지도 방식",
+        "example": "Autocratic leadership concentrates decision-making authority in the leader rather than the group.",
+        "exampleKo": "독단적 지도 방식은 의사 결정 권한을 집단보다 지도자에게 집중시킨다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "authoritarian": {
+    "meaning": "권위주의적인, 권위에 대한 복종을 강조하고 자유·참여를 제한하는 (형용사; 한정·서술 가능); autocratic은 권력 집중에 특히 초점",
+    "example": "The novel portrays an authoritarian government that monitors public speech and restricts the press.",
+    "exampleKo": "그 소설은 대중의 발언을 감시하고 언론을 제한하는 권위주의 정부를 그립니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "권위주의적 양육",
+        "example": "An authoritarian parenting style emphasizes obedience and may leave little room for discussion.",
+        "exampleKo": "권위주의적 양육 방식은 복종을 강조하며 토론의 여지를 거의 주지 않을 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bilateral": {
+    "meaning": "양자 간의, 두 당사자에 관련된; 양측의 (형용사; 주로 한정적); unilateral은 일방의, multilateral은 다자간의",
+    "example": "The two countries signed a bilateral agreement to share research on clean energy.",
+    "exampleKo": "두 나라는 청정에너지 연구를 공유하기 위한 양자 협정을 체결했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신체 양측의",
+        "example": "The examination revealed bilateral hearing loss.",
+        "exampleKo": "검사에서 양쪽 귀의 청력 손실이 확인되었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "biological": {
+    "meaning": "생물학의, 생물학적인; 생물학적 혈연에 따른 (형용사; 주로 한정적)",
+    "example": "The researchers studied biological changes in the plants after weeks without rain.",
+    "exampleKo": "연구진은 몇 주 동안 비가 내리지 않은 뒤 식물에 나타난 생물학적 변화를 연구했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "생물학적 혈연",
+        "example": "The study compared similarities between adopted children and their biological parents.",
+        "exampleKo": "그 연구는 입양된 아이와 생물학적 부모 사이의 유사점을 비교했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "biomedical": {
+    "meaning": "생의학의, 생물학·의학을 연결하는 (형용사; 주로 한정적; biomedical research/engineering)",
+    "example": "The biomedical team designed a safer device to monitor a patient's heart rhythm.",
+    "exampleKo": "생의학 연구팀은 환자의 심장 박동을 관찰할 더 안전한 기기를 설계했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "생의학 연구",
+        "example": "Biomedical research can help clarify the mechanisms underlying disease.",
+        "exampleKo": "생의학 연구는 질병의 기저 기전을 밝히는 데 도움이 될 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "chemical": {
+    "meaning": "화학의, 화학적인 (형용사; 주로 한정적); 화학 물질 (가산명사, chemicals); 천연인지 인공인지와는 별개의 개념",
+    "example": "A chemical reaction released heat when the two liquids were mixed.",
+    "exampleKo": "두 액체를 섞자 화학 반응으로 열이 발생했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화학 물질 (명사)",
+        "example": "The laboratory stores hazardous chemicals in a secure cabinet.",
+        "exampleKo": "실험실은 위험한 화학 물질을 안전한 보관함에 보관한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "chronological": {
+    "meaning": "시간 순서의, 연대순의 (형용사; 주로 한정적); chronological order/age",
+    "example": "The historian arranged the letters in chronological order to trace how the events unfolded.",
+    "exampleKo": "역사학자는 사건의 전개를 추적하기 위해 편지들을 연대순으로 정리했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연대순으로",
+        "example": "A chronological account presents events in the order in which they occurred.",
+        "exampleKo": "연대순 서술은 사건을 발생한 순서대로 제시한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "civic": {
+    "meaning": "시민의, 시민 사회·도시 공동체와 관련된 (형용사; 주로 한정적; civic duty/engagement); civil은 시민의 외에 민사·예의 바른 뜻도 있음",
+    "example": "The students joined a civic project that helped residents make the local park more accessible.",
+    "exampleKo": "학생들은 주민들이 동네 공원을 더 편리하게 이용하도록 돕는 시민 프로젝트에 참여했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시민 참여",
+        "example": "Civic engagement includes activities such as volunteering and participating in local decision-making.",
+        "exampleKo": "시민 참여에는 자원봉사나 지역 의사 결정에 참여하는 활동 등이 포함된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "colonial": {
+    "meaning": "식민지의, 식민 통치와 관련된; 식민 시대 양식의 (형용사; 주로 한정적)",
+    "example": "The museum examines how colonial rule changed the region's language, economy, and borders.",
+    "exampleKo": "박물관은 식민 통치가 그 지역의 언어, 경제, 국경을 어떻게 바꾸었는지 살펴봅니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "식민 시대의",
+        "example": "The historian examined colonial records to understand changes in land ownership.",
+        "exampleKo": "역사학자는 토지 소유권의 변화를 이해하기 위해 식민 시대 기록을 조사했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "constitutional": {
+    "meaning": "헌법의; 헌법에 부합하는 (형용사; 한정·서술 가능); 체질상의 (형용사, 의학 등)",
+    "example": "The court reviewed whether the new law was constitutional before it could take effect.",
+    "exampleKo": "법원은 새 법이 시행되기 전에 헌법에 부합하는지 심리했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "헌법상의 권리",
+        "example": "Constitutional rights are interpreted within the legal framework of each country.",
+        "exampleKo": "헌법상의 권리는 각 나라의 법적 체계 안에서 해석된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "controversial": {
+    "meaning": "논란이 되는, 의견이 크게 엇갈리는 (형용사; 한정·서술 가능; controversial among A); 반드시 잘못된 것은 아님",
+    "example": "The proposal remained controversial because residents disagreed about its cost and long-term effects.",
+    "exampleKo": "주민들이 비용과 장기적인 영향에 대해 의견이 엇갈려 그 제안은 계속 논란이 되었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "논쟁의 대상인",
+        "example": "The interpretation remains controversial among historians.",
+        "exampleKo": "그 해석은 역사학자들 사이에서 여전히 논란이 되고 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "corporate": {
+    "meaning": "기업의, 법인의; 단체 전체의 (형용사; 주로 한정적; corporate governance/responsibility)",
+    "example": "The company published a corporate policy explaining how it would reduce waste across its offices.",
+    "exampleKo": "그 회사는 모든 사무실에서 폐기물을 줄이는 방법을 설명하는 기업 정책을 발표했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기업 지배 구조",
+        "example": "Corporate governance concerns how companies are directed and controlled.",
+        "exampleKo": "기업 지배 구조는 기업을 어떻게 지휘하고 통제하는지에 관한 개념이다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "democratic": {
+    "meaning": "민주적인, 민주주의에 관한 (형용사; 한정·서술 가능); 정치적으로 시민 참여·경쟁적 선거 등과 관련되며 구체적 제도는 다양함",
+    "example": "The club used a democratic process, giving every member a chance to vote on the venue.",
+    "exampleKo": "그 동아리는 모든 회원에게 장소 투표 기회를 주는 민주적인 절차를 따랐습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "민주주의 제도",
+        "example": "Democratic institutions should provide mechanisms for public participation and accountability.",
+        "exampleKo": "민주주의 제도는 시민 참여와 책임성을 확보할 장치를 제공해야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "demographic": {
+    "meaning": "인구 통계의, 인구 구조에 관한 (형용사; 주로 한정적); 특정 인구 집단 (가산명사), 인구 통계 자료 (복수 demographics)",
+    "example": "The report compares demographic changes in the city by age group and neighborhood.",
+    "exampleKo": "그 보고서는 연령대와 동네별로 도시의 인구 통계 변화를 비교합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인구 구조 변화",
+        "example": "Demographic shifts such as population aging can affect demand for healthcare.",
+        "exampleKo": "인구 고령화 같은 인구 구조 변화는 의료 서비스 수요에 영향을 미칠 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "derivative": {
+    "meaning": "파생된, 다른 것에서 나온; 독창성이 부족한 (형용사; derivative of A); 도함수·파생상품·파생어 (명사)",
+    "example": "The artist created a derivative work that acknowledged the original design while adding a new perspective.",
+    "exampleKo": "그 예술가는 원작 디자인을 밝히면서 새로운 관점을 더한 파생 작품을 만들었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "도함수 (명사)",
+        "example": "The derivative of a differentiable function gives its instantaneous rate of change.",
+        "exampleKo": "미분 가능한 함수의 도함수는 그 함수의 순간 변화율을 나타낸다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "금융 파생상품 (명사)",
+        "example": "A financial derivative derives its value from an underlying asset, rate, or index.",
+        "exampleKo": "금융 파생상품의 가치는 기초 자산, 금리 또는 지수 등에서 비롯된다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "독창성이 부족한",
+        "example": "Critics found the film derivative because it closely imitated earlier works.",
+        "exampleKo": "비평가들은 그 영화가 이전 작품을 지나치게 모방해 독창성이 부족하다고 평가했다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit64High, item.word)) return;
+    const p = audit64High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
