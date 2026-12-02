@@ -452,3 +452,10 @@
 - 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 11개 및 한국어 번역 11개 개선. 실용 다의어·문법·연어·과학 및 수학 개념 예문 64개 추가.
 - 속도와 속력, 가속도 벡터, 운동량 보존, 파장과 주파수, 전도도, 역학·화학 평형, 알칼리도와 pH, 동위원소, 방사능과 방사선, 핵분열·핵융합, 분수의 분모 조건, 다항식, 행렬 복수형, 벡터, 좌표의 품사별 발음, 원주·지름·반지름, 정리·증명, inquiry·scholarship 다의어 등 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 과학·수학 전문가 감수는 별도 확인 필요.
 - 다음: 55차 고등 301~350 (discipline부터 recession까지), 전체 2656~2705.
+
+## 55/65 — 고등 301~350 (전체 2656~2705) — 2026-12-02
+
+- 검토: discipline, curriculum, pedagogy, literacy, proficiency, competence, aptitude, assessment, credential, enrollment, institution, academy, seminar, lecture, dissertation, manuscript, citation, bibliography, archive, chronology, heritage, civilization, dynasty, empire, revolution, reform, constitution, legislation, jurisdiction, sovereignty, democracy, citizenship, representation, constituency, referendum, coalition, bureaucracy, administration, diplomacy, negotiation, mediation, sanction, treaty, alliance, federation, municipality, suffrage, economics, inflation, recession.
+- 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 4개 및 한국어 번역 7개 개선. 실용 다의어·문법·연어·학술 개념 예문 62개 추가.
+- curriculum/syllabus, proficiency/aptitude, citation/bibliography, discipline·archive·sanction의 다의어, legislation 불가산, referendum의 효력 차이, sovereignty·democracy·federation, mediation/arbitration, suffrage의 선거권 의미, economics/economy, inflation과 물가 하락의 구별, recession 판정 기준의 다양성 등 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 분야별 전문가 감수는 별도 확인 필요.
+- 다음: 56차 고등 351~400 (prosperity부터 respond까지), 전체 2706~2755.
