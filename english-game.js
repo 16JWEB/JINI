@@ -82,7 +82,7 @@ function expressionQuestion(item){
   explanation:item.phrase+" — "+item.meaning,
   example:item.example,exampleKo:item.translation};
 }
-function spelling(w){return {id:"spelling:"+w.level+":"+w.word,mode:"spelling",kind:"input",title:meaning(w),prompt:"한국어 뜻에 맞는 영어 단어를 입력하세요.",answer:w.word,voice:w.word,hint:random(w.word.split("")).join(" · "),explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:""};}
+function spelling(w){return {id:"spelling:"+w.level+":"+w.word,mode:"spelling",kind:"input",title:meaning(w),prompt:"한국어 뜻에 맞는 영어 단어를 입력하세요.",answer:w.word,voice:w.word,hint:w.word.split(/\s+/).map(part=>random(part.split("")).join(" · ")).join("  /  "),explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:""};}
 function sentenceSample(w){
  // Headwords have already passed the letters/apostrophe/space/hyphen filter.
  const re=new RegExp("\\b"+w.word+"\\b","gi");
@@ -130,7 +130,7 @@ function build(mode){
  if(mode==="word")return takeQuestions(eligible.filter(w=>!hasEarnedXP("word:"+w.level+":"+w.word)),w=>wordQuestion(w,mode,eligible),count);
  if(mode==="expression")return takeQuestions(random(essentialExpressions).filter(item=>!hasEarnedXP("expression:"+item.id)),expressionQuestion,count);
  if(mode==="listen")return takeQuestions(eligible,w=>wordQuestion(w,mode,eligible),count);
- if(mode==="spelling")return eligible.filter(w=>w.word.length<=18).slice(0,count).map(spelling);
+ if(mode==="spelling")return eligible.slice(0,count).map(spelling);
  if(mode==="sentence")return takeQuestions(eligible,w=>sentence(w,eligible),count);
  if(mode==="speaking"){
   const d=random(dialogues.filter(r=>r[0]===level)).map(dialogue);
