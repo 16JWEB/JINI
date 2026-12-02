@@ -1,7 +1,7 @@
 /* JINI essential English vocabulary batch 14: 100 reviewed, distinct everyday words. */
 (function () {
   "use strict";
-  const rows = String.raw`중등|noun|access|ˈækses|접근, 이용 권한|Guests have free access to the hotel gym.|투숙객은 호텔 헬스장을 무료로 이용할 수 있어요.
+  const rows = String.raw`중등|noun|access|ˈækses|접근, 이용할 수 있는 권한·수단 (주로 불가산; access to); 접근하다, 이용하다 (동사)|Guests have free access to the hotel gym.|투숙객은 호텔 헬스장을 무료로 이용할 수 있어요.
 초등|noun|attraction|əˈtrækʃən|관광 명소; 매력, 끌림|The castle is one of the city's most popular attractions.|그 성은 도시에서 가장 인기 있는 관광 명소 중 하나예요.
 중등|noun|boundary|ˈbaʊndəri|경계, 한계|We agreed on a clear boundary between work and personal time.|우리는 업무 시간과 개인 시간의 경계를 분명히 하기로 했어요.
 초등|noun|celebration|ˌseləˈbreɪʃən|축하, 기념 행사|We had a small celebration after finishing the project.|프로젝트를 마친 뒤 작은 축하 자리를 가졌어요.
@@ -324,6 +324,19 @@
     added.push({level,partOfSpeech,word,ipa:"/"+ipa+"/",meaning,example,exampleKo,exampleReviewed:true,otherSenses:[...(audit24Senses[word] || []), ...(audit25Senses[word] || [])],sourceBatch:14});
   });
   if (added.length !== 100) throw Error("Expected 100 new essential words");
+  const audit46Senses = {
+  "access": [
+    {
+      "meaning": "파일에 접근하다 (동사, access + 목적어)",
+      "example": "You can access your files from any device.",
+      "exampleKo": "어떤 기기에서든 파일에 접근할 수 있어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
+  added.forEach(entry => {
+    if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit46Senses, entry.word)) entry.otherSenses.push(...audit46Senses[entry.word]);
+  });
   list.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES = window.JINI_ADDED_VOCAB_BATCHES || []).push({batch:14,count:100});
 }());
