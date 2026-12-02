@@ -147,7 +147,7 @@
         if (!Array.isArray(old[name])) return;
         blank[name] = blank[name].map((v, i) => {
           const item = old[name][i];
-          if (name === "listens") return Math.max(0, Math.min(2, Number.isInteger(item) ? item : 0));
+          if (name === "listens") return Math.max(0, Math.min(blank.mode==="learn"?Number.MAX_SAFE_INTEGER:2, Number.isSafeInteger(item) ? item : 0));
           if (name === "notes") return typeof item === "string" ? item.slice(0, 2000) : "";
           return item === true;
         });
@@ -160,6 +160,8 @@
   let state = load();
   let nextMode=state.mode;
   const assisted=()=>state.mode!=="real";
+  const listenLimitReached=(i=state.index)=>state.mode!=="learn"&&state.listens[i]>=2;
+  const listenLabel=(i=state.index)=>listenLimitReached(i)?"질문 듣기 완료":state.listens[i]>0?"🔊 질문 다시 듣기":"🔊 질문 듣기";
   const visible=(name,i=state.index)=>assisted()&&state[name][i];
   if (validExam(state.questionIds)) questions = state.questionIds.map(byId);
   function save() {
@@ -182,15 +184,15 @@
   function speak(text, limitQuestion) {
     if (!canSpeak) { setStatus("이 브라우저는 음성 재생을 지원하지 않아요. 화면의 영어 질문을 읽고 연습해 주세요."); return; }
     if (limitQuestion) {
-      if (state.listens[state.index] >= 2) { setStatus("질문 듣기는 2회까지 연습할 수 있어요."); return; }
+      if (listenLimitReached()) { setStatus("질문 듣기는 2회까지 연습할 수 있어요."); return; }
       state.listens[state.index] += 1;
       save();
       const el = root.querySelector("#om-replays");
       if (el) el.textContent = "질문 듣기 " + state.listens[state.index] + " / 2회";
       const button = root.querySelector('[data-mock="listen"]');
       if (button) {
-        button.disabled = state.listens[state.index] >= 2;
-        button.textContent = state.listens[state.index] >= 2 ? "질문 듣기 완료" : "🔊 질문 다시 듣기";
+        button.disabled = listenLimitReached();
+        button.textContent = listenLabel();
       }
     }
     stopSpeech();
@@ -355,7 +357,7 @@
     return {work:data.get("work"),student:data.get("student"),home:data.get("home"),topics:topics.flat(),difficulty:Number(root.querySelector("#om-difficulty-initial").value)};
   }
   function modePicker(mode){
-    const options=[["learn","해석·힌트·예시 답변 기본 표시"],["practice","직접 답변하고 필요할 때 도움말 확인"],["real","도움말 없이 진행, 종료 후 전체 복습"]];
+    const options=[["learn","해석·힌트·예시 답변 기본 표시 · 듣기 무제한"],["practice","직접 답변하고 필요할 때 도움말 확인 · 듣기 2회"],["real","도움말 없이 진행, 종료 후 전체 복습 · 듣기 2회"]];
     return '<div class="om-mode-picker"><strong>시험 모드 선택</strong><div class="om-mode-grid" role="group" aria-label="시험 모드">'+options.map(([v,d])=>'<button type="button" class="om-button om-mode-choice'+(v===mode?' is-selected':'')+'" data-mock="mode" data-value="'+v+'" aria-pressed="'+(v===mode)+'"><strong>'+MODES[v]+'</strong><small>'+d+'</small></button>').join("")+'</div></div>';
   }
   function hintPanel(q){
@@ -364,7 +366,7 @@
     return '<div class="om-hint"><strong>답변 구성 가이드</strong><p>'+escape(data.hint)+'</p><strong>핵심 단어와 표현</strong><ul>'+ (data.expressions||[]).map(e=>'<li>'+escape(e)+'</li>').join("")+'</ul></div>';
   }
   function renderSetup() {
-    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">JINI MOCK INTERVIEW</span><h2>실제 오픽 흐름에 맞춘 15문제 연습</h2><p>사전 설문과 난이도를 선택하고 학습·연습·실전 모드로 진행하세요. 모드에 따라 한국어 해석, 힌트, 예시 답변을 확인할 수 있어요.</p><div class="om-features"><span>15문제</span><span>40분 제한</span><span>영어 질문 듣기 2회</span><span>음성 녹음(지원 기기)</span><span>끝난 뒤 전체 복습</span></div>' + surveyMarkup() + '<div id="om-assessment-actions" hidden><label class="om-goal-label" for="om-goal">목표 수준</label><select id="om-goal"><option value="il"' + (state.level === "il" ? " selected" : "") + '>IL 목표</option><option value="im"' + (state.level === "im" ? " selected" : "") + '>IM 목표</option><option value="ih"' + (state.level === "ih" ? " selected" : "") + '>IH 목표</option></select><p class="om-note">질문 7번을 마친 후 두 번째 세션의 연습 난이도를 선택할 수 있어요. 질문은 실제 시험 기출이 아닌 JINI 창작 문제예요.</p><p class="om-note">녹음 파일은 브라우저에만 임시로 보관되고 새로고침하면 사라져요. 문항 진행과 글로 적은 답변은 이 브라우저에 저장돼요. 공식 등급 채점은 제공하지 않아요.</p>' + modePicker(state.mode) + '<div class="om-controls"><button type="button" class="om-button" data-mock="survey-back">← 설문 수정</button><button type="button" class="om-button om-primary" data-mock="start">실전 모의시험 시작 →</button></div></div></div>';
+    root.innerHTML = '<div class="om-intro"><span class="eyebrow section-eyebrow">JINI MOCK INTERVIEW</span><h2>실제 오픽 흐름에 맞춘 15문제 연습</h2><p>사전 설문과 난이도를 선택하고 학습·연습·실전 모드로 진행하세요. 모드에 따라 한국어 해석, 힌트, 예시 답변을 확인할 수 있어요.</p><div class="om-features"><span>15문제</span><span>40분 제한</span><span>영어 질문 듣기: 학습 무제한 · 연습/실전 2회</span><span>음성 녹음(지원 기기)</span><span>끝난 뒤 전체 복습</span></div>' + surveyMarkup() + '<div id="om-assessment-actions" hidden><label class="om-goal-label" for="om-goal">목표 수준</label><select id="om-goal"><option value="il"' + (state.level === "il" ? " selected" : "") + '>IL 목표</option><option value="im"' + (state.level === "im" ? " selected" : "") + '>IM 목표</option><option value="ih"' + (state.level === "ih" ? " selected" : "") + '>IH 목표</option></select><p class="om-note">질문 7번을 마친 후 두 번째 세션의 연습 난이도를 선택할 수 있어요. 질문은 실제 시험 기출이 아닌 JINI 창작 문제예요.</p><p class="om-note">녹음 파일은 브라우저에만 임시로 보관되고 새로고침하면 사라져요. 문항 진행과 글로 적은 답변은 이 브라우저에 저장돼요. 공식 등급 채점은 제공하지 않아요.</p>' + modePicker(state.mode) + '<div class="om-controls"><button type="button" class="om-button" data-mock="survey-back">← 설문 수정</button><button type="button" class="om-button om-primary" data-mock="start">실전 모의시험 시작 →</button></div></div></div>';
     const previous = state.survey;
     if(previous && Array.isArray(previous.topics)){
       root.querySelectorAll("#om-survey input").forEach(input=>{
@@ -395,9 +397,9 @@
     const q = questions[state.index], i = state.index;
     displayLevel = displayLevel || state.level;
     const answered=state.answered[i], revealed=visible("revealed",i), meaning=visible("meanings",i), hint=visible("hints",i), hasHint=!!hintPanel(q);
-    const canRepeat = canSpeak && state.listens[i] < 2;
+    const canRepeat = canSpeak && !listenLimitReached(i);
     root.innerHTML = header() +
-      '<div class="usagi-stage" data-usagi-stage><p class="usagi-placeholder">위에서 새 우사기 GIF (508×508)를 선택해 주세요.</p><canvas width="508" height="508" role="img" aria-label="우사기 면접관" hidden></canvas><img alt="우사기 면접관" width="508" height="508" hidden></div><article class="om-panel"><div class="om-panel-top"><span class="om-pill">' + (i < 7 ? "SESSION 1" : "SESSION 2") + (assisted()?' · '+escape(q.topic):'') + '</span><span id="om-replays" class="om-note">질문 듣기 ' + state.listens[i] + ' / 2회</span></div><h3>Question ' + (i + 1) + '</h3><p class="om-prompt" lang="en">' + escape(promptFor(q)) + '</p><div class="om-controls"><button type="button" class="om-button om-primary" data-mock="listen"' + (!canRepeat ? " disabled" : "") + '>' + (state.listens[i] >= 2 ? "질문 듣기 완료" : "🔊 질문 듣기") + '</button>' + (assisted()?'<button type="button" class="om-button" data-mock="meaning" aria-expanded="'+meaning+'">'+(meaning?"한국어 질문 숨기기":"한국어 질문 보기")+'</button>':'') + '</div>'+(meaning?'<p class="om-meaning" id="om-meaning">'+escape(questionText(q,i)[1])+'</p>':'')+'</article>' +
+      '<div class="usagi-stage" data-usagi-stage><p class="usagi-placeholder">위에서 새 우사기 GIF (508×508)를 선택해 주세요.</p><canvas width="508" height="508" role="img" aria-label="우사기 면접관" hidden></canvas><img alt="우사기 면접관" width="508" height="508" hidden></div><article class="om-panel"><div class="om-panel-top"><span class="om-pill">' + (i < 7 ? "SESSION 1" : "SESSION 2") + (assisted()?' · '+escape(q.topic):'') + '</span><span id="om-replays" class="om-note">질문 듣기 ' + state.listens[i] + ' / 2회</span></div><h3>Question ' + (i + 1) + '</h3><p class="om-prompt" lang="en">' + escape(promptFor(q)) + '</p><div class="om-controls"><button type="button" class="om-button om-primary" data-mock="listen"' + (!canRepeat ? " disabled" : "") + '>' + listenLabel(i) + '</button>' + (assisted()?'<button type="button" class="om-button" data-mock="meaning" aria-expanded="'+meaning+'">'+(meaning?"한국어 질문 숨기기":"한국어 질문 보기")+'</button>':'') + '</div>'+(meaning?'<p class="om-meaning" id="om-meaning">'+escape(questionText(q,i)[1])+'</p>':'')+'</article>' +
       (assisted()?'<div class="om-controls om-help-controls">'+(hasHint?'<button type="button" class="om-button" data-mock="hint" aria-expanded="'+hint+'">'+(hint?"표현 힌트 숨기기":"표현 힌트 보기")+'</button>':'')+'<button type="button" class="om-button" data-mock="example" aria-expanded="'+revealed+'">'+(revealed?"예시 답변 숨기기":"예시 답변 보기")+'</button></div>'+(hint?hintPanel(q):"")+'<div id="om-example-wrap"'+(!revealed?" hidden":"")+'>'+(revealed?example(q,displayLevel):"")+'</div>':"") +
       '<article class="om-panel"><h3>나의 답변</h3><p class="om-note">영어로 직접 말해 보세요. 글로 적는 답변은 선택 사항이며 실제 오픽에서는 말하기로 평가해요.</p><div class="om-controls"><button type="button" class="om-button' + (recorder && recorder.state === "recording" ? " is-recording" : "") + '" data-mock="record"' + (!canRecord || state.pausedAt ? " disabled" : "") + '>' + (recorder && recorder.state === "recording" ? "■ 녹음 종료" : "🎤 답변 녹음") + '</button><span class="om-note">' + (canRecord ? "녹음 파일은 현재 화면에만 임시 보관돼요." : "현재 브라우저는 녹음을 지원하지 않아요.") + '</span></div>' +
       (recordings.has(i) ? '<div class="om-audio"><strong>내 녹음 재생</strong><audio controls preload="none" src="' + recordings.get(i) + '"></audio></div>' : '') +
