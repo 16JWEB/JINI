@@ -223,6 +223,8 @@ threat|Rising sea levels are a threat to coastal towns.|해수면 상승은 해�
 
   // 사람이 개별 작성한 내용만 추가합니다. 같은 단어의 기존 원문은 덮어쓰되 뜻·발음·북마크 키는 보존합니다.
   function apply(data, items, label) {
+    // Standalone English/Korean entry points intentionally omit the other dataset.
+    if (!items.length) return 0;
     const map = new Map(items.map(function (item) { return [item.word, item]; }));
     let updated = 0;
     data.trim().split(/\n/).forEach(function (row) {
