@@ -18951,5 +18951,798 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit57High = {
+  "solve": {
+    "meaning": "해결하다, 문제·수수께끼의 답을 찾다 (타동사; solve a problem/equation)",
+    "example": "The engineers solved the drainage problem by changing the slope of the path.",
+    "exampleKo": "기술자들은 길의 경사를 바꾸어 배수 문제를 해결했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방정식을 풀다",
+        "example": "The students learned how to solve a quadratic equation.",
+        "exampleKo": "학생들은 이차방정식을 푸는 방법을 배웠어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "support": {
+    "meaning": "지지하다, 지원하다, 부양하다; 받치다; 증거로 뒷받침하다 (타동사); 지지·지원 (명사)",
+    "example": "Local businesses supported the festival by donating food and supplies.",
+    "exampleKo": "지역 업체들은 음식과 물품을 기부해 축제를 지원했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "주장을 뒷받침하다",
+        "example": "The available evidence supports her conclusion.",
+        "exampleKo": "확보된 증거는 그녀의 결론을 뒷받침해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "suggest": {
+    "meaning": "제안하다 (suggest doing / suggest that + 주어 + 동사원형); 암시하다, 시사하다 (타동사)",
+    "example": "The report suggests taking the train because it produces less pollution.",
+    "exampleKo": "보고서는 오염을 덜 일으키므로 기차를 이용하라고 제안합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연구 결과가 ~을 시사하다 (suggest that)",
+        "example": "The findings suggest that sleep quality may affect memory.",
+        "exampleKo": "연구 결과는 수면의 질이 기억력에 영향을 줄 수 있음을 시사해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~하자고 제안하다 (suggest that)",
+        "example": "She suggested that we postpone the meeting until Monday.",
+        "exampleKo": "그녀는 회의를 월요일까지 미루자고 제안했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "suppose": {
+    "meaning": "가정하다, 추측하다, ~라고 생각하다 (suppose that); suppose로 가정 상황 제시; be supposed to는 예정·의무",
+    "example": "Suppose the power goes out; where can we find a flashlight?",
+    "exampleKo": "정전이 된다고 가정해 봅시다. 손전등은 어디서 찾을 수 있을까요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하기로 되어 있다 (be supposed to)",
+        "example": "We're supposed to submit the assignment by Friday.",
+        "exampleKo": "우리는 금요일까지 과제를 제출하기로 되어 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "survive": {
+    "meaning": "살아남다, 생존하다 (자동사); ~을 견뎌 살아남다 (타동사); ~보다 오래 살다",
+    "example": "Some desert plants survive for months with very little rain.",
+    "exampleKo": "어떤 사막 식물은 비가 거의 오지 않아도 몇 달 동안 살아남습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 겪고 살아남다 (타동사)",
+        "example": "The old building survived several severe storms.",
+        "exampleKo": "그 오래된 건물은 여러 차례의 심한 폭풍을 견뎌 냈어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에 의존하여 생존하다 (survive on)",
+        "example": "Some plants can survive on very little water.",
+        "exampleKo": "일부 식물은 아주 적은 물만으로도 살아남을 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accept": {
+    "meaning": "받아들이다, 수락하다, 인정하다 (타동사; accept an offer / accept that); receive는 받는 행위 자체",
+    "example": "The club accepts new members who can attend the weekly meetings.",
+    "exampleKo": "그 동아리는 주간 모임에 참석할 수 있는 새 회원을 받습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사실을 인정하다 (accept that)",
+        "example": "He finally accepted that the original plan would not work.",
+        "exampleKo": "그는 마침내 원래 계획이 효과가 없을 것임을 인정했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "argue": {
+    "meaning": "논쟁하다, 말다툼하다 (자동사; argue with A about B); 논거를 들어 주장하다 (argue that/for/against)",
+    "example": "The neighbors argued about the fence until they agreed to share the repair cost.",
+    "exampleKo": "이웃들은 수리비를 함께 부담하기로 할 때까지 울타리 문제로 논쟁했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라고 논증하다 (argue that)",
+        "example": "The author argues that public transport should be more accessible.",
+        "exampleKo": "저자는 대중교통을 더 쉽게 이용할 수 있어야 한다고 주장해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 지지·반대하는 논거를 제시하다",
+        "example": "The article argues against introducing the new rule.",
+        "exampleKo": "그 글은 새 규칙 도입에 반대하는 논거를 제시해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "attend": {
+    "meaning": "참석하다, 출석하다 (타동사; attend a meeting); 주의를 기울이다, 처리하다 (attend to)",
+    "example": "More than a hundred families attended the school's open house.",
+    "exampleKo": "백 가구가 넘는 가족이 학교 공개 행사에 참석했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 돌보다·처리하다 (attend to)",
+        "example": "The receptionist attended to several urgent requests.",
+        "exampleKo": "안내 직원은 몇 가지 긴급한 요청을 처리했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "communicate": {
+    "meaning": "의사소통하다 (자동사; communicate with); 정보·생각을 전달하다 (타동사; communicate A to B)",
+    "example": "The team used clear signals to communicate during the noisy field exercise.",
+    "exampleKo": "팀원들은 시끄러운 야외 훈련 중 명확한 신호로 의사소통했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정보를 전달하다 (communicate A to B)",
+        "example": "Managers should communicate changes clearly to their teams.",
+        "exampleKo": "관리자는 변경 사항을 팀원들에게 명확하게 전달해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "contribute": {
+    "meaning": "기여하다, 원인이 되다 (자동사; contribute to); 기부하다, 제공하다 (타동사; contribute A to B)",
+    "example": "Each student contributed one idea to the class plan for reducing waste.",
+    "exampleKo": "학생들은 쓰레기를 줄이기 위한 학급 계획에 각자 아이디어를 하나씩 보탰습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 기여하다·일조하다 (contribute to)",
+        "example": "Regular exercise can contribute to better sleep.",
+        "exampleKo": "규칙적인 운동은 수면의 질을 높이는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "analyze": {
+    "meaning": "분석하다, 구성 요소나 자료를 체계적으로 검토하다 (타동사; 영국식 analyse)",
+    "example": "Researchers will analyze the survey results before publishing their report.",
+    "exampleKo": "연구진은 보고서를 발표하기 전에 설문 결과를 분석할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자료를 분석하다",
+        "example": "The researchers analyzed the data to identify patterns.",
+        "exampleKo": "연구진은 패턴을 찾기 위해 데이터를 분석했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assess": {
+    "meaning": "평가하다, 상태·위험·가치 등을 판단하다 (타동사; assess whether)",
+    "example": "The doctor will assess the patient's condition before recommending treatment.",
+    "exampleKo": "의사는 치료를 권하기 전에 환자의 상태를 평가할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "위험을 평가하다 (assess the risk)",
+        "example": "The team assessed the risks before starting the project.",
+        "exampleKo": "팀은 프로젝트를 시작하기 전에 위험 요소를 평가했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assume": {
+    "meaning": "가정하다, 증거가 충분하지 않은 상태에서 사실로 여기다; 책임·역할을 맡다 (타동사)",
+    "example": "We should not assume that everyone has access to the internet.",
+    "exampleKo": "모든 사람이 인터넷을 이용할 수 있다고 가정해서는 안 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "책임을 맡다 (assume responsibility)",
+        "example": "She assumed responsibility for managing the new department.",
+        "exampleKo": "그녀는 새 부서를 관리할 책임을 맡았어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "가정하다와 증명하다 구별",
+        "example": "The model assumes that demand remains constant.",
+        "exampleKo": "그 모형은 수요가 일정하게 유지된다고 가정해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "claim": {
+    "meaning": "주장하다 (claim that / claim to do); 권리·보상금을 청구하다; 목숨을 앗아 가다 (타동사); 주장·청구 (명사)",
+    "example": "The manufacturer claims that the battery lasts up to twelve hours.",
+    "exampleKo": "제조사는 그 배터리가 최대 12시간 지속된다고 주장해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "환급을 청구하다",
+        "example": "Customers can claim a refund if the product is defective.",
+        "exampleKo": "제품에 결함이 있으면 고객은 환불을 청구할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "clarify": {
+    "meaning": "명확히 하다, 이해하기 쉽게 설명하다 (타동사; clarify a point / clarify what)",
+    "example": "Could you clarify what you mean by 'urgent'?",
+    "exampleKo": "'긴급하다'는 말씀이 정확히 어떤 뜻인지 설명해 주실 수 있나요?",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "오해를 해소하도록 명확히 설명하다",
+        "example": "The manager clarified the purpose of the new policy.",
+        "exampleKo": "관리자는 새 방침의 목적을 명확히 설명했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conduct": {
+    "meaning": "수행하다, 진행하다; 지휘하다; 열·전기를 전도하다 (타동사 /kənˈdʌkt/); 행동·행실 (명사 /ˈkɑːndʌkt/)",
+    "example": "The university conducted a study on students' sleep habits.",
+    "exampleKo": "그 대학은 학생들의 수면 습관에 관한 연구를 수행했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전기를 전도하다",
+        "example": "Metals such as copper conduct electricity well.",
+        "exampleKo": "구리와 같은 금속은 전기를 잘 전도해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "행실 (명사)",
+        "example": "The school has a clear code of conduct for students.",
+        "exampleKo": "학교에는 명확한 학생 행동 규범이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "confirm": {
+    "meaning": "확인하다, 사실임을 확증하다; 예약·일정을 확정하다 (타동사; confirm that)",
+    "example": "Please confirm your reservation by replying to the email.",
+    "exampleKo": "이메일에 답장해서 예약을 확인해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가설을 뒷받침하는 결과를 확인하다",
+        "example": "Further tests confirmed that the material was resistant to heat.",
+        "exampleKo": "추가 시험을 통해 그 재료가 열에 강하다는 사실을 확인했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "connect": {
+    "meaning": "연결하다·연결되다 (타동사·자동사; connect A to/with B); 관련짓다",
+    "example": "The bridge connects the two sides of the river.",
+    "exampleKo": "그 다리는 강 양쪽을 이어 줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 연결하다 (connect A to B)",
+        "example": "Connect the device to a stable internet connection.",
+        "exampleKo": "기기를 안정적인 인터넷에 연결하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "consist": {
+    "meaning": "~로 구성되다 (자동사; consist of, 일반적으로 수동태로 쓰지 않음); 본질이 ~에 있다 (consist in)",
+    "example": "The committee consists of five teachers and two parents.",
+    "exampleKo": "그 위원회는 교사 다섯 명과 학부모 두 명으로 구성돼 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "본질이 ~에 있다 (consist in)",
+        "example": "The difficulty consists in finding a solution that satisfies everyone.",
+        "exampleKo": "어려움의 핵심은 모두가 만족할 해결책을 찾는 데 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~로 이루어지다 (consist of)",
+        "example": "The course consists of six modules and a final project.",
+        "exampleKo": "그 강좌는 여섯 개의 학습 단원과 최종 프로젝트로 이루어져 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "convince": {
+    "meaning": "확신시키다, 납득시키다; 설득하다 (타동사; convince A of B / convince A that / convince A to do)",
+    "example": "She used clear evidence to convince the team to change its plan.",
+    "exampleKo": "그녀는 명확한 근거를 들어 팀이 계획을 바꾸도록 설득했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 …라는 확신을 주다",
+        "example": "The evidence convinced the committee that the proposal was feasible.",
+        "exampleKo": "그 증거는 위원회가 제안이 실행 가능하다고 확신하게 했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 납득시키다 (convince A of B)",
+        "example": "The presentation convinced investors of the project's potential.",
+        "exampleKo": "발표는 투자자들에게 프로젝트의 잠재력을 확신시켰어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "demonstrate": {
+    "meaning": "보여 주다, 시연하다, 증명·입증하다 (타동사; demonstrate how/that); 시위하다 (자동사)",
+    "example": "The experiment demonstrates how heat affects the material.",
+    "exampleKo": "그 실험은 열이 물질에 어떤 영향을 미치는지 보여 줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방법을 시연하다 (demonstrate how)",
+        "example": "The instructor demonstrated how to use the safety equipment.",
+        "exampleKo": "강사는 안전 장비 사용법을 시연했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "입증하다 (demonstrate that)",
+        "example": "The experiment demonstrated that the coating reduced heat loss.",
+        "exampleKo": "실험은 코팅이 열 손실을 줄였음을 입증했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "determine": {
+    "meaning": "결정하다, 원인·사실을 알아내다; 영향을 주어 좌우하다 (타동사; determine whether)",
+    "example": "The test results will help determine the cause of the problem.",
+    "exampleKo": "검사 결과는 문제의 원인을 판단하는 데 도움이 될 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결과를 좌우하다",
+        "example": "Several factors determine how quickly the material dries.",
+        "exampleKo": "여러 요인이 재료가 마르는 속도를 좌우해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "distinguish": {
+    "meaning": "구별하다 (타동사·자동사; distinguish A from B / distinguish between A and B); 두드러지게 하다",
+    "example": "Young children sometimes struggle to distinguish fact from fiction.",
+    "exampleKo": "어린아이들은 때로 사실과 허구를 구별하는 데 어려움을 겪어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 …을 구별하다",
+        "example": "It is important to distinguish between correlation and causation.",
+        "exampleKo": "상관관계와 인과관계를 구별하는 것이 중요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "distribute": {
+    "meaning": "분배하다, 배포하다, 유통하다 (타동사; distribute A to/among B); 공간에 분포시키다",
+    "example": "Volunteers distributed blankets to families affected by the flood.",
+    "exampleKo": "자원봉사자들은 홍수 피해를 입은 가족들에게 담요를 나눠 줬어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "고르게 분포시키다",
+        "example": "The heating system distributes warm air evenly throughout the building.",
+        "exampleKo": "난방 시스템은 건물 전체에 따뜻한 공기를 고르게 공급해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "emphasize": {
+    "meaning": "강조하다, 중요성을 부각하다 (타동사; emphasize A / emphasize that; 영국식 emphasise)",
+    "example": "The instructor emphasized the importance of wearing safety glasses.",
+    "exampleKo": "강사는 보안경 착용의 중요성을 강조했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라는 점을 강조하다",
+        "example": "The report emphasizes that the results should be interpreted cautiously.",
+        "exampleKo": "보고서는 결과를 신중하게 해석해야 한다는 점을 강조해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enable": {
+    "meaning": "가능하게 하다, 할 수 있도록 하다 (타동사; enable A to do); 기능을 활성화하다",
+    "example": "The new software will enable staff to work from home securely.",
+    "exampleKo": "새 소프트웨어를 사용하면 직원들이 집에서도 안전하게 일할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기능을 활성화하다",
+        "example": "You can enable automatic updates in the settings menu.",
+        "exampleKo": "설정 메뉴에서 자동 업데이트를 활성화할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ensure": {
+    "meaning": "확실하게 하다, 어떤 결과가 이루어지도록 보장하다 (타동사; ensure that); assure는 사람을 안심시키다, insure는 보험에 가입시키다",
+    "example": "Please check the address again to ensure the package reaches the right person.",
+    "exampleKo": "소포가 올바른 사람에게 도착하도록 주소를 다시 확인해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하도록 확실히 하다",
+        "example": "The team added a final check to ensure that the data was accurate.",
+        "exampleKo": "팀은 데이터가 정확한지 확실히 하기 위해 최종 확인 절차를 추가했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "ensure와 assure 구분",
+        "example": "We assured the customers that the issue would be resolved and took steps to ensure it would not recur.",
+        "exampleKo": "우리는 고객에게 문제가 해결될 것이라고 안심시키고 문제가 반복되지 않도록 조치했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "evaluate": {
+    "meaning": "평가하다, 기준에 따라 가치·효과를 판단하다 (타동사); 수학에서 식의 값을 구하다",
+    "example": "The judges will evaluate each design based on safety and cost.",
+    "exampleKo": "심사위원들은 안전성과 비용을 기준으로 각 설계를 평가할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "식의 값을 구하다 (수학)",
+        "example": "Evaluate the expression when x equals three.",
+        "exampleKo": "x가 3일 때 식의 값을 구하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "examine": {
+    "meaning": "조사하다, 검토하다, 자세히 살피다; 진찰하다, 시험을 치르게 하다 (타동사)",
+    "example": "The mechanic examined the engine to find the source of the noise.",
+    "exampleKo": "정비사는 소음의 원인을 찾기 위해 엔진을 점검했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자료를 상세히 검토하다",
+        "example": "The researchers examined whether the results could be replicated.",
+        "exampleKo": "연구진은 연구 결과를 재현할 수 있는지 검토했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "expand": {
+    "meaning": "확장하다, 확대하다 (타동사); 팽창하다, 확대되다 (자동사); 상세히 설명하다 (expand on)",
+    "example": "The library plans to expand its collection of foreign-language books.",
+    "exampleKo": "도서관은 외국어 도서 소장량을 늘릴 계획이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대해 더 자세히 설명하다 (expand on)",
+        "example": "Could you expand on the second point in your presentation?",
+        "exampleKo": "발표의 두 번째 요점을 더 자세히 설명해 주시겠어요?",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "팽창하다 (자동사)",
+        "example": "Most metals expand when heated.",
+        "exampleKo": "대부분의 금속은 가열하면 팽창해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "explore": {
+    "meaning": "탐험하다, 탐색하다, 가능성·문제를 탐구하다 (타동사)",
+    "example": "The students explored different ways to reduce food waste.",
+    "exampleKo": "학생들은 음식물 쓰레기를 줄이는 여러 방법을 탐구했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가능성을 탐색하다",
+        "example": "The study explores the potential benefits of remote work.",
+        "exampleKo": "그 연구는 원격 근무가 가져올 수 있는 잠재적 이점을 탐구해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "express": {
+    "meaning": "표현하다, 나타내다 (타동사; express A in B); 급행의 (형용사)",
+    "example": "He found it difficult to express his feelings in words.",
+    "exampleKo": "그는 자기 감정을 말로 표현하기 어려워했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수식·수치로 나타내다",
+        "example": "The results are expressed as percentages.",
+        "exampleKo": "결과는 백분율로 표시돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "extend": {
+    "meaning": "연장하다, 확대하다, 내밀다 (타동사); 이어지다, 뻗다 (자동사); extend A by/to",
+    "example": "We asked the landlord to extend the lease for another year.",
+    "exampleKo": "우리는 집주인에게 임대차 계약을 1년 더 연장해 달라고 요청했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~까지 뻗어 있다 (extend from A to B)",
+        "example": "The park extends from the river to the hills.",
+        "exampleKo": "공원은 강에서 언덕까지 이어져 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "gain": {
+    "meaning": "얻다, 획득하다, 증가시키다 (타동사); 증가하다 (자동사); 이득 (명사)",
+    "example": "She gained valuable experience while working at the hospital.",
+    "exampleKo": "그녀는 병원에서 일하면서 귀중한 경험을 쌓았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대한 통찰을 얻다 (gain insight into)",
+        "example": "The interviews helped us gain insight into customers' needs.",
+        "exampleKo": "인터뷰는 고객의 필요를 더 깊이 이해하는 데 도움이 됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "identify": {
+    "meaning": "식별하다, 신원을 확인하다, 문제·원인을 밝혀내다 (타동사); 공감하다·동일시하다 (identify with)",
+    "example": "Police used security footage to identify the suspect.",
+    "exampleKo": "경찰은 보안 카메라 영상을 이용해 용의자의 신원을 확인했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 공감하다 (identify with)",
+        "example": "Many readers identify with the main character's struggles.",
+        "exampleKo": "많은 독자는 주인공이 겪는 어려움에 공감해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "indicate": {
+    "meaning": "나타내다, 표시하다, 시사하다 (타동사; indicate that); 방향 등을 가리키다",
+    "example": "The warning light indicates that the battery is low.",
+    "exampleKo": "경고등은 배터리 잔량이 부족하다는 것을 나타내요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 시사하다",
+        "example": "The measurements indicate a gradual decline in temperature.",
+        "exampleKo": "측정값은 온도가 점차 낮아지고 있음을 보여 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "interpret": {
+    "meaning": "해석하다, 의미를 이해하다 (타동사; interpret A as B); 통역하다 (자동사·타동사)",
+    "example": "Two experts may interpret the same data differently.",
+    "exampleKo": "전문가 두 명이 같은 데이터를 다르게 해석할 수도 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …로 해석하다 (interpret A as B)",
+        "example": "She interpreted his silence as a sign of disagreement.",
+        "exampleKo": "그녀는 그의 침묵을 동의하지 않는다는 표시로 해석했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "통역하다",
+        "example": "She interpreted for the visiting delegation during the meeting.",
+        "exampleKo": "그녀는 회의 중 방문 대표단을 위해 통역했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "maintain": {
+    "meaning": "유지하다, 관리·정비하다; 어떤 주장이 사실이라고 계속 주장하다 (타동사; maintain that)",
+    "example": "The building staff maintain the elevators every month.",
+    "exampleKo": "건물 관리 직원들은 매달 엘리베이터를 정비해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라고 계속 주장하다",
+        "example": "The researcher maintains that the original conclusion is valid.",
+        "exampleKo": "그 연구자는 기존 결론이 타당하다고 계속 주장해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "obtain": {
+    "meaning": "얻다, 획득하다 (타동사; obtain A from B; get보다 격식 있는 표현)",
+    "example": "You must obtain permission before entering the research area.",
+    "exampleKo": "연구 구역에 들어가기 전에 허가를 받아야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자료를 확보하다 (obtain A from B)",
+        "example": "We obtained the original records from the university archive.",
+        "exampleKo": "우리는 대학 기록 보관소에서 원본 기록을 확보했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "perform": {
+    "meaning": "수행하다, 실시하다 (타동사); 공연하다, 성과를 내다 (자동사·타동사)",
+    "example": "The technician will perform a safety check before takeoff.",
+    "exampleKo": "기술자가 이륙 전에 안전 점검을 수행할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "성과를 내다 (자동사)",
+        "example": "The new model performed better than expected in the tests.",
+        "exampleKo": "새 모델은 시험에서 예상보다 좋은 성능을 보였어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "persuade": {
+    "meaning": "설득하다, 납득시켜 행동하게 하다 (타동사; persuade A to do / persuade A that / persuade A into doing)",
+    "example": "She tried to persuade her friend to wear a helmet.",
+    "exampleKo": "그녀는 친구에게 헬멧을 쓰라고 설득하려고 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하지 않도록 설득하다",
+        "example": "We persuaded them not to cancel the event.",
+        "exampleKo": "우리는 그들에게 행사를 취소하지 말라고 설득했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "prevent": {
+    "meaning": "막다, 예방하다 (타동사; prevent A from doing)",
+    "example": "Washing your hands regularly helps prevent infection.",
+    "exampleKo": "손을 규칙적으로 씻으면 감염을 예방하는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~가 …하는 것을 막다",
+        "example": "The barrier prevents vehicles from entering the pedestrian zone.",
+        "exampleKo": "그 차단 시설은 차량이 보행자 구역에 진입하는 것을 막아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "publish": {
+    "meaning": "출판하다, 발행하다, 공개하다 (타동사; 연구 결과·기사·책 등을 공개)",
+    "example": "The author plans to publish her first novel next spring.",
+    "exampleKo": "작가는 내년 봄에 첫 소설을 출판할 계획이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연구 결과를 발표하다",
+        "example": "The journal published the findings of the study.",
+        "exampleKo": "그 학술지는 연구 결과를 발표했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "recognize": {
+    "meaning": "알아보다, 식별하다; 인정하다, 중요성을 알아차리다 (타동사; recognize A as B / recognize that)",
+    "example": "I didn't recognize my old teacher with his new haircut.",
+    "exampleKo": "선생님이 머리를 새로 자르셔서 알아보지 못했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …로 인정하다",
+        "example": "The organization recognizes volunteer work as valuable experience.",
+        "exampleKo": "그 단체는 자원봉사 활동을 가치 있는 경험으로 인정해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "recommend": {
+    "meaning": "추천하다, 권고하다 (타동사; recommend A to B / recommend doing / recommend that + 주어 + 동사원형)",
+    "example": "The librarian can recommend a book for beginners.",
+    "exampleKo": "사서가 초보자에게 알맞은 책을 추천해 줄 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 것을 권고하다 (recommend that)",
+        "example": "The committee recommends that all staff receive additional training.",
+        "exampleKo": "위원회는 모든 직원이 추가 교육을 받도록 권고해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~하는 것을 추천하다 (recommend doing)",
+        "example": "I recommend reviewing the notes before taking the test.",
+        "exampleKo": "시험을 보기 전에 필기 내용을 복습하는 것을 추천해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reflect": {
+    "meaning": "반영하다, 빛·열 등을 반사하다 (타동사); 숙고하다, 되돌아보다 (자동사; reflect on)",
+    "example": "The survey results reflect what local residents need.",
+    "exampleKo": "설문조사 결과는 지역 주민들이 필요로 하는 것을 반영해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 되돌아보다 (reflect on)",
+        "example": "Take some time to reflect on what you learned from the experience.",
+        "exampleKo": "그 경험에서 무엇을 배웠는지 되돌아볼 시간을 가지세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "빛을 반사하다",
+        "example": "The mirror reflects light toward the wall.",
+        "exampleKo": "거울은 빛을 벽 쪽으로 반사해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reject": {
+    "meaning": "거절하다, 받아들이지 않다, 기각하다 (타동사); 물리치다·거부 반응을 일으키다",
+    "example": "The company may reject applications submitted after the deadline.",
+    "exampleKo": "회사는 마감일이 지나 제출된 지원서를 받아들이지 않을 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가설을 기각하다 (reject a hypothesis)",
+        "example": "The evidence led the researchers to reject their initial hypothesis.",
+        "exampleKo": "그 증거로 인해 연구진은 처음의 가설을 기각하게 됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "release": {
+    "meaning": "풀어 주다, 방출하다, 공개·발표·출시하다 (타동사); 해방·방출·출시 (명사)",
+    "example": "The agency will release the final report on Monday.",
+    "exampleKo": "그 기관은 월요일에 최종 보고서를 발표할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "열을 방출하다",
+        "example": "The chemical reaction releases heat.",
+        "exampleKo": "그 화학 반응은 열을 방출해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "출시하다",
+        "example": "The developer released a new version of the app.",
+        "exampleKo": "개발자는 앱의 새 버전을 출시했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "represent": {
+    "meaning": "대표하다, 대변하다, 나타내다, 상징하다 (타동사; represent A as B는 ~을 …로 묘사하다)",
+    "example": "These figures represent the number of visitors each month.",
+    "exampleKo": "이 수치들은 월별 방문객 수를 나타내요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 대표하다",
+        "example": "Elected members represent the interests of their communities.",
+        "exampleKo": "선출된 의원들은 지역 사회의 이익을 대변해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reveal": {
+    "meaning": "드러내다, 밝혀내다, 비밀을 공개하다 (타동사; reveal that / reveal A to B)",
+    "example": "The test results revealed a problem with the water supply.",
+    "exampleKo": "검사 결과는 급수 시설에 문제가 있음을 드러냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라는 사실을 밝혀내다",
+        "example": "The analysis revealed that the original estimate was too low.",
+        "exampleKo": "분석 결과 최초 추정치가 지나치게 낮았다는 사실이 드러났어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit57High, item.word)) return;
+    const p = audit57High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
