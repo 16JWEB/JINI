@@ -50,7 +50,8 @@ function stripNotes(value){
  do{previous=plain;plain=plain.replace(/\([^()]*\)|（[^（）]*）/g," ");}while(plain!==previous);
  return plain.replace(/\s+/g," ").trim();
 }
-function meaning(w){return stripNotes(w.meaning).split(/[,;]/)[0].trim()||String(w.meaning||"").trim();}
+const meaningCache=new WeakMap();
+function meaning(w){if(!meaningCache.has(w))meaningCache.set(w,stripNotes(w.meaning).split(/[,;]/)[0].trim()||String(w.meaning||"").trim());return meaningCache.get(w);}
 function compactGloss(value){return String(value||"").normalize("NFC").toLowerCase().replace(/[^가-힣a-z0-9]/g,"");}
 const glossCache=new WeakMap();
 function glosses(w){
@@ -245,8 +246,10 @@ function overlappingGloss(a,b){
   (Math.min(x.length,y.length)>=2&&(x.includes(y)||y.includes(x)))));
 }
 function semanticCollision(a,b){return relatedWords(a,b)||overlappingGloss(a,b);}
+const ipaCache=new WeakMap();
 function normalizedIpa(w){
- return String(w.ipa||"").normalize("NFC").replace(/[\/\[\]ˈˌ.\s]/g,"").replace(/ɡ/g,"g");
+ if(!ipaCache.has(w))ipaCache.set(w,String(w.ipa||"").normalize("NFC").replace(/[\/\[\]ˈˌ.\s]/g,"").replace(/ɡ/g,"g"));
+ return ipaCache.get(w);
 }
 const soundGroups=["to too two","there their they're","hear here","see sea","right write rite","one won","no know","new knew","buy by bye","for four fore","be bee","weather whether","which witch","week weak","meet meat","peace piece","pair pear pare","flower flour","night knight","whole hole","son sun","dear deer","bare bear","brake break","blue blew","mail male","road rode","tail tale","wait weight","way weigh","wood would","hour our","plain plane","principal principle","stationary stationery","discrete discreet","allowed aloud","past passed","read red","read reed","lead led","close clothes","rose rows","sew so sow","sight site cite","serial cereal","steal steel","sale sail","soul sole","role roll","threw through","desert dessert"];
 const soundIndex=new Map();
@@ -311,7 +314,8 @@ function takeQuestions(items,make,limit){
  for(const item of items){const q=make(item);if(q)questions.push(q);if(questions.length>=limit)break;}
  return questions;
 }
-function pool(){return words.filter(w=>w.level===level);}
+const levelPools=new Map(levels.map(l=>[l,words.filter(w=>w.level===l)]));
+function pool(){return levelPools.get(level)||[];}
 function options(right,arr){const found=new Set([right]);const other=random(arr).filter(t=>{if(!t||found.has(t))return false;found.add(t);return true;}).slice(0,3);return other.length===3?random([right].concat(other)):null;}
 function wordQuestion(w,mode,group){
  const answer=mode==="word"?meaning(w):w.word;
