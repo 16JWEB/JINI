@@ -466,3 +466,10 @@
 - 확장 명사 20개와 기본 동사 30개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 2개 및 한국어 번역 5개 개선. 실용 다의어·문법·연어·경제 금융 개념 예문 64개 추가.
 - revenue/profit, deficit/surplus, equity, dividend, productivity 등 경제 개념, affect/effect, discover/invent, allow A to do, avoid/consider/involve doing, cause A to do, compare with/to, increase/reduce by/to, manage/offer to do, provide A with B / B for A, protect from/against, require that, respond to 등 동사 문형·전치사와 자동사·타동사 구분 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 분야별 전문가 감수는 별도 확인 필요.
 - 다음: 57차 고등 401~450 (solve부터 reveal까지), 전체 2756~2805.
+
+## 57/65 — 고등 401~450 (전체 2756~2805) — 2026-12-02
+
+- 검토: solve, support, suggest, suppose, survive, accept, argue, attend, communicate, contribute, analyze, assess, assume, claim, clarify, conduct, confirm, connect, consist, convince, demonstrate, determine, distinguish, distribute, emphasize, enable, ensure, evaluate, examine, expand, explore, express, extend, gain, identify, indicate, interpret, maintain, obtain, perform, persuade, prevent, publish, recognize, recommend, reflect, reject, release, represent, reveal.
+- 기본 동사 10개 및 확장 동사 40개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 0개 및 한국어 번역 1개 개선. 실용 다의어·문법·연어·학술 용례 예문 64개 추가.
+- suggest/recommend doing 및 that절, suppose/be supposed to, attend/attend to, contribute to, consist of/in, convince A of B/that/to do, distinguish between/from, enable A to do, ensure/assure/insure, interpret A as B, prevent A from doing, reflect/reflect on, conduct 품사별 강세, claim·demonstrate·maintain·reject 등의 학술 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
+- 다음: 58차 고등 451~500 (select부터 collaborate까지), 전체 2806~2855.
