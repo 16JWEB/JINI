@@ -17377,5 +17377,786 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit55High = {
+  "discipline": {
+    "meaning": "학문 분야; 규율, 자기 통제력; 훈육하다, 징계하다 (동사)",
+    "example": "Psychology is a discipline that studies behavior and the mind.",
+    "exampleKo": "심리학은 행동과 마음을 연구하는 학문 분야예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자기 절제 (self-discipline)",
+        "example": "Learning a language independently requires self-discipline.",
+        "exampleKo": "독학으로 언어를 배우려면 자기 절제력이 필요해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "징계하다 (동사)",
+        "example": "The organization disciplined employees who violated its code of conduct.",
+        "exampleKo": "그 조직은 행동 강령을 위반한 직원들을 징계했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "curriculum": {
+    "meaning": "교육과정, 학교·강좌에서 가르치는 내용과 학습 계획 전체 (복수 curricula 또는 curriculums; syllabus는 개별 강좌의 계획)",
+    "example": "The new curriculum includes more hands-on science activities.",
+    "exampleKo": "새 교육과정에는 직접 해 보는 과학 활동이 더 많이 포함되어 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "교육과정에 포함하다",
+        "example": "Financial literacy should be included in the school curriculum.",
+        "exampleKo": "금융 이해력 교육은 학교 교육과정에 포함되어야 해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "교육과정과 강의계획서 구분",
+        "example": "The curriculum covers the entire program, while the syllabus outlines a particular course.",
+        "exampleKo": "교육과정은 프로그램 전체를 다루고 강의계획서는 개별 강좌의 개요를 제시해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pedagogy": {
+    "meaning": "교수법, 가르치는 방법과 원리에 관한 이론 및 실천 (불가산)",
+    "example": "The course explores pedagogy for teaching children to read.",
+    "exampleKo": "그 강좌는 아이들에게 읽기를 가르치는 교육학적 방법을 탐구해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학습자 중심 교수법 (learner-centered pedagogy)",
+        "example": "Learner-centered pedagogy encourages students to take an active role in learning.",
+        "exampleKo": "학습자 중심 교수법은 학생들이 학습에 적극적인 역할을 하도록 장려해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "literacy": {
+    "meaning": "문해력, 읽고 쓰는 능력; 특정 분야의 정보를 이해하고 활용하는 능력 (불가산)",
+    "example": "Digital literacy helps people evaluate the reliability of information they find online.",
+    "exampleKo": "디지털 문해력은 사람들이 온라인에서 찾은 정보의 신뢰성을 평가하도록 도와줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "금융 이해력 (financial literacy)",
+        "example": "Financial literacy helps people make informed decisions about money.",
+        "exampleKo": "금융 이해력은 사람들이 충분한 정보를 바탕으로 금전적 결정을 내리도록 도와줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "proficiency": {
+    "meaning": "숙련도, 특정 기술을 능숙하게 수행하는 정도 (proficiency in)",
+    "example": "Her proficiency in English improved after a year of daily practice.",
+    "exampleKo": "1년 동안 매일 연습한 뒤 그녀의 영어 숙련도가 향상됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "언어 숙련도 (language proficiency)",
+        "example": "The course is designed for learners with intermediate language proficiency.",
+        "exampleKo": "그 강좌는 중급 언어 능력을 갖춘 학습자를 위해 설계됐어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "숙련도와 적성 구분",
+        "example": "A high aptitude for music does not automatically translate into musical proficiency.",
+        "exampleKo": "음악적 적성이 뛰어나다고 해서 저절로 음악적 숙련도가 높아지는 것은 아니에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "competence": {
+    "meaning": "역량, 일을 적절히 수행할 수 있는 능력; 법적 권한·자격 (문맥에 따라)",
+    "example": "The training aims to improve teachers' competence in using technology.",
+    "exampleKo": "그 연수는 교사들의 기술 활용 역량을 높이는 것을 목표로 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "직무 역량 (professional competence)",
+        "example": "Regular training helps employees maintain their professional competence.",
+        "exampleKo": "정기적인 교육은 직원들이 직무 역량을 유지하는 데 도움이 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "aptitude": {
+    "meaning": "적성, 특정 활동을 배우거나 수행하는 데 유리한 소질 (aptitude for)",
+    "example": "The test measures aptitude for solving mathematical problems.",
+    "exampleKo": "그 검사는 수학 문제 해결에 대한 적성을 측정해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 소질이 있다 (have an aptitude for)",
+        "example": "She has an aptitude for learning foreign languages.",
+        "exampleKo": "그녀는 외국어를 배우는 데 소질이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assessment": {
+    "meaning": "평가, 판단, 수준이나 상태를 파악하는 과정 또는 결과; 감정·산정",
+    "example": "The final assessment includes a written test and a group project.",
+    "exampleKo": "최종 평가에는 필기시험과 조별 과제가 포함돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "위험 평가 (risk assessment)",
+        "example": "A risk assessment helps identify potential problems before a project begins.",
+        "exampleKo": "위험 평가는 프로젝트를 시작하기 전에 잠재적 문제를 파악하는 데 도움을 줘요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "형성평가 (formative assessment)",
+        "example": "Formative assessment helps teachers adjust instruction during learning.",
+        "exampleKo": "형성평가는 학습 과정에서 교사가 수업을 조정하도록 도와줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "credential": {
+    "meaning": "자격 증명, 자격을 입증하는 문서·정보; 자격·경력 (주로 복수 credentials)",
+    "example": "Employers may ask applicants to provide proof of a professional credential.",
+    "exampleKo": "고용주는 지원자에게 전문 자격 증빙을 요구할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "로그인 인증 정보 (login credentials)",
+        "example": "Never share your login credentials with strangers.",
+        "exampleKo": "낯선 사람에게 로그인 인증 정보를 알려 주지 마세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enrollment": {
+    "meaning": "등록, 입학·수강 신청; 등록자 수 (미국식 enrollment, 영국식 enrolment)",
+    "example": "Enrollment in the evening course opens next Monday.",
+    "exampleKo": "야간 강좌 등록은 다음 주 월요일에 시작돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "등록자 수 (student enrollment)",
+        "example": "Student enrollment increased after the college introduced new programs.",
+        "exampleKo": "대학이 새 교육 프로그램을 도입한 뒤 등록 학생 수가 증가했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "institution": {
+    "meaning": "기관, 조직; 사회 제도; 확립된 관습",
+    "example": "The research institution published its findings online.",
+    "exampleKo": "그 연구 기관은 연구 결과를 온라인에 발표했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사회 제도 (social institution)",
+        "example": "Marriage is a social institution that takes different forms across cultures.",
+        "exampleKo": "결혼은 문화에 따라 다양한 형태로 나타나는 사회 제도예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "academy": {
+    "meaning": "학술원, 학술 단체; 특정 분야의 교육·훈련 기관",
+    "example": "She joined an academy devoted to the study of ancient languages.",
+    "exampleKo": "그녀는 고대 언어 연구에 전념하는 학술 기관에 가입했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전문 훈련 기관 (training academy)",
+        "example": "The police academy provides training for new officers.",
+        "exampleKo": "경찰 교육기관은 신임 경찰관을 교육해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "seminar": {
+    "meaning": "세미나, 발표·토론 중심의 학습 모임이나 전문 교육 행사",
+    "example": "Students discussed climate policy during the afternoon seminar.",
+    "exampleKo": "학생들은 오후 세미나에서 기후 정책을 토론했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 관한 세미나 (seminar on)",
+        "example": "I attended a seminar on academic writing.",
+        "exampleKo": "학술 글쓰기에 관한 세미나에 참석했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "lecture": {
+    "meaning": "강의, 강연; 훈계 (명사); 강의하다, 훈계하다 (동사)",
+    "example": "The professor gave a lecture on the history of medicine.",
+    "exampleKo": "교수는 의학의 역사에 관한 강의를 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "훈계하다 (lecture someone about/on)",
+        "example": "He lectured me about the importance of being punctual.",
+        "exampleKo": "그는 제게 시간을 지키는 것이 얼마나 중요한지 훈계했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "dissertation": {
+    "meaning": "학위 논문, 학위 취득을 위해 작성하는 연구 논문 (미국에서는 보통 박사학위 논문; 영국 등에서는 학부·석사 논문에도 사용)",
+    "example": "She spent three years writing her doctoral dissertation.",
+    "exampleKo": "그녀는 박사학위 논문을 쓰는 데 3년을 보냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "학위 논문을 제출하다 (submit a dissertation)",
+        "example": "She submitted her dissertation after completing her research.",
+        "exampleKo": "그녀는 연구를 마친 뒤 학위 논문을 제출했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "manuscript": {
+    "meaning": "원고, 출판 전의 글; 필사본, 손으로 기록한 문서",
+    "example": "The author sent the finished manuscript to the publisher.",
+    "exampleKo": "작가는 완성한 원고를 출판사에 보냈어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "고대 필사본 (ancient manuscript)",
+        "example": "The library preserves a collection of ancient manuscripts.",
+        "exampleKo": "그 도서관은 고대 필사본 모음을 보존하고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "citation": {
+    "meaning": "인용, 출처 표기; 표창·공적 기록; 미국에서 법규 위반 통지서 등",
+    "example": "Every direct quotation in your report needs a citation.",
+    "exampleKo": "보고서에서 직접 인용한 내용에는 모두 출처 표기가 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "본문 내 출처 표기 (in-text citation)",
+        "example": "An in-text citation directs readers to the relevant source.",
+        "exampleKo": "본문 내 출처 표기는 독자가 관련 자료를 찾도록 안내해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "법규 위반 통지서 (미국식)",
+        "example": "The driver received a citation for illegal parking.",
+        "exampleKo": "운전자는 불법 주차로 위반 통지서를 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bibliography": {
+    "meaning": "참고 문헌 목록, 특정 주제에 관한 자료 목록 (reference list는 보통 본문에서 실제 인용한 자료를 나열하며 양식에 따라 구별)",
+    "example": "Check the bibliography if you want to read the original studies.",
+    "exampleKo": "원래 연구 논문을 읽고 싶다면 참고 문헌 목록을 확인하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "참고 문헌 목록을 작성하다",
+        "example": "The student compiled a bibliography of sources on medieval history.",
+        "exampleKo": "학생은 중세 역사에 관한 자료의 참고 문헌 목록을 작성했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "archive": {
+    "meaning": "기록 보관소, 보존된 기록 자료 (명사, 복수 archives); 자료를 장기 보관하다 (동사)",
+    "example": "The city archive preserves photographs from a century ago.",
+    "exampleKo": "시립 기록 보관소에는 100년 전 사진들이 보존되어 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자료를 보관하다 (동사)",
+        "example": "We archive old records to keep them accessible for future research.",
+        "exampleKo": "향후 연구에서 이용할 수 있도록 오래된 기록을 보관해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "chronology": {
+    "meaning": "연대순 배열, 사건의 시간적 순서; 연대표",
+    "example": "The textbook includes a chronology of major historical events.",
+    "exampleKo": "그 교과서에는 주요 역사적 사건의 연대표가 실려 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연대순을 재구성하다",
+        "example": "The historian reconstructed the chronology of the events using letters and diaries.",
+        "exampleKo": "역사학자는 편지와 일기를 활용해 사건의 시간적 순서를 재구성했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "heritage": {
+    "meaning": "유산, 이전 세대에서 물려받은 문화·역사·전통·자연유산 (주로 불가산)",
+    "example": "The museum protects the region's cultural heritage.",
+    "exampleKo": "그 박물관은 지역의 문화유산을 보호해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문화유산 보존 (heritage preservation)",
+        "example": "Heritage preservation can help communities maintain a sense of identity.",
+        "exampleKo": "유산 보존은 공동체가 정체성을 유지하는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "civilization": {
+    "meaning": "문명, 특정 사회의 제도·문화·생활양식의 발전 형태; 문명 사회 (가산·불가산)",
+    "example": "Ancient Egyptian civilization developed along the Nile River.",
+    "exampleKo": "고대 이집트 문명은 나일강을 따라 발전했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "고대 문명 (ancient civilization)",
+        "example": "Archaeological discoveries provide insights into ancient civilizations.",
+        "exampleKo": "고고학적 발견은 고대 문명을 이해하는 데 도움을 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "dynasty": {
+    "meaning": "왕조, 여러 세대에 걸쳐 통치하는 가문 또는 그 통치 시대; 세습적으로 영향력을 유지하는 가문",
+    "example": "The exhibition traces the development of art during the Joseon Dynasty.",
+    "exampleKo": "그 전시는 조선 왕조 시대의 미술 발전 과정을 살펴봐요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "왕조의 통치 시기",
+        "example": "The dynasty ruled the region for several centuries.",
+        "exampleKo": "그 왕조는 수 세기 동안 그 지역을 통치했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "empire": {
+    "meaning": "제국, 여러 영토·민족을 하나의 권력 아래 지배하는 정치체; 대규모 기업 조직",
+    "example": "The empire expanded its territory through trade and military campaigns.",
+    "exampleKo": "그 제국은 무역과 군사 원정을 통해 영토를 확장했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사업 제국 (business empire)",
+        "example": "She built a business empire from a small family company.",
+        "exampleKo": "그녀는 작은 가족 기업을 거대한 기업 조직으로 성장시켰어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "revolution": {
+    "meaning": "혁명, 정치·사회 체제의 근본적 변화; 기술·산업의 급격한 변화; 한 바퀴 회전",
+    "example": "The industrial revolution transformed how goods were produced.",
+    "exampleKo": "산업혁명은 물건을 생산하는 방식을 크게 바꾸었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "회전, 공전 (revolution around)",
+        "example": "Earth completes one revolution around the Sun in about a year.",
+        "exampleKo": "지구는 약 1년 동안 태양 주위를 한 바퀴 돌아요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "혁명과 개혁",
+        "example": "A revolution can replace an existing political system, whereas reform changes aspects of that system.",
+        "exampleKo": "혁명은 기존 정치 체제를 대체할 수 있지만 개혁은 그 체제의 여러 측면을 변화시켜요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reform": {
+    "meaning": "개혁, 제도·관행을 개선하는 변화 (명사 /rɪˈfɔːrm/, /ˈriːfɔːrm/); 개혁하다, 개선하다 (동사 /rɪˈfɔːrm/)",
+    "example": "The city announced a reform of its public transport system.",
+    "exampleKo": "시는 대중교통 시스템의 개혁안을 발표했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "제도를 개혁하다 (동사)",
+        "example": "The committee recommended reforming the admissions process.",
+        "exampleKo": "위원회는 입학 절차를 개혁할 것을 권고했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "constitution": {
+    "meaning": "헌법, 국가 통치 구조와 기본 원칙을 정하는 근본 규범; 조직의 정관; 체질·구성",
+    "example": "The constitution protects basic rights such as freedom of expression.",
+    "exampleKo": "헌법은 표현의 자유와 같은 기본권을 보호해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "단체의 정관 (constitution of an organization)",
+        "example": "Members voted to amend the organization's constitution.",
+        "exampleKo": "회원들은 단체의 정관을 개정하는 안건에 투표했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "legislation": {
+    "meaning": "법률, 제정된 법규 전체; 입법 과정 (불가산; 개별 법률은 a law 또는 a piece of legislation)",
+    "example": "The proposed legislation would require restaurants to provide allergen information.",
+    "exampleKo": "제안된 법안은 식당에 알레르기 유발 물질 정보를 제공하도록 요구하는 내용을 담고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "법률을 제정하다 (pass legislation)",
+        "example": "The legislature passed legislation to improve workplace safety.",
+        "exampleKo": "입법부는 작업장 안전을 개선하는 법률을 통과시켰어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "불가산 명사 legislation",
+        "example": "A new piece of legislation was introduced to address the issue.",
+        "exampleKo": "그 문제를 해결하기 위한 새로운 법안이 발의됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "jurisdiction": {
+    "meaning": "관할권, 법률적 권한이 미치는 범위; 관할 구역·법체계",
+    "example": "The local court has jurisdiction over cases filed in this district.",
+    "exampleKo": "지역 법원은 이 구역에서 제기된 사건에 대한 관할권이 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 관할권에 속하다 (fall within jurisdiction)",
+        "example": "The case falls within the jurisdiction of a regional court.",
+        "exampleKo": "그 사건은 지역 법원의 관할권에 속해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sovereignty": {
+    "meaning": "주권, 국가나 정치 공동체의 최고 통치 권한과 대외적 독립성 (불가산)",
+    "example": "The treaty recognizes the sovereignty of both countries.",
+    "exampleKo": "그 조약은 두 나라의 주권을 인정해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "국민 주권 (popular sovereignty)",
+        "example": "Popular sovereignty is the principle that political authority comes from the people.",
+        "exampleKo": "국민 주권은 정치적 권력이 국민에게서 나온다는 원칙이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "democracy": {
+    "meaning": "민주주의, 국민에게 정치 권력이 귀속되고 직접 또는 대표를 통해 행사하는 정치 원리·체제; 민주 국가",
+    "example": "In a democracy, citizens can influence government through elections.",
+    "exampleKo": "민주주의에서는 시민이 선거를 통해 정부에 영향을 미칠 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "대의 민주주의 (representative democracy)",
+        "example": "In a representative democracy, citizens elect people to make political decisions on their behalf.",
+        "exampleKo": "대의 민주주의에서는 시민이 자신을 대신해 정치적 결정을 내릴 대표를 선출해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "citizenship": {
+    "meaning": "시민권, 특정 국가의 시민으로서의 법적 지위와 권리·의무; 시민으로서의 자질과 참여",
+    "example": "She applied for citizenship after living in the country for many years.",
+    "exampleKo": "그녀는 그 나라에서 오랫동안 산 뒤 시민권을 신청했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시민권을 취득하다 (acquire citizenship)",
+        "example": "The requirements for acquiring citizenship vary by country.",
+        "exampleKo": "시민권 취득 요건은 국가마다 달라요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "representation": {
+    "meaning": "대표, 대변, 대표성; 묘사, 표현, 표상; 대리",
+    "example": "The committee needs better representation of younger residents.",
+    "exampleKo": "그 위원회에는 젊은 주민들의 의견을 대변할 사람이 더 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시각적 표현 (visual representation)",
+        "example": "The diagram is a visual representation of the process.",
+        "exampleKo": "그 도표는 해당 과정을 시각적으로 표현한 것이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "constituency": {
+    "meaning": "선거구, 대표를 선출하는 지역 또는 유권자 집단; 특정 인물·조직을 지지하는 집단",
+    "example": "The candidate visited schools across her constituency.",
+    "exampleKo": "그 후보는 자신의 선거구에 있는 학교들을 방문했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지지층 (political constituency)",
+        "example": "The organization has built a constituency among local business owners.",
+        "exampleKo": "그 단체는 지역 사업주들 사이에서 지지층을 형성했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "referendum": {
+    "meaning": "국민투표·주민투표, 특정 정책·법안 등에 대해 유권자가 직접 투표하는 절차 (복수 referendums 또는 referenda; 효력은 제도에 따라 다름)",
+    "example": "Voters will decide the proposed change in a national referendum.",
+    "exampleKo": "유권자들은 국민투표에서 제안된 변경안을 결정할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "국민투표를 실시하다 (hold a referendum)",
+        "example": "The country held a referendum on a proposed constitutional amendment.",
+        "exampleKo": "그 나라는 헌법 개정안에 관한 국민투표를 실시했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "투표의 구속력은 제도에 따라 다름",
+        "example": "The referendum was advisory rather than legally binding.",
+        "exampleKo": "그 국민투표는 법적 구속력이 있는 것이 아니라 자문적 성격이었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "coalition": {
+    "meaning": "연합, 공동 목적을 위해 결성된 정당·단체·국가들의 협력체; 연립 정부",
+    "example": "Three parties formed a coalition to support the new budget.",
+    "exampleKo": "세 정당이 새 예산안을 지지하기 위해 연합했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연립 정부 (coalition government)",
+        "example": "Several parties agreed to form a coalition government.",
+        "exampleKo": "여러 정당이 연립 정부를 구성하기로 합의했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bureaucracy": {
+    "meaning": "관료제, 규칙과 위계에 따라 운영되는 행정 조직 체계; 관료적 절차 (부정적 뉘앙스 가능)",
+    "example": "Too much bureaucracy can delay a simple permit application.",
+    "exampleKo": "지나치게 복잡한 관료적 절차는 간단한 허가 신청도 지연시킬 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관료적 절차를 줄이다",
+        "example": "The new system aims to reduce unnecessary bureaucracy.",
+        "exampleKo": "새 시스템은 불필요한 관료적 절차를 줄이는 것을 목표로 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "administration": {
+    "meaning": "행정, 관리·운영 (불가산); 행정부·경영진; 약물의 투여",
+    "example": "The new administration introduced a plan to improve public housing.",
+    "exampleKo": "새 행정부는 공공주택 개선 계획을 도입했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "약물 투여 (administration of medication)",
+        "example": "The nurse documented the time of medication administration.",
+        "exampleKo": "간호사는 약물 투여 시간을 기록했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "diplomacy": {
+    "meaning": "외교, 국가 간 관계를 협의·관리하는 활동; 민감한 상황을 재치 있게 다루는 능력",
+    "example": "The dispute was resolved through diplomacy rather than military force.",
+    "exampleKo": "그 분쟁은 군사력이 아닌 외교로 해결됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "외교적 수완 (diplomacy in dealing with people)",
+        "example": "Resolving disagreements at work often requires diplomacy.",
+        "exampleKo": "직장에서 의견 충돌을 해결하려면 종종 외교적 수완이 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "negotiation": {
+    "meaning": "협상, 서로 다른 이해관계를 조율하여 합의를 모색하는 과정 (가산·불가산)",
+    "example": "After weeks of negotiation, the two sides reached an agreement.",
+    "exampleKo": "몇 주간의 협상 끝에 양측은 합의에 도달했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "협상 중인 (under negotiation)",
+        "example": "The terms of the contract are still under negotiation.",
+        "exampleKo": "계약 조건은 아직 협상 중이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "mediation": {
+    "meaning": "조정, 중립적인 제삼자가 당사자의 자발적 합의를 돕는 절차 (arbitration은 제삼자가 분쟁에 대해 판단을 내리는 중재)",
+    "example": "Both neighbors agreed to mediation over the noise dispute.",
+    "exampleKo": "두 이웃은 소음 분쟁에 대해 조정을 받기로 합의했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "조정을 통해 (through mediation)",
+        "example": "The parties reached a mutually acceptable agreement through mediation.",
+        "exampleKo": "당사자들은 조정을 통해 서로 받아들일 수 있는 합의에 도달했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "조정과 중재 구분",
+        "example": "Mediation helps parties reach their own agreement, while arbitration involves a decision by an arbitrator.",
+        "exampleKo": "조정은 당사자들이 스스로 합의하도록 돕고 중재는 중재인의 판단을 수반해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sanction": {
+    "meaning": "제재, 처벌; 공식 승인·인가 (명사); 제재를 가하다 또는 공식 승인하다 (동사; 문맥에 따라 상반된 뜻)",
+    "example": "The organization imposed a sanction for repeated violations of its rules.",
+    "exampleKo": "그 단체는 규칙을 반복해서 위반한 데 대해 제재를 부과했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공식 승인하다 (동사)",
+        "example": "The board sanctioned the proposed changes to the rules.",
+        "exampleKo": "이사회는 제안된 규정 변경안을 공식 승인했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "경제 제재 (economic sanctions)",
+        "example": "The governments discussed whether to lift the economic sanctions.",
+        "exampleKo": "각국 정부는 경제 제재를 해제할지 논의했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "treaty": {
+    "meaning": "조약, 국제법에 따라 국가 등 국제법 주체가 맺는 공식적인 합의 (가산)",
+    "example": "The countries signed a treaty to protect the shared river.",
+    "exampleKo": "그 나라들은 공동으로 이용하는 강을 보호하기 위한 조약에 서명했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "조약을 비준하다 (ratify a treaty)",
+        "example": "The countries completed the domestic procedures needed to ratify the treaty.",
+        "exampleKo": "그 나라들은 조약 비준에 필요한 국내 절차를 완료했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "alliance": {
+    "meaning": "동맹, 공동 목적을 위한 협력 관계나 연합체",
+    "example": "The two companies formed an alliance to develop safer batteries.",
+    "exampleKo": "두 회사는 더 안전한 배터리를 개발하기 위해 제휴를 맺었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전략적 제휴 (strategic alliance)",
+        "example": "The firms formed a strategic alliance to share research resources.",
+        "exampleKo": "기업들은 연구 자원을 공유하기 위해 전략적 제휴를 맺었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "federation": {
+    "meaning": "연방, 중앙과 구성 지역 정부 사이에 헌법적으로 권한을 나누는 정치체; 단체들의 연맹",
+    "example": "In a federation, power is divided between central and regional governments.",
+    "exampleKo": "연방에서는 중앙정부와 지역정부가 권한을 나누어 가져요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "스포츠 연맹 (sports federation)",
+        "example": "The international federation sets the rules for the sport.",
+        "exampleKo": "국제 연맹은 해당 스포츠의 규칙을 정해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "municipality": {
+    "meaning": "지방자치단체, 시·읍 등 지방 행정 조직이나 관할 지역 (국가별 제도 차이 있음)",
+    "example": "Our municipality collects food waste separately from other garbage.",
+    "exampleKo": "우리 지방자치단체는 음식물 쓰레기를 다른 쓰레기와 분리 수거해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지방자치단체의 서비스",
+        "example": "The municipality is responsible for maintaining local parks.",
+        "exampleKo": "지방자치단체는 지역 공원을 관리할 책임이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "suffrage": {
+    "meaning": "참정권 중 선거권, 공적 선거에서 투표할 권리 (불가산; 더 넓은 정치 참여권 전체와 구별)",
+    "example": "The exhibition traces the history of women's suffrage in the country.",
+    "exampleKo": "그 전시는 그 나라 여성 선거권의 역사를 살펴봐요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "보통선거권 (universal suffrage)",
+        "example": "Universal suffrage means that voting rights are generally extended to adult citizens without discrimination based on sex, race, or wealth.",
+        "exampleKo": "보통선거권은 일반적으로 성별·인종·재산에 따른 차별 없이 성인 시민에게 투표권을 부여하는 것을 뜻해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "economics": {
+    "meaning": "경제학, 희소한 자원의 배분과 생산·분배·소비 등을 연구하는 학문 (단수 취급; economy는 경제 자체)",
+    "example": "She chose to study economics to understand how markets work.",
+    "exampleKo": "그녀는 시장의 작동 원리를 이해하려고 경제학을 공부하기로 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "경제학의 세부 분야",
+        "example": "Behavioral economics studies how psychological factors influence economic decisions.",
+        "exampleKo": "행동경제학은 심리적 요인이 경제적 결정에 어떤 영향을 미치는지 연구해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "inflation": {
+    "meaning": "인플레이션, 경제 전반의 일반적인 물가 수준이 지속적으로 상승하는 현상; 팽창 (불가산)",
+    "example": "High inflation has made groceries more expensive this year.",
+    "exampleKo": "높은 물가 상승률 때문에 올해 식료품 가격이 더 비싸졌어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인플레이션과 구매력",
+        "example": "If income stays the same, inflation reduces purchasing power.",
+        "exampleKo": "소득이 그대로라면 인플레이션은 구매력을 떨어뜨려요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "물가 상승률이 낮아지는 것과 물가 하락 구분",
+        "example": "A decline in inflation does not necessarily mean that prices are falling.",
+        "exampleKo": "인플레이션율이 낮아진다고 반드시 물가가 하락하는 것은 아니에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "recession": {
+    "meaning": "경기 침체, 경제 활동이 상당 기간 전반적으로 위축되는 현상 (정확한 판정 기준은 기관·국가마다 다름)",
+    "example": "During a recession, businesses may cut spending and hiring.",
+    "exampleKo": "경기 침체기에는 기업들이 지출과 채용을 줄일 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "경기 침체에 들어가다 (enter a recession)",
+        "example": "An economy may enter a recession when production, employment, and spending decline broadly.",
+        "exampleKo": "생산·고용·지출이 전반적으로 감소하면 경제가 경기 침체에 들어갈 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "경기 침체의 단순 판단 기준과 한계",
+        "example": "Two consecutive quarters of falling real GDP are a common rule of thumb for a recession, not a universal definition.",
+        "exampleKo": "실질 GDP가 두 분기 연속 감소하는 것은 흔히 쓰이는 경기 침체의 간이 판단 기준이지 보편적인 정의는 아니에요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit55High, item.word)) return;
+    const p = audit55High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
