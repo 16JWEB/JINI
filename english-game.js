@@ -43,12 +43,30 @@ function esc(x){return String(x==null?"":x).replace(/[&<>"']/g,c=>({"&":"&amp;",
 function btn(label,action,cls,attrs){return '<button type="button" class="eg-btn '+(cls||"")+'" data-eg="'+action+'" '+(attrs||"")+'>'+label+'</button>';}
 function random(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function clean(t){return String(t||"").toLowerCase().trim().replace(/[\s.,!?'"’]/g,"");}
-function meaning(w){return String(w.meaning).split(/[,;]/)[0].trim();}
+function meaning(w){
+ // Keep grammar notes out of the concise answer choices.
+ const plain=String(w.meaning||"").replace(/\([^()]*\)|（[^（）]*）/g," ").replace(/\s+/g," ").trim();
+ return plain.split(/[,;]/)[0].trim()||String(w.meaning||"").trim();
+}
+function currentVocabularyQuestion(id,group){
+ const parts=/^(word|listen|spelling|sentence):([^:]+):([^:]+)$/.exec(id||"");
+ if(!parts)return undefined;
+ const w=group.find(item=>item.level===parts[2]&&item.word===parts[3]);
+ if(!w)return null;
+ return parts[1]==="spelling"?spelling(w):parts[1]==="sentence"?sentence(w,group):wordQuestion(w,parts[1],group);
+}
+function takeQuestions(items,make,limit){
+ const questions=[];
+ for(const item of items){const q=make(item);if(q)questions.push(q);if(questions.length>=limit)break;}
+ return questions;
+}
 function pool(){return words.filter(w=>w.level===level);}
 function options(right,arr){const found=new Set([right]);const other=random(arr).filter(t=>{if(!t||found.has(t))return false;found.add(t);return true;}).slice(0,3);return other.length===3?random([right].concat(other)):null;}
 function wordQuestion(w,mode,group){
  const answer=mode==="word"?meaning(w):w.word;
- const choices=options(answer,group.map(x=>mode==="word"?meaning(x):x.word));
+ const candidates=group.filter(x=>x.partOfSpeech===w.partOfSpeech);
+ const choices=options(answer,(candidates.length>=4?candidates:group).map(x=>mode==="word"?meaning(x):x.word))
+   ||options(answer,group.map(x=>mode==="word"?meaning(x):x.word));
  if(!choices)return null;
  return {id:mode+":"+w.level+":"+w.word,mode,kind:"choice",title:mode==="word"?w.word:"🎧 영어 소리를 들어 보세요",prompt:mode==="word"?"영어 단어의 뜻은?":"소리를 듣고 올바른 영어 단어를 고르세요.",answer,options:choices,voice:w.word,explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:"",ipa:w.ipa||""};
 }
@@ -63,11 +81,16 @@ function expressionQuestion(item){
 }
 function spelling(w){return {id:"spelling:"+w.level+":"+w.word,mode:"spelling",kind:"input",title:meaning(w),prompt:"한국어 뜻에 맞는 영어 단어를 입력하세요.",answer:w.word,voice:w.word,hint:random(w.word.split("")).join(" · "),explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:""};}
 function sentence(w, group){
- const text=String(w.example||"").trim();
- if(!w.exampleReviewed||!w.exampleKo||text.length>150)return null;
+ // Headwords have already passed the letters/apostrophe/space/hyphen filter.
  const re=new RegExp("\\b"+w.word+"\\b","gi");
- const matches=text.match(re);
- if(!matches||matches.length!==1)return null;
+ // Prefer the primary example, then reviewed additional senses with the exact headword.
+ const sample=[w,...(w.otherSenses||[])].find(entry=>{
+   const text=String(entry.example||"").trim();
+   return entry.exampleReviewed===true&&String(entry.exampleKo||"").trim()&&text.length<=150&&
+     (text.match(re)||[]).length===1;
+ });
+ if(!sample)return null;
+ const text=String(sample.example).trim();
  const blank=text.replace(re,"______");
  if(blank===text)return null;
  // Prefer same-part-of-speech distractors to avoid mixing nouns and verbs.
@@ -76,7 +99,7 @@ function sentence(w, group){
  if(!opts)return null;
  return {id:"sentence:"+w.level+":"+w.word,mode:"sentence",kind:"input",title:blank,
   prompt:"보기에서 단어를 골라 빈칸에 넣고 정답을 확인하세요. 직접 입력도 가능해요.",
-  answer:w.word,options:opts,voice:text,hint:w.exampleKo,explanation:w.word+" — "+w.meaning,example:text,exampleKo:w.exampleKo};
+  answer:w.word,options:opts,voice:text,hint:sample.exampleKo,explanation:w.word+" — "+w.meaning,example:text,exampleKo:sample.exampleKo};
 }
 function dialogue(row){
  const opt=random([row[3],row[5],row[6],row[7]]);
@@ -92,13 +115,11 @@ function wrongItems(){return Object.keys(memory.items).filter(id=>{const p=memor
 function reminderItems(){return Object.keys(memory.items).filter(id=>{const p=memory.items[id];return p&&p.snapshot&&inCurrentReviewScope(p)&&hasEarnedXP(id);});}
 function build(mode){
  const eligible=random(pool());
- if(mode==="word")return eligible.filter(w=>!hasEarnedXP("word:"+w.level+":"+w.word))
-    .map(w=>wordQuestion(w,mode,eligible)).filter(Boolean).slice(0,count);
- if(mode==="expression")return random(essentialExpressions).filter(item=>!hasEarnedXP("expression:"+item.id))
-    .map(expressionQuestion).filter(Boolean).slice(0,count);
- if(mode==="listen")return eligible.map(w=>wordQuestion(w,mode,eligible)).filter(Boolean).slice(0,count);
+ if(mode==="word")return takeQuestions(eligible.filter(w=>!hasEarnedXP("word:"+w.level+":"+w.word)),w=>wordQuestion(w,mode,eligible),count);
+ if(mode==="expression")return takeQuestions(random(essentialExpressions).filter(item=>!hasEarnedXP("expression:"+item.id)),expressionQuestion,count);
+ if(mode==="listen")return takeQuestions(eligible,w=>wordQuestion(w,mode,eligible),count);
  if(mode==="spelling")return eligible.filter(w=>w.word.length<=18).slice(0,count).map(spelling);
- if(mode==="sentence")return eligible.map(w=>sentence(w,eligible)).filter(Boolean).slice(0,count);
+ if(mode==="sentence")return takeQuestions(eligible,w=>sentence(w,eligible),count);
  if(mode==="speaking"){
   const d=random(dialogues.filter(r=>r[0]===level)).map(dialogue);
   const s=random(phrases.filter(r=>r[0]===level)).map(speaking);
@@ -107,11 +128,14 @@ function build(mode){
   while(list.length<count&&(a.length||b.length)){if(a.length)list.push(a.shift());if(list.length<count&&b.length)list.push(b.shift());}
   return list;
  }
- if(mode==="review"||mode==="remind")return random(mode==="review"?wrongItems():reminderItems()).slice(0,count).map(id=>{
+ if(mode==="review"||mode==="remind")return takeQuestions(random(mode==="review"?wrongItems():reminderItems()),id=>{
+   // Keep the saved ID, XP, streak and wrong count; refresh content only.
+   const current=currentVocabularyQuestion(id,eligible);
+   if(current!==undefined)return current;
    const q=Object.assign({},memory.items[id].snapshot);
-   if(q.kind==="choice")q.options=random(q.options);
+   if(q.kind==="choice"&&Array.isArray(q.options))q.options=random(q.options);
    return q;
- });
+ },count);
  return [];
 }
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(memory));if(window.JINI_CHARACTER)window.JINI_CHARACTER.refresh();window.dispatchEvent(new Event("jini-learning-progress-changed"));}catch(e){status="학습 기록을 저장할 수 없어요.";}}
@@ -335,7 +359,7 @@ function answerText(){
  const value=inp.value.trim();
  if(!value){status="단어를 선택하거나 입력해 주세요.";render();return;}
  q.draft=value;
- const right=clean(value)===clean(q.answer);
+ const right=spellingEqual(value,q.answer);
  grade(q,right,value);
  render();
  if(right){
