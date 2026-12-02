@@ -349,6 +349,7 @@ analogy|The teacher used an analogy to explain how the brain works.|선생님은
   const additions = {};
   groups.forEach(function (group) {
     const [rows, items, label] = group;
+    if (!items.length) { additions[label] = 0; return; }
     const map = new Map(items.map(function (item) { return [item.word, item]; }));
     let n = 0;
     rows.trim().split('\n').forEach(function (line) {
@@ -371,7 +372,7 @@ analogy|The teacher used an analogy to explain how the brain works.|선생님은
   if (old) {
     old.secondBatch = additions;
     [['english', window.WORDS], ['koreanWords', window.KOREAN_WORDS], ['koreanExpressions', window.KOREAN_EXPRESSIONS]].forEach(function ([key, arr]) {
-      old.summary[key].individual = arr.filter(function (entry) { return entry.exampleReviewed !== false; }).length;
+      old.summary[key].individual = (arr || []).filter(function (entry) { return entry.exampleReviewed !== false; }).length;
     });
   }
 }());
