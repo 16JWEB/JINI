@@ -137,8 +137,80 @@ const synonymGroups=[
  "money cash funds",
  "cost expense expenditure",
  "refund reimbursement repayment",
- "traffic congestion traffic jam",
- "prioritize prioritize",
+ "earn gain make",
+ "allow enable let",
+ "return refund repay",
+ "answer solution response",
+ "consider regard deem",
+ "determine decide resolve",
+ "obtain procure secure",
+ "doubt question suspect",
+ "think believe suppose assume",
+ "wish hope desire want",
+ "tell inform notify",
+ "use utilize employ apply",
+ "save conserve preserve",
+ "protect defend guard",
+ "beautiful pretty lovely attractive",
+ "angry mad furious",
+ "scared afraid frightened fearful",
+ "tired exhausted weary",
+ "rich wealthy affluent",
+ "cheap inexpensive affordable",
+ "expensive costly",
+ "empty vacant",
+ "full complete",
+ "close shut",
+ "open unlock",
+ "carry bring transport",
+ "send deliver transmit",
+ "travel journey trip",
+ "talk conversation discussion",
+ "noise sound",
+ "mistake error fault",
+ "danger risk hazard",
+ "plan scheme strategy",
+ "rule regulation policy",
+ "choice option alternative",
+ "advantage benefit merit",
+ "drawback disadvantage limitation",
+ "difference distinction contrast",
+ "part portion section segment",
+ "whole entire total",
+ "often frequently",
+ "rarely seldom",
+ "nearly almost",
+ "especially particularly",
+ "just only merely",
+ "perhaps maybe possibly",
+ "fortunately luckily",
+ "actually really indeed",
+ "essential fundamental basic",
+ "specific particular",
+ "sufficient enough adequate",
+ "various diverse different",
+ "genuine authentic real",
+ "adapt adjust accommodate",
+ "predict forecast anticipate",
+ "confirm verify validate",
+ "deny reject refute",
+ "exacerbate aggravate worsen",
+ "proliferate multiply spread",
+ "persuade convince",
+ "invoke cite quote",
+ "evoke elicit arouse",
+ "evaluate assess appraise",
+ "observe monitor watch",
+ "replace supersede substitute",
+ "represent symbolize stand",
+ "perceive sense notice",
+ "coherent logical consistent",
+ "comprehensive extensive broad",
+ "conclusive definitive decisive",
+ "recurrent recurring repeated",
+ "inherent intrinsic innate",
+ "substantial considerable significant",
+ "plausible credible believable",
  "overwhelmed overloaded",
  "suspect doubt",
  "evidence proof",
@@ -158,8 +230,9 @@ const synonymGroups=[
  "systematic methodical organized",
  "theoretical hypothetical conceptual"
 ];
+synonymGroups.push("traffic congestion|traffic jam".split("|"));
 const synonymIndex=new Map();
-synonymGroups.forEach((group,i)=>group.split(" ").forEach(word=>{
+synonymGroups.forEach((group,i)=>(Array.isArray(group)?group:group.split(" ")).forEach(word=>{
  if(!synonymIndex.has(word))synonymIndex.set(word,new Set());
  synonymIndex.get(word).add(i);
 }));
@@ -187,24 +260,36 @@ function audioCollision(a,b){
 }
 function distinctText(a,b){return compactGloss(a)!==compactGloss(b);}
 function wordCount(s){return String(s||"").trim().split(/\s+/).length;}
-function rankDistractors(w,group,mode){
+function articleSound(w){
+ const sound=normalizedIpa(w);
+ if(sound)return /^[æɑɒɔɛɜəɪʊʌaeiouɚɝ]/.test(sound)?"an":"a";
+ return null;
+}
+function phoneticSimilarity(a,b){
+ const p=normalizedIpa(a),q=normalizedIpa(b);
+ if(!p||!q)return 0;
+ const pairs=new Set(Array.from({length:Math.max(0,p.length-1)},(_,i)=>p.slice(i,i+2)));
+ let shared=0;for(let i=0;i<q.length-1;i++)if(pairs.has(q.slice(i,i+2)))shared++;
+ return (p[0]===q[0]?2:0)+Math.min(3,shared);
+}
+function rankDistractors(w,group,mode,article){
  const answer=mode==="word"?meaning(w):w.word;
  const viable=group.filter(other=>other.word!==w.word&&distinctText(answer,mode==="word"?meaning(other):other.word)&&
    (mode==="listen"?!audioCollision(w,other):!semanticCollision(w,other))&&
-   (mode!=="sentence"||other.partOfSpeech===w.partOfSpeech));
+   (mode!=="sentence"||(other.partOfSpeech===w.partOfSpeech&&(!article||!articleSound(other)||articleSound(other)===article))));
  // Shuffle before stable sorting: same-quality candidates remain randomized.
  return random(viable).map(other=>{
   const candidate=mode==="word"?meaning(other):other.word;
   const samePos=w.partOfSpeech===other.partOfSpeech;
   const distance=Math.abs(wordCount(w.word)-wordCount(other.word));
   const length=Math.abs(answer.length-candidate.length);
-  return {other,score:(samePos?8:0)+(distance===0?4:0)+Math.max(0,4-length/2)};
+  return {other,score:(samePos?8:0)+(distance===0?4:0)+Math.max(0,4-length/2)+(mode==="listen"?phoneticSimilarity(w,other):0)};
  }).sort((a,b)=>b.score-a.score).map(x=>x.other);
 }
-function vocabularyOptions(w,group,mode){
+function vocabularyOptions(w,group,mode,article){
  const answer=mode==="word"?meaning(w):w.word;
  const chosen=[];
- for(const other of rankDistractors(w,group,mode)){
+ for(const other of rankDistractors(w,group,mode,article)){
   const value=mode==="word"?meaning(other):other.word;
   if(!value||chosen.some(x=>!distinctText(value,mode==="word"?meaning(x):x.word)))continue;
   // For meaning quizzes, don't include two equivalent distractor labels either.
@@ -255,7 +340,7 @@ function expressionQuestion(item){
 }
 function spelling(w){return {id:"spelling:"+w.level+":"+w.word,mode:"spelling",kind:"input",title:meaning(w),prompt:"한국어 뜻에 맞는 영어 단어를 입력하세요.",answer:w.word,voice:w.word,hint:w.word.split(/\s+/).map(part=>random(part.split("")).join(" · ")).join("  /  "),explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:""};}
 // Reviewed contrast items; exact surface form is graded but the ID stays the headword.
-const contrastCloze=new Map([["go","Yesterday, we ______ to the library by bus and then walked home.","went",["came","drove","walked"],"어제 우리는 버스를 타고 도서관에 갔고 그 뒤 걸어서 집에 돌아왔다.","go의 과거형은 went이다. by bus는 이동 수단을 나타낸다."],["buy","At the market, I ______ three apples and paid two dollars.","bought",["sold","found","picked"],"시장에서 사과 세 개를 샀고 2달러를 지불했다.","buy의 과거형은 bought이다. paid가 구매 상황을 뒷받침한다."],["write","She ______ her name at the top of the page yesterday.","wrote",["read","said","heard"],"그녀는 어제 페이지 맨 위에 자신의 이름을 썼다.","write의 과거형은 wrote이다."],["see","From the hill, we ______ a rainbow in the distance.","saw",["heard","tasted","touched"],"언덕에서 우리는 멀리 무지개를 보았다.","see의 과거형은 saw이다. 여기서는 시각적 지각을 뜻한다."],["give","He ______ me his old bicycle as a gift last week.","gave",["lent","sold","showed"],"그는 지난주 낡은 자전거를 나에게 선물로 주었다.","give의 과거형은 gave이다. as a gift는 대가 없이 주었다는 단서이다."],["take","She ______ the medicine after breakfast yesterday.","took",["made","sold","found"],"그녀는 어제 아침 식사 후 약을 복용했다.","take의 과거형은 took이다. take medicine은 약을 복용하다라는 연어이다."],["run","He ______ five kilometers in the park yesterday morning.","ran",["drove","swam","flew"],"그는 어제 아침 공원에서 5킬로미터를 달렸다.","run의 과거형은 ran이다."],["study","Nora ______ for her final exam last night.","studied",["worked","slept","cooked"],"노라는 어젯밤 기말고사를 공부했다.","study는 자음+y로 끝나므로 과거형은 studied이다."],["receive","We ______ the confirmation email this morning, but have not replied yet.","received",["sent","deleted","forwarded"],"우리는 오늘 아침 확인 이메일을 받았지만 아직 답장하지 않았다.","receive는 받는 행위이다. 과거형은 received이다."],["permit","The museum does not ______ flash photography inside the gallery.","permit",["require","recommend","encourage"],"박물관은 전시실 안에서 플래시 촬영을 허용하지 않는다.","permit은 목적어로 명사나 동명사를 취할 수 있다."],["accept","She decided to ______ the job offer after reviewing the contract.","accept",["reject","withdraw","ignore"],"그녀는 계약서를 검토한 후 일자리 제안을 수락하기로 했다.","accept an offer는 제안을 수락하다이다."],["allow","The pass will ______ visitors to enter the garden twice.","allow",["force","require","remind"],"그 입장권은 방문객이 정원에 두 번 들어갈 수 있도록 허용한다.","allow + 목적어 + to부정사 문형이다."],["affect","Lack of sleep can ______ concentration during an exam.","affect",["measure","describe","predict"],"수면 부족은 시험 중 집중력에 영향을 미칠 수 있다.","affect는 영향을 미치다라는 타동사이다. effect는 보통 명사로 쓰인다."],["effect","The new policy had a positive ______ on attendance.","effect",["restriction","decision","report"],"새 정책은 출석률에 긍정적인 영향을 미쳤다.","have an effect on은 ~에 영향을 미치다이다."],["efficient","The new machine is more ______ because it produces the same output using less energy.","efficient",["expensive","fragile","complex"],"새 기계는 같은 생산량을 더 적은 에너지로 만들어 내므로 더 효율적이다.","efficient는 시간·자원 절약을 강조한다. effective는 목표 달성에 초점이 있다."],["effective","The treatment was ______: it achieved the intended result, although it was costly.","effective",["temporary","controversial","preliminary"],"그 치료는 비용이 많이 들었지만 의도한 결과를 달성했으므로 효과적이었다.","effective는 목표 달성에 초점이 있으며 비용 효율성을 보장하지 않는다."],["accurate","The reading was ______ because it closely matched the known reference value.","accurate",["arbitrary","ambiguous","hypothetical"],"측정값은 알려진 기준값과 매우 가까워 정확했다.","accuracy는 실제값 또는 기준값과의 근접성이다."],["precise","The repeated readings were ______, clustering tightly together despite being far from the reference value.","precise",["accurate","random","inconsistent"],"반복 측정값은 기준값과는 멀었지만 서로 매우 가까워 정밀했다.","precision은 반복 측정값 사이의 일치 정도이다. 이 문맥에서 accurate는 맞지 않는다."],["reliable","The instrument gave nearly identical readings each time, making the measurements ______ but not necessarily valid.","reliable",["arbitrary","anomalous","subjective"],"그 기기는 매번 거의 동일한 값을 보여 측정의 신뢰도가 높았지만 반드시 타당한 것은 아니었다.","reliable은 측정의 일관성을, valid는 사용 목적에 대한 타당성을 뜻한다."],["valid","A deductive argument is ______ if its premises cannot all be true while its conclusion is false.","valid",["invalid","irrelevant","subjective"],"연역 논증은 전제가 모두 참인데 결론이 거짓일 수 없다면 타당하다.","논리적 타당성은 전제 자체가 실제로 참인지와 구별된다."],["discrete","The number of students is a ______ variable because it takes separate integer values.","discrete",["continuous","subjective","hypothetical"],"학생 수는 서로 구분되는 정수 값을 취하므로 이산 변수이다.","discrete는 이산적인, continuous는 연속적인이라는 뜻이다."],["prioritize","The team must ______ safety over speed when selecting the equipment.","prioritize",["measure","ignore","question"],"팀은 장비를 선정할 때 속도보다 안전을 우선시해야 한다.","prioritize A over B는 B보다 A를 우선시하다이다."],["suspect","Investigators ______ that the figures were altered, but they have no proof yet.","suspect",["prove","confirm","deny"],"조사관들은 수치가 조작되었다고 의심하지만 아직 증거는 없다.","suspect that은 사실이라고 추정하거나 의심한다는 뜻이며 입증을 의미하지 않는다."],["reimbursement","Employees can claim ______ for approved travel expenses they have already paid.","reimbursement",["permission","insurance","employment"],"직원은 이미 지불한 승인된 출장 경비의 상환을 청구할 수 있다.","reimbursement는 지출한 비용의 상환이다. claim reimbursement for가 자연스러운 결합이다."],["traffic congestion","Expanding public transport may help reduce ______ in busy urban areas.","traffic congestion",["water pollution","housing costs","noise levels"],"대중교통을 확충하면 혼잡한 도시 지역의 교통 정체를 줄이는 데 도움이 될 수 있다.","traffic congestion은 불가산 명사구로 교통 혼잡을 뜻한다."],["overwhelmed","She felt ______ by the amount of work she had to finish in one day.","overwhelmed",["relieved","satisfied","amused"],"그녀는 하루 만에 끝내야 할 업무량에 압도감을 느꼈다.","feel overwhelmed by는 ~에 압도감을 느끼다이다. overwhelming은 압도하는 성질을 나타낸다."],["deductive","A ______ argument is valid when true premises guarantee a true conclusion.","deductive",["inductive","descriptive","empirical"],"연역 논증은 참인 전제가 참인 결론을 보장할 때 타당하다.","deductive reasoning은 전제에서 필연적인 결론을 도출하는 추론이다."],["inductive","An ______ argument may support a conclusion without guaranteeing that it is true.","inductive",["deductive","definitive","conditional"],"귀납 논증은 결론이 참임을 보장하지 않으면서 그 결론을 뒷받침할 수 있다.","inductive reasoning은 관찰 등을 통해 결론을 뒷받침하지만 필연적으로 보장하지는 않는다."]].map(row=>[row[0],row]));
+const contrastCloze=new Map([["go","Yesterday, we ______ to the library by bus and then walked home.","went",["came","drove","walked"],"어제 우리는 버스를 타고 도서관에 갔고 그 뒤 걸어서 집에 돌아왔다.","go의 과거형은 went이다. by bus는 이동 수단을 나타낸다."],["buy","At the market, I ______ three apples and paid two dollars.","bought",["sold","found","picked"],"시장에서 사과 세 개를 샀고 2달러를 지불했다.","buy의 과거형은 bought이다. paid가 구매 상황을 뒷받침한다."],["write","She ______ her name at the top of the page yesterday.","wrote",["read","said","heard"],"그녀는 어제 페이지 맨 위에 자신의 이름을 썼다.","write의 과거형은 wrote이다."],["see","From the hill, we ______ a rainbow in the distance.","saw",["heard","tasted","touched"],"언덕에서 우리는 멀리 무지개를 보았다.","see의 과거형은 saw이다. 여기서는 시각적 지각을 뜻한다."],["give","He ______ me his old bicycle as a gift last week.","gave",["lent","sold","showed"],"그는 지난주 낡은 자전거를 나에게 선물로 주었다.","give의 과거형은 gave이다. as a gift는 대가 없이 주었다는 단서이다."],["take","She ______ the medicine after breakfast yesterday.","took",["made","sold","found"],"그녀는 어제 아침 식사 후 약을 복용했다.","take의 과거형은 took이다. take medicine은 약을 복용하다라는 연어이다."],["run","He ______ five kilometers in the park yesterday morning.","ran",["drove","swam","flew"],"그는 어제 아침 공원에서 5킬로미터를 달렸다.","run의 과거형은 ran이다."],["study","Nora ______ for her final exam last night.","studied",["worked","slept","cooked"],"노라는 어젯밤 기말고사 준비를 위해 공부했다.","study는 자음+y로 끝나므로 과거형은 studied이다."],["receive","We ______ the confirmation email this morning, but have not replied yet.","received",["sent","deleted","forwarded"],"우리는 오늘 아침 확인 이메일을 받았지만 아직 답장하지 않았다.","receive는 받는 행위이다. 과거형은 received이다."],["permit","The museum does not ______ flash photography inside the gallery.","permit",["require","recommend","encourage"],"박물관은 전시실 안에서 플래시 촬영을 허용하지 않는다.","permit은 목적어로 명사나 동명사를 취할 수 있다."],["accept","She decided to ______ the job offer after reviewing the contract.","accept",["reject","withdraw","ignore"],"그녀는 계약서를 검토한 후 일자리 제안을 수락하기로 했다.","accept an offer는 제안을 수락하다이다."],["allow","The pass will ______ visitors to enter the garden twice.","allow",["force","require","remind"],"그 입장권은 방문객이 정원에 두 번 들어갈 수 있도록 허용한다.","allow + 목적어 + to부정사 문형이다."],["affect","Lack of sleep can ______ concentration during an exam.","affect",["measure","describe","predict"],"수면 부족은 시험 중 집중력에 영향을 미칠 수 있다.","affect는 영향을 미치다라는 타동사이다. effect는 보통 명사로 쓰인다."],["effect","The new policy had a positive ______ on attendance.","effect",["restriction","decision","report"],"새 정책은 출석률에 긍정적인 영향을 미쳤다.","have an effect on은 ~에 영향을 미치다이다."],["efficient","The new machine is more ______ because it produces the same output using less energy.","efficient",["expensive","fragile","complex"],"새 기계는 같은 생산량을 더 적은 에너지로 만들어 내므로 더 효율적이다.","efficient는 시간·자원 절약을 강조한다. effective는 목표 달성에 초점이 있다."],["effective","The treatment was ______: it achieved the intended result, although it was costly.","effective",["temporary","controversial","preliminary"],"그 치료는 비용이 많이 들었지만 의도한 결과를 달성했으므로 효과적이었다.","effective는 목표 달성에 초점이 있으며 비용 효율성을 보장하지 않는다."],["accurate","The reading was ______ because it closely matched the known reference value.","accurate",["arbitrary","ambiguous","hypothetical"],"측정값은 알려진 기준값과 매우 가까워 정확했다.","accuracy는 실제값 또는 기준값과의 근접성이다."],["precise","The repeated readings were ______, clustering tightly together despite being far from the reference value.","precise",["accurate","random","inconsistent"],"반복 측정값은 기준값과는 멀었지만 서로 매우 가까워 정밀했다.","precision은 반복 측정값 사이의 일치 정도이다. 이 문맥에서 accurate는 맞지 않는다."],["reliable","The instrument gave nearly identical readings each time, making the measurements ______ but not necessarily valid.","reliable",["arbitrary","anomalous","subjective"],"그 기기는 매번 거의 동일한 값을 보여 측정의 신뢰도가 높았지만 반드시 타당한 것은 아니었다.","reliable은 측정의 일관성을, valid는 사용 목적에 대한 타당성을 뜻한다."],["valid","A deductive argument is ______ if its premises cannot all be true while its conclusion is false.","valid",["invalid","irrelevant","subjective"],"연역 논증은 전제가 모두 참인데 결론이 거짓일 수 없다면 타당하다.","논리적 타당성은 전제 자체가 실제로 참인지와 구별된다."],["discrete","The number of students is a ______ variable because it takes separate integer values.","discrete",["continuous","subjective","hypothetical"],"학생 수는 서로 구분되는 정수 값을 취하므로 이산 변수이다.","discrete는 이산적인, continuous는 연속적인이라는 뜻이다."],["prioritize","The team must ______ safety over speed when selecting the equipment.","prioritize",["measure","ignore","question"],"팀은 장비를 선정할 때 속도보다 안전을 우선시해야 한다.","prioritize A over B는 B보다 A를 우선시하다이다."],["suspect","Investigators ______ that the figures were altered, but they have no proof yet.","suspect",["prove","confirm","deny"],"조사관들은 수치가 조작되었다고 의심하지만 아직 증거는 없다.","suspect that은 사실이라고 추정하거나 의심한다는 뜻이며 입증을 의미하지 않는다."],["reimbursement","Employees can claim ______ for approved travel expenses they have already paid.","reimbursement",["permission","insurance","employment"],"직원은 이미 지불한 승인된 출장 경비의 상환을 청구할 수 있다.","reimbursement는 지출한 비용의 상환이다. claim reimbursement for가 자연스러운 결합이다."],["traffic congestion","Expanding public transport may help reduce ______ in busy urban areas.","traffic congestion",["water pollution","housing costs","noise levels"],"대중교통을 확충하면 혼잡한 도시 지역의 교통 정체를 줄이는 데 도움이 될 수 있다.","traffic congestion은 불가산 명사구로 교통 혼잡을 뜻한다."],["overwhelmed","She felt ______ by the amount of work she had to finish in one day.","overwhelmed",["relieved","satisfied","amused"],"그녀는 하루 만에 끝내야 할 업무량에 압도감을 느꼈다.","feel overwhelmed by는 ~에 압도감을 느끼다이다. overwhelming은 압도하는 성질을 나타낸다."],["deductive","In ______ reasoning, a valid argument guarantees a true conclusion if its premises are true.","deductive",["inductive","descriptive","empirical"],"연역적 추론에서 타당한 논증은 전제가 참일 때 결론의 참을 보장한다.","deductive reasoning은 전제에서 필연적인 결론을 도출하는 추론이다."],["inductive","In ______ reasoning, the premises may support a conclusion without guaranteeing that it is true.","inductive",["deductive","definitive","conditional"],"귀납적 추론에서 전제는 결론이 참임을 보장하지 않으면서 그 결론을 뒷받침할 수 있다.","inductive reasoning은 관찰 등을 통해 결론을 뒷받침하지만 필연적으로 보장하지는 않는다."]].map(row=>[row[0],row]));
 function sentenceSample(w){
  if(contrastCloze.has(w.word))return {curated:contrastCloze.get(w.word)};
  const re=new RegExp("(^|[^A-Za-z'-])("+w.word+")(?=$|[^A-Za-z'-])","gi");
@@ -282,7 +367,8 @@ function sentence(w,group){
   text=String(sample.example).trim();
   blank=text.replace(re,(_,prefix)=>prefix+"______");answer=w.word;
   if(blank===text)return null;
-  opts=vocabularyOptions(w,group,"sentence");hint=sample.exampleKo;
+  const article=(blank.match(/\b(an?)\s+______/i)||[])[1];
+  opts=vocabularyOptions(w,group,"sentence",article&&article.toLowerCase());hint=sample.exampleKo;
  }
  if(!opts)return null;
  return {id:"sentence:"+w.level+":"+w.word,mode:"sentence",kind:"input",title:blank,
