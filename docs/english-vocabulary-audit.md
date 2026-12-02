@@ -445,3 +445,10 @@
 - 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 5개 및 한국어 번역 7개 개선. 실용 다의어·문법·연어·과학 개념 예문 63개 추가.
 - bacterium/bacteria, diagnosis/diagnoses, 감염·증상, 백신·면역·항체, 유전체, 변수·모수·통계량, 반복 연구·DNA 복제, 강수·침전, 산림 파괴와 단순 벌목 구별, 지구조학·판구조론, 지진 규모·진도, 천문학·점성술 등의 개념과 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 과학 전문가 감수는 별도 확인 필요.
 - 다음: 54차 고등 251~300 (galaxy부터 scholarship까지), 전체 2606~2655.
+
+## 54/65 — 고등 251~300 (전체 2606~2655) — 2026-12-02
+
+- 검토: galaxy, exoplanet, orbit, gravity, velocity, acceleration, friction, momentum, electromagnetism, frequency, wavelength, resonance, optics, refraction, conductivity, semiconductor, alloy, polymer, crystal, equilibrium, solubility, acidity, alkalinity, isotope, radioactivity, fission, fusion, thermodynamics, calculus, geometry, theorem, equation, fraction, integer, numerator, denominator, polynomial, matrix, vector, dimension, coordinate, perimeter, circumference, diameter, radius, model, formula, proof, inquiry, scholarship.
+- 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 11개 및 한국어 번역 11개 개선. 실용 다의어·문법·연어·과학 및 수학 개념 예문 64개 추가.
+- 속도와 속력, 가속도 벡터, 운동량 보존, 파장과 주파수, 전도도, 역학·화학 평형, 알칼리도와 pH, 동위원소, 방사능과 방사선, 핵분열·핵융합, 분수의 분모 조건, 다항식, 행렬 복수형, 벡터, 좌표의 품사별 발음, 원주·지름·반지름, 정리·증명, inquiry·scholarship 다의어 등 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 과학·수학 전문가 감수는 별도 확인 필요.
+- 다음: 55차 고등 301~350 (discipline부터 recession까지), 전체 2656~2705.
