@@ -473,3 +473,10 @@
 - 기본 동사 10개 및 확장 동사 40개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 0개 및 한국어 번역 1개 개선. 실용 다의어·문법·연어·학술 용례 예문 64개 추가.
 - suggest/recommend doing 및 that절, suppose/be supposed to, attend/attend to, contribute to, consist of/in, convince A of B/that/to do, distinguish between/from, enable A to do, ensure/assure/insure, interpret A as B, prevent A from doing, reflect/reflect on, conduct 품사별 강세, claim·demonstrate·maintain·reject 등의 학술 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 58차 고등 451~500 (select부터 collaborate까지), 전체 2806~2855.
+
+## 58/65 — 고등 451~500 (전체 2806~2855) — 2026-12-02
+
+- 검토: select, separate, strengthen, struggle, target, transform, vary, advance, attract, combine, depend, estimate, generate, ignore, imply, occur, participate, pursue, recover, refer, relate, replace, request, retain, abrogate, abstract, accelerate, accommodate, accumulate, acknowledge, acquire, adapt, advocate, aggregate, alleviate, amplify, anticipate, articulate, ascertain, assign, assimilate, attain, authenticate, authorize, automate, categorize, characterize, classify, coincide, collaborate.
+- 고등 동사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 3개 및 한국어 번역 5개 개선. 실용 다의어·문법·연어·학술 용례 예문 64개 추가.
+- imply/infer, authenticate/authorize, occur to, refer to A as B, refer A to B, replace A with B, adapt to/from, anticipate doing, characterize as/by, coincide with, collaborate with/on, abstract·aggregate·advocate의 품사별 의미·발음, 자동사·타동사 구분 및 학술적 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
+- 다음: 59차 고등 501~550 (compile부터 omit까지), 전체 2856~2905.
