@@ -170,11 +170,10 @@
     const el = root.querySelector("#om-status");
     if (el) el.textContent = message;
   }
-  let mouthTimer=0, pauseTimer=0;
-  const mouthShapes=["M183 192 Q183 205 200 194 Q217 205 217 192","M183 192 Q200 201 217 192 Q200 220 183 192","M183 192 Q200 201 217 192 Q214 230 200 230 Q186 230 183 192","M183 192 Q200 201 217 192 Q200 212 183 192"];
-  function mouth(frame){const el=root.querySelector("#usagi-mouth");if(el){el.setAttribute("d",mouthShapes[frame]);el.setAttribute("fill",frame?"#b96b78":"none");}}
-  function quiet(){clearInterval(mouthTimer);clearTimeout(pauseTimer);mouth(0);}
-  function talk(){clearInterval(mouthTimer);let i=0;mouth(1);mouthTimer=setInterval(()=>mouth([1,2,1,3,2,1][i++%6]),80);}
+  let pauseTimer=0;
+  const avatar = window.JINI_USAGI_AVATAR;
+  function quiet(){clearTimeout(pauseTimer);avatar?.stop();}
+  function talk(){avatar?.play();}
   function stopSpeech() {
     quiet();
     speechToken += 1;
@@ -203,7 +202,7 @@
     const voice = voices.find(v => /^en-US$/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
     if (voice) utterance.voice = voice;
     utterance.onstart = () => { if (speechToken === token && limitQuestion) talk(); };
-    utterance.onboundary = e => { if (speechToken !== token || !limitQuestion) return; clearTimeout(pauseTimer); talk(); const word=text.slice(e.charIndex).match(/^\S+/)?.[0]||""; pauseTimer=setTimeout(()=>{clearInterval(mouthTimer);mouth(0);},Math.max(100,word.length*48)); };
+    utterance.onboundary = e => { if (speechToken !== token || !limitQuestion) return; clearTimeout(pauseTimer); talk(); const word=text.slice(e.charIndex).match(/^\S+/)?.[0]||""; pauseTimer=setTimeout(()=>{avatar?.stop();},Math.max(100,word.length*48)); };
     utterance.onend = () => { if (speechToken === token) quiet(); if (speechToken === token) setStatus("영어 음성 재생을 마쳤어요."); };
     utterance.onerror = event => { if (speechToken === token) quiet(); if (speechToken === token) setStatus("음성 재생에 실패했어요. 기기의 영어 음성 설정을 확인해 주세요."); };
     try { synth.speak(utterance); setStatus("영어 음성을 재생하고 있어요."); }
@@ -398,7 +397,7 @@
     const answered=state.answered[i], revealed=visible("revealed",i), meaning=visible("meanings",i), hint=visible("hints",i), hasHint=!!hintPanel(q);
     const canRepeat = canSpeak && state.listens[i] < 2;
     root.innerHTML = header() +
-      '<div class="usagi-stage"><svg viewBox="0 0 400 310" role="img" aria-label="우사기 면접관"><rect width="400" height="310" fill="#deddf4"/><g stroke="#39291e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="#fff0ce"><path d="M150 110 Q112 12 151 9 Q183 6 193 100 Q207 6 239 9 Q278 12 246 110"/><path d="M145 24 Q132 28 157 94 M240 24 Q253 28 229 94" stroke="#f6b6c4" stroke-width="17"/><ellipse cx="200" cy="179" rx="133" ry="100"/><path d="M129 260 Q111 293 145 294 Q171 294 166 271 M271 260 Q289 293 255 294 Q229 294 234 271"/><path d="M110 147 Q125 121 153 123 M247 123 Q275 121 290 147" fill="none" stroke-width="5"/></g><g fill="#39291e"><circle cx="151" cy="170" r="14"/><circle cx="249" cy="170" r="14"/></g><g fill="white"><circle cx="148" cy="165" r="5"/><circle cx="246" cy="165" r="5"/></g><g fill="#f5aebc"><ellipse cx="112" cy="199" rx="24" ry="17"/><ellipse cx="288" cy="199" rx="24" ry="17"/></g><g stroke="#39291e" stroke-width="5" stroke-linecap="round"><path d="M100 204l5 -10m7 10l5 -10m7 10l5 -10m146 10l5 -10m7 10l5 -10m7 10l5 -10"/><path id="usagi-mouth" d="M183 192 Q183 205 200 194 Q217 205 217 192" fill="none"/></g><path d="M0 298H400" stroke="#aa8064" stroke-width="5"/></svg></div><article class="om-panel"><div class="om-panel-top"><span class="om-pill">' + (i < 7 ? "SESSION 1" : "SESSION 2") + (assisted()?' · '+escape(q.topic):'') + '</span><span id="om-replays" class="om-note">질문 듣기 ' + state.listens[i] + ' / 2회</span></div><h3>Question ' + (i + 1) + '</h3><p class="om-prompt" lang="en">' + escape(promptFor(q)) + '</p><div class="om-controls"><button type="button" class="om-button om-primary" data-mock="listen"' + (!canRepeat ? " disabled" : "") + '>' + (state.listens[i] >= 2 ? "질문 듣기 완료" : "🔊 질문 듣기") + '</button>' + (assisted()?'<button type="button" class="om-button" data-mock="meaning" aria-expanded="'+meaning+'">'+(meaning?"한국어 질문 숨기기":"한국어 질문 보기")+'</button>':'') + '</div>'+(meaning?'<p class="om-meaning" id="om-meaning">'+escape(questionText(q,i)[1])+'</p>':'')+'</article>' +
+      '<div class="usagi-stage" data-usagi-stage><p class="usagi-placeholder">위에서 우사기 원본 GIF를 선택해 주세요.</p><canvas width="358" height="358" role="img" aria-label="우사기 면접관" hidden></canvas><img alt="우사기 면접관" width="358" height="358" hidden></div><article class="om-panel"><div class="om-panel-top"><span class="om-pill">' + (i < 7 ? "SESSION 1" : "SESSION 2") + (assisted()?' · '+escape(q.topic):'') + '</span><span id="om-replays" class="om-note">질문 듣기 ' + state.listens[i] + ' / 2회</span></div><h3>Question ' + (i + 1) + '</h3><p class="om-prompt" lang="en">' + escape(promptFor(q)) + '</p><div class="om-controls"><button type="button" class="om-button om-primary" data-mock="listen"' + (!canRepeat ? " disabled" : "") + '>' + (state.listens[i] >= 2 ? "질문 듣기 완료" : "🔊 질문 듣기") + '</button>' + (assisted()?'<button type="button" class="om-button" data-mock="meaning" aria-expanded="'+meaning+'">'+(meaning?"한국어 질문 숨기기":"한국어 질문 보기")+'</button>':'') + '</div>'+(meaning?'<p class="om-meaning" id="om-meaning">'+escape(questionText(q,i)[1])+'</p>':'')+'</article>' +
       (assisted()?'<div class="om-controls om-help-controls">'+(hasHint?'<button type="button" class="om-button" data-mock="hint" aria-expanded="'+hint+'">'+(hint?"표현 힌트 숨기기":"표현 힌트 보기")+'</button>':'')+'<button type="button" class="om-button" data-mock="example" aria-expanded="'+revealed+'">'+(revealed?"예시 답변 숨기기":"예시 답변 보기")+'</button></div>'+(hint?hintPanel(q):"")+'<div id="om-example-wrap"'+(!revealed?" hidden":"")+'>'+(revealed?example(q,displayLevel):"")+'</div>':"") +
       '<article class="om-panel"><h3>나의 답변</h3><p class="om-note">영어로 직접 말해 보세요. 글로 적는 답변은 선택 사항이며 실제 오픽에서는 말하기로 평가해요.</p><div class="om-controls"><button type="button" class="om-button' + (recorder && recorder.state === "recording" ? " is-recording" : "") + '" data-mock="record"' + (!canRecord || state.pausedAt ? " disabled" : "") + '>' + (recorder && recorder.state === "recording" ? "■ 녹음 종료" : "🎤 답변 녹음") + '</button><span class="om-note">' + (canRecord ? "녹음 파일은 현재 화면에만 임시 보관돼요." : "현재 브라우저는 녹음을 지원하지 않아요.") + '</span></div>' +
       (recordings.has(i) ? '<div class="om-audio"><strong>내 녹음 재생</strong><audio controls preload="none" src="' + recordings.get(i) + '"></audio></div>' : '') +
