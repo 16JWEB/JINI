@@ -528,3 +528,14 @@
 - parallel to/with, representative of, subsequent to, valid for/until, visible to/from, abstracted from, assertive about, controversial among, derivative of 및 명사·동사 용법, approximate 품사별 발음, plausible/probable, precise/accurate, rigorous/vigorous, systematic/systemic, substantial/substantive, ambiguous/vague, authoritative/authoritarian/autocratic, civic/civil 등 구분. 관찰 연구의 인과 추론 한계, 조작적 정의, 질적·정량적 연구, 유리수, 재현성과 독립 반복 연구의 구분, 통계적 유의성과 실질적 중요성, 논리적 타당성, 기업 지배 구조, 민주주의 제도, 도함수·금융 파생상품 개념 보완.
 - 전체 기본·확장 어휘 스크립트 4개를 격리 JavaScript 환경에서 실행하여 수정 전후 2,400개 비교: 대상 50개만 변경, 나머지 2,350개 유지, 기존 단어·IPA·레벨·품사·배열 순서 유지. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포·독립 원어민 및 분야별 전문가 감수는 별도 확인 필요.
 - 다음: 65차 고등 801~805 (일상 확장 어휘 reimbursement, traffic congestion, prioritize, overwhelmed, suspect; 파일 06, 11, 12), 전체 검수 순번 3156~3160. 최종 전체 범위 및 데이터 검증.
+
+## 65/65 — 고등 801~805 (전체 검수 순번 3156~3160) — 2026-12-02
+
+- 검토: reimbursement, traffic congestion, prioritize, overwhelmed, suspect.
+- 고등 일상 확장 어휘 5개 검수 (words-everyday-reviewed-06.js, -11.js, -12.js). 뜻풀이 5개 보완, 자연스러운 기본 예문·한국어 번역 5쌍 유지, 다의어·문법·실용 연어 예문 12쌍 추가.
+- reimbursement for/of 및 reimburse A for B, refund와 구분; traffic congestion 불가산 명사구 및 traffic jam 구분; prioritize A over B와 자동사 용법; overwhelmed by/with와 overwhelming 구분; suspect that / suspect A of doing, 명사·형용사 및 품사별 강세 보완.
+- 3개 수정 파일 개별 JavaScript 실행 전후 비교에서 대상 5개만 변경, 기존 단어·IPA·레벨·품사·예문·번역·순서 유지 확인. 학습 화면 3종의 해당 3개 파일 캐시 버전 갱신 및 재확인.
+- 최종 검수 기록과 실제 단어 순서 대조: 초등 1,236개, 중등 1,119개, 고등 805개, 총 3,160개 전부 일치 (대소문자 정규화). 1~64차 기록과 65차 대상 명단의 범위·개수 및 순서에 누락 없음.
+- 최종 데이터 검증: 기본·확장 4개 어휘 스크립트 및 3개 예문 보완 스크립트를 실제 한국어 데이터 의존성과 함께 격리 JavaScript 환경에서 실행하여 2,400개 기본 예문·번역 및 검수 표시 확인. 일상 확장 14개 파일 별도 실행하여 760개 및 추가 예문 검증. 기본과 일상 확장 간 교집합 검사 포함, 동일 표제어 중복 0개. 추가 용법 예문 2,671개 (기본군 2,112 + 일상군 559), 총 예문·번역 5,831쌍. 필수 필드·검수 표시 누락 0개. 알려진 공통 예문 패턴 점검에서 기본군 잔존 0개.
+- 기존 app.js의 예문 표시·읽기 공통 조건, 다의어 읽기, 북마크 저장 구조를 정적으로 확인. 65차 학습 UI/저장 로직 변경 없음. 실제 브라우저 통합 실행, 기기별 음성, 실제 사용자 저장기록 복원, 배포 및 독립 원어민·전문가 감수는 미검증.
+- 65차 어휘 검수 완료. 종합 보고서: [최종 검수 보고서](english-vocabulary-final-report.md).
