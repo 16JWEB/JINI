@@ -488,3 +488,11 @@
 - comprise/constitute, complement/compliment, imply/infer, confer A on B / confer with, conform to, conceive of, contemplate doing, correlate with 및 상관과 인과, derive A from B / derive from, differentiate between/from, discriminate against/between, elaborate on, facilitate + 명사/동명사, integrate into/with, justify doing, mediate between 및 매개 효과, negotiate with/over 등 용법 보완.
 - 전체 기본·확장 어휘 스크립트 4개를 격리된 JavaScript 환경에서 실행해 수정 전후 2,400개 레코드 비교: 대상 고등 50개만 변경, 기존 단어·IPA·품사·순서 및 나머지 2,350개 레코드 유지 확인. 전체 검수 순번은 기존 감사 기록 기준으로, words.js 런타임 배열 순번과 다름. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포 및 독립 원어민 감수는 별도 확인 필요.
 - 다음: 60차 고등 551~600 (perceive부터 embody까지), 전체 검수 순번 2906~2955.
+
+## 60/65 — 고등 551~600 (전체 검수 순번 2906~2955) — 2026-12-02
+
+- 검토: perceive, predict, presume, proceed, promote, propose, qualify, quantify, reconcile, refine, reinforce, render, resolve, revise, specify, stimulate, substantiate, substitute, summarize, synthesize, theorize, transmit, validate, verify, withstand, acclimate, admonish, amend, anecdote, appraise, arbitrate, assail, bolster, broach, circumvent, coalesce, corroborate, deem, denote, deplete, deprecate, deviate, diminish, disclose, dispel, disseminate, distort, divulge, elicit, embody.
+- 고등 확장 어휘 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 50개 및 한국어 번역 50개 개선. 실용 다의어·문법·연어·학술 용례 예문 61개 추가. 기존 기본 예문 50개 모두 개별 검수 표시가 없었음을 확인.
+- perceive A as B, proceed with/to, propose doing/that, qualify for/as, reconcile A with B, render/deem A + 형용사, substitute A for B, validate/verify, withstand–withstood, acclimate to, admonish A for doing/to do, appraise/apprise, arbitrate/mediate, coalesce into/around, denote/connote, deprecate/depreciate, deviate from, diminish 자동사·타동사, disclose/divulge, elicit/illicit 등 보완.
+- anecdote는 일반 영어에서 가산명사로 학습하는 것이 적절하여 런타임 품사를 verb에서 noun으로 수정하고 기존 배열 위치와 원본 파일은 유지. 전체 기본·확장 어휘 스크립트 4개를 격리된 JavaScript 환경에서 실행하여 2,400개 레코드 수정 전후 비교: 대상 50개만 변경, 나머지 2,350개 유지, 단어·IPA·레벨·순서 유지, 품사는 anecdote 1개만 수정 확인. 학습 화면 3종 캐시 갱신. 실제 브라우저 UI·음성·배포·품사 변경에 따른 기존 학습기록 연결·독립 원어민 감수는 별도 확인 필요.
+- 다음: 61차 고등 601~650 (entail부터 similar까지, 동사 24개 및 형용사 26개), 전체 검수 순번 2956~3005.
