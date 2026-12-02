@@ -487,6 +487,14 @@
     displayLevel = null;
     save();
     renderQuestion();
+    // The long survey must not carry its scroll offset into question 1.
+    const startedExam=state;
+    const scrollToExamTop=()=>{
+      if(!section.hidden&&state===startedExam&&state.phase==="active"&&state.index===0)
+        window.scrollTo({top:0,left:0,behavior:"instant"});
+    };
+    scrollToExamTop();
+    window.requestAnimationFrame(scrollToExamTop);
   }
   function restart() {
     stopSpeech();
