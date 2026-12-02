@@ -1693,6 +1693,12 @@
     });
     document.querySelector(".page-footer").hidden = showingHome || showingStudyMenu || showingStudyInfo || showingSync || showingSpeaking || showingOpicHome || showingOpic || showingToeic;
     document.querySelectorAll(".nav-item[data-page]").forEach(function (button) {
+      if (button.dataset.page === "english-game" && button.dataset.gameMode) {
+        // Reload restores the game dashboard, not a particular exercise.
+        button.classList.remove("active");
+        button.removeAttribute("aria-current");
+        return;
+      }
       if (button.dataset.page === "ko-game" && button.dataset.gameMode) {
         // Korean game children share one route; the game module owns mode selection.
         const active = showingKoreanGame && document.getElementById("korean-game-section").dataset.gameMode === button.dataset.gameMode;
