@@ -19744,5 +19744,798 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit58High = {
+  "select": {
+    "meaning": "선택하다, 여러 후보 중 기준에 따라 고르다 (타동사; select A from B / select A for B); 엄선된 (형용사)",
+    "example": "Please select a seat before completing your booking.",
+    "exampleKo": "예약을 완료하기 전에 좌석을 선택해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …에 선발하다 (select A for B)",
+        "example": "The committee selected three candidates for the final interview.",
+        "exampleKo": "위원회는 최종 면접에 참가할 후보자 세 명을 선발했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "separate": {
+    "meaning": "분리하다, 구분하다 (타동사; separate A from B); 갈라지다 (자동사); 별개의 (형용사 /ˈsepərət/)",
+    "example": "Separate the paper from the plastic before recycling.",
+    "exampleKo": "재활용하기 전에 종이와 플라스틱을 분리하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "별개의, 분리된 (형용사)",
+        "example": "Keep raw meat and cooked food in separate containers.",
+        "exampleKo": "날고기와 조리된 음식은 별도의 용기에 보관하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "strengthen": {
+    "meaning": "강화하다, 튼튼하게 하다 (타동사); 강해지다 (자동사)",
+    "example": "Regular exercise can strengthen the muscles around your knees.",
+    "exampleKo": "규칙적으로 운동하면 무릎 주변 근육을 강화할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "주장을 강화하다",
+        "example": "Additional evidence strengthened the argument for changing the policy.",
+        "exampleKo": "추가 증거는 정책을 변경해야 한다는 주장을 뒷받침했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "struggle": {
+    "meaning": "고군분투하다, 어려움을 겪다 (자동사; struggle to do / struggle with / struggle against); 투쟁·고투 (명사)",
+    "example": "Many students struggle to stay focused during long lectures.",
+    "exampleKo": "많은 학생이 긴 강의 시간에 집중력을 유지하려고 애써요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 어려움을 겪다 (struggle with)",
+        "example": "Some learners struggle with the pronunciation of unfamiliar sounds.",
+        "exampleKo": "일부 학습자는 익숙하지 않은 소리를 발음하는 데 어려움을 겪어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "target": {
+    "meaning": "목표로 삼다, 특정 대상을 겨냥하다 (타동사; target A / be targeted at A); 목표·표적 (명사)",
+    "example": "The program targets people who are learning English for work.",
+    "exampleKo": "이 프로그램은 업무를 위해 영어를 배우는 사람들을 대상으로 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 대상으로 하다 (be targeted at)",
+        "example": "The course is targeted at adults returning to education.",
+        "exampleKo": "그 강좌는 다시 학업을 시작하는 성인을 대상으로 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "transform": {
+    "meaning": "변화시키다, 형태·성질을 크게 바꾸다 (타동사; transform A into B); 변모하다 (자동사)",
+    "example": "The renovation will transform the old factory into a library.",
+    "exampleKo": "이번 리모델링으로 오래된 공장이 도서관으로 바뀔 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 크게 변화시키다",
+        "example": "Digital technology has transformed the way people communicate.",
+        "exampleKo": "디지털 기술은 사람들이 소통하는 방식을 크게 변화시켰어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "vary": {
+    "meaning": "달라지다, 다양하다 (자동사; vary from A to B / vary with); 변화를 주다 (타동사)",
+    "example": "Ticket prices vary depending on the day of the week.",
+    "exampleKo": "입장권 가격은 요일에 따라 달라져요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 따라 달라지다 (vary with)",
+        "example": "Energy consumption varies with outdoor temperature.",
+        "exampleKo": "에너지 소비량은 외부 온도에 따라 달라져요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~부터 …까지 다양하다 (vary from A to B)",
+        "example": "The duration of the sessions varies from thirty minutes to two hours.",
+        "exampleKo": "수업 시간은 30분부터 두 시간까지 다양해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "advance": {
+    "meaning": "진전시키다, 발전시키다 (타동사); 전진하다, 발전하다 (자동사); 진전·발전 (명사)",
+    "example": "The team hopes to advance the project before the deadline.",
+    "exampleKo": "팀은 마감일 전에 프로젝트를 진전시키기를 바라고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지식의 발전에 기여하다",
+        "example": "The discovery could advance our understanding of human memory.",
+        "exampleKo": "그 발견은 인간의 기억에 대한 이해를 발전시킬 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "attract": {
+    "meaning": "끌어들이다, 관심·매력을 불러일으키다 (타동사; attract A to B); 물리적으로 끌어당기다",
+    "example": "The flower's bright color helps attract bees.",
+    "exampleKo": "꽃의 선명한 색은 벌을 끌어들이는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관심을 끌다 (attract attention)",
+        "example": "The unusual findings attracted considerable attention from researchers.",
+        "exampleKo": "그 특이한 연구 결과는 연구자들의 상당한 관심을 끌었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "combine": {
+    "meaning": "결합하다, 합치다 (타동사; combine A with B); 결합되다 (자동사)",
+    "example": "Combine the flour and water until the dough is smooth.",
+    "exampleKo": "반죽이 매끄러워질 때까지 밀가루와 물을 섞으세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 …을 결합하다",
+        "example": "The program combines language instruction with practical work experience.",
+        "exampleKo": "그 프로그램은 언어 교육과 실무 경험을 결합해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "depend": {
+    "meaning": "의존하다, ~에 달려 있다 (자동사; depend on/upon A, depend on whether)",
+    "example": "Many small shops depend on regular customers.",
+    "exampleKo": "많은 작은 가게는 단골손님에게 의존해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~인지에 달려 있다",
+        "example": "The final cost depends on whether additional repairs are needed.",
+        "exampleKo": "최종 비용은 추가 수리가 필요한지에 달려 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "estimate": {
+    "meaning": "추정하다, 어림잡아 계산하다 (타동사 /ˈestəmeɪt/; estimate that / estimate A at B); 추정치·견적 (명사 /ˈestəmət/)",
+    "example": "We estimate that the repairs will cost about two million won.",
+    "exampleKo": "수리 비용이 약 200만 원 들 것으로 추정해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~으로 추정하다 (estimate A at B)",
+        "example": "Analysts estimated the total cost at five million dollars.",
+        "exampleKo": "분석가들은 총비용을 500만 달러로 추정했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "견적, 추정치 (명사)",
+        "example": "We received a written estimate for the repairs.",
+        "exampleKo": "우리는 수리에 대한 서면 견적을 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "generate": {
+    "meaning": "생성하다, 발생시키다, 만들어 내다 (타동사; generate electricity/revenue/ideas)",
+    "example": "The solar panels generate electricity during daylight hours.",
+    "exampleKo": "태양광 패널은 낮 동안 전기를 생산해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수익을 창출하다",
+        "example": "The new service generated additional revenue for the company.",
+        "exampleKo": "새 서비스는 회사에 추가 수익을 창출했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ignore": {
+    "meaning": "무시하다, 알면서도 주의를 기울이지 않다 (타동사); overlook은 간과하거나 눈감아 주다",
+    "example": "Don't ignore the warning light on your car's dashboard.",
+    "exampleKo": "자동차 계기판의 경고등을 무시하지 마세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "증거를 무시하다",
+        "example": "We cannot ignore evidence that contradicts our hypothesis.",
+        "exampleKo": "우리의 가설에 반하는 증거를 무시할 수는 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "imply": {
+    "meaning": "암시하다, 직접 말하지 않고 뜻을 내포하다 (타동사; imply that); 논리적으로 함의하다 (infer는 근거로부터 추론하다)",
+    "example": "Her silence seemed to imply that she disagreed.",
+    "exampleKo": "그녀의 침묵은 동의하지 않는다는 뜻을 암시하는 듯했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "함의하다, 시사하다",
+        "example": "The results imply that further investigation is necessary.",
+        "exampleKo": "그 결과는 추가 조사가 필요하다는 점을 시사해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "imply와 infer 구분",
+        "example": "The speaker implied that the plan was impractical, and the audience inferred that changes were needed.",
+        "exampleKo": "발표자는 계획이 비현실적임을 암시했고 청중은 변화가 필요하다고 추론했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "occur": {
+    "meaning": "발생하다, 일어나다 (자동사, 수동태 불가); 생각이 떠오르다 (occur to A)",
+    "example": "Power outages can occur during severe storms.",
+    "exampleKo": "심한 폭풍우가 치면 정전이 발생할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 생각이 떠오르다",
+        "example": "It occurred to me that we could use a simpler method.",
+        "exampleKo": "더 간단한 방법을 사용할 수 있다는 생각이 문득 들었어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~가 …할 생각이 떠오르다",
+        "example": "It never occurred to her to check the original source.",
+        "exampleKo": "그녀는 원래 출처를 확인할 생각을 전혀 하지 못했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "participate": {
+    "meaning": "참여하다, 참가하다 (자동사; participate in + 활동)",
+    "example": "Students can participate in the debate without joining the club.",
+    "exampleKo": "학생들은 동아리에 가입하지 않아도 토론에 참여할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 적극적으로 참여하다",
+        "example": "Everyone is encouraged to participate in the discussion.",
+        "exampleKo": "모든 사람이 토론에 참여하도록 권장받아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pursue": {
+    "meaning": "추구하다, 목표를 향해 노력하다; 추적하다, 뒤쫓다; 연구·활동을 계속하다 (타동사)",
+    "example": "After graduation, she decided to pursue a career in nursing.",
+    "exampleKo": "그녀는 졸업 후 간호 분야에서 경력을 쌓기로 결심했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "추가 연구를 진행하다",
+        "example": "The scientists decided to pursue further research on the topic.",
+        "exampleKo": "과학자들은 그 주제에 대해 추가 연구를 진행하기로 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "recover": {
+    "meaning": "회복하다 (자동사; recover from); 되찾다, 복구하다 (타동사)",
+    "example": "It took him several weeks to recover from the injury.",
+    "exampleKo": "그는 부상에서 회복하는 데 몇 주가 걸렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잃어버린 자료를 복구하다",
+        "example": "The technician managed to recover most of the deleted files.",
+        "exampleKo": "기술자는 삭제된 파일 대부분을 복구하는 데 성공했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "refer": {
+    "meaning": "언급하다, 가리키다, 참고하다 (자동사; refer to); 의뢰하다, 보내다 (타동사; refer A to B; referred/referring)",
+    "example": "Please refer to the map on page twelve for the route.",
+    "exampleKo": "경로는 12쪽의 지도를 참고하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전문가에게 의뢰하다",
+        "example": "The doctor referred the patient to a specialist.",
+        "exampleKo": "의사는 환자를 전문의에게 의뢰했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 …라고 부르다 (refer to A as B)",
+        "example": "Researchers refer to this phenomenon as adaptation.",
+        "exampleKo": "연구자들은 이 현상을 적응이라고 부릅니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "relate": {
+    "meaning": "관련시키다, 연결하다 (타동사; relate A to B); 관련되다·공감하다 (자동사; relate to); 이야기하다",
+    "example": "The report tries to relate sleep quality to daily stress.",
+    "exampleKo": "그 보고서는 수면의 질과 일상 스트레스를 관련지어 설명하려 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 공감하다 (relate to)",
+        "example": "Many readers can relate to the character's experiences.",
+        "exampleKo": "많은 독자는 그 등장인물의 경험에 공감할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "replace": {
+    "meaning": "교체하다, 대신하다 (타동사; replace A with B는 A를 B로 바꾸다)",
+    "example": "We need to replace the broken battery before the trip.",
+    "exampleKo": "여행 전에 고장 난 배터리를 교체해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …로 교체하다",
+        "example": "The school replaced outdated computers with newer models.",
+        "exampleKo": "학교는 오래된 컴퓨터를 더 새로운 모델로 교체했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "request": {
+    "meaning": "요청하다 (타동사; request A / request that + 주어 + 동사원형); 요청 (명사; request for)",
+    "example": "You can request a refund within seven days of purchase.",
+    "exampleKo": "구매 후 7일 이내에 환불을 요청할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~해 줄 것을 요청하다",
+        "example": "We request that all visitors sign in at reception.",
+        "exampleKo": "모든 방문객은 안내 데스크에서 방문 기록을 작성해 주시기 바랍니다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "retain": {
+    "meaning": "유지하다, 보유하다, 잃지 않고 간직하다 (타동사); 고용·선임하다",
+    "example": "The museum hopes to retain its original wooden windows.",
+    "exampleKo": "그 박물관은 원래의 나무 창문을 그대로 보존하고 싶어 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정보를 기억하다",
+        "example": "Regular review helps learners retain new vocabulary.",
+        "exampleKo": "꾸준한 복습은 학습자가 새로운 어휘를 기억하는 데 도움이 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "abrogate": {
+    "meaning": "폐지하다, 법률·협정·권리 등을 공식적으로 폐기하거나 무효화하다 (격식체 타동사)",
+    "example": "The new law will abrogate the outdated regulation.",
+    "exampleKo": "새 법은 시대에 뒤떨어진 규정을 폐지할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "조약을 폐기하다",
+        "example": "The proposal sought to abrogate an outdated treaty.",
+        "exampleKo": "그 제안은 시대에 뒤떨어진 조약을 폐기하려는 것이었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "abstract": {
+    "meaning": "추상화하다, 구체적 사례에서 일반적 특성을 도출하다; 추출하다 (동사 /æbˈstrækt/); 추상적인 (형용사), 초록 (명사 /ˈæbstrækt/)",
+    "example": "The model abstracts essential features from a complex real-world process.",
+    "exampleKo": "그 모형은 복잡한 현실의 과정에서 핵심 특성을 추상화해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "구체적 사례에서 일반 원리를 추출하다",
+        "example": "Researchers abstract general principles from individual cases.",
+        "exampleKo": "연구자들은 개별 사례에서 일반 원리를 추출해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "논문의 초록 (명사)",
+        "example": "The abstract summarizes the purpose and main findings of the paper.",
+        "exampleKo": "초록은 논문의 목적과 주요 연구 결과를 요약해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accelerate": {
+    "meaning": "가속하다, 속도·진행을 빠르게 하다 (타동사); 속도가 빨라지다, 가속하다 (자동사)",
+    "example": "Adding another delivery truck could accelerate the process.",
+    "exampleKo": "배송 트럭을 한 대 더 투입하면 작업 속도를 높일 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "속도가 빨라지다 (자동사)",
+        "example": "The vehicle accelerated smoothly after turning onto the highway.",
+        "exampleKo": "차량은 고속도로에 진입한 뒤 부드럽게 가속했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accommodate": {
+    "meaning": "수용하다, 숙박시키다; 요구·상황에 맞추어 조정하다 (타동사); accommodate oneself to는 ~에 적응하다",
+    "example": "The hall can accommodate up to three hundred guests.",
+    "exampleKo": "그 홀은 손님을 최대 300명까지 수용할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "필요에 맞추다",
+        "example": "The schedule was adjusted to accommodate different working hours.",
+        "exampleKo": "서로 다른 근무 시간에 맞추어 일정이 조정됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accumulate": {
+    "meaning": "축적하다, 모으다 (타동사); 쌓이다, 누적되다 (자동사)",
+    "example": "Dust can accumulate behind furniture that is rarely moved.",
+    "exampleKo": "거의 움직이지 않는 가구 뒤에는 먼지가 쌓일 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "증거를 축적하다",
+        "example": "Researchers accumulated evidence over several years.",
+        "exampleKo": "연구자들은 수년에 걸쳐 증거를 축적했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "acknowledge": {
+    "meaning": "인정하다, 사실·존재를 받아들이다; 수령을 확인하다, 감사의 뜻을 표하다 (타동사; acknowledge that)",
+    "example": "The company finally acknowledged its mistake in the report.",
+    "exampleKo": "회사는 마침내 보고서에서 자신들의 실수를 인정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "한계를 인정하다",
+        "example": "The authors acknowledged that their study had several limitations.",
+        "exampleKo": "저자들은 연구에 몇 가지 한계가 있음을 인정했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "acquire": {
+    "meaning": "획득하다, 습득하다, 자산·기업을 인수하다 (타동사)",
+    "example": "She hopes to acquire basic coding skills this year.",
+    "exampleKo": "그녀는 올해 기본적인 코딩 기술을 습득하고 싶어 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기업을 인수하다",
+        "example": "The larger firm acquired a small software company.",
+        "exampleKo": "더 큰 기업이 소규모 소프트웨어 회사를 인수했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "adapt": {
+    "meaning": "적응하다 (자동사; adapt to); 맞게 조정하다, 개작하다 (타동사; adapt A for B / adapt A from B)",
+    "example": "We must adapt the lessons to meet each student's needs.",
+    "exampleKo": "학생마다 필요한 것이 다르므로 수업을 그에 맞게 조정해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "새 환경에 적응하다",
+        "example": "Employees need time to adapt to new procedures.",
+        "exampleKo": "직원들이 새 절차에 적응하려면 시간이 필요해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 …에서 각색하다 (adapt A from B)",
+        "example": "The screenplay was adapted from a short story.",
+        "exampleKo": "그 영화 대본은 단편 소설을 각색한 것이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "advocate": {
+    "meaning": "옹호하다, 공개적으로 지지·주창하다 (타동사 /ˈædvəkeɪt/; advocate doing); 옹호자 (명사 /ˈædvəkət/)",
+    "example": "The organization advocates better access to public libraries.",
+    "exampleKo": "그 단체는 공공도서관의 접근성 개선을 옹호해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 것을 주창하다",
+        "example": "The researchers advocate using more transparent evaluation methods.",
+        "exampleKo": "연구자들은 더 투명한 평가 방법을 사용할 것을 주창해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "옹호자 (명사)",
+        "example": "She is a strong advocate for equal access to education.",
+        "exampleKo": "그녀는 교육 기회의 평등을 강력히 옹호하는 사람이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "aggregate": {
+    "meaning": "모으다, 취합·집계하다 (타동사 /ˈæɡrɪɡeɪt/); 집계되다 (자동사); 총합·집합체 (명사), 총계의 (형용사 /ˈæɡrɪɡət/)",
+    "example": "The researcher will aggregate survey results from five schools.",
+    "exampleKo": "연구자는 다섯 학교의 설문 결과를 취합할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전체로, 총합으로 (in the aggregate)",
+        "example": "In the aggregate, household spending increased slightly.",
+        "exampleKo": "전체적으로 가계 지출이 소폭 증가했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "alleviate": {
+    "meaning": "완화하다, 통증·고통·부담·문제의 정도를 줄이다 (타동사; 완전한 제거를 뜻하지 않음)",
+    "example": "A cold compress may help alleviate the swelling.",
+    "exampleKo": "냉찜질은 부기를 완화하는 데 도움이 될 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "부담을 완화하다",
+        "example": "Better public transport could alleviate traffic congestion.",
+        "exampleKo": "더 나은 대중교통은 교통 혼잡을 완화할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "amplify": {
+    "meaning": "증폭하다, 신호·소리의 크기를 높이다; 효과·영향을 확대하다 (타동사)",
+    "example": "An amplifier can amplify weak audio signals before they reach the speakers.",
+    "exampleKo": "증폭기는 약한 오디오 신호가 스피커에 전달되기 전에 증폭할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신호를 증폭하다",
+        "example": "The circuit amplifies weak electrical signals.",
+        "exampleKo": "그 회로는 약한 전기 신호를 증폭해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "anticipate": {
+    "meaning": "예상하다, 기대하다, 미리 대비하다 (타동사; anticipate + 명사/동명사/that절)",
+    "example": "We anticipate heavy traffic near the stadium tonight.",
+    "exampleKo": "우리는 오늘 밤 경기장 근처에 교통 체증이 심할 것으로 예상해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 것으로 예상하다 (anticipate doing)",
+        "example": "We anticipate receiving the results by the end of the week.",
+        "exampleKo": "이번 주가 끝나기 전에 결과를 받을 것으로 예상해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 미리 예상하고 대비하다",
+        "example": "The team anticipated possible delays and prepared an alternative plan.",
+        "exampleKo": "팀은 지연 가능성을 예상하고 대체 계획을 준비했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "articulate": {
+    "meaning": "생각·감정을 명확히 표현하다, 또렷하게 발음하다 (동사 /ɑːrˈtɪkjəleɪt/); 표현이 명확한 (형용사 /ɑːrˈtɪkjələt/)",
+    "example": "She struggled to articulate why the decision felt unfair.",
+    "exampleKo": "그녀는 그 결정이 왜 불공평하게 느껴지는지 분명히 표현하기 어려워했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "입장을 명확히 표현하다",
+        "example": "She articulated her concerns without blaming anyone.",
+        "exampleKo": "그녀는 누구도 탓하지 않으면서 자신의 우려를 명확히 표현했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ascertain": {
+    "meaning": "확인하다, 조사하여 사실을 확실히 알아내다 (격식체 타동사; ascertain whether/why)",
+    "example": "The technician checked the wiring to ascertain the cause of the failure.",
+    "exampleKo": "기술자는 고장 원인을 확인하기 위해 배선을 점검했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~인지 확인하다",
+        "example": "We contacted the supplier to ascertain whether the item was available.",
+        "exampleKo": "상품을 구할 수 있는지 확인하려고 공급업체에 연락했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assign": {
+    "meaning": "할당하다, 배정하다, 임무를 맡기다 (타동사; assign A to B / assign B A)",
+    "example": "The teacher will assign a different task to each group.",
+    "exampleKo": "선생님은 각 조에 서로 다른 과제를 배정할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "변수에 값을 할당하다",
+        "example": "The program assigns an initial value to each variable.",
+        "exampleKo": "프로그램은 각 변수에 초깃값을 할당해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에게 …을 맡기다 (assign B A)",
+        "example": "The manager assigned each employee a specific task.",
+        "exampleKo": "관리자는 직원마다 구체적인 업무를 맡겼어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assimilate": {
+    "meaning": "동화되다·동화시키다 (자동사·타동사; assimilate into); 정보·지식을 흡수하여 이해하다 (타동사)",
+    "example": "New students need time to assimilate into the school community.",
+    "exampleKo": "신입생들이 학교 공동체에 동화되려면 시간이 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정보를 흡수하고 이해하다",
+        "example": "Learners need time to assimilate unfamiliar concepts.",
+        "exampleKo": "학습자는 낯선 개념을 충분히 이해하고 자기 것으로 만드는 데 시간이 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "attain": {
+    "meaning": "달성하다, 목표·수준·상태에 도달하다 (격식체 타동사)",
+    "example": "With steady practice, she was able to attain her goal.",
+    "exampleKo": "꾸준히 연습한 끝에 그녀는 목표를 달성할 수 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일정 수준에 도달하다",
+        "example": "The material attains its maximum strength after cooling.",
+        "exampleKo": "그 재료는 냉각 후 최대 강도에 도달해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "authenticate": {
+    "meaning": "진위를 확인하다, 신원·자격을 검증하다 (타동사; authorize는 권한을 부여하다)",
+    "example": "The system uses a security key to authenticate users before allowing access.",
+    "exampleKo": "그 시스템은 접근을 허용하기 전에 보안 키를 사용해 사용자 신원을 인증해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문서의 진위를 확인하다",
+        "example": "Experts examined the document to authenticate it.",
+        "exampleKo": "전문가들은 문서의 진위를 확인하기 위해 조사했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "인증과 권한 부여의 구별",
+        "example": "A system may authenticate a user without authorizing access to every resource.",
+        "exampleKo": "시스템이 사용자 신원을 인증하더라도 모든 자원에 대한 접근 권한을 부여하는 것은 아닐 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "authorize": {
+    "meaning": "공식 승인하다, 권한을 부여하다 (타동사; authorize A to do; 영국식 authorise)",
+    "example": "Only a manager can authorize a refund above this amount.",
+    "exampleKo": "이 금액을 초과하는 환불은 관리자만 승인할 권한이 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 …할 권한을 부여하다",
+        "example": "The board authorized the manager to sign the agreement.",
+        "exampleKo": "이사회는 관리자에게 계약서에 서명할 권한을 부여했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "automate": {
+    "meaning": "자동화하다, 작업을 자동으로 수행하도록 시스템을 구축하다 (타동사)",
+    "example": "The team wants to automate the daily backup process.",
+    "exampleKo": "팀은 매일 하는 백업 작업을 자동화하려 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "반복 업무를 자동화하다",
+        "example": "The company automated routine data entry to reduce manual work.",
+        "exampleKo": "회사는 수작업을 줄이기 위해 반복적인 데이터 입력을 자동화했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "categorize": {
+    "meaning": "범주화하다, 특징이나 유형에 따라 분류하다 (타동사; categorize A as B / by 기준)",
+    "example": "The app lets you categorize expenses by type.",
+    "exampleKo": "이 앱에서는 지출을 유형별로 분류할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …로 분류하다",
+        "example": "The researchers categorized the responses as positive, neutral, or negative.",
+        "exampleKo": "연구자들은 응답을 긍정·중립·부정으로 분류했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "characterize": {
+    "meaning": "특징짓다, 특성을 이루다; ~의 특징을 묘사하다 (타동사; characterize A as B / be characterized by)",
+    "example": "Warm colors and natural wood characterize the café's interior.",
+    "exampleKo": "따뜻한 색감과 천연 목재는 그 카페 실내의 특징이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 특징으로 하다 (be characterized by)",
+        "example": "The region is characterized by hot, dry summers.",
+        "exampleKo": "그 지역은 덥고 건조한 여름이 특징이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 …라고 묘사하다 (characterize A as B)",
+        "example": "The report characterizes the decline as temporary.",
+        "exampleKo": "보고서는 그 감소를 일시적인 현상으로 묘사해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "classify": {
+    "meaning": "분류하다, 체계적인 기준에 따라 구분하다 (타동사; classify A as B / into groups); 기밀로 지정하다",
+    "example": "Scientists classify the samples according to their size and shape.",
+    "exampleKo": "과학자들은 표본을 크기와 모양에 따라 분류해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …로 분류하다",
+        "example": "Biologists classify organisms into groups based on shared characteristics.",
+        "exampleKo": "생물학자들은 공통 특성에 따라 생물을 여러 집단으로 분류해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "기밀로 지정하다",
+        "example": "The agency classified the document as confidential.",
+        "exampleKo": "그 기관은 해당 문서를 기밀로 분류했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "coincide": {
+    "meaning": "동시에 일어나다, 시간·장소가 겹치다; 의견·내용이 일치하다 (자동사; coincide with)",
+    "example": "The festival dates coincide with our school vacation.",
+    "exampleKo": "축제 날짜가 우리 학교 방학 기간과 일치해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연구 결과가 일치하다",
+        "example": "Our findings coincide with those of an earlier study.",
+        "exampleKo": "우리의 연구 결과는 이전 연구의 결과와 일치해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "collaborate": {
+    "meaning": "협력하다, 공동으로 작업하다 (자동사; collaborate with A on B)",
+    "example": "Two local schools will collaborate on the science project.",
+    "exampleKo": "지역의 두 학교가 그 과학 프로젝트에서 협력할 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 …에 협력하다",
+        "example": "The university collaborated with local hospitals on the research project.",
+        "exampleKo": "대학은 그 연구 프로젝트에서 지역 병원들과 협력했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "분야 간 공동 작업 (collaborate across)",
+        "example": "Scientists from different fields collaborated to solve the problem.",
+        "exampleKo": "서로 다른 분야의 과학자들이 문제를 해결하기 위해 협력했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit58High, item.word)) return;
+    const p = audit58High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
