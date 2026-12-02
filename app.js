@@ -474,8 +474,8 @@
     verbSearch.value = typeof state.verbQuery === "string" ? state.verbQuery : "";
     lastAutoVerbWord = typeof state.autoVerbWord === "string" ? state.autoVerbWord : "";
     restoringStudyState = true;
-    setPage(state.page);
-    restoringStudyState = false;
+    try { setPage(state.page, true); }
+    finally { restoringStudyState = false; }
     selectedVocabularyIndex = Number.isInteger(state.selectedVocabularyIndex) && state.selectedVocabularyIndex >= 0 ?
       state.selectedVocabularyIndex : -1;
     document.querySelectorAll("#vocabulary-filters .filter-chip").forEach(function (button) {
@@ -591,7 +591,7 @@
     utterance.rate = utterance.lang.toLowerCase().startsWith("ko") ? 0.9 : 0.88;
     const requestedLanguage = utterance.lang.toLowerCase();
     const languageBase = requestedLanguage.split("-")[0];
-    const voices = speech.getVoices();
+    const voices = typeof speech.getVoices === "function" ? speech.getVoices() : [];
     const matchingVoices = voices.filter(function (voice) {
       return voice.lang.toLowerCase() === requestedLanguage;
     });
@@ -631,6 +631,7 @@
     const button = document.getElementById("bookmark-current-page");
     button.textContent = saved ? "★ 페이지 책갈피 저장됨" : "☆ 이 페이지 책갈피";
     button.classList.toggle("selected", saved);
+    button.setAttribute("aria-pressed", String(saved));
   }
 
   function renderBookmarkLists() {
@@ -690,8 +691,9 @@
       button.addEventListener("click", function () {
         setPage(bookmark.type === "expression" ? "ko-expression-player" : currentStudy === "korean" ? "ko-player" : "player");
         if (currentStudy === "english") setPlayerLevel(bookmark.level);
+        stopPlayback();
         const bookmarkedIndex = playerWords.findIndex(function (item) { return item.word === bookmark.word; });
-        playerIndex = bookmarkedIndex >= 0 ? bookmarkedIndex : Math.min(bookmark.index, playerWords.length - 1);
+        playerIndex = bookmarkedIndex >= 0 ? bookmarkedIndex : Math.max(0, Math.min(bookmark.index, playerWords.length - 1));
         updatePlayerCard();
         setPlaybackStatus("책갈피한 단어로 이동했어요. 재생을 누르면 들을 수 있어요.");
         document.getElementById("player-card").scrollIntoView({ behavior: "smooth", block: "center" });
@@ -844,8 +846,9 @@
 
   function updatePlayerCard() {
     document.getElementById("toggle-playback").disabled = !playerWords.length;
-    document.getElementById("previous-word").disabled = !playerWords.length;
-    document.getElementById("next-word").disabled = !playerWords.length;
+    playerIndex = Math.max(0, Math.min(Number.isInteger(playerIndex) ? playerIndex : 0, playerWords.length - 1));
+    document.getElementById("previous-word").disabled = !playerWords.length || playerIndex === 0;
+    document.getElementById("next-word").disabled = !playerWords.length || playerIndex >= playerWords.length - 1;
     if (!playerWords.length) {
       document.getElementById("player-word").textContent = "재생할 표현이 없어요";
       ["player-ipa", "player-meaning", "player-example", "player-example-translation", "player-level-label",
@@ -923,7 +926,7 @@
   }
 
   function playCurrentItem() {
-    if (!speech) {
+    if (!speech || typeof SpeechSynthesisUtterance !== "function") {
       stopPlayback("이 브라우저는 음성 재생을 지원하지 않아요.");
       showToast("이 브라우저에서는 음성 재생을 지원하지 않아요.");
       return;
@@ -943,13 +946,21 @@
     function playMeaning() {
       if (token !== playbackToken || playbackState !== "playing") return;
       setPlaybackStatus("뜻을 재생하고 있어요.");
-      createUtterance(item.meaning, function () {
-        if (playerMode === "word-meaning-example") {
-          playExampleAt(item, 0, token);
-        } else {
-          finishPlayerItem(token);
+      const meanings = [item.meaning];
+      if (currentStudy === "english") (item.otherSenses || []).forEach(function (sense) {
+        if (sense.meaning) meanings.push(sense.meaning);
+      });
+      function nextMeaning(index) {
+        if (token !== playbackToken || playbackState !== "playing") return;
+        if (index >= meanings.length) {
+          if (playerMode === "word-meaning-example") playExampleAt(item, 0, token);
+          else finishPlayerItem(token);
+          return;
         }
-      }, playbackError, token, currentStudy === "korean" ? "vi-VN" : "ko-KR");
+        createUtterance(meanings[index], function () { nextMeaning(index + 1); },
+          playbackError, token, currentStudy === "korean" ? "vi-VN" : "ko-KR");
+      }
+      nextMeaning(0);
     }
 
     function playWord(reading) {
@@ -1037,9 +1048,11 @@
 
   function movePlayer(offset) {
     if (!playerWords.length) return;
+    const nextIndex = Math.min(Math.max(0, playerIndex + offset), playerWords.length - 1);
+    if (nextIndex === playerIndex) return;
     const wasPlaying = playbackState === "playing";
     stopPlayback();
-    playerIndex = Math.min(Math.max(0, playerIndex + offset), playerWords.length - 1);
+    playerIndex = nextIndex;
     updatePlayerCard();
     const itemLabel = ["ko-expression-player", "english-expression-player"].includes(currentPageView) ? "표현" : "단어";
     const objectParticle = ["ko-expression-player", "english-expression-player"].includes(currentPageView) ? "을" : "를";
@@ -1049,7 +1062,7 @@
       playbackState = "playing";
       playCurrentItem();
     }
-    if (currentStudy === "korean") updatePlaybackButton();
+    updatePlaybackButton();
   }
 
   function setPlayerMode(mode) {
@@ -1129,12 +1142,17 @@
       button.click();
     });
     button.addEventListener("click", function () {
-      if (!speech) {
+      if (!speech || typeof SpeechSynthesisUtterance !== "function") {
         showToast("이 브라우저에서는 음성 재생을 지원하지 않아요.");
         return;
       }
-      cancelCardPlayback();
-      speech.cancel();
+      if (activeButton === button) {
+        cancelCardPlayback();
+        speech.cancel();
+        return;
+      }
+      stopPlayback();
+      stopVerbAuto(true);
       activeButton = button;
       button.classList.add("playing");
       const token = cardSpeechToken;
@@ -1273,44 +1291,73 @@
   }
   window.JINI_RENDER_PAGINATION = renderStudyPagination;
 
+  let previousVocabularyOptions = [];
   function renderVocabularyItemOptions(filtered, expressionStudy) {
     const navigation = document.getElementById("vocabulary-item-navigation");
     const select = document.getElementById("vocabulary-item-select");
     const showingVocabulary = currentPageView === "vocabulary" || currentPageView === "ko-vocabulary";
     navigation.hidden = !showingVocabulary && !expressionStudy;
-    select.replaceChildren();
     select.setAttribute("aria-label", expressionStudy ? "번호로 한국어 표현 이동" :
       currentStudy === "korean" ? "번호로 한국어 단어 이동" : "번호로 영어 단어 이동");
     if (navigation.hidden) {
       select.disabled = true;
       return;
     }
+    if (filtered.length === previousVocabularyOptions.length && select.options.length === filtered.length + 1 &&
+        filtered.every(function (item, index) { return item === previousVocabularyOptions[index]; })) {
+      select.value = selectedVocabularyIndex >= 0 ? String(selectedVocabularyIndex) : "";
+      select.disabled = filtered.length === 0;
+      return;
+    }
+    previousVocabularyOptions = filtered;
+    select.replaceChildren();
+    const fragment = document.createDocumentFragment();
     const placeholder = document.createElement("option");
     placeholder.value = "";
     placeholder.textContent = expressionStudy ? "번호로 표현 이동" : "번호로 단어 이동";
-    select.appendChild(placeholder);
+    fragment.appendChild(placeholder);
     filtered.forEach(function (item, index) {
       const option = document.createElement("option");
       option.value = String(index);
       option.textContent = (index + 1) + ". " + item.word;
-      option.selected = index === selectedVocabularyIndex;
-      select.appendChild(option);
+      fragment.appendChild(option);
     });
+    select.appendChild(fragment);
+    select.value = selectedVocabularyIndex >= 0 ? String(selectedVocabularyIndex) : "";
     select.disabled = filtered.length === 0;
   }
 
+  function normalizeVocabularySearch(value) {
+    return String(value == null ? "" : value).normalize("NFC").toLocaleLowerCase("ko")
+      .replace(/[‘’]/g, "\'").replace(/[‐‑–—]/g, "-").replace(/\s+/g, " ").trim();
+  }
+
+  function vocabularySearchText(item) {
+    const values = [item.word, item.ipa, item.meaning];
+    if (hasReviewedExample(item)) values.push(item.example, item.exampleKo);
+    (item.otherSenses || []).forEach(function (sense) {
+      values.push(sense.meaning);
+      if (hasReviewedExample(sense)) values.push(sense.example, sense.exampleKo);
+    });
+    return normalizeVocabularySearch(values.filter(Boolean).join(" "));
+  }
+
   function renderWords() {
-    const query = search.value.trim().toLocaleLowerCase("ko");
+    if (!["vocabulary", "ko-vocabulary", "ko-expressions"].includes(currentPageView)) return;
+    if (activeButton) { cancelCardPlayback(); if (speech) speech.cancel(); }
+    const query = normalizeVocabularySearch(search.value);
     const expressionStudy = currentPageView === "ko-expressions";
     const studyWords = expressionStudy ? koreanExpressions : currentStudy === "korean" ? koreanWords : words;
     const filtered = studyWords.filter(function (item) {
       const matchesLevel = currentStudy === "korean" || activeLevel === "all" || item.level === activeLevel;
-      const otherMeanings = (item.otherSenses || []).map(function (sense) { return sense.meaning; }).join(" ");
-      const searchable = (item.word + " " + item.meaning + " " + item.example + " " + item.exampleKo + " " + otherMeanings).toLocaleLowerCase("ko");
-      return matchesLevel && searchable.includes(query);
+      return matchesLevel && (!query || vocabularySearchText(item).includes(query));
     });
     const pageCount = Math.ceil(filtered.length / PAGE_SIZE);
     currentPage = Math.min(Math.max(1, currentPage), Math.max(1, pageCount));
+    if (!Number.isInteger(selectedVocabularyIndex) || selectedVocabularyIndex < 0 ||
+        selectedVocabularyIndex >= filtered.length || Math.floor(selectedVocabularyIndex / PAGE_SIZE) + 1 !== currentPage) {
+      selectedVocabularyIndex = -1;
+    }
     renderVocabularyItemOptions(filtered, expressionStudy);
     const start = (currentPage - 1) * PAGE_SIZE;
     list.replaceChildren();
@@ -1536,8 +1583,8 @@
     renderWords();
   }
 
-  function setPage(page) {
-    if (page === currentPageView) return;
+  function setPage(page, force) {
+    if (page === currentPageView && !force) return;
     if (page === "sync" && !restoringStudyState) syncReturnPage = currentPageView || "home";
     if (!restoringStudyState) {
       saveStudyState();
@@ -1667,8 +1714,9 @@
     document.getElementById("section-title").textContent = "필수 단어";
     if (showingExpressions) document.getElementById("section-title").textContent = "일상생활 표현";
     document.querySelector(".bookmark-toolbar").hidden = showingExpressions;
-    search.placeholder = showingExpressions ? "표현 또는 번역 검색" : "단어 또는 뜻 검색";
-    search.setAttribute("aria-label", showingExpressions ? "표현 또는 번역 검색" : "단어 또는 뜻 검색");
+    const searchLabel = showingExpressions ? "표현 또는 번역 검색" : "단어·뜻·예문 검색";
+    search.placeholder = searchLabel;
+    search.setAttribute("aria-label", searchLabel);
     document.getElementById("vocabulary-filters").hidden = koreanStudy;
     document.getElementById("korean-vocabulary-filters").hidden = !koreanStudy;
     document.getElementById("korean-list-count").textContent =
@@ -1717,7 +1765,7 @@
   }
 
   function setPlayerLevel(level) {
-    if (level === playerLevel) return;
+    if (!["초등", "중등", "고등"].includes(level) || level === playerLevel) return;
     saveStudyState();
     if (playbackState !== "stopped") stopPlayback("학년을 변경했어요.");
     playerLevel = level;
@@ -2005,6 +2053,7 @@
       activeSearch.blur();
       if (activeSearch === search) {
         currentPage = 1;
+        selectedVocabularyIndex = -1;
         renderWords();
       } else {
         renderVerbForms();
