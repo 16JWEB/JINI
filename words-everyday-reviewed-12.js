@@ -1,46 +1,46 @@
 /* JINI daily-use vocabulary: 100 uniquely written entries with IPA, natural examples and translations. Existing data remains untouched. */
 (function () {
   "use strict";
-  const data = String.raw`중등|noun|attitude|ˈætɪtuːd|태도|Her positive attitude makes the team feel more confident.|그녀의 긍정적인 태도는 팀원들에게 자신감을 줘요.
-중등|noun|confusion|kənˈfjuːʒən|혼란, 혼동|There was some confusion about the meeting time.|회의 시간을 두고 약간의 혼동이 있었어요.
-중등|noun|concern|kənˈsɝːn|걱정, 우려|My main concern is the cost of moving.|제가 가장 걱정하는 건 이사 비용이에요.
-중등|noun|distraction|dɪˈstrækʃən|집중을 방해하는 것|I turned off notifications to avoid distractions while studying.|공부하는 동안 집중을 방해받지 않으려고 알림을 껐어요.
-중등|noun|encouragement|ɪnˈkɝːɪdʒmənt|격려|A little encouragement helped me speak up in English class.|작은 격려 덕분에 영어 수업에서 용기 내어 말할 수 있었어요.
+  const data = String.raw`중등|noun|attitude|ˈætɪtuːd|태도, 마음가짐, 특정 대상에 대한 생각·느낌|Her positive attitude makes the team feel more confident.|그녀의 긍정적인 태도는 팀원들에게 자신감을 줘요.
+중등|noun|confusion|kənˈfjuːʒən|혼란, 혼동, 이해하지 못하는 상태 (주로 불가산)|There was some confusion about the meeting time.|회의 시간을 두고 조금 혼선이 있었어요.
+중등|noun|concern|kənˈsɝːn|걱정, 우려; 관심사, 중요한 문제; 걱정시키다 (동사)|My main concern is the cost of moving.|제가 가장 걱정하는 건 이사 비용이에요.
+중등|noun|distraction|dɪˈstrækʃən|주의를 산만하게 하는 것; 주의를 빼앗기는 상태|I turned off notifications to avoid distractions while studying.|공부하는 동안 집중을 방해받지 않으려고 알림을 껐어요.
+중등|noun|encouragement|ɪnˈkɝːɪdʒmənt|격려, 용기를 북돋아 줌 (주로 불가산)|A little encouragement helped me speak up in English class.|작은 격려 덕분에 영어 수업에서 용기 내어 말할 수 있었어요.
 초등|noun|expression|ɪkˈspreʃən|표현, 말이나 구절; 표정|I learned a useful English expression today.|오늘 유용한 영어 표현 하나를 배웠어요.
-중등|noun|guidance|ˈɡaɪdəns|안내, 지도|I asked a coworker for guidance on the new system.|새 시스템에 대해 동료에게 사용 안내를 부탁했어요.
+중등|noun|guidance|ˈɡaɪdəns|안내, 지도, 조언 (불가산)|I asked a coworker for guidance on the new system.|새 시스템 사용법에 대해 동료에게 도움을 요청했어요.
 초등|noun|improvement|ɪmˈpruːvmənt|개선, 향상; 개선된 점|I noticed a big improvement in my pronunciation.|제 발음이 크게 좋아졌다는 걸 느꼈어요.
 초등|noun|laughter|ˈlæftər|웃음, 웃음소리|The room was full of laughter during dinner.|저녁 식사 내내 방 안에 웃음소리가 가득했어요.
-중등|noun|lifestyle|ˈlaɪfstaɪl|생활 방식|Working from home changed my lifestyle.|재택근무를 하면서 제 생활 방식이 달라졌어요.
+중등|noun|lifestyle|ˈlaɪfstaɪl|생활 방식, 일상에서 살아가는 습관과 방식|Working from home changed my lifestyle.|재택근무를 하면서 제 생활 방식이 달라졌어요.
 초등|noun|loss|lɔːs|분실, 상실, 손실|The company suffered a huge financial loss last year.|그 회사는 지난해 큰 금전적 손실을 입었어요.
-중등|noun|manner|ˈmænər|방식, 태도|He explained the problem in a calm manner.|그는 차분한 태도로 문제를 설명했어요.
-중등|noun|motivation|ˌmoʊtɪˈveɪʃən|동기, 의욕|Seeing my progress gives me motivation to keep studying.|실력이 느는 걸 보면 계속 공부할 의욕이 생겨요.
+중등|noun|manner|ˈmænər|방식, 태도; 예절 (복수형 manners)|He explained the problem in a calm manner.|그는 차분한 태도로 문제를 설명했어요.
+중등|noun|motivation|ˌmoʊtɪˈveɪʃən|동기, 의욕, 행동하게 만드는 이유|Seeing my progress gives me the motivation to keep studying.|실력이 느는 걸 보면 계속 공부할 의욕이 생겨요.
 초등|noun|option|ˈɑːpʃən|선택지, 선택할 수 있는 방법|The cheaper option includes breakfast too.|더 저렴한 옵션에도 아침 식사가 포함돼 있어요.
-중등|noun|outcome|ˈaʊtkʌm|결과|We were happy with the outcome of the project.|우리는 프로젝트 결과에 만족했어요.
-중등|noun|personality|ˌpɝːsəˈnæləti|성격|My brother has a friendly personality.|제 남동생은 성격이 친근해요.
-중등|noun|preference|ˈprefərəns|선호, 취향|Do you have a preference for window or aisle seats?|창가 좌석과 통로 좌석 중 선호하는 쪽이 있나요?
-중등|noun|recommendation|ˌrekəmenˈdeɪʃən|추천|I chose the restaurant based on a friend's recommendation.|친구의 추천을 받아 그 식당을 골랐어요.
+중등|noun|outcome|ˈaʊtkʌm|결과, 특정 과정이나 사건으로 생긴 결말|We were happy with the outcome of the project.|우리는 프로젝트 결과에 만족했어요.
+중등|noun|personality|ˌpɝːsəˈnæləti|성격, 개성; 유명 인물 (문맥에 따라)|My brother has a friendly personality.|제 남동생은 친근한 성격이에요.
+중등|noun|preference|ˈprefərəns|선호, 취향; 우선하여 선택함|Do you have a preference for a window seat or an aisle seat?|창가 자리와 통로 자리 중 어느 쪽을 선호하세요?
+중등|noun|recommendation|ˌrekəmenˈdeɪʃən|추천, 권고, 추천 사항|I chose the restaurant based on a friend's recommendation.|친구의 추천을 받아 그 식당을 골랐어요.
 초등|noun|relief|rɪˈliːf|안도감; 고통·증상의 완화|I felt a sense of relief when I found my phone.|휴대전화를 찾고 나서 마음이 놓였어요.
-중등|noun|risk|rɪsk|위험, 위험 가능성|There's a risk of missing the train if we leave late.|늦게 출발하면 기차를 놓칠 위험이 있어요.
-중등|noun|satisfaction|ˌsætɪsˈfækʃən|만족감|Finishing a difficult task gives me a sense of satisfaction.|어려운 일을 끝내면 뿌듯한 만족감이 들어요.
+중등|noun|risk|rɪsk|위험, 위험 가능성; 위험을 감수하다 (동사)|There's a risk of missing the train if we leave late.|늦게 출발하면 기차를 놓칠 위험이 있어요.
+중등|noun|satisfaction|ˌsætɪsˈfækʃən|만족, 만족감; 요구·조건의 충족|Finishing a difficult task gives me a sense of satisfaction.|어려운 일을 끝내면 뿌듯함을 느껴요.
 초등|noun|suggestion|səɡˈdʒestʃən|제안, 권유|Thanks for your suggestion about the weekend trip.|주말 여행에 대해 좋은 의견을 줘서 고마워요.
-중등|noun|tension|ˈtenʃən|긴장감|There was some tension before the interview began.|면접이 시작되기 전에 긴장감이 조금 있었어요.
-중등|noun|understanding|ˌʌndərˈstændɪŋ|이해|Listening to podcasts has improved my understanding of spoken English.|팟캐스트를 들으면서 영어 듣기 이해력이 좋아졌어요.
+중등|noun|tension|ˈtenʃən|긴장, 갈등; 팽팽한 상태, 장력|There was some tension before the interview began.|면접이 시작되기 전에 긴장감이 조금 있었어요.
+중등|noun|understanding|ˌʌndərˈstændɪŋ|이해, 이해력; 합의, 양해; 이해심 있는 (형용사)|Listening to podcasts has improved my understanding of spoken English.|팟캐스트를 들으면서 실제로 말하는 영어를 이해하는 능력이 좋아졌어요.
 초등|noun|worry|ˈwɝːi|걱정, 걱정거리 (명사); 걱정하다 (동사)|My biggest worry is forgetting something important.|제가 가장 걱정하는 건 중요한 걸 깜빡하는 거예요.
 초등|verb|bother|ˈbɑːðər|귀찮게 하다, 방해하다; 일부러 수고하다|Sorry to bother you, but could I ask a quick question?|귀찮게 해서 죄송한데 질문 하나만 해도 될까요?
-중등|verb|cope|koʊp|어려운 상황에 대처하다|I go for a walk to cope with stress.|저는 스트레스에 대처하려고 산책을 해요.
+중등|verb|cope|koʊp|어려운 상황에 대처하다, 감당하다 (cope with + 대상)|I go for a walk to cope with stress.|저는 스트레스에 대처하려고 산책을 해요.
 초등|verb|deal|diːl|(deal with) 다루다, 처리하다; 거래하다 (동사); 거래, 좋은 조건의 상품 (명사)|I usually deal with emails after breakfast.|저는 보통 아침을 먹고 나서 이메일을 처리해요.
-중등|verb|impress|ɪmˈpres|좋은 인상을 주다, 감동시키다|Her clear presentation impressed everyone in the room.|그녀의 명확한 발표는 참석자 모두에게 좋은 인상을 줬어요.
+중등|verb|impress|ɪmˈpres|좋은 인상을 주다, 감탄하게 하다; 중요성을 깊이 새기게 하다|Her clear presentation impressed everyone in the room.|그녀의 명확한 발표에 참석자 모두가 깊은 인상을 받았어요.
 초등|verb|mind|maɪnd|꺼리다, 신경 쓰다 (동사); 마음, 정신 (명사)|Would you mind opening the window?|창문 좀 열어 주시겠어요?
-중등|verb|pretend|prɪˈtend|~인 척하다|He pretended not to hear his alarm.|그는 알람 소리를 못 들은 척했어요.
-중등|verb|reassure|ˌriːəˈʃʊr|안심시키다|The staff reassured us that our reservation was confirmed.|직원이 예약이 확정됐다고 말해 우리를 안심시켰어요.
+중등|verb|pretend|prɪˈtend|~인 척하다, 사실이 아닌 것을 사실처럼 행동하다|He pretended not to hear his alarm.|그는 알람 소리를 못 들은 척했어요.
+중등|verb|reassure|ˌriːəˈʃʊr|걱정하는 사람을 안심시키다, 다시 확신을 주다|The staff reassured us that our reservation was confirmed.|직원이 예약이 확정됐다고 말해 우리를 안심시켰어요.
 고등|verb|suspect|səˈspekt|의심하다, 짐작하다|I suspect the battery is causing the problem.|배터리가 문제의 원인인 것 같아요.
 초등|verb|sip|sɪp|홀짝홀짝 마시다 (동사); 한 모금 (명사)|I like to sip warm tea while reading.|책을 읽으면서 따뜻한 차를 조금씩 마시는 걸 좋아해요.
 초등|verb|shave|ʃeɪv|면도하다, 털을 밀다 (동사)|I usually shave before going to work.|저는 보통 출근하기 전에 면도해요.
 초등|verb|grab|ɡræb|재빨리 잡다, 집다; 간단히 먹거나 마시다 (구어)|Let's grab a sandwich before the movie starts.|영화 시작하기 전에 샌드위치로 간단히 요기해요.
-중등|verb|swap|swɑːp|서로 바꾸다|Can we swap seats so I can sit next to my friend?|친구 옆에 앉을 수 있게 자리 좀 바꿔도 될까요?
+중등|verb|swap|swɑːp|서로 바꾸다, 교환하다; 교환 (명사)|Can we swap seats so I can sit next to my friend?|친구 옆에 앉을 수 있게 자리 좀 바꿔도 될까요?
 초등|verb|refresh|rɪˈfreʃ|새로고침하다; 상쾌하게 하다|Refresh the page if the new words don't appear.|새 단어가 보이지 않으면 페이지를 새로고침하세요.
-중등|verb|subscribe|səbˈskraɪb|구독하다|I subscribed to a podcast to practice English.|영어를 연습하려고 팟캐스트를 구독했어요.
-중등|verb|submit|səbˈmɪt|제출하다|Please submit your application by Friday.|금요일까지 신청서를 제출해 주세요.
+중등|verb|subscribe|səbˈskraɪb|구독하다, 정기적으로 이용 신청하다 (subscribe to); 견해에 동의하다|I subscribed to a podcast to practice English.|영어를 연습하려고 팟캐스트를 구독했어요.
+중등|verb|submit|səbˈmɪt|제출하다, 심사·검토에 부치다; 굴복하다 (submit to)|Please submit your application by Friday.|금요일까지 신청서를 제출해 주세요.
 초등|adjective|affordable|əˈfɔːrdəbəl|가격이 부담스럽지 않은, 감당할 수 있는|We found an affordable hotel near the station.|역 근처에서 가격이 부담스럽지 않은 호텔을 찾았어요.
 초등|adjective|annoyed|əˈnɔɪd|짜증이 난, 성가신 일을 겪어 불쾌한|I was annoyed because the bus was late again.|버스가 또 늦어서 짜증이 났어요.
 초등|adjective|exhausted|ɪɡˈzɔːstɪd|기진맥진한, 몹시 지친|I was exhausted after walking all day.|하루 종일 걸어서 완전히 지쳤어요.
@@ -353,6 +353,203 @@
     added.push({word, ipa: "/" + ipa + "/", meaning, example, exampleKo, level, partOfSpeech, exampleReviewed: true, otherSenses: [...(audit22Senses[word] || []), ...(audit23Senses[word] || [])]});
   });
   if (added.length !== 100) throw Error("Expected 100 everyday English words");
+  const audit45Senses = {
+  "attitude": [
+    {
+      "meaning": "~에 대한 태도 (attitude toward)",
+      "example": "His attitude toward learning changed after the course.",
+      "exampleKo": "그 수업을 들은 뒤 학습에 대한 그의 태도가 달라졌어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "confusion": [
+    {
+      "meaning": "혼동을 일으키다 (cause confusion)",
+      "example": "The two similar names caused a lot of confusion.",
+      "exampleKo": "비슷한 두 이름 때문에 많은 혼동이 생겼어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "concern": [
+    {
+      "meaning": "걱정시키다 (동사)",
+      "example": "The recent delays concern me.",
+      "exampleKo": "최근의 지연 때문에 걱정돼요.",
+      "exampleReviewed": true
+    }
+  ],
+  "distraction": [
+    {
+      "meaning": "~에서 잠시 벗어나게 해 주는 것",
+      "example": "Reading is a welcome distraction from work.",
+      "exampleKo": "독서는 업무 생각에서 잠시 벗어나게 해 주는 즐거운 일이에요.",
+      "exampleReviewed": true
+    }
+  ],
+  "encouragement": [
+    {
+      "meaning": "격려의 말 (words of encouragement)",
+      "example": "Her words of encouragement helped me keep going.",
+      "exampleKo": "그녀의 격려 덕분에 계속할 수 있었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "guidance": [
+    {
+      "meaning": "~에 관한 조언 (guidance on)",
+      "example": "We need some guidance on how to prepare for the interview.",
+      "exampleKo": "면접을 어떻게 준비할지 조언이 필요해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "lifestyle": [
+    {
+      "meaning": "건강한 생활 방식",
+      "example": "Regular exercise is part of a healthy lifestyle.",
+      "exampleKo": "규칙적인 운동은 건강한 생활 방식의 일부예요.",
+      "exampleReviewed": true
+    }
+  ],
+  "manner": [
+    {
+      "meaning": "예절, 예의 (manners)",
+      "example": "It's good manners to thank someone for their help.",
+      "exampleKo": "도움을 준 사람에게 감사하는 것은 좋은 예절이에요.",
+      "exampleReviewed": true
+    }
+  ],
+  "motivation": [
+    {
+      "meaning": "~할 의욕을 잃다 (lose motivation to)",
+      "example": "I sometimes lose motivation to study after a long day at work.",
+      "exampleKo": "하루 종일 일하고 나면 가끔 공부할 의욕이 사라져요.",
+      "exampleReviewed": true
+    }
+  ],
+  "outcome": [
+    {
+      "meaning": "~의 결과 (outcome of)",
+      "example": "We're waiting for the outcome of the interview.",
+      "exampleKo": "면접 결과를 기다리고 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "personality": [
+    {
+      "meaning": "유명 방송인 (TV personality)",
+      "example": "She's a well-known TV personality.",
+      "exampleKo": "그녀는 유명한 방송인이에요.",
+      "exampleReviewed": true
+    }
+  ],
+  "preference": [
+    {
+      "meaning": "~을 선호하다 (have a preference for)",
+      "example": "I have a preference for quiet restaurants.",
+      "exampleKo": "저는 조용한 식당을 선호해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "recommendation": [
+    {
+      "meaning": "추천하다 (make a recommendation)",
+      "example": "Could you make a recommendation for a beginner?",
+      "exampleKo": "초보자에게 추천할 만한 것을 알려 주시겠어요?",
+      "exampleReviewed": true
+    }
+  ],
+  "risk": [
+    {
+      "meaning": "위험을 감수하다 (동사: risk doing)",
+      "example": "He didn't want to risk missing the last train.",
+      "exampleKo": "그는 막차를 놓칠 위험을 감수하고 싶지 않았어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "satisfaction": [
+    {
+      "meaning": "고객 만족 (customer satisfaction)",
+      "example": "The company measures customer satisfaction after each delivery.",
+      "exampleKo": "그 회사는 배송이 끝날 때마다 고객 만족도를 조사해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "tension": [
+    {
+      "meaning": "근육의 긴장 (muscle tension)",
+      "example": "Stretching can help relieve muscle tension.",
+      "exampleKo": "스트레칭은 근육의 긴장을 완화하는 데 도움이 될 수 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "understanding": [
+    {
+      "meaning": "합의에 이르다 (reach an understanding)",
+      "example": "We reached an understanding about the schedule.",
+      "exampleKo": "우리는 일정에 관해 합의했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "cope": [
+    {
+      "meaning": "~에 대처하다 (cope with)",
+      "example": "She's learning to cope with the demands of her new job.",
+      "exampleKo": "그녀는 새 직장에서 요구되는 일들을 감당하는 법을 배우고 있어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "impress": [
+    {
+      "meaning": "~에 깊은 인상을 받다 (be impressed by)",
+      "example": "I was impressed by her clear explanation of the rules.",
+      "exampleKo": "그녀가 규칙을 명확하게 설명한 것이 인상 깊었어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "pretend": [
+    {
+      "meaning": "~인 척하다 (pretend to be)",
+      "example": "He pretended to be asleep when I entered the room.",
+      "exampleKo": "제가 방에 들어갔을 때 그는 자는 척했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "reassure": [
+    {
+      "meaning": "~라고 안심시키다 (reassure someone that)",
+      "example": "She reassured me that everything was going as planned.",
+      "exampleKo": "그녀는 모든 일이 계획대로 진행되고 있다고 말하며 저를 안심시켰어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "swap": [
+    {
+      "meaning": "~을 …로 바꾸다 (swap A for B)",
+      "example": "I swapped my afternoon shift for a morning shift.",
+      "exampleKo": "오후 근무를 오전 근무로 바꿨어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "subscribe": [
+    {
+      "meaning": "견해에 동의하다 (subscribe to a view)",
+      "example": "I don't subscribe to that view.",
+      "exampleKo": "저는 그 견해에 동의하지 않아요.",
+      "exampleReviewed": true
+    }
+  ],
+  "submit": [
+    {
+      "meaning": "권위·통제에 따르다 (submit to)",
+      "example": "He refused to submit to their demands.",
+      "exampleKo": "그는 그들의 요구에 굴복하기를 거부했어요.",
+      "exampleReviewed": true
+    }
+  ]
+};
+  added.forEach(entry => {
+    if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit45Senses, entry.word)) entry.otherSenses.push(...audit45Senses[entry.word]);
+  });
   words.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES = window.JINI_ADDED_VOCAB_BATCHES || []).push({batch:12,count:added.length});
 }());
