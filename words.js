@@ -22949,5 +22949,810 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit62High = {
+  "specific": {
+    "meaning": "구체적인, 명확히 특정된; 특정 대상에만 해당하는 (형용사; 한정·서술 모두 가능; specific to A; specific about A)",
+    "example": "Please give a specific example to support your opinion in the essay.",
+    "exampleKo": "글에서 의견을 뒷받침할 구체적인 예를 들어 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 특유한, ~에만 해당하는",
+        "example": "The findings may be specific to the population studied.",
+        "exampleKo": "그 연구 결과는 조사 대상 집단에만 해당할 수 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "구체적으로 밝히는",
+        "example": "Please be more specific about the changes you are proposing.",
+        "exampleKo": "제안하는 변경 사항을 좀 더 구체적으로 말씀해 주세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "successful": {
+    "meaning": "성공한, 성공적인 (형용사; 한정·서술 모두 가능; successful in doing / successful at doing)",
+    "example": "The successful fundraiser paid for new books in the school library.",
+    "exampleKo": "성공적인 모금 행사로 학교 도서관에 새 책을 마련할 수 있었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 데 성공한",
+        "example": "The intervention was successful in reducing the number of preventable accidents.",
+        "exampleKo": "그 개입 조치는 예방 가능한 사고의 수를 줄이는 데 성공했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "traditional": {
+    "meaning": "전통적인, 관습에 따른; 기존에 널리 쓰이던 (형용사; 한정·서술 모두 가능; conventional과 유사하나 전통의 계승을 강조할 수 있음)",
+    "example": "The family served a traditional meal made from recipes passed down for generations.",
+    "exampleKo": "그 가족은 여러 세대에 걸쳐 전해진 조리법으로 전통 음식을 차렸습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기존의 방식",
+        "example": "The researchers compared the new technique with traditional methods of data collection.",
+        "exampleKo": "연구자들은 새로운 기법을 기존의 자료 수집 방법과 비교했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "valuable": {
+    "meaning": "가치 있는, 유용한, 귀중한 (형용사; 한정·서술 모두 가능; valuable to A / for A; invaluable는 매우 귀중한)",
+    "example": "The experience was valuable because it taught us how to work as a team.",
+    "exampleKo": "팀으로 일하는 법을 배웠기에 그 경험은 값졌습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에게 유용한",
+        "example": "The feedback was valuable to the research team.",
+        "exampleKo": "그 피드백은 연구팀에 매우 유용했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "경제적 가치가 높은",
+        "example": "The museum keeps its most valuable artifacts in a secure room.",
+        "exampleKo": "박물관은 가장 귀중한 유물들을 보안 시설이 갖춰진 방에 보관한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accurate": {
+    "meaning": "정확한, 사실과 일치하는 (형용사; 한정·서술 모두 가능; accurate to within A); precise는 정밀함·세밀함에 초점",
+    "example": "Accurate measurements are essential for reliable scientific conclusions.",
+    "exampleKo": "정확한 측정은 신뢰할 수 있는 과학적 결론에 필수적이다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정확도와 정밀도의 차이",
+        "example": "The readings were precise but not accurate because the instrument was incorrectly calibrated.",
+        "exampleKo": "기기가 잘못 보정되어 측정값들은 서로 일관되고 정밀했지만 실제 값과는 맞지 않았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "additional": {
+    "meaning": "추가적인, 더해지는 (형용사; 주로 명사 앞; additional to A도 가능); further와 유사",
+    "example": "Additional evidence is needed before a firm conclusion can be drawn.",
+    "exampleKo": "확실한 결론을 내리려면 추가 증거가 필요하다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기존에 더해지는 양",
+        "example": "The project requires an additional two weeks to complete.",
+        "exampleKo": "그 프로젝트를 완료하려면 2주가 더 필요하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "appropriate": {
+    "meaning": "적절한, 상황·목적에 맞는 (형용사; appropriate for/to A / It is appropriate to do); (동사 /əˈproʊpriˌeɪt/) 전용하다, 무단으로 가져다 쓰다",
+    "example": "Researchers must choose an appropriate method for the type of data they collect.",
+    "exampleKo": "연구자들은 수집하는 자료의 유형에 적합한 방법을 선택해야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하기에 적절하다",
+        "example": "It is appropriate to report the limitations of the study alongside its findings.",
+        "exampleKo": "연구 결과와 함께 연구의 한계를 보고하는 것이 적절하다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "예산을 배정하다 (동사)",
+        "example": "The legislature appropriated funds for public infrastructure.",
+        "exampleKo": "입법부는 공공 기반 시설에 사용할 예산을 배정했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "beneficial": {
+    "meaning": "유익한, 이로운 (형용사; 한정·서술 모두 가능; beneficial to/for A); advantageous는 유리한 조건에 초점",
+    "example": "Regular exercise can be beneficial to both physical and mental health.",
+    "exampleKo": "규칙적인 운동은 신체적·정신적 건강에 모두 이로울 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "긍정적인 효과를 주는",
+        "example": "The new policy had a beneficial effect on local air quality.",
+        "exampleKo": "새 정책은 지역의 대기 질에 긍정적인 영향을 미쳤다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "broad": {
+    "meaning": "넓은, 폭넓은, 광범위한; 대략적인, 개괄적인 (형용사; 한정·서술 모두 가능)",
+    "example": "The survey covered a broad range of social and economic issues.",
+    "exampleKo": "그 설문 조사는 광범위한 사회적·경제적 문제를 다루었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "개괄적인 관점에서",
+        "example": "In broad terms, the policy aims to reduce regional inequality.",
+        "exampleKo": "개괄적으로 말하면 그 정책은 지역 간 불평등을 줄이는 것을 목표로 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "capable": {
+    "meaning": "유능한, 능력 있는; ~할 수 있는 (형용사; a capable person / be capable of doing; able은 보통 able to do)",
+    "example": "The system is capable of processing large amounts of data in real time.",
+    "exampleKo": "그 시스템은 대량의 자료를 실시간으로 처리할 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "능력 있는 사람",
+        "example": "A capable leader listens to different viewpoints before making decisions.",
+        "exampleKo": "유능한 지도자는 결정을 내리기 전에 다양한 관점을 듣는다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "chief": {
+    "meaning": "가장 중요한, 주된 (형용사; 주로 한정적); 우두머리, 책임자 (가산명사)",
+    "example": "The chief obstacle to implementing the policy is a lack of funding.",
+    "exampleKo": "그 정책을 시행하는 데 가장 큰 장애물은 자금 부족이다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "책임자 (명사)",
+        "example": "The chief of the research division approved the proposal.",
+        "exampleKo": "연구 부서의 책임자가 그 제안을 승인했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "civil": {
+    "meaning": "시민의, 민간의; 민사의 (형용사; 주로 한정적); 예의 바른 (서술·한정); civil law는 형법과 대비되는 민사법 또는 대륙법 체계를 뜻할 수 있음",
+    "example": "Freedom of expression is one of the civil liberties protected by many constitutions.",
+    "exampleKo": "표현의 자유는 많은 헌법이 보호하는 시민적 자유 중 하나이다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "민사상의",
+        "example": "The dispute was resolved through civil proceedings rather than a criminal trial.",
+        "exampleKo": "그 분쟁은 형사 재판이 아니라 민사 절차를 통해 해결되었다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "예의 바른",
+        "example": "Despite their disagreement, both speakers remained civil throughout the debate.",
+        "exampleKo": "의견 차이에도 불구하고 두 발표자는 토론 내내 예의를 지켰다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "commercial": {
+    "meaning": "상업의, 상업적인, 수익을 목적으로 하는 (형용사; 한정·서술 가능); 광고 방송 (가산명사)",
+    "example": "The technology has potential applications in both academic research and commercial production.",
+    "exampleKo": "그 기술은 학술 연구와 상업적 생산 양쪽에 적용될 가능성이 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상업적으로 이용할 수 있는",
+        "example": "The device is not yet available for commercial use.",
+        "exampleKo": "그 장치는 아직 상업적 용도로 이용할 수 없다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "광고 (명사)",
+        "example": "The television program was interrupted by a commercial.",
+        "exampleKo": "텔레비전 프로그램은 광고 때문에 잠시 중단되었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "competitive": {
+    "meaning": "경쟁이 치열한; 경쟁력 있는; 경쟁심이 강한 (형용사; competitive with A / competitive in A; 한정·서술 가능)",
+    "example": "Small businesses often struggle to remain competitive in global markets.",
+    "exampleKo": "중소기업은 세계 시장에서 경쟁력을 유지하는 데 어려움을 겪곤 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "경쟁이 치열한",
+        "example": "Admission to the program is highly competitive.",
+        "exampleKo": "그 과정에 입학하기 위한 경쟁은 매우 치열하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "considerable": {
+    "meaning": "상당한, 꽤 큰 (형용사; 주로 한정적이나 서술적도 가능); considerate는 사려 깊은",
+    "example": "The project requires a considerable amount of time and financial resources.",
+    "exampleKo": "그 프로젝트는 상당한 시간과 재정 자원을 필요로 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "서술적 용법: 상당하다",
+        "example": "The cost of repairing the damaged infrastructure was considerable.",
+        "exampleKo": "손상된 기반 시설을 복구하는 비용은 상당했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "considerable과 considerate 구별",
+        "example": "Her considerate approach saved the team a considerable amount of stress.",
+        "exampleKo": "그녀의 배려 깊은 접근 방식 덕분에 팀은 상당한 스트레스를 덜 수 있었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "constant": {
+    "meaning": "끊임없는, 지속적인; 일정한, 변하지 않는 (형용사; remain constant); 상수 (명사)",
+    "example": "The researchers kept the temperature constant throughout the experiment.",
+    "exampleKo": "연구자들은 실험 내내 온도를 일정하게 유지했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "끊임없는",
+        "example": "Constant interruptions make it difficult to concentrate.",
+        "exampleKo": "끊임없이 방해를 받으면 집중하기 어렵다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "상수 (명사)",
+        "example": "In this equation, k represents a constant.",
+        "exampleKo": "이 방정식에서 k는 상수를 나타낸다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cultural": {
+    "meaning": "문화의, 문화적인 (형용사; 주로 한정적); cultural differences / cultural heritage",
+    "example": "Cultural differences can influence the way people interpret gestures.",
+    "exampleKo": "문화적 차이는 사람들이 몸짓을 해석하는 방식에 영향을 미칠 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문화유산의",
+        "example": "The restoration project aims to preserve the city's cultural heritage.",
+        "exampleKo": "그 복원 사업은 도시의 문화유산을 보존하는 것을 목표로 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deliberate": {
+    "meaning": "의도적인, 고의의; 신중하고 느긋한 (형용사 /dɪˈlɪbərət/); 숙고하다 (동사 /dɪˈlɪbəˌreɪt/; deliberate on/over)",
+    "example": "The omission of the final paragraph was deliberate, not accidental.",
+    "exampleKo": "마지막 문단을 생략한 것은 우연이 아니라 의도적이었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신중한",
+        "example": "She adopted a slow, deliberate approach to solving the problem.",
+        "exampleKo": "그녀는 문제를 해결하기 위해 느리지만 신중한 접근 방식을 택했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "숙고하다 (동사)",
+        "example": "The committee deliberated over the proposed changes before voting.",
+        "exampleKo": "위원회는 표결에 앞서 제안된 변경 사항을 숙고했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "dependent": {
+    "meaning": "의존하는, ~에 달려 있는 (형용사; be dependent on A; 한정적 dependent variable); 부양가족 (명사, 미국 영어)",
+    "example": "The success of the intervention is dependent on the availability of trained staff.",
+    "exampleKo": "그 개입 조치의 성공 여부는 훈련된 인력을 확보할 수 있는지에 달려 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "종속 변수",
+        "example": "In this experiment, plant growth is the dependent variable.",
+        "exampleKo": "이 실험에서 식물의 성장은 종속 변수이다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "direct": {
+    "meaning": "직접적인, 직행의, 솔직한 (형용사; 한정·서술 가능); 지휘하다, 안내하다, 향하게 하다 (동사; direct A to/toward B)",
+    "example": "The study found no direct link between the two variables.",
+    "exampleKo": "그 연구는 두 변수 사이의 직접적인 관련성을 발견하지 못했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "직설적인",
+        "example": "Her response was direct but not disrespectful.",
+        "exampleKo": "그녀의 답변은 직설적이었지만 무례하지는 않았다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~으로 안내하다 (동사)",
+        "example": "The receptionist directed visitors to the main hall.",
+        "exampleKo": "접수 담당자는 방문객들을 중앙 홀로 안내했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "distinct": {
+    "meaning": "뚜렷이 구별되는, 별개의; 명확한, 뚜렷한 (형용사; distinct from A; 한정·서술 가능); distinctive는 독특하여 식별되는",
+    "example": "The two theories are conceptually distinct from each other.",
+    "exampleKo": "두 이론은 개념적으로 서로 구별된다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "뚜렷한 차이",
+        "example": "There is a distinct difference between correlation and causation.",
+        "exampleKo": "상관관계와 인과관계 사이에는 뚜렷한 차이가 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "distinct와 distinctive 구별",
+        "example": "The two species are distinct, and each has a distinctive pattern of markings.",
+        "exampleKo": "두 종은 서로 별개이며 각각 독특한 무늬를 지닌다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "domestic": {
+    "meaning": "국내의, 자국의; 가정의, 가사와 관련된; 길들여진 (형용사; 주로 한정적; international 또는 wild와 대비)",
+    "example": "Domestic demand increased even as exports declined.",
+    "exampleKo": "수출이 감소하는 상황에서도 국내 수요는 증가했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가정의",
+        "example": "The study examines how technology has changed domestic responsibilities.",
+        "exampleKo": "그 연구는 기술이 가정 내 역할을 어떻게 변화시켰는지 살펴본다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "길들여진",
+        "example": "Domestic animals differ from their wild ancestors in many ways.",
+        "exampleKo": "가축은 야생 조상과 여러 면에서 다르다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "dramatic": {
+    "meaning": "극적인, 급격한, 인상적인; 연극의 (형용사; 한정·서술 가능)",
+    "example": "The introduction of the vaccine led to a dramatic decline in infection rates.",
+    "exampleKo": "백신 도입으로 감염률이 급격히 감소했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연극과 관련된",
+        "example": "Students analyzed the dramatic structure of the play.",
+        "exampleKo": "학생들은 그 연극의 극적 구성을 분석했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "educational": {
+    "meaning": "교육의, 교육적인, 교육에 도움이 되는 (형용사; 한정적 educational policy / 서술적 The visit was educational.)",
+    "example": "Educational opportunities vary considerably across regions.",
+    "exampleKo": "교육 기회는 지역에 따라 상당히 다르다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "교육적인 경험",
+        "example": "The visit to the observatory was both enjoyable and educational.",
+        "exampleKo": "천문대 방문은 즐겁고 교육적이기도 했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "efficient": {
+    "meaning": "효율적인, 시간·자원 낭비가 적은 (형용사; efficient at/in doing); effective는 목표 달성 여부에 초점",
+    "example": "The new system is more efficient because it processes the same data using less energy.",
+    "exampleKo": "새 시스템은 더 적은 에너지로 같은 자료를 처리하기 때문에 효율적이다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "효과와 효율의 구분",
+        "example": "A method may be effective without being efficient if it achieves the goal at a high cost.",
+        "exampleKo": "목표를 달성하더라도 비용이 많이 든다면 그 방법은 효과적이지만 효율적이지 않을 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enormous": {
+    "meaning": "막대한, 거대한, 엄청난 (형용사; 한정·서술 가능; enormous amount/impact)",
+    "example": "The construction project required an enormous amount of concrete.",
+    "exampleKo": "그 건설 사업에는 막대한 양의 콘크리트가 필요했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "막대한 영향",
+        "example": "The potential benefits of the discovery are enormous.",
+        "exampleKo": "그 발견의 잠재적 이점은 막대하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "financial": {
+    "meaning": "재정의, 금융의, 금전적인 (형용사; 주로 한정적; financial resources/markets/support); economic은 경제 전반에 관한",
+    "example": "Financial constraints prevented the team from expanding the study.",
+    "exampleKo": "재정적 제약으로 연구팀은 연구 범위를 확대하지 못했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "금융 시장",
+        "example": "Changes in interest rates can affect financial markets.",
+        "exampleKo": "금리 변화는 금융 시장에 영향을 줄 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "former": {
+    "meaning": "이전의, 과거의 (형용사; 주로 명사 앞, former president); 앞서 언급한 두 가지 중 전자 (the former, the latter와 대비)",
+    "example": "The former industrial site has been converted into a public park.",
+    "exampleKo": "이전의 산업 부지는 공원으로 바뀌었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전자 (the former)",
+        "example": "The study compared interviews and surveys; the former provided more detailed responses.",
+        "exampleKo": "그 연구는 인터뷰와 설문 조사를 비교했는데, 전자가 더 상세한 응답을 제공했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "formal": {
+    "meaning": "공식적인, 격식을 갖춘; 형식적인, 정규의 (형용사; 한정·서술 가능; informal과 대비)",
+    "example": "The experiment did not begin until the researchers received formal approval.",
+    "exampleKo": "연구자들이 공식 승인을 받은 뒤에야 실험이 시작되었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정규 교육",
+        "example": "Some skills are acquired outside formal education.",
+        "exampleKo": "일부 기술은 정규 교육 밖에서 습득된다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "격식을 갖춘",
+        "example": "The language used in the letter was too formal for a close friend.",
+        "exampleKo": "그 편지의 문체는 가까운 친구에게 보내기에는 지나치게 격식이 있었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "frequent": {
+    "meaning": "빈번한, 잦은 (형용사 /ˈfriːkwənt/; 한정·서술 가능); 자주 방문하다 (동사 /friˈkwent/)",
+    "example": "Frequent exposure to loud noise can damage hearing.",
+    "exampleKo": "큰 소음에 자주 노출되면 청력이 손상될 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "잦아지다",
+        "example": "As the drought continued, water shortages became more frequent.",
+        "exampleKo": "가뭄이 계속되면서 물 부족 현상이 더 빈번해졌다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "자주 방문하다 (동사)",
+        "example": "Local writers frequented the cafe near the university.",
+        "exampleKo": "지역 작가들은 대학 근처의 카페에 자주 드나들었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fundamental": {
+    "meaning": "근본적인, 핵심적인, 기초적인 (형용사; fundamental to A); 기본 원리 (명사, 주로 복수 fundamentals)",
+    "example": "Trust is fundamental to the effective functioning of democratic institutions.",
+    "exampleKo": "신뢰는 민주적 제도의 효과적인 작동에 근본적으로 중요하다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "근본적인 차이",
+        "example": "The two approaches differ in their fundamental assumptions.",
+        "exampleKo": "두 접근법은 근본적인 가정에서 차이가 난다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "initial": {
+    "meaning": "초기의, 최초의 (형용사; 주로 명사 앞; initial stage/reaction); 머리글자 (명사), 머리글자로 서명하다 (동사)",
+    "example": "The initial results were promising, but larger studies were necessary.",
+    "exampleKo": "초기 결과는 유망했지만 더 큰 규모의 연구가 필요했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "머리글자 (명사)",
+        "example": "Each participant was identified by a code rather than their initials.",
+        "exampleKo": "각 참가자는 이름의 머리글자가 아니라 코드로 식별되었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "limited": {
+    "meaning": "제한된, 한정된 (형용사; 한정·서술 가능; limited to A); limited resources/knowledge",
+    "example": "The findings are based on a limited number of observations.",
+    "exampleKo": "그 연구 결과는 제한된 수의 관측에 근거한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 국한된",
+        "example": "Access to the database is limited to authorized personnel.",
+        "exampleKo": "데이터베이스 접근은 권한이 있는 인원으로 제한된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "overall": {
+    "meaning": "전반적인, 전체적인 (형용사; 주로 명사 앞); 전반적으로, 모두 합쳐 (부사)",
+    "example": "The overall performance of the system improved after the update.",
+    "exampleKo": "업데이트 이후 시스템의 전반적인 성능이 향상되었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전반적으로 (부사)",
+        "example": "Overall, the evidence supports the proposed explanation.",
+        "exampleKo": "전반적으로 증거는 제안된 설명을 뒷받침한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "particular": {
+    "meaning": "특정한, 특별한 (형용사; 주로 한정적); 까다로운, 세심한 (서술적 be particular about A); in particular는 특히",
+    "example": "The study focuses on a particular aspect of language development.",
+    "exampleKo": "그 연구는 언어 발달의 특정 측면에 초점을 맞춘다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 까다로운",
+        "example": "The editor is particular about the accuracy of citations.",
+        "exampleKo": "편집자는 인용의 정확성에 매우 까다롭다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "특히 (in particular)",
+        "example": "The policy benefits several groups, young children in particular.",
+        "exampleKo": "그 정책은 여러 집단, 특히 어린아이들에게 이롭다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "political": {
+    "meaning": "정치의, 정치적인, 정치와 관련된 (형용사; 주로 한정적이나 서술적도 가능)",
+    "example": "Political institutions can influence the distribution of public resources.",
+    "exampleKo": "정치 제도는 공공 자원의 배분에 영향을 미칠 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정치적 동기에 따른",
+        "example": "The decision was political rather than purely economic.",
+        "exampleKo": "그 결정은 순전히 경제적이기보다는 정치적인 것이었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "professional": {
+    "meaning": "전문적인, 직업상의; 전문가다운 (형용사; 한정·서술 가능); 전문가, 전문직 종사자 (가산명사)",
+    "example": "Professional training helps teachers respond to diverse learning needs.",
+    "exampleKo": "전문적인 직무 교육은 교사가 다양한 학습 요구에 대응하도록 돕는다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전문가다운",
+        "example": "Her response to the complaint was calm and professional.",
+        "exampleKo": "민원에 대한 그녀의 대응은 침착하고 전문가다웠다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "전문직 종사자 (명사)",
+        "example": "The report was reviewed by healthcare professionals.",
+        "exampleKo": "그 보고서는 보건 의료 전문가들의 검토를 받았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "proper": {
+    "meaning": "적절한, 올바른, 제대로 된 (형용사; 한정·서술 가능; proper for A); 명사 뒤에서는 엄밀한 의미의, 본체의",
+    "example": "Proper calibration is necessary to ensure accurate measurements.",
+    "exampleKo": "정확한 측정값을 확보하려면 올바른 보정이 필요하다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "엄밀한 범위의 (명사 뒤)",
+        "example": "The survey covered the city proper but excluded the surrounding suburbs.",
+        "exampleKo": "그 조사는 도시 본체를 대상으로 했지만 주변 교외 지역은 제외했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "relevant": {
+    "meaning": "관련 있는, 적절한 (형용사; relevant to A; 한정·서술 가능); irrelevant는 관련 없는",
+    "example": "Only evidence relevant to the research question was included in the analysis.",
+    "exampleKo": "연구 질문과 관련 있는 증거만 분석에 포함되었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관련 자료",
+        "example": "Students should consult relevant sources before forming a conclusion.",
+        "exampleKo": "학생들은 결론을 내리기 전에 관련 자료를 참고해야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reliable": {
+    "meaning": "믿을 만한, 일관되게 신뢰할 수 있는 (형용사; 한정·서술 가능); 연구에서 reliable은 측정의 일관성, valid는 측정의 타당성에 초점",
+    "example": "The researchers used a reliable method to collect temperature data.",
+    "exampleKo": "연구자들은 신뢰할 수 있는 방법을 사용해 온도 자료를 수집했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신뢰도와 타당도의 구분",
+        "example": "A measurement can be reliable without being valid if it consistently measures the wrong thing.",
+        "exampleKo": "측정이 잘못된 대상을 일관되게 측정한다면 신뢰도는 높아도 타당도는 낮을 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "remarkable": {
+    "meaning": "주목할 만한, 놀라운, 두드러진 (형용사; 한정·서술 가능; remarkable for A)",
+    "example": "The study revealed a remarkable improvement in reading comprehension.",
+    "exampleKo": "그 연구는 독해력에서 주목할 만한 향상을 보여 주었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~로 주목할 만하다",
+        "example": "The discovery is remarkable for its implications for evolutionary biology.",
+        "exampleKo": "그 발견은 진화생물학에 시사하는 바가 크다는 점에서 주목할 만하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "significant": {
+    "meaning": "중요한, 의미 있는, 상당한; 통계적으로 유의한 (형용사; 한정·서술 가능); statistically significant는 효과 크기와 구별",
+    "example": "The policy led to a significant reduction in energy consumption.",
+    "exampleKo": "그 정책으로 에너지 소비가 상당히 감소했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통계적으로 유의한",
+        "example": "The difference between the groups was statistically significant, but the effect was small.",
+        "exampleKo": "두 집단의 차이는 통계적으로 유의했지만 효과 크기는 작았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "slight": {
+    "meaning": "약간의, 경미한, 미미한; 가냘픈 (형용사; 한정·서술 가능); 무시하거나 홀대하다 (동사)",
+    "example": "A slight change in temperature can affect the results of the experiment.",
+    "exampleKo": "온도의 미세한 변화가 실험 결과에 영향을 줄 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "미미한",
+        "example": "The difference between the two measurements was slight.",
+        "exampleKo": "두 측정값의 차이는 미미했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sufficient": {
+    "meaning": "충분한, 필요한 정도를 충족하는 (형용사; sufficient for A / sufficient to do); enough와 유사한 격식 표현",
+    "example": "The available data are not sufficient to support a causal conclusion.",
+    "exampleKo": "현재 확보된 자료만으로는 인과관계에 관한 결론을 뒷받침하기에 충분하지 않다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 충분한",
+        "example": "The sample size was sufficient for the planned analysis.",
+        "exampleKo": "표본 크기는 계획된 분석에 충분했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "충분조건",
+        "example": "Being divisible by four is a sufficient condition for being even.",
+        "exampleKo": "4로 나누어떨어지는 것은 짝수이기 위한 충분조건이다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "technical": {
+    "meaning": "기술의, 전문적인, 전문 지식이 필요한; 엄밀한 의미에서의 (형용사; technical term/detail)",
+    "example": "The manual explains the technical requirements for installing the equipment.",
+    "exampleKo": "설명서는 장비 설치에 필요한 기술적 요건을 설명한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전문 용어의",
+        "example": "The word has a technical meaning in statistics that differs from its everyday use.",
+        "exampleKo": "그 단어는 통계학에서 일상적인 용법과 다른 전문적 의미를 지닌다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "temporary": {
+    "meaning": "일시적인, 임시의 (형용사; 한정·서술 가능; permanent와 대비)",
+    "example": "The construction work caused temporary disruptions to public transport.",
+    "exampleKo": "공사로 인해 대중교통 운행에 일시적인 차질이 발생했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일시적이다",
+        "example": "The increase in demand was temporary rather than permanent.",
+        "exampleKo": "수요 증가는 영구적이지 않고 일시적이었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "theoretical": {
+    "meaning": "이론적인, 이론상의 (형용사; theoretical framework/limit; practical 또는 empirical과 대비)",
+    "example": "The theoretical framework provides a basis for interpreting the findings.",
+    "exampleKo": "그 이론적 틀은 연구 결과를 해석하기 위한 토대를 제공한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이론상의 가능성",
+        "example": "The solution is a theoretical possibility, but implementing it remains difficult.",
+        "exampleKo": "그 해결책은 이론상 가능하지만 실제로 구현하기는 여전히 어렵다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "unique": {
+    "meaning": "유일한, 독특한, 특유한 (형용사; unique to A; 한정·서술 가능); 엄밀한 유일성에는 very/비교급을 피함",
+    "example": "The island is home to several species unique to the region.",
+    "exampleKo": "그 섬에는 해당 지역에만 서식하는 여러 종이 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "독특한 특징",
+        "example": "Each language has a unique combination of grammatical features.",
+        "exampleKo": "각 언어는 독특한 문법적 특징의 조합을 지닌다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "urban": {
+    "meaning": "도시의, 도시 지역과 관련된 (형용사; 주로 한정적; rural과 대비)",
+    "example": "Urban development can increase pressure on local water resources.",
+    "exampleKo": "도시 개발은 지역 수자원에 대한 부담을 높일 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "도시와 농촌의 대비",
+        "example": "The study compares access to healthcare in urban and rural communities.",
+        "exampleKo": "그 연구는 도시와 농촌 지역의 의료 서비스 접근성을 비교한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "widespread": {
+    "meaning": "널리 퍼진, 광범위한 (형용사; 한정·서술 가능; widespread among/in/across A)",
+    "example": "There is widespread concern about the loss of biodiversity.",
+    "exampleKo": "생물 다양성 감소에 대한 우려가 널리 퍼져 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "널리 존재하는",
+        "example": "The use of mobile payment systems is widespread among younger consumers.",
+        "exampleKo": "모바일 결제 시스템 사용은 젊은 소비자들 사이에서 널리 보급되어 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit62High, item.word)) return;
+    const p = audit62High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
