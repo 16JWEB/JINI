@@ -198,7 +198,7 @@
     const token = speechToken;
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = "en-US";
-    utterance.rate = 1.0;
+    utterance.rate = 0.88;
     const voices = synth.getVoices();
     const voice = voices.find(v => /^en-US$/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
     if (voice) utterance.voice = voice;
