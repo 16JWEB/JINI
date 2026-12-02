@@ -101,8 +101,13 @@
     if (back) {
       event.preventDefault();
       event.stopImmediatePropagation();
-      navigationToken++;
+      const token = ++navigationToken;
       showLightPage("home");
+      if (loading) loading.then(function () {
+        if (token !== navigationToken) return;
+        const home = document.querySelector('[data-page="home"]');
+        if (home) home.click();
+      }).catch(function () {});
       return;
     }
     const trigger = event.target.closest("[data-page], [data-resume-study], .practice-menu-toggle, .opic-menu-toggle, .brand");
@@ -113,6 +118,11 @@
       event.preventDefault();
       event.stopImmediatePropagation();
       showLightPage(page);
+      // app.js initializes while the remaining resources load; replay only the
+      // most recent light navigation after all dependencies are ready.
+      if (loading) loading.then(function () {
+        if (token === navigationToken && trigger.isConnected) trigger.click();
+      }).catch(function () {});
       return;
     }
     event.preventDefault();
