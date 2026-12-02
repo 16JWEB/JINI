@@ -41,3 +41,21 @@
   .op-bank-filters { grid-template-columns: minmax(0,1fr); }
   .toeic-section .te-bank-navigation { gap: 6px; }
 }
+
+/* Keep the safe area below the navigation, not inside its touch targets. */
+@media (max-width: 760px) {
+  .sidebar { box-sizing: border-box; height: calc(var(--mobile-nav-height) + env(safe-area-inset-bottom)); padding-bottom: calc(5px + env(safe-area-inset-bottom)); }
+  .player-controls-dock { bottom: calc(var(--mobile-nav-height) + env(safe-area-inset-bottom)); padding-bottom: 9px; }
+  .sidebar[data-study="home"] .home-nav { min-width: 0; overflow-x: auto; }
+  .sidebar .study-menu { overscroll-behavior-x: contain; }
+  .sidebar :is(.opic-menu-children,.practice-menu-children) { max-height: min(65dvh, calc(100dvh - var(--mobile-nav-height) - env(safe-area-inset-bottom) - 16px)); overflow-y: auto; }
+  .sidebar :is(.opic-menu-toggle,.practice-menu-toggle) { min-height: 32px; height: 32px; min-width: 28px; width: 28px; }
+  .toast { bottom: calc(var(--mobile-nav-height) + 15px + env(safe-area-inset-bottom)); }
+  html.jini-keyboard-open :is(.sidebar,.player-controls-dock,.page-top-button) { visibility: hidden; pointer-events: none; }
+  html.jini-keyboard-open .main-content { padding-bottom: max(24px, var(--page-bottom-gap)); }
+  html.jini-keyboard-open body:has(.player-section:not([hidden])) .main-content { padding-bottom: max(24px, var(--page-bottom-gap)); }
+}
+@media (max-width: 390px) {
+  .sidebar[data-study="home"] .home-nav .nav-item { min-width: 44px !important; }
+  .sidebar[data-study="home"] .home-nav .home-sync-link { min-width: 58px !important; }
+}
