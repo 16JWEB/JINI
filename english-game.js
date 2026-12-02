@@ -44,12 +44,174 @@ function esc(x){return String(x==null?"":x).replace(/[&<>"']/g,c=>({"&":"&amp;",
 function btn(label,action,cls,attrs){return '<button type="button" class="eg-btn '+(cls||"")+'" data-eg="'+action+'" '+(attrs||"")+'>'+label+'</button>';}
 function random(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function clean(t){return String(t||"").toLowerCase().trim().replace(/[\s.,!?'"’]/g,"");}
-function meaning(w){
- // Keep grammar notes out of the concise answer choices.
- let plain=String(w.meaning||"");
- let previous;
- do {previous=plain;plain=plain.replace(/\([^()]*\)|（[^（）]*）/g," ");} while(plain!==previous);
- return plain.replace(/\s+/g," ").split(/[,;]/)[0].trim()||String(w.meaning||"").trim();
+// Quiz-only safeguards: never change the vocabulary or stored question IDs.
+function stripNotes(value){
+ let plain=String(value||"");let previous;
+ do{previous=plain;plain=plain.replace(/\([^()]*\)|（[^（）]*）/g," ");}while(plain!==previous);
+ return plain.replace(/\s+/g," ").trim();
+}
+function meaning(w){return stripNotes(w.meaning).split(/[,;]/)[0].trim()||String(w.meaning||"").trim();}
+function compactGloss(value){return String(value||"").normalize("NFC").toLowerCase().replace(/[^가-힣a-z0-9]/g,"");}
+const glossCache=new WeakMap();
+function glosses(w){
+ if(glossCache.has(w))return glossCache.get(w);
+ const raw=[w.meaning,...(w.otherSenses||[]).map(s=>s.meaning)];
+ // Ignore prose comparing other English headwords; it is not a definition.
+ const values=raw.flatMap(s=>stripNotes(s).split(/[,;·\/]/)).map(s=>s.trim()).filter(s=>s&&!/[a-z]{2,}/i.test(s));
+ const keys=[...new Set([meaning(w),...values].map(compactGloss).filter(Boolean))];
+ glossCache.set(w,keys);return keys;
+}
+const synonymGroups=[
+ "big large huge enormous gigantic immense massive vast",
+ "small little tiny miniature slight",
+ "good nice fine excellent great superb wonderful outstanding",
+ "bad poor terrible awful horrible dreadful",
+ "happy glad pleased delighted joyful cheerful",
+ "sad unhappy sorrowful miserable depressed",
+ "fast quick rapid swift speedy",
+ "slow sluggish",
+ "easy simple effortless",
+ "hard difficult tough challenging",
+ "start begin commence initiate launch",
+ "end finish complete conclude terminate",
+ "buy purchase acquire",
+ "sell vend",
+ "see look watch view observe notice perceive",
+ "hear listen",
+ "say tell speak talk utter",
+ "ask inquire request",
+ "answer reply respond",
+ "help assist aid support",
+ "get obtain acquire gain receive",
+ "accept receive take",
+ "allow permit authorize enable",
+ "forbid prohibit ban prevent",
+ "choose select pick opt",
+ "make create produce manufacture generate",
+ "build construct establish",
+ "fix repair mend restore",
+ "change alter modify transform",
+ "increase grow rise expand enlarge",
+ "decrease decline diminish reduce lessen shrink",
+ "keep retain preserve maintain",
+ "leave depart exit quit",
+ "arrive reach",
+ "find discover detect locate",
+ "understand comprehend grasp",
+ "think consider ponder contemplate",
+ "know realize recognize",
+ "learn study",
+ "teach instruct educate train",
+ "show demonstrate display reveal illustrate",
+ "explain clarify interpret",
+ "describe depict portray",
+ "important significant major crucial critical essential vital fundamental",
+ "necessary essential required indispensable",
+ "accurate precise exact correct",
+ "effective efficient",
+ "reliable dependable trustworthy credible",
+ "valid legitimate sound",
+ "possible feasible plausible probable likely",
+ "common ordinary usual typical normal",
+ "different distinct separate discrete",
+ "similar alike analogous equivalent comparable",
+ "true real genuine authentic",
+ "false fake artificial",
+ "modern current contemporary recent",
+ "old ancient former previous",
+ "quickly rapidly swiftly",
+ "always constantly continually",
+ "sometimes occasionally",
+ "because since as",
+ "therefore thus hence consequently",
+ "however nevertheless nonetheless",
+ "purpose aim goal objective target",
+ "reason cause motive",
+ "result outcome consequence effect",
+ "problem issue difficulty obstacle barrier",
+ "idea concept notion thought",
+ "method way approach technique procedure",
+ "chance opportunity possibility",
+ "job work occupation profession career",
+ "home house residence dwelling",
+ "money cash funds",
+ "cost expense expenditure",
+ "refund reimbursement repayment",
+ "traffic congestion traffic jam",
+ "prioritize prioritize",
+ "overwhelmed overloaded",
+ "suspect doubt",
+ "evidence proof",
+ "research study investigation",
+ "data information",
+ "measure assess evaluate estimate",
+ "examine inspect scrutinize investigate",
+ "improve enhance strengthen boost",
+ "prevent inhibit impede hinder obstruct",
+ "reduce mitigate alleviate ease",
+ "support underpin uphold sustain",
+ "undermine weaken",
+ "continue persist perpetuate",
+ "obvious apparent evident clear explicit",
+ "implicit tacit",
+ "ambiguous vague unclear obscure",
+ "systematic methodical organized",
+ "theoretical hypothetical conceptual"
+];
+const synonymIndex=new Map();
+synonymGroups.forEach((group,i)=>group.split(" ").forEach(word=>{
+ if(!synonymIndex.has(word))synonymIndex.set(word,new Set());
+ synonymIndex.get(word).add(i);
+}));
+function relatedWords(a,b){
+ const x=synonymIndex.get(a.word.toLowerCase()),y=synonymIndex.get(b.word.toLowerCase());
+ return !!(x&&y&&[...x].some(i=>y.has(i)));
+}
+function overlappingGloss(a,b){
+ return glosses(a).some(x=>glosses(b).some(y=>x===y||
+  (Math.min(x.length,y.length)>=2&&(x.includes(y)||y.includes(x)))));
+}
+function semanticCollision(a,b){return relatedWords(a,b)||overlappingGloss(a,b);}
+function normalizedIpa(w){
+ return String(w.ipa||"").normalize("NFC").replace(/[\/\[\]ˈˌ.\s]/g,"").replace(/ɡ/g,"g");
+}
+const soundGroups=["to too two","there their they're","hear here","see sea","right write rite","one won","no know","new knew","buy by bye","for four fore","be bee","weather whether","which witch","week weak","meet meat","peace piece","pair pear pare","flower flour","night knight","whole hole","son sun","dear deer","bare bear","brake break","blue blew","mail male","road rode","tail tale","wait weight","way weigh","wood would","hour our","plain plane","principal principle","stationary stationery","discrete discreet","allowed aloud","past passed","read red","read reed","lead led","close clothes","rose rows","sew so sow","sight site cite","serial cereal","steal steel","sale sail","soul sole","role roll","threw through","desert dessert"];
+const soundIndex=new Map();
+soundGroups.forEach((group,i)=>group.split(" ").forEach(word=>{
+ if(!soundIndex.has(word))soundIndex.set(word,new Set());soundIndex.get(word).add(i);
+}));
+function audioCollision(a,b){
+ const x=soundIndex.get(a.word.toLowerCase()),y=soundIndex.get(b.word.toLowerCase());
+ const p=normalizedIpa(a),q=normalizedIpa(b);
+ return (!!p&&p===q)||!!(x&&y&&[...x].some(i=>y.has(i)));
+}
+function distinctText(a,b){return compactGloss(a)!==compactGloss(b);}
+function wordCount(s){return String(s||"").trim().split(/\s+/).length;}
+function rankDistractors(w,group,mode){
+ const answer=mode==="word"?meaning(w):w.word;
+ const viable=group.filter(other=>other.word!==w.word&&distinctText(answer,mode==="word"?meaning(other):other.word)&&
+   (mode==="listen"?!audioCollision(w,other):!semanticCollision(w,other))&&
+   (mode!=="sentence"||other.partOfSpeech===w.partOfSpeech));
+ // Shuffle before stable sorting: same-quality candidates remain randomized.
+ return random(viable).map(other=>{
+  const candidate=mode==="word"?meaning(other):other.word;
+  const samePos=w.partOfSpeech===other.partOfSpeech;
+  const distance=Math.abs(wordCount(w.word)-wordCount(other.word));
+  const length=Math.abs(answer.length-candidate.length);
+  return {other,score:(samePos?8:0)+(distance===0?4:0)+Math.max(0,4-length/2)};
+ }).sort((a,b)=>b.score-a.score).map(x=>x.other);
+}
+function vocabularyOptions(w,group,mode){
+ const answer=mode==="word"?meaning(w):w.word;
+ const chosen=[];
+ for(const other of rankDistractors(w,group,mode)){
+  const value=mode==="word"?meaning(other):other.word;
+  if(!value||chosen.some(x=>!distinctText(value,mode==="word"?meaning(x):x.word)))continue;
+  // For meaning quizzes, don't include two equivalent distractor labels either.
+  if(mode==="word"&&chosen.some(x=>semanticCollision(x,other)))continue;
+  chosen.push(other);if(chosen.length===3)break;
+ }
+ return chosen.length===3?random([answer,...chosen.map(x=>mode==="word"?meaning(x):x.word)]):null;
 }
 function currentVocabularyQuestion(id,group){
  const parts=/^(word|listen|spelling|sentence):([^:]+):([^:]+)$/.exec(id||"");
@@ -67,14 +229,23 @@ function pool(){return words.filter(w=>w.level===level);}
 function options(right,arr){const found=new Set([right]);const other=random(arr).filter(t=>{if(!t||found.has(t))return false;found.add(t);return true;}).slice(0,3);return other.length===3?random([right].concat(other)):null;}
 function wordQuestion(w,mode,group){
  const answer=mode==="word"?meaning(w):w.word;
- const candidates=group.filter(x=>x.partOfSpeech===w.partOfSpeech);
- const choices=options(answer,(candidates.length>=4?candidates:group).map(x=>mode==="word"?meaning(x):x.word))
-   ||options(answer,group.map(x=>mode==="word"?meaning(x):x.word));
+ const choices=vocabularyOptions(w,group,mode);
  if(!choices)return null;
- return {id:mode+":"+w.level+":"+w.word,mode,kind:"choice",title:mode==="word"?w.word:"🎧 영어 소리를 들어 보세요",prompt:mode==="word"?"영어 단어의 뜻은?":"소리를 듣고 올바른 영어 단어를 고르세요.",answer,options:choices,voice:w.word,explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:"",ipa:w.ipa||""};
+ return {id:mode+":"+w.level+":"+w.word,mode,kind:"choice",title:mode==="word"?w.word:"🎧 영어 소리를 들어 보세요",prompt:mode==="word"?"이 단어의 대표 뜻으로 알맞은 것을 고르세요.":"소리를 듣고 올바른 영어 단어를 고르세요.",answer,options:choices,voice:w.word,explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:"",ipa:w.ipa||""};
 }
 function expressionQuestion(item){
- const choices=options(item.meaning,essentialExpressions.map(entry=>entry.meaning));
+ const answer=compactGloss(item.meaning);
+ const candidates=essentialExpressions.filter(entry=>{
+  if(entry.id===item.id)return false;
+  const candidate=compactGloss(entry.meaning);
+  if(!candidate||candidate===answer||candidate.includes(answer)||answer.includes(candidate))return false;
+  const a=new Set(String(item.meaning).match(/[가-힣]{2,}/g)||[]);
+  const b=new Set(String(entry.meaning).match(/[가-힣]{2,}/g)||[]);
+  const shared=[...a].filter(x=>b.has(x)).length;
+  return !Math.min(a.size,b.size)||shared/Math.min(a.size,b.size)<.6;
+ });
+ const ranked=random(candidates).sort((a,b)=>Number(b.category===item.category)-Number(a.category===item.category));
+ const choices=options(item.meaning,ranked.slice(0,Math.max(20,ranked.filter(x=>x.category===item.category).length)).map(entry=>entry.meaning));
  if(!choices)return null;
  return {id:"expression:"+item.id,mode:"expression",kind:"choice",
   title:item.phrase,prompt:"["+item.category+"] 영어 표현의 뜻을 고르세요.",
@@ -83,29 +254,40 @@ function expressionQuestion(item){
   example:item.example,exampleKo:item.translation};
 }
 function spelling(w){return {id:"spelling:"+w.level+":"+w.word,mode:"spelling",kind:"input",title:meaning(w),prompt:"한국어 뜻에 맞는 영어 단어를 입력하세요.",answer:w.word,voice:w.word,hint:w.word.split(/\s+/).map(part=>random(part.split("")).join(" · ")).join("  /  "),explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:""};}
+// Reviewed contrast items; exact surface form is graded but the ID stays the headword.
+const contrastCloze=new Map([["go","Yesterday, we ______ to the library by bus and then walked home.","went",["came","drove","walked"],"어제 우리는 버스를 타고 도서관에 갔고 그 뒤 걸어서 집에 돌아왔다.","go의 과거형은 went이다. by bus는 이동 수단을 나타낸다."],["buy","At the market, I ______ three apples and paid two dollars.","bought",["sold","found","picked"],"시장에서 사과 세 개를 샀고 2달러를 지불했다.","buy의 과거형은 bought이다. paid가 구매 상황을 뒷받침한다."],["write","She ______ her name at the top of the page yesterday.","wrote",["read","said","heard"],"그녀는 어제 페이지 맨 위에 자신의 이름을 썼다.","write의 과거형은 wrote이다."],["see","From the hill, we ______ a rainbow in the distance.","saw",["heard","tasted","touched"],"언덕에서 우리는 멀리 무지개를 보았다.","see의 과거형은 saw이다. 여기서는 시각적 지각을 뜻한다."],["give","He ______ me his old bicycle as a gift last week.","gave",["lent","sold","showed"],"그는 지난주 낡은 자전거를 나에게 선물로 주었다.","give의 과거형은 gave이다. as a gift는 대가 없이 주었다는 단서이다."],["take","She ______ the medicine after breakfast yesterday.","took",["made","sold","found"],"그녀는 어제 아침 식사 후 약을 복용했다.","take의 과거형은 took이다. take medicine은 약을 복용하다라는 연어이다."],["run","He ______ five kilometers in the park yesterday morning.","ran",["drove","swam","flew"],"그는 어제 아침 공원에서 5킬로미터를 달렸다.","run의 과거형은 ran이다."],["study","Nora ______ for her final exam last night.","studied",["worked","slept","cooked"],"노라는 어젯밤 기말고사를 공부했다.","study는 자음+y로 끝나므로 과거형은 studied이다."],["receive","We ______ the confirmation email this morning, but have not replied yet.","received",["sent","deleted","forwarded"],"우리는 오늘 아침 확인 이메일을 받았지만 아직 답장하지 않았다.","receive는 받는 행위이다. 과거형은 received이다."],["permit","The museum does not ______ flash photography inside the gallery.","permit",["require","recommend","encourage"],"박물관은 전시실 안에서 플래시 촬영을 허용하지 않는다.","permit은 목적어로 명사나 동명사를 취할 수 있다."],["accept","She decided to ______ the job offer after reviewing the contract.","accept",["reject","withdraw","ignore"],"그녀는 계약서를 검토한 후 일자리 제안을 수락하기로 했다.","accept an offer는 제안을 수락하다이다."],["allow","The pass will ______ visitors to enter the garden twice.","allow",["force","require","remind"],"그 입장권은 방문객이 정원에 두 번 들어갈 수 있도록 허용한다.","allow + 목적어 + to부정사 문형이다."],["affect","Lack of sleep can ______ concentration during an exam.","affect",["measure","describe","predict"],"수면 부족은 시험 중 집중력에 영향을 미칠 수 있다.","affect는 영향을 미치다라는 타동사이다. effect는 보통 명사로 쓰인다."],["effect","The new policy had a positive ______ on attendance.","effect",["restriction","decision","report"],"새 정책은 출석률에 긍정적인 영향을 미쳤다.","have an effect on은 ~에 영향을 미치다이다."],["efficient","The new machine is more ______ because it produces the same output using less energy.","efficient",["expensive","fragile","complex"],"새 기계는 같은 생산량을 더 적은 에너지로 만들어 내므로 더 효율적이다.","efficient는 시간·자원 절약을 강조한다. effective는 목표 달성에 초점이 있다."],["effective","The treatment was ______: it achieved the intended result, although it was costly.","effective",["temporary","controversial","preliminary"],"그 치료는 비용이 많이 들었지만 의도한 결과를 달성했으므로 효과적이었다.","effective는 목표 달성에 초점이 있으며 비용 효율성을 보장하지 않는다."],["accurate","The reading was ______ because it closely matched the known reference value.","accurate",["arbitrary","ambiguous","hypothetical"],"측정값은 알려진 기준값과 매우 가까워 정확했다.","accuracy는 실제값 또는 기준값과의 근접성이다."],["precise","The repeated readings were ______, clustering tightly together despite being far from the reference value.","precise",["accurate","random","inconsistent"],"반복 측정값은 기준값과는 멀었지만 서로 매우 가까워 정밀했다.","precision은 반복 측정값 사이의 일치 정도이다. 이 문맥에서 accurate는 맞지 않는다."],["reliable","The instrument gave nearly identical readings each time, making the measurements ______ but not necessarily valid.","reliable",["arbitrary","anomalous","subjective"],"그 기기는 매번 거의 동일한 값을 보여 측정의 신뢰도가 높았지만 반드시 타당한 것은 아니었다.","reliable은 측정의 일관성을, valid는 사용 목적에 대한 타당성을 뜻한다."],["valid","A deductive argument is ______ if its premises cannot all be true while its conclusion is false.","valid",["invalid","irrelevant","subjective"],"연역 논증은 전제가 모두 참인데 결론이 거짓일 수 없다면 타당하다.","논리적 타당성은 전제 자체가 실제로 참인지와 구별된다."],["discrete","The number of students is a ______ variable because it takes separate integer values.","discrete",["continuous","subjective","hypothetical"],"학생 수는 서로 구분되는 정수 값을 취하므로 이산 변수이다.","discrete는 이산적인, continuous는 연속적인이라는 뜻이다."],["prioritize","The team must ______ safety over speed when selecting the equipment.","prioritize",["measure","ignore","question"],"팀은 장비를 선정할 때 속도보다 안전을 우선시해야 한다.","prioritize A over B는 B보다 A를 우선시하다이다."],["suspect","Investigators ______ that the figures were altered, but they have no proof yet.","suspect",["prove","confirm","deny"],"조사관들은 수치가 조작되었다고 의심하지만 아직 증거는 없다.","suspect that은 사실이라고 추정하거나 의심한다는 뜻이며 입증을 의미하지 않는다."],["reimbursement","Employees can claim ______ for approved travel expenses they have already paid.","reimbursement",["permission","insurance","employment"],"직원은 이미 지불한 승인된 출장 경비의 상환을 청구할 수 있다.","reimbursement는 지출한 비용의 상환이다. claim reimbursement for가 자연스러운 결합이다."],["traffic congestion","Expanding public transport may help reduce ______ in busy urban areas.","traffic congestion",["water pollution","housing costs","noise levels"],"대중교통을 확충하면 혼잡한 도시 지역의 교통 정체를 줄이는 데 도움이 될 수 있다.","traffic congestion은 불가산 명사구로 교통 혼잡을 뜻한다."],["overwhelmed","She felt ______ by the amount of work she had to finish in one day.","overwhelmed",["relieved","satisfied","amused"],"그녀는 하루 만에 끝내야 할 업무량에 압도감을 느꼈다.","feel overwhelmed by는 ~에 압도감을 느끼다이다. overwhelming은 압도하는 성질을 나타낸다."],["deductive","A ______ argument is valid when true premises guarantee a true conclusion.","deductive",["inductive","descriptive","empirical"],"연역 논증은 참인 전제가 참인 결론을 보장할 때 타당하다.","deductive reasoning은 전제에서 필연적인 결론을 도출하는 추론이다."],["inductive","An ______ argument may support a conclusion without guaranteeing that it is true.","inductive",["deductive","definitive","conditional"],"귀납 논증은 결론이 참임을 보장하지 않으면서 그 결론을 뒷받침할 수 있다.","inductive reasoning은 관찰 등을 통해 결론을 뒷받침하지만 필연적으로 보장하지는 않는다."]].map(row=>[row[0],row]));
 function sentenceSample(w){
- // Headwords have already passed the letters/apostrophe/space/hyphen filter.
- const re=new RegExp("\\b"+w.word+"\\b","gi");
- return [w,...(w.otherSenses||[])].find(entry=>{
-   const text=String(entry.example||"").trim();
-   return entry.exampleReviewed===true&&String(entry.exampleKo||"").trim()&&text.length<=150&&
-     (text.match(re)||[]).length===1;
+ if(contrastCloze.has(w.word))return {curated:contrastCloze.get(w.word)};
+ const re=new RegExp("(^|[^A-Za-z'-])("+w.word+")(?=$|[^A-Za-z'-])","gi");
+ const candidates=[w,...(w.otherSenses||[])].filter(entry=>{
+  const text=String(entry.example||"").trim();
+  return entry.exampleReviewed===true&&String(entry.exampleKo||"").trim()&&text.length<=150&&
+   !/^(?:can you (?:say|use)|use ['"]|try using|please write a sentence|the (?:article uses|writer chose)|we practiced the verb)/i.test(text)&&
+   (text.match(re)||[]).length===1;
  });
+ // Choose a useful amount of context at each existing level.
+ const target=w.level==="초등"?10:w.level==="중등"?14:19;
+ return candidates.sort((a,b)=>Math.abs(wordCount(a.example)-target)-Math.abs(wordCount(b.example)-target))[0];
 }
-function sentence(w, group){
- const re=new RegExp("\\b"+w.word+"\\b","gi");
+function sentence(w,group){
  const sample=sentenceSample(w);
  if(!sample)return null;
- const text=String(sample.example).trim();
- const blank=text.replace(re,"______");
- if(blank===text)return null;
- // Prefer same-part-of-speech distractors to avoid mixing nouns and verbs.
- const candidates=group.filter(other=>other.partOfSpeech && other.partOfSpeech===w.partOfSpeech);
- const opts=options(w.word,(candidates.length>=4?candidates:group).map(other=>other.word));
+ let blank,text,answer,opts,hint,explanation=w.word+" — "+w.meaning;
+ if(sample.curated){
+  const [,question,correct,wrong,ko,note]=sample.curated;
+  blank=question;answer=correct;opts=random([correct,...wrong]);hint=ko;
+  text=blank.replace("______",answer);explanation+="\n"+note;
+ }else{
+  const re=new RegExp("(^|[^A-Za-z'-])("+w.word+")(?=$|[^A-Za-z'-])","gi");
+  text=String(sample.example).trim();
+  blank=text.replace(re,(_,prefix)=>prefix+"______");answer=w.word;
+  if(blank===text)return null;
+  opts=vocabularyOptions(w,group,"sentence");hint=sample.exampleKo;
+ }
  if(!opts)return null;
  return {id:"sentence:"+w.level+":"+w.word,mode:"sentence",kind:"input",title:blank,
-  prompt:"보기에서 단어를 골라 빈칸에 넣고 정답을 확인하세요. 직접 입력도 가능해요.",
-  answer:w.word,options:opts,voice:text,hint:sample.exampleKo,explanation:w.word+" — "+w.meaning,example:text,exampleKo:sample.exampleKo};
+  prompt:"영어 문맥과 한국어 해석에 모두 맞는 단어를 고르세요. 필요한 형태로 직접 입력해도 돼요.",
+  answer,options:opts,voice:text,hint,explanation,example:text,exampleKo:hint};
 }
 function dialogue(row){
  const opt=random([row[3],row[5],row[6],row[7]]);
@@ -144,6 +326,14 @@ function build(mode){
    // Keep the saved ID, XP, streak and wrong count; refresh content only.
    const current=currentVocabularyQuestion(id,eligible);
    if(current!==undefined)return current;
+   if(id.startsWith("expression:")){
+    const item=essentialExpressions.find(entry=>entry.id===Number(id.slice(11)));
+    if(item)return expressionQuestion(item);
+   }
+   if(id.startsWith("dialog:")){
+    const row=dialogues.find(r=>id==="dialog:"+r[0]+":"+r[2]);
+    if(row)return dialogue(row);
+   }
    const q=Object.assign({},memory.items[id].snapshot);
    if(q.kind==="choice"&&Array.isArray(q.options))q.options=random(q.options);
    return q;
