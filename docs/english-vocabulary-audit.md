@@ -496,3 +496,11 @@
 - perceive A as B, proceed with/to, propose doing/that, qualify for/as, reconcile A with B, render/deem A + 형용사, substitute A for B, validate/verify, withstand–withstood, acclimate to, admonish A for doing/to do, appraise/apprise, arbitrate/mediate, coalesce into/around, denote/connote, deprecate/depreciate, deviate from, diminish 자동사·타동사, disclose/divulge, elicit/illicit 등 보완.
 - anecdote는 일반 영어에서 가산명사로 학습하는 것이 적절하여 런타임 품사를 verb에서 noun으로 수정하고 기존 배열 위치와 원본 파일은 유지. 전체 기본·확장 어휘 스크립트 4개를 격리된 JavaScript 환경에서 실행하여 2,400개 레코드 수정 전후 비교: 대상 50개만 변경, 나머지 2,350개 유지, 단어·IPA·레벨·순서 유지, 품사는 anecdote 1개만 수정 확인. 학습 화면 3종 캐시 갱신. 실제 브라우저 UI·음성·배포·품사 변경에 따른 기존 학습기록 연결·독립 원어민 감수는 별도 확인 필요.
 - 다음: 61차 고등 601~650 (entail부터 similar까지, 동사 24개 및 형용사 26개), 전체 검수 순번 2956~3005.
+
+## 61/65 — 고등 601~650 (전체 검수 순번 2956~3005) — 2026-12-02
+
+- 검토: entail, equate, evoke, exacerbate, extrapolate, foster, impede, inhibit, instigate, invoke, mitigate, negate, obscure, perpetuate, portray, prevail, prohibit, proliferate, reiterate, scrutinize, supersede, undermine, underpin, uphold, aware, basic, certain, common, complex, confident, creative, current, effective, essential, excellent, global, individual, likely, major, modern, natural, ordinary, personal, physical, positive, practical, private, recent, serious, similar.
+- 고등 동사 24개 및 형용사 26개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 및 한국어 번역 각각 25개 개선 (공통 동사 예문 24개 교체 및 major 예문 개선), 적절한 기존 형용사 예문 25개 유지. 다의어·문법·연어·학술 용례 예문 75개 추가.
+- entail doing, equate with/to, extrapolate from, inhibit/prohibit A from doing, invoke 법률·컴퓨터 용법, portray A as B, prevail over/in/on, proliferate 자동사, reiterate that, underpin/undermine, uphold–upheld, aware 서술적 용법과 제한적 한정 용법, certain의 위치별 의미, common to/among, effective in/from 및 efficient 차이, essential that, likely to/that, positive for, serious about, similar to/in 등 보완.
+- 전체 기본·확장 어휘 스크립트 4개를 격리 JavaScript 환경에서 실행하여 수정 전후 2,400개 비교: 대상 50개만 변경, 나머지 2,350개 유지, 기존 단어·IPA·레벨·품사·배열 순서 유지. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포·독립 원어민 감수는 별도 확인 필요.
+- 다음: 62차 고등 651~700 (specific부터 widespread까지, 형용사 50개), 전체 검수 순번 3006~3055.
