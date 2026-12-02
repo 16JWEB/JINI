@@ -424,3 +424,10 @@
 - 고등 명사 50개 개별 검수 (words.js). 뜻풀이 50개, 기본 영문 예문 및 한국어 번역 1개 개선. 기존 개별 검수 예문 49개 유지. 실용 다의어·문법·연어 예문 62개 추가.
 - analysis/analyses, climate/weather, evidence 불가산 및 proof와의 관계, approach to, contribution to, demand that, conflict/contract/object의 품사별 강세, at the expense of, mistake A for B, object to + 동명사, issue·foundation·function·nature 등의 다의어 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 51차 고등 101~150 (policy부터 causation까지; 기본 명사 20개, 추가 명사 30개), 전체 2456~2505.
+
+## 51/65 — 고등 101~150 (전체 2456~2505) — 2026-12-02
+
+- 검토: policy, principle, process, progress, property, range, region, regulation, security, source, structure, survey, task, theory, threat, topic, view, award, belief, benefit, abstraction, accountability, accumulation, accuracy, acquisition, adaptation, advocacy, aggregation, ambiguity, analogy, anatomy, anomaly, anticipation, apparatus, appraisal, arbitration, artifact, assertion, assimilation, assumption, attribute, authenticity, autonomy, axiom, benchmark, bias, calculation, capacity, categorization, causation.
+- 기본 명사 20개 및 확장 명사 30개 개별 검수 (words.js의 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 및 한국어 번역 2개 개선. 기존 개별 검수 예문 48개 유지. 실용 다의어·문법·연어 예문 61개 추가.
+- principle/principal, accuracy/precision, accountability/responsibility, arbitration/mediation, causation/correlation 구분, progress 불가산 및 품사별 강세, property·capacity·attribute·artifact 다의어와 in anticipation of 등의 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
+- 다음: 52차 고등 151~200 (coefficient부터 predator까지), 전체 2506~2555.
