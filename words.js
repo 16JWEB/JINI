@@ -15797,5 +15797,792 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit53High = {
+  "prey": {
+    "meaning": "먹이, 피식자 (보통 불가산·집합 명사); 희생양; ~을 사냥하다·착취하다 (prey on)",
+    "example": "The owl watched its prey from a high branch.",
+    "exampleKo": "올빼미는 높은 나뭇가지에서 먹잇감을 지켜봤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 먹이로 사냥하다 (prey on)",
+        "example": "Owls prey on small mammals and other animals.",
+        "exampleKo": "올빼미는 작은 포유류와 다른 동물을 사냥해 먹어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~의 희생양이 되다 (fall prey to)",
+        "example": "Some consumers fall prey to misleading advertisements.",
+        "exampleKo": "일부 소비자는 오해를 부르는 광고의 피해를 입어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "parasite": {
+    "meaning": "기생 생물, 숙주에서 또는 숙주 안에서 살며 이익을 얻고 숙주에게 해를 끼치는 생물; 기생충",
+    "example": "The veterinarian found a parasite in the dog's fur.",
+    "exampleKo": "수의사는 개의 털에서 기생충을 발견했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "숙주와 기생 생물",
+        "example": "A parasite depends on its host for resources such as nutrients.",
+        "exampleKo": "기생 생물은 영양분 같은 자원을 숙주에게 의존해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "microbe": {
+    "meaning": "미생물, 육안으로 보기 어려운 미세한 생물 (넓은 용례에서는 바이러스도 포함)",
+    "example": "Not every microbe causes disease.",
+    "exampleKo": "모든 미생물이 질병을 일으키는 것은 아니에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유익한 미생물",
+        "example": "Many microbes in the soil help break down organic matter.",
+        "exampleKo": "토양의 많은 미생물은 유기물을 분해하는 데 도움을 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bacterium": {
+    "meaning": "세균 한 개체, 핵막으로 둘러싸인 핵이 없는 단세포 생물 (단수 bacterium, 복수 bacteria /bækˈtɪriə/)",
+    "example": "A single bacterium can reproduce under suitable conditions.",
+    "exampleKo": "세균 한 개체도 조건이 맞으면 증식할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "복수형 bacteria",
+        "example": "Some bacteria help us digest food.",
+        "exampleKo": "일부 세균은 우리가 음식을 소화하도록 도와줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "virus": {
+    "meaning": "바이러스, 유전 물질과 단백질 외피 등을 갖고 숙주 세포에서 증식하는 감염성 입자; 컴퓨터 바이러스",
+    "example": "The virus spreads mainly through close contact.",
+    "exampleKo": "그 바이러스는 주로 밀접한 접촉을 통해 퍼져요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "숙주 세포 내 증식",
+        "example": "A virus relies on a host cell to make new copies of itself.",
+        "exampleKo": "바이러스는 자신의 복제본을 만들기 위해 숙주 세포에 의존해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "컴퓨터 바이러스",
+        "example": "The software detected a computer virus on the device.",
+        "exampleKo": "소프트웨어가 기기에서 컴퓨터 바이러스를 발견했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "immunity": {
+    "meaning": "면역, 감염원 등에 대한 방어 능력·상태 (불가산); 법적 면책·면제",
+    "example": "Vaccination can help the body build immunity.",
+    "exampleKo": "예방접종은 몸이 면역력을 형성하는 데 도움이 될 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "법적 면책 (immunity from prosecution)",
+        "example": "The witness was granted immunity from prosecution.",
+        "exampleKo": "그 증인은 형사 기소를 면제받았어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에 대한 면역 (immunity to)",
+        "example": "Immunity to one strain does not always protect against another.",
+        "exampleKo": "한 균주나 변이형에 대한 면역이 다른 유형에 대해서도 항상 보호 효과를 내는 것은 아니에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "antibody": {
+    "meaning": "항체, 특정 항원을 인식해 결합하는 면역 단백질 (복수 antibodies)",
+    "example": "The test looks for a specific antibody in the blood.",
+    "exampleKo": "그 검사는 혈액에서 특정 항체를 찾아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "항원과 항체의 결합",
+        "example": "An antibody can bind to a specific antigen.",
+        "exampleKo": "항체는 특정 항원에 결합할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "infection": {
+    "meaning": "감염, 병원체가 숙주에 침입하여 증식하는 과정·상태; 감염증 (가산·불가산)",
+    "example": "The doctor checked the wound for signs of infection.",
+    "exampleKo": "의사는 상처에 감염 징후가 있는지 살펴봤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "감염과 증상의 구별",
+        "example": "An infection can occur without noticeable symptoms.",
+        "exampleKo": "감염이 발생해도 뚜렷한 증상이 없을 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "diagnosis": {
+    "meaning": "진단, 증상·검사 결과 등을 통해 질환이나 문제를 판단함 또는 그 결과 (복수 diagnoses /ˌdaɪəɡˈnoʊsiːz/)",
+    "example": "An accurate diagnosis helps doctors choose the right treatment.",
+    "exampleKo": "정확한 진단은 의사가 적절한 치료를 선택하는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "진단을 내리다 (make a diagnosis)",
+        "example": "The doctor reviewed the test results before making a diagnosis.",
+        "exampleKo": "의사는 진단을 내리기 전에 검사 결과를 검토했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "복수 diagnoses",
+        "example": "The study compared the initial and final diagnoses.",
+        "exampleKo": "그 연구는 초기 진단과 최종 진단을 비교했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "symptom": {
+    "meaning": "증상, 환자가 느끼거나 경험하는 질환의 징후 (의학에서 sign은 객관적으로 관찰되는 징후); 문제의 징후",
+    "example": "A persistent cough can be a symptom of several illnesses.",
+    "exampleKo": "지속적인 기침은 여러 질병의 증상일 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "증상과 객관적 징후",
+        "example": "Fatigue is a symptom that cannot always be measured directly.",
+        "exampleKo": "피로감은 항상 직접 측정할 수 있는 것은 아닌 증상이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "비유적인 문제의 징후",
+        "example": "Frequent delays may be a symptom of poor planning.",
+        "exampleKo": "잦은 지연은 계획이 부실하다는 징후일 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "therapy": {
+    "meaning": "치료, 질환·기능 문제를 개선하거나 관리하는 치료 과정; 심리 치료 (가산·불가산)",
+    "example": "After the injury, she attended physical therapy twice a week.",
+    "exampleKo": "그녀는 부상 후 일주일에 두 번 물리 치료를 받았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "언어 치료 (speech therapy)",
+        "example": "The child received speech therapy to improve communication skills.",
+        "exampleKo": "그 아이는 의사소통 능력을 향상하기 위해 언어 치료를 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "vaccine": {
+    "meaning": "백신, 특정 감염원 등에 대한 면역 반응을 유도하도록 만든 제제 (vaccination은 접종 행위)",
+    "example": "The clinic explained when the vaccine would be available.",
+    "exampleKo": "진료소에서는 백신을 언제 접종할 수 있는지 설명했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "백신과 면역 반응",
+        "example": "A vaccine can train the immune system to recognize a pathogen.",
+        "exampleKo": "백신은 면역계가 병원체를 인식하도록 훈련하는 데 도움을 줄 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "genome": {
+    "meaning": "유전체, 생물이나 바이러스 등이 가진 유전 물질 전체",
+    "example": "Researchers compared the genomes of two closely related species.",
+    "exampleKo": "연구진은 서로 가까운 관계에 있는 두 종의 유전체를 비교했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유전체 염기서열 분석 (genome sequencing)",
+        "example": "Genome sequencing can reveal differences in genetic material.",
+        "exampleKo": "유전체 염기서열 분석을 통해 유전 물질의 차이를 확인할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "observatory": {
+    "meaning": "관측소, 천문대, 천체나 자연 현상 등을 관측하는 시설",
+    "example": "We visited the observatory to see Saturn through a telescope.",
+    "exampleKo": "우리는 망원경으로 토성을 보려고 천문대를 방문했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기상 관측소 (weather observatory)",
+        "example": "The weather observatory records atmospheric conditions throughout the year.",
+        "exampleKo": "기상 관측소는 일 년 내내 대기 상태를 기록해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "microscope": {
+    "meaning": "현미경, 작은 대상을 확대하여 관찰하는 기구",
+    "example": "The student examined a leaf under the microscope.",
+    "exampleKo": "학생은 현미경으로 나뭇잎을 관찰했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전자 현미경 (electron microscope)",
+        "example": "An electron microscope can reveal structures too small for a conventional light microscope to resolve.",
+        "exampleKo": "전자 현미경은 일반 광학 현미경으로 구분하기 어려운 작은 구조를 보여 줄 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "asteroid": {
+    "meaning": "소행성, 주로 암석이나 금속으로 이루어져 태양 주위를 도는 작은 천체",
+    "example": "An asteroid can orbit the Sun for millions of years.",
+    "exampleKo": "소행성은 수백만 년 동안 태양 주위를 공전할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "소행성대 (asteroid belt)",
+        "example": "Many asteroids orbit the Sun between Mars and Jupiter.",
+        "exampleKo": "많은 소행성이 화성과 목성 사이에서 태양 주위를 공전해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "observation": {
+    "meaning": "관찰, 관측 (가산·불가산); 관찰을 통해 얻은 사실이나 의견",
+    "example": "The researcher recorded three hours of observation at the bird sanctuary.",
+    "exampleKo": "연구자는 조류 보호구역에서 세 시간 동안 관찰한 내용을 기록했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관찰에 근거한 의견 (an observation)",
+        "example": "She made an interesting observation about the data.",
+        "exampleKo": "그녀는 데이터를 보고 흥미로운 점을 지적했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "measurement": {
+    "meaning": "측정, 길이·양 등을 정해진 단위로 알아내는 과정; 측정값·치수 (가산)",
+    "example": "The first measurement was incorrect, so we tried again.",
+    "exampleKo": "첫 번째 측정값이 잘못되어 다시 측정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "측정의 불확도 (measurement uncertainty)",
+        "example": "Every measurement has some degree of uncertainty.",
+        "exampleKo": "모든 측정값에는 어느 정도의 불확도가 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "variable": {
+    "meaning": "변수, 값이 달라질 수 있는 양·요소; 변하기 쉬운 (형용사)",
+    "example": "Temperature was the only variable we changed in the experiment.",
+    "exampleKo": "실험에서 우리가 바꾼 변수는 온도뿐이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "독립 변수 (independent variable)",
+        "example": "In a controlled experiment, the researcher may deliberately change the independent variable.",
+        "exampleKo": "통제 실험에서는 연구자가 독립 변수를 의도적으로 바꿀 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "변하기 쉬운 (형용사)",
+        "example": "Weather conditions are highly variable in this region.",
+        "exampleKo": "이 지역의 기상 조건은 변화가 심해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "parameter": {
+    "meaning": "매개변수, 모형·함수 등의 성질을 정하는 값; 통계에서 모집단을 나타내는 수치; 한계·조건 (복수 parameters)",
+    "example": "We adjusted one parameter to improve the model's accuracy.",
+    "exampleKo": "모형의 정확도를 높이려고 매개변수 하나를 조정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "모집단 모수 (통계학)",
+        "example": "The population mean is a parameter that can be estimated from a sample.",
+        "exampleKo": "모평균은 표본으로 추정할 수 있는 모집단의 모수예요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "조건·범위 (복수 parameters)",
+        "example": "The team agreed on the parameters of the project before starting.",
+        "exampleKo": "팀은 시작하기 전에 프로젝트의 범위와 조건에 합의했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "replication": {
+    "meaning": "복제, 동일하거나 유사한 사본을 만드는 과정; 연구에서 독립적으로 새 자료를 얻어 결과를 재검증하는 반복 연구",
+    "example": "Independent replication of the study produced similar results.",
+    "exampleKo": "독립적으로 그 연구를 반복했을 때 비슷한 결과가 나왔어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "DNA 복제 (DNA replication)",
+        "example": "DNA replication produces copies of genetic information before cell division.",
+        "exampleKo": "DNA 복제는 세포 분열 전에 유전 정보의 복제본을 만들어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "연구 결과의 독립적 재검증",
+        "example": "Replication with new data can help test whether a finding is robust.",
+        "exampleKo": "새로운 자료를 이용한 반복 연구는 연구 결과가 견고한지 검증하는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "inference": {
+    "meaning": "추론, 증거나 전제에서 결론을 이끌어 냄; 도출된 결론",
+    "example": "Her inference was based on the evidence collected at the site.",
+    "exampleKo": "그녀의 추론은 현장에서 수집한 증거를 바탕으로 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통계적 추론 (statistical inference)",
+        "example": "Statistical inference uses sample data to draw conclusions about a population.",
+        "exampleKo": "통계적 추론은 표본 자료를 활용해 모집단에 관한 결론을 도출해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "interpretation": {
+    "meaning": "해석, 의미·결과를 이해하고 설명하는 방식; 통역; 작품의 표현·해석",
+    "example": "Different readers may offer a different interpretation of the poem.",
+    "exampleKo": "독자마다 그 시를 다르게 해석할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결과의 해석 (interpretation of results)",
+        "example": "The interpretation of the results depends on the assumptions of the model.",
+        "exampleKo": "결과의 해석은 모형의 가정에 따라 달라져요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "methodology": {
+    "meaning": "방법론, 연구 방법을 선택·적용하는 원리와 체계 (method는 개별 방법)",
+    "example": "The report explains the research methodology in detail.",
+    "exampleKo": "그 보고서는 연구 방법론을 자세히 설명해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "연구 방법론의 적절성",
+        "example": "The reviewers questioned whether the methodology was appropriate for the research question.",
+        "exampleKo": "심사자들은 연구 질문에 그 방법론이 적절한지 의문을 제기했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "procedure": {
+    "meaning": "절차, 정해진 순서에 따른 수행 방식; 의료 처치·시술 (가산)",
+    "example": "Follow the safety procedure before starting the machine.",
+    "exampleKo": "기계를 작동하기 전에 안전 절차를 따르세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "의료 시술 (medical procedure)",
+        "example": "The nurse explained what to expect during the procedure.",
+        "exampleKo": "간호사는 시술 중 어떤 일이 진행되는지 설명했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "protocol": {
+    "meaning": "규약, 정해진 절차·지침의 체계; 통신 규약; 외교 의전",
+    "example": "The laboratory updated its protocol for handling samples.",
+    "exampleKo": "연구실은 시료 취급 규약을 개정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통신 규약 (communication protocol)",
+        "example": "The devices use a common protocol to exchange data.",
+        "exampleKo": "기기들은 공통 통신 규약을 사용하여 데이터를 교환해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "외교 의전",
+        "example": "Diplomatic protocol determines the order of official introductions.",
+        "exampleKo": "외교 의전은 공식 소개의 순서를 정해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "statistic": {
+    "meaning": "통계 수치, 표본 자료로 계산한 수치 (가산; statistics는 통계 자료 또는 통계학)",
+    "example": "One statistic in the report surprised the committee.",
+    "exampleKo": "보고서의 한 통계 수치가 위원들을 놀라게 했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "표본 통계량 (sample statistic)",
+        "example": "The sample mean is a statistic used to estimate the population mean.",
+        "exampleKo": "표본 평균은 모평균을 추정하는 데 사용하는 통계량이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "통계학 (statistics, 학문명 단수 취급)",
+        "example": "Statistics is essential for interpreting research data.",
+        "exampleKo": "통계학은 연구 자료를 해석하는 데 필수적이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "probability": {
+    "meaning": "확률, 사건이 일어날 가능성을 0에서 1 사이의 수로 나타낸 것; 일어날 가능성",
+    "example": "The probability of rain increases in the afternoon.",
+    "exampleKo": "오후에는 비가 올 확률이 높아져요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "확률 계산",
+        "example": "For a fair coin, the probability of getting heads is one half.",
+        "exampleKo": "공정한 동전에서 앞면이 나올 확률은 2분의 1이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "algorithm": {
+    "meaning": "알고리즘, 문제 해결이나 계산을 위한 명확한 단계별 절차",
+    "example": "The new algorithm sorts the photos by date.",
+    "exampleKo": "새 알고리즘은 사진을 날짜별로 정렬해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "탐색 알고리즘 (search algorithm)",
+        "example": "A search algorithm can help locate a particular item in a collection.",
+        "exampleKo": "탐색 알고리즘은 자료 모음에서 특정 항목을 찾는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "database": {
+    "meaning": "데이터베이스, 체계적으로 정리되어 검색·관리가 가능한 데이터의 집합",
+    "example": "The hospital stores patient appointments in a secure database.",
+    "exampleKo": "병원은 환자 예약 정보를 보안이 강화된 데이터베이스에 저장해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "데이터베이스를 조회하다 (query a database)",
+        "example": "The application queries the database to retrieve the user's order history.",
+        "exampleKo": "앱은 사용자의 주문 내역을 가져오기 위해 데이터베이스를 조회해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "simulation": {
+    "meaning": "모의실험, 시뮬레이션, 실제 또는 가상의 과정·체계를 모형으로 재현함",
+    "example": "A computer simulation showed how the storm might move.",
+    "exampleKo": "컴퓨터 모의실험으로 폭풍이 어떻게 이동할지 살펴봤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "훈련용 시뮬레이션",
+        "example": "Pilots use a flight simulation to practice handling emergencies.",
+        "exampleKo": "조종사들은 비행 시뮬레이션을 이용해 비상 상황 대처를 연습해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "innovation": {
+    "meaning": "혁신, 새로운 아이디어·방법의 도입과 실용화 (불가산); 새로운 제품·방법 (가산)",
+    "example": "The company encourages innovation by supporting new ideas.",
+    "exampleKo": "그 회사는 새로운 아이디어를 지원해 혁신을 장려해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기술 혁신 (technological innovation)",
+        "example": "Technological innovation can improve the efficiency of public transportation.",
+        "exampleKo": "기술 혁신은 대중교통의 효율을 높일 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "infrastructure": {
+    "meaning": "기반 시설, 사회·조직·서비스가 작동하는 데 필요한 기본 구조와 설비 (불가산)",
+    "example": "The city invested in infrastructure such as bridges and water pipes.",
+    "exampleKo": "시는 교량과 수도관 같은 기반 시설에 투자했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "디지털 기반 시설 (digital infrastructure)",
+        "example": "Reliable digital infrastructure is essential for online education.",
+        "exampleKo": "안정적인 디지털 기반 시설은 온라인 교육에 필수적이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "emission": {
+    "meaning": "배출, 방출, 빛·열·기체 등의 방출 과정; 배출물 (복수 emissions)",
+    "example": "The new engine produces fewer carbon dioxide emissions than the old one under the same test conditions.",
+    "exampleKo": "같은 시험 조건에서 새 엔진은 기존 엔진보다 이산화탄소 배출량이 적어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "온실가스 배출 (greenhouse gas emissions)",
+        "example": "The city aims to reduce greenhouse gas emissions from transportation.",
+        "exampleKo": "시는 교통수단에서 발생하는 온실가스 배출량을 줄이는 것을 목표로 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "pollutant": {
+    "meaning": "오염 물질, 환경에 들어가 유해한 영향을 일으킬 수 있는 물질 (가산; pollution은 오염 현상)",
+    "example": "The filter removes a harmful pollutant from the water.",
+    "exampleKo": "그 필터는 물속의 유해 오염 물질 하나를 제거해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "대기 오염 물질 (air pollutant)",
+        "example": "Nitrogen dioxide is an air pollutant produced during combustion.",
+        "exampleKo": "이산화질소는 연소 과정에서 발생하는 대기 오염 물질이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "contamination": {
+    "meaning": "오염, 원하지 않는 물질·미생물 등이 섞여 순도나 안전성이 저하되는 현상 (불가산)",
+    "example": "The factory closed the well after signs of water contamination appeared.",
+    "exampleKo": "물 오염 징후가 나타나자 공장은 우물을 폐쇄했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "교차 오염 (cross-contamination)",
+        "example": "Separate cutting boards can help prevent cross-contamination in the kitchen.",
+        "exampleKo": "도마를 따로 사용하면 주방에서 교차 오염을 예방하는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conservation": {
+    "meaning": "보전, 보호, 자원을 신중하게 이용·관리함; 물리량의 보존",
+    "example": "Wildlife conservation requires cooperation across borders.",
+    "exampleKo": "야생동물 보존에는 국경을 넘는 협력이 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "에너지 보존 (conservation of energy)",
+        "example": "The law of conservation of energy states that energy cannot be created or destroyed.",
+        "exampleKo": "에너지 보존 법칙에 따르면 에너지는 새로 생기거나 없어지지 않아요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "천연자원 보전 (resource conservation)",
+        "example": "Water conservation becomes especially important during a drought.",
+        "exampleKo": "가뭄에는 물 자원 보전이 특히 중요해져요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "degradation": {
+    "meaning": "악화, 품질·기능의 저하; 물질의 분해 (불가산)",
+    "example": "Soil degradation has reduced the farm's crop yields.",
+    "exampleKo": "토양 악화로 농장의 작물 수확량이 줄었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "생분해 과정 (biological degradation)",
+        "example": "Biological degradation can break down some organic materials.",
+        "exampleKo": "생물학적 분해 과정에서는 일부 유기 물질이 분해될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deforestation": {
+    "meaning": "산림 파괴, 산림이 다른 토지 용도로 전환되거나 장기적으로 사라지는 현상 (모든 벌목을 뜻하지 않음; 불가산)",
+    "example": "Deforestation threatens the habitats of many animals.",
+    "exampleKo": "산림 파괴는 많은 동물의 서식지를 위협해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "산림 파괴의 영향",
+        "example": "Deforestation can reduce biodiversity and disrupt local water cycles.",
+        "exampleKo": "산림 파괴는 생물 다양성을 감소시키고 지역의 물 순환을 교란할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "erosion": {
+    "meaning": "침식, 물·바람·얼음 등에 의해 암석이나 토양이 깎이고 이동하는 과정; 점진적 약화",
+    "example": "Heavy rain caused erosion along the riverbank.",
+    "exampleKo": "폭우로 강둑을 따라 토양 침식이 발생했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신뢰의 점진적 약화 (erosion of trust)",
+        "example": "Repeated broken promises led to an erosion of trust.",
+        "exampleKo": "반복된 약속 위반으로 신뢰가 점차 약해졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "precipitation": {
+    "meaning": "강수, 대기에서 지표로 떨어지는 비·눈·우박 등; 강수량; 화학의 침전·석출 과정",
+    "example": "The weather report predicts little precipitation this weekend.",
+    "exampleKo": "일기예보에 따르면 이번 주말에는 강수량이 적을 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화학적 침전 (precipitation)",
+        "example": "Precipitation can occur when dissolved ions form an insoluble solid.",
+        "exampleKo": "용액에 녹아 있는 이온들이 불용성 고체를 형성하면 침전이 일어날 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "강수에는 비뿐 아니라 눈도 포함",
+        "example": "Snow accounts for much of the annual precipitation in this mountain region.",
+        "exampleKo": "이 산악 지역의 연간 강수량 중 상당 부분은 눈이 차지해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "carbon": {
+    "meaning": "탄소, 원자번호 6인 화학 원소 (C); 환경 문맥에서 탄소 배출의 약칭",
+    "example": "Carbon is present in all living things.",
+    "exampleKo": "탄소는 모든 생명체에 존재해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "탄소 순환 (carbon cycle)",
+        "example": "The carbon cycle describes how carbon moves among the atmosphere, oceans, land, and living organisms.",
+        "exampleKo": "탄소 순환은 탄소가 대기·해양·육지·생물 사이를 어떻게 이동하는지 설명해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sustainability": {
+    "meaning": "지속 가능성, 환경·사회·경제적 조건을 고려하여 장기적으로 유지할 수 있는 성질 (불가산)",
+    "example": "The school discussed sustainability and ways to reduce waste.",
+    "exampleKo": "학교에서는 지속 가능성과 쓰레기를 줄이는 방법을 논의했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "재정적 지속 가능성 (financial sustainability)",
+        "example": "The organization needs a plan to ensure its financial sustainability.",
+        "exampleKo": "그 단체는 재정적 지속 가능성을 확보할 계획이 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "geology": {
+    "meaning": "지질학, 지구의 물질·구조·역사와 이를 변화시키는 과정을 연구하는 학문; 특정 지역의 지질",
+    "example": "She studied geology to learn how mountains form.",
+    "exampleKo": "그녀는 산이 형성되는 과정을 배우려고 지질학을 공부했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지역의 지질 (the geology of)",
+        "example": "The geology of the region includes layers of volcanic rock.",
+        "exampleKo": "그 지역의 지질에는 화산암층이 포함돼 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "tectonics": {
+    "meaning": "지구조학, 지각·암석권의 구조와 변형·운동을 다루는 분야; plate tectonics는 판구조론",
+    "example": "Plate tectonics helps explain why earthquakes occur.",
+    "exampleKo": "판구조론은 지진이 발생하는 이유를 설명하는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "판구조론 (plate tectonics)",
+        "example": "Plate tectonics explains how large plates of the lithosphere move and interact.",
+        "exampleKo": "판구조론은 암석권의 큰 판들이 어떻게 이동하고 상호작용하는지 설명해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "mineral": {
+    "meaning": "광물, 자연적으로 형성되며 일정한 화학 조성과 결정 구조를 가진 고체 물질 (일반적인 지질학 정의); 영양학의 무기질",
+    "example": "The museum displayed a rare mineral found deep underground.",
+    "exampleKo": "박물관에는 지하 깊은 곳에서 발견된 희귀 광물이 전시돼 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "영양소로서의 무기질",
+        "example": "Iron is a mineral that the human body needs in small amounts.",
+        "exampleKo": "철은 인체에 소량 필요한 무기질이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "sediment": {
+    "meaning": "퇴적물, 물·바람 등으로 운반되어 쌓이거나 가라앉은 입자·물질 (주로 불가산)",
+    "example": "The river carried sediment into the lake after the flood.",
+    "exampleKo": "홍수 뒤 강물이 퇴적물을 호수로 실어 날랐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "호수의 퇴적물",
+        "example": "Layers of sediment can preserve evidence of past environmental conditions.",
+        "exampleKo": "퇴적물층은 과거 환경 상태의 증거를 보존할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "volcano": {
+    "meaning": "화산, 마그마·기체 등이 지표로 나오는 통로와 그 주변 지형 (복수 volcanoes 또는 volcanos)",
+    "example": "Scientists are monitoring the volcano for signs of activity.",
+    "exampleKo": "과학자들은 화산 활동의 징후가 있는지 관찰하고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화산 분출 (volcanic eruption)",
+        "example": "An active volcano can release gases even when it is not erupting.",
+        "exampleKo": "활화산은 분출하지 않을 때도 기체를 방출할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "earthquake": {
+    "meaning": "지진, 주로 단층에서 갑작스럽게 에너지가 방출되어 지면이 흔들리는 현상 (가산)",
+    "example": "The earthquake damaged several old buildings in the town.",
+    "exampleKo": "지진으로 그 마을의 오래된 건물 여러 채가 파손됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지진의 규모와 진도",
+        "example": "An earthquake's magnitude measures its size, while shaking intensity can vary by location.",
+        "exampleKo": "지진의 규모는 지진 자체의 크기를 나타내지만 흔들림의 진도는 장소에 따라 달라질 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "astronomy": {
+    "meaning": "천문학, 천체와 우주 현상을 과학적으로 연구하는 학문 (astrology는 점성술)",
+    "example": "His interest in astronomy began when he saw a meteor shower.",
+    "exampleKo": "그는 유성우를 본 뒤 천문학에 관심을 갖게 됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관측 천문학 (observational astronomy)",
+        "example": "Observational astronomy relies on data collected from telescopes and other instruments.",
+        "exampleKo": "관측 천문학은 망원경과 기타 관측 기기에서 수집한 자료를 활용해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "천문학과 점성술 구별",
+        "example": "Astronomy studies celestial objects using scientific methods, unlike astrology.",
+        "exampleKo": "천문학은 점성술과 달리 과학적 방법으로 천체를 연구해요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit53High, item.word)) return;
+    const p = audit53High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
