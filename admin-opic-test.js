@@ -174,7 +174,7 @@
   const mouthShapes=["M183 192 Q183 205 200 194 Q217 205 217 192","M183 192 Q200 201 217 192 Q200 220 183 192","M183 192 Q200 201 217 192 Q214 230 200 230 Q186 230 183 192","M183 192 Q200 201 217 192 Q200 212 183 192"];
   function mouth(frame){const el=root.querySelector("#usagi-mouth");if(el){el.setAttribute("d",mouthShapes[frame]);el.setAttribute("fill",frame?"#b96b78":"none");}}
   function quiet(){clearInterval(mouthTimer);clearTimeout(pauseTimer);mouth(0);}
-  function talk(){clearInterval(mouthTimer);let i=0;mouth(1);mouthTimer=setInterval(()=>mouth([1,2,1,3,2,1][i++%6]),100);}
+  function talk(){clearInterval(mouthTimer);let i=0;mouth(1);mouthTimer=setInterval(()=>mouth([1,2,1,3,2,1][i++%6]),80);}
   function stopSpeech() {
     quiet();
     speechToken += 1;
@@ -198,7 +198,7 @@
     const token = speechToken;
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = "en-US";
-    utterance.rate = 1.25;
+    utterance.rate = 1.0;
     const voices = synth.getVoices();
     const voice = voices.find(v => /^en-US$/i.test(v.lang)) || voices.find(v => /^en/i.test(v.lang));
     if (voice) utterance.voice = voice;
