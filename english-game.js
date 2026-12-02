@@ -33,6 +33,7 @@ const phrases=[
 ["중등","Could you say that again?","다시 말씀해 주시겠어요?"],["중등","I'm looking forward to it.","기대하고 있어요."],["중등","Let me think about it.","생각해 볼게요."],["중등","I haven't decided yet.","아직 결정하지 않았어요."],
 ["고등","I'd appreciate your feedback.","의견을 주시면 감사하겠습니다."],["고등","Could you elaborate on that?","좀 더 자세히 설명해 주시겠어요?"],["고등","I understand your concerns.","걱정하시는 부분을 이해해요."],["고등","Let's consider another approach.","다른 방법을 고려해 봅시다."]];
 const words=(window.WORDS||[]).filter(w=>w&&levels.includes(w.level)&&/^[a-z][a-z' -]*$/i.test(w.word||"")&&String(w.meaning||"").trim());
+const vocabularyById=new Map(words.map(w=>[w.level+":"+w.word,w]));
 const essentialExpressions=(window.JINI_ESSENTIAL_EXPRESSIONS||[]).filter(item=>
  item&&Number.isInteger(item.id)&&item.phrase&&item.meaning&&item.example&&item.translation);
 let level="초등", count=10, game=null, active=false, status="", heard="", recognition=null, recorder=null, stream=null, audioUrl=null, recording=false;
@@ -45,8 +46,10 @@ function random(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=M
 function clean(t){return String(t||"").toLowerCase().trim().replace(/[\s.,!?'"’]/g,"");}
 function meaning(w){
  // Keep grammar notes out of the concise answer choices.
- const plain=String(w.meaning||"").replace(/\([^()]*\)|（[^（）]*）/g," ").replace(/\s+/g," ").trim();
- return plain.split(/[,;]/)[0].trim()||String(w.meaning||"").trim();
+ let plain=String(w.meaning||"");
+ let previous;
+ do {previous=plain;plain=plain.replace(/\([^()]*\)|（[^（）]*）/g," ");} while(plain!==previous);
+ return plain.replace(/\s+/g," ").split(/[,;]/)[0].trim()||String(w.meaning||"").trim();
 }
 function currentVocabularyQuestion(id,group){
  const parts=/^(word|listen|spelling|sentence):([^:]+):([^:]+)$/.exec(id||"");
@@ -80,15 +83,18 @@ function expressionQuestion(item){
   example:item.example,exampleKo:item.translation};
 }
 function spelling(w){return {id:"spelling:"+w.level+":"+w.word,mode:"spelling",kind:"input",title:meaning(w),prompt:"한국어 뜻에 맞는 영어 단어를 입력하세요.",answer:w.word,voice:w.word,hint:random(w.word.split("")).join(" · "),explanation:w.word+" — "+w.meaning,example:w.exampleReviewed?w.example:"",exampleKo:w.exampleReviewed?w.exampleKo:""};}
-function sentence(w, group){
+function sentenceSample(w){
  // Headwords have already passed the letters/apostrophe/space/hyphen filter.
  const re=new RegExp("\\b"+w.word+"\\b","gi");
- // Prefer the primary example, then reviewed additional senses with the exact headword.
- const sample=[w,...(w.otherSenses||[])].find(entry=>{
+ return [w,...(w.otherSenses||[])].find(entry=>{
    const text=String(entry.example||"").trim();
    return entry.exampleReviewed===true&&String(entry.exampleKo||"").trim()&&text.length<=150&&
      (text.match(re)||[]).length===1;
  });
+}
+function sentence(w, group){
+ const re=new RegExp("\\b"+w.word+"\\b","gi");
+ const sample=sentenceSample(w);
  if(!sample)return null;
  const text=String(sample.example).trim();
  const blank=text.replace(re,"______");
@@ -111,8 +117,14 @@ function speaking(row){
 // A previously earned XP credit keeps a question in Remind, even if retried incorrectly.
 function hasEarnedXP(id){const p=memory.items[id];return !!(p&&(p.xpAwarded===true||(p.xpAwarded===undefined&&Number(p.streak)>0)));}
 function inCurrentReviewScope(p){return p&&(p.level===level||p.level==="표현");}
-function wrongItems(){return Object.keys(memory.items).filter(id=>{const p=memory.items[id];return p&&p.snapshot&&inCurrentReviewScope(p)&&Number(p.wrong)>0&&Number(p.streak)===0;});}
-function reminderItems(){return Object.keys(memory.items).filter(id=>{const p=memory.items[id];return p&&p.snapshot&&inCurrentReviewScope(p)&&hasEarnedXP(id);});}
+function reviewAvailable(id){
+ const parts=/^(word|listen|spelling|sentence):([^:]+):([^:]+)$/.exec(id||"");
+ if(!parts)return true;
+ const w=vocabularyById.get(parts[2]+":"+parts[3]);
+ return !!w&&(parts[1]!=="sentence"||!!sentenceSample(w));
+}
+function wrongItems(){return Object.keys(memory.items).filter(id=>{const p=memory.items[id];return p&&p.snapshot&&inCurrentReviewScope(p)&&Number(p.wrong)>0&&Number(p.streak)===0&&reviewAvailable(id);});}
+function reminderItems(){return Object.keys(memory.items).filter(id=>{const p=memory.items[id];return p&&p.snapshot&&inCurrentReviewScope(p)&&hasEarnedXP(id)&&reviewAvailable(id);});}
 function build(mode){
  const eligible=random(pool());
  if(mode==="word")return takeQuestions(eligible.filter(w=>!hasEarnedXP("word:"+w.level+":"+w.word)),w=>wordQuestion(w,mode,eligible),count);
