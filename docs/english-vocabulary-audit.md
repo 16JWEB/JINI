@@ -374,3 +374,10 @@
 - 일상 확장 어휘 50개 개별 검수 (05~07 파일). 뜻풀이 49개, 예문 또는 번역 20개 개선. 실용 다의어·구문 및 상황별 예문 52개 추가.
 - 건강·병원 15개, 직장·업무 28개, 디지털 기기 7개. sprain/strain, employee/employer, invoice/receipt, feedback 불가산, follow-up/follow up, backup/back up, alert의 품사별 용법 보완. 기존 키·품사·IPA·순서 유지, 대상 외 원본 행 불변 정적 검사 완료. 실제 브라우저 실행·음성·배포 별도 확인 필요.
 - 다음: 중등 915~964 (screen recording부터), 전체 2151~2200.
+
+## 44/65 — 중등 915~964 (전체 2151~2200) — 2026-12-02
+
+- 검토: screen recording, unmute, Bluetooth, storage, sync, glitch, lag, password manager, PIN, warranty, return policy, parcel, postage, tracking number, postal code, courier, service charge, cashless, contactless, overdue, due date, transfer fee, withdrawal, deposit, subscription, installment, interest rate, pedestrian, roundabout, toll booth, parking ticket, parking meter, diesel, windshield, rearview mirror, dashboard, taillight, detour, one-way street, curb, pavement, fabric, disinfectant, bleach, broth, storage container, baking sheet, defrost, marinate, simmer.
+- 일상 확장 어휘 50개 개별 검수 (07~10 파일). 뜻풀이 50개, 예문 또는 번역 10개 개선. 실용 다의어·구문 및 상황별 예문 50개 추가.
+- 디지털 8개, 쇼핑·금융 19개, 교통 14개, 생활·요리 9개. PIN, warranty, deposit, installment, interest rate, windshield/windscreen, curb/kerb, pavement, defrost, simmer 등의 의미와 쓰임 보완. 단어 키·품사·IPA·순서 및 대상 외 원본 행 유지 검사, 반영 후 50개 추가 예문 및 데이터 구조 재확인. 영어·한국어·기존 화면의 데이터 버전 갱신. 실제 브라우저·음성·배포 별도 확인 필요.
+- 다음: 중등 965~1014 (peephole부터), 전체 2201~2250.
