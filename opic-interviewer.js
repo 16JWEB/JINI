@@ -9,22 +9,14 @@
   if(!input||!status||!root||!section||!picker)return;
   let frames=[], fallback=null, url="", index=0, timer=0, playing=false, generation=0;
   const CHOICE_KEY="jini-opic-interviewer-choice-v1";
-  let selected="default", initialized=false, missing=false, loading=false;
-  try{if(localStorage.getItem(CHOICE_KEY)==="usagi")selected="usagi";}catch(_){}
+  let selected="usagi", initialized=false, missing=false, loading=false;
+  try{if(localStorage.getItem(CHOICE_KEY)==="default")selected="default";}catch(_){}
   const enabled=()=>selected==="usagi";
   const ready=()=>frames.length>0||!!fallback;
-  function choiceMarkup(){
-    return '<div class="om-mode-picker opic-interviewer-choice"><strong>면접관 선택</strong><div class="om-mode-grid" role="group" aria-label="면접관 선택"><button type="button" class="om-button om-mode-choice" data-opic-interviewer="default" aria-pressed="false"><strong>기본 시험 화면</strong><small>캐릭터 없이 진행</small></button><button type="button" class="om-button om-mode-choice" data-opic-interviewer="usagi" aria-pressed="false"><strong>우사기 면접관</strong><small>캐릭터와 마주 보고 연습</small></button></div><div data-opic-picker-slot></div></div>';
-  }
   function toggleMarkup(){
     return '<div class="opic-interviewer-toggle"><button type="button" class="om-button om-small" data-opic-interviewer-toggle aria-pressed="false">우사기 면접관 표시</button><div data-opic-picker-slot></div></div>';
   }
   function syncControls(){
-    root.querySelectorAll("[data-opic-interviewer]").forEach(button=>{
-      const active=button.dataset.opicInterviewer===selected;
-      button.classList.toggle("is-selected",active);
-      button.setAttribute("aria-pressed",String(active));
-    });
     const toggle=root.querySelector("[data-opic-interviewer-toggle]");
     if(toggle){
       toggle.setAttribute("aria-pressed",String(enabled()));
@@ -44,9 +36,9 @@
     if(enabled())init();
   }
   root.addEventListener("click",event=>{
-    const button=event.target.closest("[data-opic-interviewer],[data-opic-interviewer-toggle]");
+    const button=event.target.closest("[data-opic-interviewer-toggle]");
     if(!button||!root.contains(button))return;
-    choose(button.hasAttribute("data-opic-interviewer-toggle")?(enabled()?"default":"usagi"):button.dataset.opicInterviewer);
+    choose(enabled()?"default":"usagi");
   });
   function db(){
     return new Promise((resolve,reject)=>{
@@ -86,7 +78,7 @@
   }
   function stop(){clearTimeout(timer);playing=false;index=0;draw();}
   function play(){if(playing)return;playing=true;index=0;if(enabled()&&frames.length)tick();else draw();}
-  window.JINI_OPIC_INTERVIEWER={play,stop,choiceMarkup,toggleMarkup};
+  window.JINI_OPIC_INTERVIEWER={play,stop,toggleMarkup};
   new MutationObserver(draw).observe(root,{childList:true});
   function release(items){items.forEach(f=>f.bitmap.close?.());}
   async function load(blob,persist=false){
