@@ -753,6 +753,37 @@
   added.forEach(entry => {
     if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit46Senses, entry.word)) entry.otherSenses.push(...audit46Senses[entry.word]);
   });
+  const audit65High = {
+  "suspect": {
+    "meaning": "~일 것이라고 의심·추정하다 (타동사; suspect that / suspect A of doing); 용의자 (명사 /ˈsʌspekt/); 의심스러운 (형용사 /ˈsʌspekt/)",
+    "addSenses": [
+      {
+        "meaning": "~가 …했다고 의심하다",
+        "example": "The investigators suspected the employee of altering the records.",
+        "exampleKo": "조사관들은 그 직원이 기록을 변경했다고 의심했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "용의자 (명사)",
+        "example": "The police questioned the suspect but had not established guilt.",
+        "exampleKo": "경찰은 용의자를 조사했지만 유죄가 입증된 것은 아니었다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "의심스러운 (형용사)",
+        "example": "Several of the figures in the report looked suspect.",
+        "exampleKo": "보고서의 수치 몇 개는 의심스러워 보였다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  added.forEach(entry => {
+    if (entry.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit65High, entry.word)) return;
+    const p = audit65High[entry.word];
+    entry.meaning = p.meaning;
+    entry.otherSenses.push(...p.addSenses);
+  });
   words.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES = window.JINI_ADDED_VOCAB_BATCHES || []).push({batch:12,count:added.length});
 }());
