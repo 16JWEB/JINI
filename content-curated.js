@@ -12041,6 +12041,7 @@
     dicts[type] = new Map(sources[type].map(item => [item.word, item]));
   }
   for (const [type, key, example, translated] of rows) {
+    if (!sources[type].length) continue;
     const item = dicts[type].get(key);
     if (!item) throw Error('검수 데이터에 대응되는 항목 없음: '+type+'/'+key);
     // A reviewed entry must not abort the remaining English/Korean patches.
