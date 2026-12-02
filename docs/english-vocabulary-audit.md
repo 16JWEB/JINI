@@ -417,3 +417,10 @@
 - 고등 명사 50개 개별 검수 (words.js). 뜻풀이 50개, 기본 영문 예문 8개, 한국어 번역 50개 개선. 실용 다의어·문법·연어 예문 60개 추가.
 - ability to, advantage over, take advantage of, effect/affect, experience 가산·불가산, knowledge/research/wildlife 불가산, argument의 논쟁·논거, solution to, opposite의 품사별 용법, feature의 기능·동사·특집 기사 등을 보완. 기존 단어 키·IPA·품사·순서 및 기존 예문 추가 데이터 유지. 고등 대상만 적용하는 패치로 기존 소스 불변 및 반영 후 데이터 구조 확인, 학습 화면 캐시 버전 갱신. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 50차 고등 51~100 (agriculture부터), 전체 2406~2455.
+
+## 50/65 — 고등 51~100 (전체 2406~2455) — 2026-12-02
+
+- 검토: agriculture, analysis, approach, area, aspect, authority, category, climate, conflict, context, contract, contribution, debate, demand, design, detail, diversity, document, drama, duty, effort, element, evidence, exchange, expense, expert, factor, failure, fashion, finance, focus, foundation, function, goal, growth, impact, importance, impression, independence, issue, item, limit, majority, management, mission, mistake, movement, nature, object, occasion.
+- 고등 명사 50개 개별 검수 (words.js). 뜻풀이 50개, 기본 영문 예문 및 한국어 번역 1개 개선. 기존 개별 검수 예문 49개 유지. 실용 다의어·문법·연어 예문 62개 추가.
+- analysis/analyses, climate/weather, evidence 불가산 및 proof와의 관계, approach to, contribution to, demand that, conflict/contract/object의 품사별 강세, at the expense of, mistake A for B, object to + 동명사, issue·foundation·function·nature 등의 다의어 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
+- 다음: 51차 고등 101~150 (policy부터 causation까지; 기본 명사 20개, 추가 명사 30개), 전체 2456~2505.
