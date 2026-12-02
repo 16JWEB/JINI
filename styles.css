@@ -494,3 +494,33 @@ h2 { margin: 7px 0 0; font-size: 20px; letter-spacing: -.65px; }
 .korean-book-icon svg { display:block; width:100%; height:100%; }
 #korean-study-hub .study-hub-icon .korean-book-icon { width:27px; height:32px; }
 
+/* JINI vocabulary audit65 usability — long reviewed definitions and mobile controls. */
+.vocabulary-section .word-primary,
+.vocabulary-section .word-meaning,
+.vocabulary-section .word-example,
+#player-section .player-word,
+#player-section .player-meaning,
+#player-section .player-other-senses,
+#player-section .player-example,
+#player-section .player-example-extra { min-width: 0; overflow-wrap: anywhere; }
+.vocabulary-section .bookmark-entry,
+#player-section .bookmark-entry { max-width: 100%; }
+.vocabulary-section .bookmark-link,
+#player-section .bookmark-link { min-width: 0; white-space: normal; overflow-wrap: anywhere; text-align: left; }
+.vocabulary-section .bookmark-remove,
+#player-section .bookmark-remove { flex-shrink: 0; }
+@media (max-width: 760px) {
+  .vocabulary-section .word-card { grid-template-columns: minmax(0,1fr) 44px; }
+  .vocabulary-section .play-button { width: 44px; height: 44px; }
+  .vocabulary-section .search-box { min-height: 44px; height: auto; }
+  .vocabulary-section .search-box input { min-width: 0; min-height: 42px; font-size: 16px; }
+  .vocabulary-section .word-meaning-extra,
+  .vocabulary-section .word-extra-example { font-size: 12px; line-height: 1.65; }
+  .vocabulary-section .player-item-select,
+  #player-section .player-item-select { min-height: 44px; max-width: 100%; }
+  #player-section .control-button,
+  .vocabulary-section .bookmark-button,
+  #player-section .bookmark-button { min-height: 44px; }
+  #player-section .control-button.secondary { width: 44px; }
+  #player-section .player-word { font-size: clamp(25px, 7vw, 40px); }
+}
