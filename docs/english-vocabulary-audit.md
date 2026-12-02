@@ -431,3 +431,10 @@
 - 기본 명사 20개 및 확장 명사 30개 개별 검수 (words.js의 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 및 한국어 번역 2개 개선. 기존 개별 검수 예문 48개 유지. 실용 다의어·문법·연어 예문 61개 추가.
 - principle/principal, accuracy/precision, accountability/responsibility, arbitration/mediation, causation/correlation 구분, progress 불가산 및 품사별 강세, property·capacity·attribute·artifact 다의어와 in anticipation of 등의 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 52차 고등 151~200 (coefficient부터 predator까지), 전체 2506~2555.
+
+## 52/65 — 고등 151~200 (전체 2506~2555) — 2026-12-02
+
+- 검토: coefficient, coherence, coincidence, compilation, complexity, compliance, composition, conception, conformity, consistency, constraint, convergence, correlation, criterion, deduction, deficiency, definition, deviation, discrepancy, distribution, ecosystem, organism, specimen, habitat, biodiversity, organ, tissue, cell, molecule, atom, compound, particle, substance, reaction, catalyst, enzyme, protein, chromosome, gene, genetics, heredity, mutation, evolution, fossil, metabolism, respiration, photosynthesis, nutrient, species, predator.
+- 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 5개 및 한국어 번역 8개 개선. 실용 다의어·문법·연어·과학 개념 예문 63개 추가.
+- coherence/consistency, compliance/conformity, criterion/criteria, correlation/causation, deduction, deviation 및 표준편차, 생물 다양성의 세 수준, 원자·분자·화합물, 촉매·효소, 유전자·염색체, 유전·유전학·진화, 대사·세포 호흡·광합성, species 단복수 등 개념 및 문법 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 과학 전문가 감수는 별도 확인 필요.
+- 다음: 53차 고등 201~250 (prey부터 astronomy까지), 전체 2556~2605.
