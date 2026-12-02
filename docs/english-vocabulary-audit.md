@@ -512,3 +512,11 @@
 - specific to/about, successful in, capable of, dependent on, distinct from, fundamental to, limited to, particular about, relevant to, sufficient for/to, unique to, widespread among; chief/former/initial/overall의 주로 한정적 용법, proper의 후치 수식, civil/particular의 의미별 용법, deliberate/frequent/appropriate의 품사별 용법·발음, accurate/precise, efficient/effective, considerable/considerate, distinct/distinctive, reliable/valid, statistically significant와 효과 크기 등 보완.
 - 전체 기본·확장 어휘 스크립트 4개를 격리 JavaScript 환경에서 실행하여 수정 전후 2,400개 비교: 대상 50개만 변경, 나머지 2,350개 유지, 기존 단어·IPA·레벨·품사·배열 순서 유지. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 63차 고등 701~750 (academic부터 objective까지, 형용사 50개), 전체 검수 순번 3056~3105.
+
+## 63/65 — 고등 701~750 (전체 검수 순번 3056~3105) — 2026-12-02
+
+- 검토: academic, adaptive, analogous, analytical, anomalous, applicable, arbitrary, artificial, authentic, autonomous, coherent, cognitive, compatible, comprehensive, conclusive, conditional, consecutive, consistent, contemporary, conventional, corresponding, credible, critical, cumulative, deductive, definitive, descriptive, deterministic, differential, discrete, empirical, equivalent, explicit, factual, feasible, generalized, hypothetical, implicit, incompatible, inductive, inherent, innovative, integral, intellectual, interpretive, intrinsic, logical, methodical, methodological, objective.
+- 고등 형용사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 및 한국어 번역 각각 50개 개선 (공통 예문 50개 교체). 다의어·문법·연어·학술 용례 예문 54개 추가.
+- analogous/applicable/equivalent/integral/intrinsic to, compatible/incompatible/consistent with, conditional on, inherent/implicit in, critical of/to/for, corresponding to 및 후치 수식; consecutive의 주로 한정적 용법, academic·contemporary·integral·objective 등의 명사 용법; adaptive/adaptable, coherent/consistent, comprehensive/comprehensible, credible/credulous, definitive/definite/conclusive, discrete/discreet, explicit/implicit, methodical/methodological 등 보완. 연역의 타당성과 참인 전제, 귀납의 비필연성, 결정론과 예측 가능성, 조건부 확률, 이산 변수, 기술 통계, 미분방정식·정적분, 실증 연구, 내재적 동기 등 개념과 예문 보완.
+- 전체 기본·확장 어휘 스크립트 4개를 격리 JavaScript 환경에서 실행하여 수정 전후 2,400개 비교: 대상 50개만 변경, 나머지 2,350개 유지, 기존 단어·IPA·레벨·품사·배열 순서 유지. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포·독립 원어민 및 분야별 전문가 감수는 별도 확인 필요.
+- 다음: 64차 고등 751~800 (observational부터 derivative까지, 형용사 50개), 전체 검수 순번 3106~3155.
