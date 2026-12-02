@@ -333,8 +333,8 @@
       const saved = JSON.parse(window.localStorage.getItem(STUDY_STATE_KEY) || "null");
       const validPages = ["vocabulary", "ko-vocabulary", "player", "ko-player", "ko-expressions", "ko-expression-player", "ko-game", "verb-forms", "english-expressions", "english-expression-player", "english-game", "speaking", "opic-home", "toeic-speaking", "toeic-basic", "toeic-types", "toeic-mock", "toeic-results", "opic", "opic-basic", "opic-mock", "opic-records", "opic-roleplay", "opic-comparison", "opic-unexpected"];
       if (!saved) return { english: null, korean: null, lastStudy: null };
-      function isValidState(state) {
-        return state && validPages.includes(state.page);
+      function isValidState(state, page) {
+        return state && validPages.includes(state.page) && (!page || state.page === page);
       }
       if (isValidState(saved)) {
         const study = saved.study === "korean" || saved.page.indexOf("ko-") === 0 ? "korean" : "english";
@@ -350,7 +350,7 @@
       };
       if (saved.pages && typeof saved.pages === "object") {
         validPages.forEach(function (page) {
-          if (isValidState(saved.pages[page])) states.pages[page] = saved.pages[page];
+          if (isValidState(saved.pages[page], page)) states.pages[page] = saved.pages[page];
         });
       }
       ["english", "korean"].forEach(function (study) {
@@ -458,7 +458,7 @@
 
   function resumeStudyState(state) {
     if (!state) return;
-    const koreanPage = state.study === "korean" || state.page.indexOf("ko-") === 0;
+    const koreanPage = state.page.indexOf("ko-") === 0;
     const study = koreanPage ? "korean" : "english";
     const validLevels = ["all", "초등", "중등", "고등"];
     const validPlayerLevels = ["초등", "중등", "고등"];
@@ -496,8 +496,11 @@
       if (selectedCard && selectedVocabularyIndex >= 0) selectedCard.scrollIntoView({ block: "center" });
     }
     if (state.page === "verb-forms") renderVerbForms();
-    if (Number.isFinite(state.scrollY) && state.scrollY > 0) {
-      window.requestAnimationFrame(function () { window.scrollTo(0, state.scrollY); });
+    if (Number.isFinite(state.scrollY) && state.scrollY >= 0) {
+      const restoredPage = state.page;
+      window.requestAnimationFrame(function () {
+        if (currentPageView === restoredPage) window.scrollTo(0, state.scrollY);
+      });
     }
     saveStudyState();
   }
@@ -650,7 +653,7 @@
       button.textContent = label;
       button.title = label + "로 이동";
       button.addEventListener("click", function () {
-        setPage(currentStudy === "korean" ? "ko-vocabulary" : "vocabulary");
+        setPage((bookmark.study || "english") === "korean" ? "ko-vocabulary" : "vocabulary");
         activeLevel = bookmark.level;
         currentPage = bookmark.page;
         selectedVocabularyIndex = -1;
@@ -667,8 +670,8 @@
       remove.textContent = "×";
       remove.setAttribute("aria-label", label + " 책갈피 삭제");
       remove.addEventListener("click", function () {
-        bookmarks.vocabulary.splice(index, 1);
-        saveBookmarks();
+        const removed = bookmarks.vocabulary.splice(index, 1)[0];
+        if (!saveBookmarks()) bookmarks.vocabulary.splice(index, 0, removed);
         renderBookmarkLists();
       });
       entry.append(button, remove);
@@ -689,7 +692,7 @@
       button.textContent = label;
       button.title = label + "로 이동";
       button.addEventListener("click", function () {
-        setPage(bookmark.type === "expression" ? "ko-expression-player" : currentStudy === "korean" ? "ko-player" : "player");
+        setPage(bookmark.type === "expression" ? "ko-expression-player" : (bookmark.study || "english") === "korean" ? "ko-player" : "player");
         if (currentStudy === "english") setPlayerLevel(bookmark.level);
         stopPlayback();
         const bookmarkedIndex = playerWords.findIndex(function (item) { return item.word === bookmark.word; });
@@ -704,8 +707,8 @@
       remove.textContent = "×";
       remove.setAttribute("aria-label", label + " 책갈피 삭제");
       remove.addEventListener("click", function () {
-        bookmarks.player.splice(index, 1);
-        saveBookmarks();
+        const removed = bookmarks.player.splice(index, 1)[0];
+        if (!saveBookmarks()) bookmarks.player.splice(index, 0, removed);
         renderBookmarkLists();
       });
       entry.append(button, remove);
@@ -772,6 +775,7 @@
   }
 
   function toggleVocabularyBookmark() {
+    const previous = bookmarks.vocabulary.slice();
     const query = search.value.trim();
     const index = bookmarks.vocabulary.findIndex(function (bookmark) {
       return (bookmark.study || "english") === currentStudy &&
@@ -786,7 +790,7 @@
     if (saveBookmarks()) {
       renderBookmarkLists();
       showToast(index >= 0 ? "페이지 책갈피를 삭제했어요." : "현재 페이지를 책갈피에 저장했어요.");
-    }
+    } else bookmarks.vocabulary = previous;
   }
 
   function togglePlayerBookmark() {
@@ -805,6 +809,7 @@
     const expressionPlayer = currentPageView === "ko-expression-player";
     const bookmarkLevel = expressionPlayer ? "일상 표현" : currentStudy === "korean" ? "기초" : playerLevel;
     const bookmarkType = expressionPlayer ? "expression" : "word";
+    const previous = bookmarks.player.slice();
     const index = bookmarks.player.findIndex(function (bookmark) {
       return (bookmark.study || "english") === currentStudy &&
         bookmark.level === bookmarkLevel && (bookmark.type || "word") === bookmarkType && bookmark.word === item.word;
@@ -826,7 +831,7 @@
       renderBookmarkLists();
       showToast(index >= 0 ? (expressionPlayer ? "표현 책갈피를 삭제했어요." : "단어 책갈피를 삭제했어요.") :
         (expressionPlayer ? "현재 표현을 책갈피에 저장했어요." : "현재 단어를 책갈피에 저장했어요."));
-    }
+    } else bookmarks.player = previous;
   }
 
   // One eligibility rule for visible and spoken vocabulary examples.
@@ -2079,6 +2084,10 @@
   document.getElementById("player-count-high").textContent = counts.high + "개";
   playerWords = words.filter(function (item) { return item.level === playerLevel; });
   bookmarks = loadBookmarks();
+  window.addEventListener("jini-learning-progress-merged", function () {
+    bookmarks = loadBookmarks();
+    renderBookmarkLists();
+  });
   renderBookmarkLists();
   updateVerbAutoButton();
   studyStates = loadStudyStates();
