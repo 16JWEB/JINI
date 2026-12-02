@@ -410,3 +410,10 @@
 - neither의 부정 동의 도치·neither of·neither A nor B, meanwhile의 동시 진행 및 대비, overnight의 시간·비유·형용사 용법, beforehand의 사전 준비, perhaps의 가능성·조심스러운 제안 보완. 단어 키·기존 품사·IPA·순서 및 대상 외 원본 행 유지 재확인. 학습 화면 데이터 버전 갱신.
 - 완료 확인: 누적 검수 기록 1~48차의 초등 1~1236 및 중등 1~1119 범위에 누락이나 중복 구간 없음. 초등 1,236/1,236, 중등 1,119/1,119 검수 완료. 전체 2,355/3,160 (74.5%). 고등 805개 남음. 이는 검수 기록 및 이번 변경의 정적 데이터 확인 기준이며 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 49차 고등 1~50 (ability부터 feature까지), 전체 2356~2405.
+
+## 49/65 — 고등 1~50 (전체 2356~2405) — 2026-12-02
+
+- 검토: ability, advantage, attention, behavior, challenge, choice, community, condition, culture, decision, development, education, effect, environment, experience, fact, freedom, government, knowledge, memory, opportunity, opinion, population, purpose, quality, relationship, research, responsibility, society, technology, tradition, value, violence, wildlife, resource, economy, industry, material, method, opposite, achievement, argument, communication, competition, consequence, solution, standard, treatment, wealth, feature.
+- 고등 명사 50개 개별 검수 (words.js). 뜻풀이 50개, 기본 영문 예문 8개, 한국어 번역 50개 개선. 실용 다의어·문법·연어 예문 60개 추가.
+- ability to, advantage over, take advantage of, effect/affect, experience 가산·불가산, knowledge/research/wildlife 불가산, argument의 논쟁·논거, solution to, opposite의 품사별 용법, feature의 기능·동사·특집 기사 등을 보완. 기존 단어 키·IPA·품사·순서 및 기존 예문 추가 데이터 유지. 고등 대상만 적용하는 패치로 기존 소스 불변 및 반영 후 데이터 구조 확인, 학습 화면 캐시 버전 갱신. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
+- 다음: 50차 고등 51~100 (agriculture부터), 전체 2406~2455.
