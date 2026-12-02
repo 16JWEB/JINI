@@ -438,3 +438,10 @@
 - 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 5개 및 한국어 번역 8개 개선. 실용 다의어·문법·연어·과학 개념 예문 63개 추가.
 - coherence/consistency, compliance/conformity, criterion/criteria, correlation/causation, deduction, deviation 및 표준편차, 생물 다양성의 세 수준, 원자·분자·화합물, 촉매·효소, 유전자·염색체, 유전·유전학·진화, 대사·세포 호흡·광합성, species 단복수 등 개념 및 문법 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 과학 전문가 감수는 별도 확인 필요.
 - 다음: 53차 고등 201~250 (prey부터 astronomy까지), 전체 2556~2605.
+
+## 53/65 — 고등 201~250 (전체 2556~2605) — 2026-12-02
+
+- 검토: prey, parasite, microbe, bacterium, virus, immunity, antibody, infection, diagnosis, symptom, therapy, vaccine, genome, observatory, microscope, asteroid, observation, measurement, variable, parameter, replication, inference, interpretation, methodology, procedure, protocol, statistic, probability, algorithm, database, simulation, innovation, infrastructure, emission, pollutant, contamination, conservation, degradation, deforestation, erosion, precipitation, carbon, sustainability, geology, tectonics, mineral, sediment, volcano, earthquake, astronomy.
+- 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 5개 및 한국어 번역 7개 개선. 실용 다의어·문법·연어·과학 개념 예문 63개 추가.
+- bacterium/bacteria, diagnosis/diagnoses, 감염·증상, 백신·면역·항체, 유전체, 변수·모수·통계량, 반복 연구·DNA 복제, 강수·침전, 산림 파괴와 단순 벌목 구별, 지구조학·판구조론, 지진 규모·진도, 천문학·점성술 등의 개념과 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 과학 전문가 감수는 별도 확인 필요.
+- 다음: 54차 고등 251~300 (galaxy부터 scholarship까지), 전체 2606~2655.
