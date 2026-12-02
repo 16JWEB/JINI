@@ -22090,5 +22090,864 @@ derivative|The artist created a derivative work that acknowledged the original d
     if (p.partOfSpeech) item.partOfSpeech = p.partOfSpeech;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit61High = {
+  "entail": {
+    "meaning": "수반하다, 필연적으로 포함하다 (타동사; entail + 명사/동명사); involve보다 필연적 결과를 강조",
+    "example": "The transition to renewable energy entails significant changes in infrastructure.",
+    "exampleKo": "재생 에너지로의 전환은 기반 시설의 상당한 변화를 수반한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 일을 수반하다",
+        "example": "Conducting the study entails collecting data from several regions.",
+        "exampleKo": "그 연구를 수행하려면 여러 지역에서 자료를 수집해야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "equate": {
+    "meaning": "동일시하다, 동등하다고 여기다 (타동사; equate A with B); 동등하다 (자동사; equate to)",
+    "example": "It is misleading to equate economic growth with social progress.",
+    "exampleKo": "경제 성장과 사회 발전을 동일시하면 오해를 낳을 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수치상 ~에 해당하다",
+        "example": "A reduction of ten percent equates to a saving of two million dollars.",
+        "exampleKo": "10퍼센트의 감소는 200만 달러 절감에 해당한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "evoke": {
+    "meaning": "기억·감정·이미지를 불러일으키다 (타동사; evoke A); evoke는 감정·연상을, elicit은 반응·답변을 이끌어 내는 데 자주 사용",
+    "example": "The photographs evoke memories of the town before its redevelopment.",
+    "exampleKo": "그 사진들은 재개발 이전 마을에 대한 기억을 불러일으킨다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "특정 감정을 불러일으키다",
+        "example": "The novel evokes a sense of isolation through its descriptions of the landscape.",
+        "exampleKo": "그 소설은 풍경 묘사를 통해 고립감을 불러일으킨다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exacerbate": {
+    "meaning": "이미 존재하는 문제·갈등·증상을 악화시키다 (타동사; exacerbate A); aggravate와 유사",
+    "example": "Prolonged drought can exacerbate existing water shortages.",
+    "exampleKo": "장기간의 가뭄은 기존의 물 부족을 악화시킬 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "사회적 문제를 심화시키다",
+        "example": "Unequal access to education may exacerbate social inequality.",
+        "exampleKo": "교육 기회의 불평등은 사회적 불평등을 심화시킬 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "extrapolate": {
+    "meaning": "관측 범위 밖의 값을 외삽하다, 제한된 자료로 더 넓은 범위를 추정하다 (자동사·타동사; extrapolate from A / extrapolate A from B)",
+    "example": "Researchers should be cautious when extrapolating from a small sample to an entire population.",
+    "exampleKo": "연구자들은 소규모 표본에서 전체 모집단으로 결과를 확대 추정할 때 신중해야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "관측 범위 밖의 값을 추정하다",
+        "example": "The team extrapolated future demand from historical consumption data.",
+        "exampleKo": "연구팀은 과거 소비 자료를 바탕으로 미래 수요를 추정했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "foster": {
+    "meaning": "성장·협력 등을 촉진하다, 조성하다; 아이를 위탁 양육하다 (타동사); 위탁 양육의 (형용사, 명사 앞)",
+    "example": "Collaborative projects can foster a sense of responsibility among students.",
+    "exampleKo": "협동 프로젝트는 학생들 사이에 책임감을 길러 줄 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "창의성을 기르다",
+        "example": "The school fosters creativity by encouraging students to explore their own ideas.",
+        "exampleKo": "학교는 학생들이 자신의 생각을 탐구하도록 장려하여 창의성을 기른다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "위탁 양육하다",
+        "example": "The couple fostered two children while a permanent home was being arranged.",
+        "exampleKo": "그 부부는 아이들이 장기적으로 지낼 가정을 알아보는 동안 두 아이를 위탁 양육했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "impede": {
+    "meaning": "진행·이동·발전을 방해하다, 지연시키다 (타동사; impede A); hinder와 유사",
+    "example": "A lack of reliable data may impede the development of effective policies.",
+    "exampleKo": "신뢰할 수 있는 자료가 부족하면 효과적인 정책 개발이 지연될 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이동을 방해하다",
+        "example": "Fallen trees impeded access to the village.",
+        "exampleKo": "쓰러진 나무들이 마을로 가는 길을 막았다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "inhibit": {
+    "meaning": "억제하다, 저해하다 (타동사; inhibit A / inhibit A from doing); 심리적으로 행동을 위축시키다",
+    "example": "Low temperatures inhibit the growth of certain bacteria.",
+    "exampleKo": "낮은 온도는 특정 세균의 성장을 억제한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하지 못하게 위축시키다",
+        "example": "Fear of criticism can inhibit students from expressing their opinions.",
+        "exampleKo": "비판받을 것이라는 두려움은 학생들이 의견을 표현하는 것을 위축시킬 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "instigate": {
+    "meaning": "일을 일으키다, 부추기다, 시작하게 하다 (타동사; instigate a conflict/investigation); 갈등 등 부정적 사건에 자주 쓰임",
+    "example": "The false accusations instigated a dispute between the two groups.",
+    "exampleKo": "거짓 비난은 두 집단 사이의 분쟁을 일으켰다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공식 절차를 개시하다",
+        "example": "The agency instigated an investigation into the reported violations.",
+        "exampleKo": "그 기관은 신고된 위반 행위에 대한 조사에 착수했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "invoke": {
+    "meaning": "법·권한·원칙 등을 원용하다, 근거로 내세우다; 도움을 간청하다; (컴퓨터) 호출하다 (타동사)",
+    "example": "The lawyer invoked a constitutional principle to support her argument.",
+    "exampleKo": "변호사는 자신의 논거를 뒷받침하기 위해 헌법상의 원칙을 원용했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "권한을 발동하다",
+        "example": "The government invoked emergency powers during the crisis.",
+        "exampleKo": "정부는 위기 상황에서 비상 권한을 발동했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "함수를 호출하다",
+        "example": "The program invokes a function whenever a new request arrives.",
+        "exampleKo": "그 프로그램은 새 요청이 들어올 때마다 함수를 호출한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "mitigate": {
+    "meaning": "위험·피해·심각성을 완화하다, 줄이다 (타동사; mitigate A); 완전히 제거한다는 뜻은 아님",
+    "example": "Urban trees can help mitigate the effects of extreme heat.",
+    "exampleKo": "도시의 나무는 극심한 더위의 영향을 완화하는 데 도움이 될 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "위험을 줄이다",
+        "example": "The company introduced safeguards to mitigate the risk of data loss.",
+        "exampleKo": "회사는 자료 손실 위험을 줄이기 위한 안전장치를 도입했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "negate": {
+    "meaning": "효과·가치 등을 무효화하다, 상쇄하다; 명제·주장을 부정하다 (타동사)",
+    "example": "Poor insulation can negate the benefits of an efficient heating system.",
+    "exampleKo": "단열이 제대로 되지 않으면 효율적인 난방 시스템의 이점이 상쇄될 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "논리적 명제를 부정하다",
+        "example": "To negate the statement 'All birds can fly,' it is enough to show that at least one bird cannot fly.",
+        "exampleKo": "‘모든 새는 날 수 있다’라는 명제를 부정하려면 날지 못하는 새가 적어도 하나 있음을 보이면 된다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "obscure": {
+    "meaning": "가리다, 불분명하게 만들다 (타동사; obscure A); 잘 알려지지 않은, 모호한 (형용사)",
+    "example": "Excessive technical detail can obscure the main point of an argument.",
+    "exampleKo": "지나치게 많은 전문적 세부 사항은 논증의 핵심을 흐릴 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "시야를 가리다",
+        "example": "Thick clouds obscured the mountain peaks.",
+        "exampleKo": "두꺼운 구름이 산봉우리들을 가렸다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "잘 알려지지 않은 (형용사)",
+        "example": "The researcher discovered a reference to an obscure historical figure.",
+        "exampleKo": "연구자는 잘 알려지지 않은 역사적 인물에 대한 언급을 발견했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "perpetuate": {
+    "meaning": "계속되게 하다, 지속시키다 (타동사; perpetuate A); 불평등·고정관념 등 부정적 현상에 자주 쓰임",
+    "example": "Misleading media coverage can perpetuate harmful stereotypes.",
+    "exampleKo": "오해를 불러일으키는 언론 보도는 해로운 고정관념을 지속시킬 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기존 악순환을 지속시키다",
+        "example": "Limited access to education can perpetuate cycles of poverty.",
+        "exampleKo": "교육 기회의 제한은 빈곤의 악순환을 지속시킬 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "portray": {
+    "meaning": "묘사하다, 그려 내다; 배역을 연기하다 (타동사; portray A as B)",
+    "example": "The documentary portrays the community as resilient in the face of adversity.",
+    "exampleKo": "그 다큐멘터리는 그 공동체를 역경 속에서도 회복력이 강한 곳으로 묘사한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인물을 연기하다",
+        "example": "The actor portrays a scientist struggling to gain recognition for her discoveries.",
+        "exampleKo": "그 배우는 자신의 발견을 인정받기 위해 애쓰는 과학자를 연기한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "prevail": {
+    "meaning": "우세하다, 이기다; 널리 존재하다 (자동사; prevail over A / prevail in A); 설득하다 (prevail on/upon A to do)",
+    "example": "Despite strong opposition, the argument for greater transparency ultimately prevailed.",
+    "exampleKo": "강한 반대에도 불구하고 더 높은 투명성을 요구하는 주장이 결국 관철되었다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "널리 존재하다",
+        "example": "Dry conditions prevail in the region throughout the summer.",
+        "exampleKo": "그 지역에서는 여름 내내 건조한 기후가 지속된다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~하도록 설득하다 (격식)",
+        "example": "The organizers prevailed upon the expert to give a public lecture.",
+        "exampleKo": "주최 측은 그 전문가를 설득하여 공개 강연을 하게 했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "prohibit": {
+    "meaning": "금지하다, 못하게 하다 (타동사; prohibit A / prohibit A from doing); 법·규정에 자주 사용",
+    "example": "The regulations prohibit companies from discharging untreated waste into rivers.",
+    "exampleKo": "그 규정은 기업이 처리하지 않은 폐기물을 강에 배출하는 것을 금지한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "행위를 금지하다",
+        "example": "The museum prohibits photography in certain exhibition rooms.",
+        "exampleKo": "박물관은 일부 전시실에서 사진 촬영을 금지한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "proliferate": {
+    "meaning": "빠르게 늘어나다, 증식하다 (주로 자동사; proliferate rapidly)",
+    "example": "Online sources of information have proliferated over the past two decades.",
+    "exampleKo": "지난 20년 동안 온라인 정보원이 급격히 늘어났다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "세포 등이 증식하다",
+        "example": "Under favorable conditions, these cells proliferate rapidly.",
+        "exampleKo": "유리한 조건에서 이 세포들은 빠르게 증식한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reiterate": {
+    "meaning": "강조하거나 분명히 하기 위해 되풀이하다 (타동사; reiterate A / reiterate that)",
+    "example": "The report reiterates the need for independent verification of the results.",
+    "exampleKo": "그 보고서는 결과를 독립적으로 검증할 필요성을 거듭 강조한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라고 다시 강조하다",
+        "example": "The chair reiterated that all participants had the right to withdraw.",
+        "exampleKo": "의장은 모든 참가자가 참여를 철회할 권리가 있다고 다시 강조했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "scrutinize": {
+    "meaning": "면밀히 조사하다, 세심하게 검토하다 (타동사; scrutinize A); examine보다 세부 검토를 강조",
+    "example": "Reviewers scrutinized the methodology before accepting the paper for publication.",
+    "exampleKo": "심사위원들은 논문의 게재를 승인하기 전에 연구 방법을 면밀히 검토했다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "자료의 신뢰성을 따져 보다",
+        "example": "Readers should scrutinize the evidence behind extraordinary claims.",
+        "exampleKo": "독자는 이례적인 주장을 뒷받침하는 증거를 면밀히 검토해야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "supersede": {
+    "meaning": "기존의 것을 대신하여 효력을 잃게 하다, 대체하다 (타동사; supersede A); replace보다 공식 규정·기술의 교체에 자주 사용",
+    "example": "The updated guidelines supersede all previous versions of the document.",
+    "exampleKo": "개정된 지침은 이전의 모든 문서 버전을 대체한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "새 기술로 대체되다",
+        "example": "The older system was gradually superseded by a more efficient technology.",
+        "exampleKo": "기존 시스템은 점차 더 효율적인 기술로 대체되었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "undermine": {
+    "meaning": "신뢰·권위·기반 등을 약화시키다; 아래를 침식시키다 (타동사; undermine A)",
+    "example": "Inconsistent results may undermine confidence in the proposed theory.",
+    "exampleKo": "일관되지 않은 결과는 제안된 이론에 대한 신뢰를 약화시킬 수 있다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "구조물의 아래를 침식시키다",
+        "example": "Floodwater undermined the foundations of the bridge.",
+        "exampleKo": "홍수가 다리의 기초 아래를 침식시켰다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "underpin": {
+    "meaning": "이론·제도 등의 토대를 이루다, 뒷받침하다; 구조물의 기초를 보강하다 (타동사; underpin A; underpinned, underpinning)",
+    "example": "Several assumptions underpin the economic model.",
+    "exampleKo": "여러 가정이 그 경제 모형의 토대를 이룬다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "원리·가치가 토대가 되다",
+        "example": "The policy is underpinned by the principle of equal access to education.",
+        "exampleKo": "그 정책은 교육 기회의 평등이라는 원칙에 기반한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "uphold": {
+    "meaning": "원칙·권리·판결을 지키다, 유지하다, 인정하다 (타동사; uphold A; upheld–upheld)",
+    "example": "Universities must uphold standards of academic integrity.",
+    "exampleKo": "대학은 학문적 진실성의 기준을 지켜야 한다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "판결을 유지하다",
+        "example": "The appeals court upheld the lower court's ruling.",
+        "exampleKo": "항소 법원은 하급심의 판결을 유지했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "aware": {
+    "meaning": "알고 있는, 인식하고 있는 (형용사; 주로 서술적 be aware of A / be aware that); 명사 앞에서는 environmentally aware 등 제한적 결합",
+    "example": "Many shoppers are aware that reusable bags help reduce plastic waste.",
+    "exampleKo": "많은 소비자는 재사용 가방이 플라스틱 쓰레기를 줄이는 데 도움이 된다는 것을 알고 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 인식하고 있다 (aware of)",
+        "example": "Participants must be aware of the risks associated with the procedure.",
+        "exampleKo": "참가자들은 그 절차에 따르는 위험을 알고 있어야 한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "환경 등에 대한 인식이 높은 (수식어와 결합하여 한정적 용법)",
+        "example": "The campaign is aimed at environmentally aware consumers.",
+        "exampleKo": "그 캠페인은 환경에 대한 인식이 높은 소비자를 대상으로 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "basic": {
+    "meaning": "기본적인, 기초적인, 필수적인 (형용사; 한정·서술 모두 가능; basic to A는 A의 토대가 되는)",
+    "example": "The course teaches basic first-aid skills that can help in an emergency.",
+    "exampleKo": "이 수업에서는 응급 상황에 도움이 되는 기본 응급처치 기술을 가르칩니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 기본이 되는",
+        "example": "Trust is basic to any successful partnership.",
+        "exampleKo": "신뢰는 모든 성공적인 협력 관계의 기본이다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "가장 단순한 형태의",
+        "example": "The equipment is quite basic, but it is adequate for the experiment.",
+        "exampleKo": "그 장비는 상당히 기본적인 수준이지만 실험에는 충분하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "certain": {
+    "meaning": "확실한, 확신하는 (서술적 be certain of/about/that); 특정한, 어떤 (한정적 certain + 명사)",
+    "example": "Certain plants attract bees, while others are pollinated by the wind.",
+    "exampleKo": "어떤 식물은 벌을 끌어들이고 다른 식물은 바람을 통해 수분됩니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 확신하다 (certain that)",
+        "example": "We cannot be certain that the results apply to every population.",
+        "exampleKo": "그 결과가 모든 모집단에 적용된다고 확신할 수는 없다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "확실한 결과를 뜻하다",
+        "example": "It is almost certain that demand will continue to grow.",
+        "exampleKo": "수요가 계속 증가할 것은 거의 확실하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "common": {
+    "meaning": "흔한, 일반적인; 공통의, 공동의 (형용사; common among/to; have A in common은 공통점을 지니다)",
+    "example": "It is common for the trail to be muddy after several days of rain.",
+    "exampleKo": "비가 며칠 내린 뒤 산책로가 진흙탕이 되는 것은 흔한 일입니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "여러 집단에 공통적인 (common to)",
+        "example": "The two languages share features common to many languages in the region.",
+        "exampleKo": "두 언어는 그 지역의 여러 언어에 공통적인 특징을 공유한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~ 사이에서 흔한 (common among)",
+        "example": "Sleep difficulties are common among shift workers.",
+        "exampleKo": "수면 문제는 교대 근무자들 사이에서 흔하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "complex": {
+    "meaning": "복잡한, 여러 요소가 얽힌 (형용사); 복합 시설·복합체 (명사); complicated는 이해·처리가 어려운 측면을 강조",
+    "example": "The problem looked complex, but the diagram helped us understand each step.",
+    "exampleKo": "그 문제는 복잡해 보였지만 도표 덕분에 각 단계를 이해할 수 있었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "복합적인 요인",
+        "example": "Poverty is shaped by a complex interaction of social and economic factors.",
+        "exampleKo": "빈곤은 사회적·경제적 요인들의 복잡한 상호작용에 의해 형성된다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "복합 시설 (명사)",
+        "example": "The university is building a new research complex.",
+        "exampleKo": "대학은 새로운 연구 시설 단지를 건설하고 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "confident": {
+    "meaning": "자신 있는, 확신하는 (형용사; confident of/about A / confident that; 한정적 a confident speaker)",
+    "example": "After several rehearsals, he felt confident enough to give the speech.",
+    "exampleKo": "여러 차례 연습한 뒤 그는 자신 있게 연설할 수 있었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결과를 확신하다",
+        "example": "The researchers are confident that the findings can be replicated.",
+        "exampleKo": "연구자들은 그 결과가 재현될 수 있다고 확신한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에 자신이 있다",
+        "example": "She is confident of her ability to lead the team.",
+        "exampleKo": "그녀는 팀을 이끌 자신의 능력을 확신한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "creative": {
+    "meaning": "창의적인, 독창적인, 창작의 (형용사; 한정·서술 모두 가능)",
+    "example": "The students found a creative way to reuse the boxes from the delivery.",
+    "exampleKo": "학생들은 배달 상자를 재사용할 창의적인 방법을 찾아냈습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "창의적인 접근법",
+        "example": "The problem requires a creative approach rather than a routine solution.",
+        "exampleKo": "그 문제는 일상적인 해결책보다는 창의적인 접근법을 요구한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "current": {
+    "meaning": "현재의, 현행의 (주로 한정적); 최신 상태인, 유통되는 (서술적); 흐름·해류·전류 (명사)",
+    "example": "The current schedule lists the bus times for weekdays and weekends.",
+    "exampleKo": "현재 시간표에는 평일과 주말의 버스 시간이 나와 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "최신 상태인",
+        "example": "The information on the website is no longer current.",
+        "exampleKo": "웹사이트의 정보는 더 이상 최신 상태가 아니다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "전류 (명사)",
+        "example": "An electric current flows through the circuit.",
+        "exampleKo": "전류가 회로를 흐른다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "effective": {
+    "meaning": "효과적인, 실효성 있는 (형용사; effective in doing / effective against A); 발효되는 (effective from); efficient는 자원·시간 효율에 초점",
+    "example": "The new study plan was effective because it included regular review sessions.",
+    "exampleKo": "새 학습 계획은 정기적인 복습 시간을 포함해 효과적이었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 데 효과적인",
+        "example": "The intervention was effective in reducing absenteeism.",
+        "exampleKo": "그 개입 조치는 결석률을 줄이는 데 효과적이었다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~부터 효력이 있는",
+        "example": "The revised regulations will be effective from the beginning of next month.",
+        "exampleKo": "개정 규정은 다음 달 초부터 효력이 발생한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "essential": {
+    "meaning": "필수적인, 꼭 필요한; 본질적인, 핵심적인 (형용사; essential to/for A / It is essential that + 동사원형 또는 should)",
+    "example": "Clean water is essential for the health of people, animals, and plants.",
+    "exampleKo": "깨끗한 물은 사람과 동물, 식물의 건강에 필수적입니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것이 필수적이다",
+        "example": "It is essential that every participant give informed consent.",
+        "exampleKo": "모든 참가자가 충분한 설명을 듣고 동의하는 것이 필수적이다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "핵심적 특징",
+        "example": "The model captures the essential features of the process.",
+        "exampleKo": "그 모형은 과정의 핵심적인 특징을 포착한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "excellent": {
+    "meaning": "뛰어난, 매우 훌륭한 (형용사; 한정·서술 모두 가능; excellent at doing)",
+    "example": "Her excellent notes helped the whole group prepare for the history test.",
+    "exampleKo": "그녀가 정리한 훌륭한 노트 덕분에 모둠 전체가 역사 시험을 준비할 수 있었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 매우 능숙한",
+        "example": "She is excellent at explaining difficult concepts in simple terms.",
+        "exampleKo": "그녀는 어려운 개념을 쉬운 말로 설명하는 데 매우 능숙하다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "global": {
+    "meaning": "세계적인, 전 세계에 걸친; 전체적인, 포괄적인 (형용사; 주로 한정적이나 서술적도 가능)",
+    "example": "The class discussed how global warming affects weather in different regions.",
+    "exampleKo": "반 학생들은 지구 온난화가 여러 지역의 날씨에 미치는 영향을 토론했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전체적인 관점에서",
+        "example": "The researchers adopted a global perspective on migration patterns.",
+        "exampleKo": "연구자들은 이주 양상에 대해 세계적 관점을 취했다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "전체 시스템에 적용되는",
+        "example": "The software allows users to change global settings that apply to all projects.",
+        "exampleKo": "그 소프트웨어에서는 모든 프로젝트에 적용되는 전체 설정을 변경할 수 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "individual": {
+    "meaning": "개별의, 각자의; 개인의 (형용사; 주로 한정적); 개인, 개체 (가산명사)",
+    "example": "Each individual learner can choose a reading pace that feels comfortable.",
+    "exampleKo": "학습자 각자는 자신에게 편한 독서 속도를 선택할 수 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "개별 차이",
+        "example": "Teachers should take individual differences into account when designing lessons.",
+        "exampleKo": "교사는 수업을 설계할 때 개인차를 고려해야 한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "개인 (명사)",
+        "example": "Each individual has the right to express an opinion.",
+        "exampleKo": "각 개인은 의견을 표현할 권리가 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "likely": {
+    "meaning": "~할 가능성이 큰 (형용사; be likely to do / It is likely that; 한정적 a likely outcome); 아마도 (부사, 특히 미국 영어)",
+    "example": "Dark clouds make it likely that we will need to move the game indoors.",
+    "exampleKo": "먹구름을 보니 경기를 실내로 옮겨야 할 가능성이 큽니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 가능성이 크다",
+        "example": "Species with limited habitats are more likely to be affected by climate change.",
+        "exampleKo": "서식지가 제한된 종은 기후 변화의 영향을 받을 가능성이 더 크다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "가능성이 높은 결과 (한정적)",
+        "example": "The report describes the most likely outcome of the proposed reform.",
+        "exampleKo": "그 보고서는 제안된 개혁의 가장 가능성 높은 결과를 설명한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "major": {
+    "meaning": "주요한, 중요한, 큰 (형용사; 주로 한정적); 전공 (명사); 전공하다 (미국 영어 동사; major in)",
+    "example": "The new bridge represents a major improvement in transport links between the towns.",
+    "exampleKo": "새 다리는 두 마을을 잇는 교통 연결망이 크게 개선되었음을 보여 준다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "중요한 요인",
+        "example": "Access to clean water is a major factor in public health.",
+        "exampleKo": "깨끗한 물을 이용할 수 있는지는 공중 보건의 주요 요인이다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~을 전공하다",
+        "example": "She majored in environmental science at university.",
+        "exampleKo": "그녀는 대학에서 환경과학을 전공했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "modern": {
+    "meaning": "현대의, 현대적인, 최신식의 (형용사; 한정·서술 모두 가능)",
+    "example": "The modern library has quiet study rooms and a small recording booth.",
+    "exampleKo": "현대식 도서관에는 조용한 학습실과 작은 녹음 부스가 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "현대의 학문·기술",
+        "example": "Modern genetics has transformed our understanding of inheritance.",
+        "exampleKo": "현대 유전학은 유전에 대한 우리의 이해를 크게 변화시켰다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "natural": {
+    "meaning": "자연의, 천연의; 당연한, 자연스러운; 타고난 (형용사; It is natural for A to do / that)",
+    "example": "The park uses natural materials to build paths that blend into the forest.",
+    "exampleKo": "공원은 숲과 어우러지는 산책로를 만들 때 천연 재료를 사용합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~하는 것이 자연스럽다",
+        "example": "It is natural for people to feel anxious before an important examination.",
+        "exampleKo": "중요한 시험을 앞두고 불안을 느끼는 것은 자연스러운 일이다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "타고난 능력",
+        "example": "She has a natural talent for recognizing patterns.",
+        "exampleKo": "그녀는 규칙성을 알아보는 데 타고난 재능이 있다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ordinary": {
+    "meaning": "평범한, 보통의, 특별하지 않은 (형용사; 한정·서술 모두 가능; out of the ordinary는 이례적인)",
+    "example": "An ordinary walk home became memorable when we saw a family of foxes.",
+    "exampleKo": "평범한 귀갓길 산책은 여우 가족을 본 뒤 기억에 남는 일이 되었습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "평범한 사람·일상",
+        "example": "The study examines how ordinary citizens respond to changes in public policy.",
+        "exampleKo": "그 연구는 일반 시민들이 공공 정책의 변화에 어떻게 반응하는지 살펴본다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "personal": {
+    "meaning": "개인적인, 개인의, 사적인 (형용사; 주로 한정적); 자신과 직접 관련된 (서술적); private와 달리 반드시 비공개라는 뜻은 아님",
+    "example": "Keep personal information private when you post photos online.",
+    "exampleKo": "온라인에 사진을 올릴 때 개인정보를 비공개로 유지하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "개인적인 경험",
+        "example": "Personal experience can influence how people interpret new information.",
+        "exampleKo": "개인적 경험은 사람들이 새로운 정보를 해석하는 방식에 영향을 줄 수 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "개인적인 문제로 받아들이다",
+        "example": "The disagreement was about the proposal, not a personal criticism of its author.",
+        "exampleKo": "그 의견 차이는 제안에 관한 것이지 제안자에 대한 개인적 비판이 아니었다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "physical": {
+    "meaning": "신체의, 물리적인, 물질적인 (형용사; mental 또는 virtual과 대비); 신체 접촉을 수반하는",
+    "example": "Regular physical activity can improve sleep and lower stress.",
+    "exampleKo": "규칙적인 신체 활동은 수면을 개선하고 스트레스를 줄일 수 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "물리적 특성",
+        "example": "The physical properties of the material change under high pressure.",
+        "exampleKo": "그 소재의 물리적 특성은 높은 압력에서 변한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "물리적으로 존재하는",
+        "example": "The company stores both digital and physical copies of important records.",
+        "exampleKo": "회사는 중요한 기록을 디지털 사본과 실물 사본으로 모두 보관한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "positive": {
+    "meaning": "긍정적인, 낙관적인; 양의, 양성인; 확신하는 (형용사; positive about A / positive that / test positive for A)",
+    "example": "The teacher gave positive feedback that helped him revise his essay.",
+    "exampleKo": "선생님은 그가 글을 고치는 데 도움이 되는 긍정적인 조언을 해 주셨습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 양성 반응을 보이다",
+        "example": "Several samples tested positive for the contaminant.",
+        "exampleKo": "여러 표본에서 해당 오염 물질이 검출되었다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "양의 상관관계",
+        "example": "The study found a positive correlation between income and life satisfaction.",
+        "exampleKo": "그 연구는 소득과 삶의 만족도 사이에 양의 상관관계가 있음을 발견했다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "practical": {
+    "meaning": "실용적인, 현실적인, 실제적인 (형용사; 한정·서술 모두 가능); 이론적 theoretical과 대비",
+    "example": "The guide gave practical advice for packing light on a weeklong trip.",
+    "exampleKo": "안내서는 일주일 여행에서 짐을 가볍게 꾸리는 실용적인 조언을 제공했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "실제로 적용할 수 있는",
+        "example": "The findings have practical implications for classroom teaching.",
+        "exampleKo": "그 연구 결과는 교실 수업에 실질적인 시사점을 제공한다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "현실적으로 실행 가능한",
+        "example": "The proposed solution is not practical given the available resources.",
+        "exampleKo": "가용 자원을 고려할 때 제안된 해결책은 현실적이지 않다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "private": {
+    "meaning": "사적인, 비공개의; 민간의, 사립의 (형용사; 한정·서술 모두 가능; keep A private)",
+    "example": "The counselor offered a private room where students could talk freely.",
+    "exampleKo": "상담 선생님은 학생들이 편하게 이야기할 수 있는 개인 상담실을 제공했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "민간 부문의",
+        "example": "The project was funded by both public and private institutions.",
+        "exampleKo": "그 프로젝트는 공공 기관과 민간 기관 양쪽의 자금을 지원받았다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "비공개인",
+        "example": "The participants' medical records must remain private.",
+        "exampleKo": "참가자들의 의료 기록은 비공개로 유지되어야 한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "recent": {
+    "meaning": "최근의, 얼마 전의 (형용사; 주로 한정적이나 서술적도 가능); current는 현재 상태, recent는 가까운 과거를 가리킴",
+    "example": "A recent report shows that more families are using the new bike path.",
+    "exampleKo": "최근 보고서에 따르면 더 많은 가족이 새 자전거 도로를 이용하고 있습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "최근의 변화",
+        "example": "Recent advances in technology have made remote monitoring more reliable.",
+        "exampleKo": "최근 기술 발전으로 원격 모니터링의 신뢰성이 높아졌다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "serious": {
+    "meaning": "심각한, 중대한; 진지한, 진심인 (형용사; serious about A/doing; 한정·서술 모두 가능)",
+    "example": "The serious injury kept the player off the field for several weeks.",
+    "exampleKo": "심각한 부상 때문에 그 선수는 몇 주 동안 경기에 나서지 못했습니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 진지하게 임하다",
+        "example": "The city is serious about reducing air pollution.",
+        "exampleKo": "그 도시는 대기 오염을 줄이는 일에 진지하게 임하고 있다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "중대한 문제",
+        "example": "The report identifies serious limitations in the original study.",
+        "exampleKo": "그 보고서는 기존 연구의 중대한 한계를 지적한다.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "similar": {
+    "meaning": "비슷한, 유사한 (형용사; similar to A / similar in A; 한정·서술 모두 가능); 동일한 identical과 구별",
+    "example": "The two recipes are similar, but one uses yogurt instead of cream.",
+    "exampleKo": "두 조리법은 비슷하지만 하나는 크림 대신 요구르트를 사용합니다.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~와 유사하다",
+        "example": "The results are similar to those reported in earlier studies.",
+        "exampleKo": "그 결과는 이전 연구에서 보고된 결과와 유사하다.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~의 측면에서 유사하다",
+        "example": "The two samples are similar in composition but differ in size.",
+        "exampleKo": "두 표본은 구성 성분이 유사하지만 크기가 다르다.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit61High, item.word)) return;
+    const p = audit61High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
