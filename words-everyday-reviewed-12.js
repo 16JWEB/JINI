@@ -44,54 +44,54 @@
 초등|adjective|affordable|əˈfɔːrdəbəl|가격이 부담스럽지 않은, 감당할 수 있는|We found an affordable hotel near the station.|역 근처에서 가격이 부담스럽지 않은 호텔을 찾았어요.
 초등|adjective|annoyed|əˈnɔɪd|짜증이 난, 성가신 일을 겪어 불쾌한|I was annoyed because the bus was late again.|버스가 또 늦어서 짜증이 났어요.
 초등|adjective|exhausted|ɪɡˈzɔːstɪd|기진맥진한, 몹시 지친|I was exhausted after walking all day.|하루 종일 걸어서 완전히 지쳤어요.
-중등|adjective|impatient|ɪmˈpeɪʃənt|참을성이 없는, 조급한|I get impatient when a website takes too long to load.|웹사이트가 너무 오래 로딩되면 답답하고 조급해져요.
+중등|adjective|impatient|ɪmˈpeɪʃənt|참을성이 없는, 기다리기 힘들어하는; 몹시 ~하고 싶어 하는|I get impatient when a website takes too long to load.|웹사이트를 불러오는 데 너무 오래 걸리면 조급해져요.
 초등|adjective|interested|ˈɪntrəstɪd|관심이 있는, 흥미를 느끼는|I'm interested in learning how to cook Korean food.|저는 한국 음식을 만드는 법을 배우는 데 관심이 있어요.
 초등|adjective|satisfied|ˈsætɪsfaɪd|만족한, 흡족한|I'm satisfied with the new refrigerator.|새 냉장고가 마음에 들어요.
 초등|adjective|stressed|strest|스트레스를 받는, 긴장한|I feel stressed when I have too many things to do.|할 일이 너무 많으면 스트레스를 받아요.
-중등|adjective|typical|ˈtɪpɪkəl|전형적인, 보통의|This is a typical weekday for me.|이게 제 평범한 평일 일과예요.
-중등|adjective|uncertain|ʌnˈsɝːtən|확신이 없는, 불확실한|I'm still uncertain about which apartment to choose.|어느 아파트를 선택할지 아직 확신이 없어요.
-중등|adjective|unexpected|ˌʌnɪkˈspektɪd|예상치 못한|We had an unexpected delay on the way to the airport.|공항으로 가는 길에 예상치 못한 지연이 생겼어요.
-중등|adjective|unfamiliar|ˌʌnfəˈmɪljər|익숙하지 않은, 낯선|The subway system was unfamiliar to me at first.|처음에는 그 도시의 지하철 체계가 낯설었어요.
-중등|adjective|willing|ˈwɪlɪŋ|기꺼이 ~할 마음이 있는|I'm willing to try a different way of studying.|다른 공부 방법도 기꺼이 시도해 볼 생각이에요.
-중등|adjective|worthwhile|ˌwɝːθˈwaɪl|시간과 노력을 들일 만한 가치가 있는|The early morning hike was tiring but worthwhile.|이른 아침 등산은 힘들었지만 그럴 만한 가치가 있었어요.
-중등|adjective|productive|prəˈdʌktɪv|생산적인, 효율적으로 일한|I had a productive morning and finished three tasks.|오전에 집중해서 일 세 가지를 끝냈어요.
+중등|adjective|typical|ˈtɪpɪkəl|전형적인, 보통의; 특정 사람·상황에 흔히 나타나는|This is a typical weekday for me.|이게 제 평범한 평일 일과예요.
+중등|adjective|uncertain|ʌnˈsɝːtən|확신하지 못하는; 결과 등이 불확실한|I'm still uncertain about which apartment to choose.|어느 아파트를 선택할지 아직 확신이 없어요.
+중등|adjective|unexpected|ˌʌnɪkˈspektɪd|예상하지 못한, 뜻밖의|We had an unexpected delay on the way to the airport.|공항으로 가는 길에 예상치 못한 지연이 생겼어요.
+중등|adjective|unfamiliar|ˌʌnfəˈmɪljər|익숙하지 않은, 낯선; 잘 알지 못하는|The subway system was unfamiliar to me at first.|처음에는 지하철 체계가 낯설었어요.
+중등|adjective|willing|ˈwɪlɪŋ|기꺼이 ~할 의향이 있는 (be willing to)|I'm willing to try a different way of studying.|다른 공부 방법도 기꺼이 시도해 볼 생각이에요.
+중등|adjective|worthwhile|ˌwɝːθˈwaɪl|시간·노력·비용을 들일 만한 가치가 있는|The early morning hike was tiring but worthwhile.|이른 아침 등산은 힘들었지만 충분히 보람 있었어요.
+중등|adjective|productive|prəˈdʌktɪv|생산적인, 성과가 많은; 생산력이 있는|I had a productive morning and finished three tasks.|오전에 집중해서 일 세 가지를 끝냈어요.
 초등|adjective|clumsy|ˈklʌmzi|동작이 서투른, 덤벙대는|I'm so clumsy that I keep dropping things.|저는 덤벙대서 자꾸 물건을 떨어뜨려요.
 초등|adjective|cozy|ˈkoʊzi|아늑한, 편안하고 따뜻한|The little café near my house is cozy and quiet.|집 근처의 작은 카페는 아늑하고 조용해요.
-중등|adjective|stubborn|ˈstʌbərn|고집이 센|My dad can be stubborn about changing his routine.|아버지는 일과를 바꾸는 일에 꽤 고집이 세세요.
+중등|adjective|stubborn|ˈstʌbərn|고집이 센, 완고한; 쉽게 없어지거나 해결되지 않는|My dad can be stubborn about changing his routine.|아버지는 일과를 바꾸는 일에 꽤 고집이 세세요.
 초등|adjective|prepared|prɪˈperd|준비된, 대비가 된|I felt prepared for the interview after practicing.|연습하고 나니 면접을 볼 준비가 됐다는 느낌이 들었어요.
-중등|adjective|required|rɪˈkwaɪərd|필수인, 요구되는|A passport is required for international travel.|해외여행에는 여권이 필요해요.
-중등|adjective|sensitive|ˈsensətɪv|민감한, 예민한|My skin is sensitive to strong fragrances.|제 피부는 강한 향에 민감해요.
+중등|adjective|required|rɪˈkwaɪərd|필수적인, 요구되는 (require의 과거분사)|A passport is required for international travel.|해외여행에는 여권이 필요해요.
+중등|adjective|sensitive|ˈsensətɪv|민감한, 예민한; 세심한; 신중히 다뤄야 하는|My skin is sensitive to strong fragrances.|제 피부는 강한 향에 민감해요.
 초등|adverb|actually|ˈæktʃuəli|사실은, 실제로; (앞말을 정정할 때) 실은|I actually enjoy studying at home more than at a café.|사실 저는 카페보다 집에서 공부하는 걸 더 좋아해요.
 초등|adverb|basically|ˈbeɪsɪkli|기본적으로, 요컨대, 쉽게 말하면|Basically, the app helps you review words every day.|쉽게 말하면 그 앱은 매일 단어를 복습하도록 도와줘요.
 초등|adverb|carefully|ˈkerfəli|주의 깊게, 조심스럽게|Please read the instructions carefully before starting.|시작하기 전에 안내문을 주의 깊게 읽어 주세요.
 초등|adverb|clearly|ˈklɪrli|분명하게, 알아듣기 쉽게; 명백히|Could you speak more clearly so I can understand?|제가 알아들을 수 있게 좀 더 또렷하게 말씀해 주시겠어요?
 초등|adverb|completely|kəmˈpliːtli|완전히, 전적으로|I completely forgot about the appointment.|그 약속을 완전히 잊어버렸어요.
-중등|adverb|currently|ˈkɝːəntli|현재|I'm currently working on a new project.|저는 현재 새 프로젝트를 진행하고 있어요.
+중등|adverb|currently|ˈkɝːəntli|현재, 지금 시점에 (현재 진행 중인 상태·상황)|I'm currently working on a new project.|저는 현재 새 프로젝트를 진행하고 있어요.
 초등|adverb|definitely|ˈdefɪnətli|확실히, 틀림없이|I'll definitely visit that restaurant again.|그 식당에는 분명 다시 갈 거예요.
-중등|adverb|eventually|ɪˈventʃuəli|결국, 마침내|I eventually found my keys under the sofa.|결국 소파 아래에서 열쇠를 찾았어요.
+중등|adverb|eventually|ɪˈventʃuəli|결국, 시간이 흐른 뒤 마침내 (eventually는 '아마'가 아님)|I eventually found my keys under the sofa.|결국 소파 아래에서 열쇠를 찾았어요.
 초등|adverb|exactly|ɪɡˈzæktli|정확히, 꼭; (맞장구) 맞아요, 바로 그거예요|That's exactly what I wanted to say.|제가 하고 싶었던 말이 바로 그거예요.
-중등|adverb|frequently|ˈfriːkwəntli|자주, 빈번하게|I frequently use the subway when I travel.|여행할 때 지하철을 자주 이용해요.
-중등|adverb|generally|ˈdʒenərəli|일반적으로, 대체로|I generally avoid crowded places on weekends.|주말에는 대체로 사람이 붐비는 곳을 피해요.
+중등|adverb|frequently|ˈfriːkwəntli|자주, 빈번하게 (often과 비슷한 뜻)|I frequently use the subway when I travel.|여행할 때 지하철을 자주 이용해요.
+중등|adverb|generally|ˈdʒenərəli|일반적으로, 대체로; 대부분의 경우|I generally avoid crowded places on weekends.|주말에는 대체로 사람이 붐비는 곳을 피해요.
 초등|adverb|immediately|ɪˈmiːdiətli|즉시, 바로|Call me immediately if the schedule changes.|일정이 바뀌면 즉시 전화해 주세요.
 초등|adverb|mostly|ˈmoʊstli|주로, 대부분|I mostly watch movies at home these days.|요즘은 주로 집에서 영화를 봐요.
-중등|adverb|naturally|ˈnætʃərəli|자연스럽게|After some practice, the words came out naturally.|조금 연습하고 나니 말이 자연스럽게 나왔어요.
+중등|adverb|naturally|ˈnætʃərəli|자연스럽게; 선천적으로; 당연히|After some practice, the words came out naturally.|조금 연습하고 나니 말이 자연스럽게 나왔어요.
 초등|adverb|nearly|ˈnɪrli|거의, 하마터면 ~할 뻔|I nearly missed the bus this morning.|오늘 아침에 하마터면 버스를 놓칠 뻔했어요.
-중등|adverb|occasionally|əˈkeɪʒənəli|가끔|I occasionally order takeout when I'm too tired to cook.|너무 피곤해서 요리하기 싫을 때는 가끔 음식을 포장 주문해요.
-중등|adverb|particularly|pərˈtɪkjələrli|특히|I particularly enjoyed the seafood on that trip.|그 여행에서는 특히 해산물이 맛있었어요.
-중등|adverb|personally|ˈpɝːsənəli|개인적으로|Personally, I prefer a smaller apartment with a good location.|개인적으로는 위치가 좋은 작은 아파트를 더 선호해요.
+중등|adverb|occasionally|əˈkeɪʒənəli|가끔, 이따금 (regularly보다 불규칙한 빈도)|I occasionally order takeout when I'm too tired to cook.|너무 피곤해서 요리할 기운이 없을 때는 가끔 음식을 주문해요.
+중등|adverb|particularly|pərˈtɪkjələrli|특히, 유난히; 그중에서도 (especially와 유사)|I particularly enjoyed the seafood on that trip.|그 여행에서 특히 해산물 요리를 맛있게 먹었어요.
+중등|adverb|personally|ˈpɝːsənəli|개인적으로 (자신의 의견); 직접, 몸소|Personally, I prefer a smaller apartment with a good location.|개인적으로는 위치가 좋은 작은 아파트를 더 선호해요.
 초등|adverb|probably|ˈprɑːbəbli|아마, 아마도 (가능성이 높다고 판단할 때)|I'll probably stay home if it rains tomorrow.|내일 비가 오면 아마 집에 있을 거예요.
 초등|adverb|quickly|ˈkwɪkli|빠르게, 재빨리|I quickly checked the weather before going out.|외출하기 전에 날씨를 재빨리 확인했어요.
 초등|adverb|quietly|ˈkwaɪətli|조용히, 소리 내지 않고|I closed the door quietly because everyone was asleep.|모두 자고 있어서 문을 조용히 닫았어요.
-중등|adverb|rarely|ˈrerli|드물게, 거의 ~하지 않다|I rarely drink soda because it's too sweet for me.|탄산음료는 제게 너무 달아서 거의 마시지 않아요.
+중등|adverb|rarely|ˈrerli|드물게, 좀처럼 ~하지 않다 (부정에 가까운 빈도)|I rarely drink soda because it's too sweet for me.|탄산음료는 제게 너무 달아서 거의 마시지 않아요.
 초등|adverb|recently|ˈriːsəntli|최근에, 얼마 전에|I recently started going to the gym after work.|최근에 퇴근 후 헬스장에 다니기 시작했어요.
 초등|adverb|regularly|ˈreɡjələrli|규칙적으로, 정기적으로|I try to exercise regularly, even when I'm busy.|바쁠 때도 규칙적으로 운동하려고 해요.
-중등|adverb|roughly|ˈrʌfli|대략|It takes roughly thirty minutes to get there by bus.|버스로 거기까지 가는 데 대략 30분 걸려요.
+중등|adverb|roughly|ˈrʌfli|대략, 약; 거칠게, 난폭하게|It takes roughly thirty minutes to get there by bus.|버스로 거기까지 가는 데 대략 30분 걸려요.
 초등|adverb|safely|ˈseɪfli|안전하게, 무사히|We arrived home safely despite the heavy rain.|폭우가 내렸지만 무사히 집에 도착했어요.
-중등|adverb|separately|ˈsepərətli|따로, 별도로|Can we pay separately, please?|각자 따로 계산할 수 있을까요?
-중등|adverb|sincerely|sɪnˈsɪrli|진심으로|I sincerely appreciate your help with the move.|이사할 때 도와주셔서 진심으로 감사해요.
+중등|adverb|separately|ˈsepərətli|따로, 별도로, 각각|Can we pay separately, please?|각자 따로 계산할 수 있을까요?
+중등|adverb|sincerely|sɪnˈsɪrli|진심으로, 진정으로; 편지의 끝인사에도 사용|I sincerely appreciate your help with the move.|이사할 때 도와주셔서 진심으로 감사해요.
 초등|adverb|slightly|ˈslaɪtli|약간, 조금|The new shoes feel slightly tight.|새 신발이 약간 꽉 끼는 느낌이에요.
 초등|adverb|suddenly|ˈsʌdənli|갑자기|It suddenly started raining while we were walking.|걷고 있는데 갑자기 비가 내리기 시작했어요.
-중등|adverb|typically|ˈtɪpɪkli|보통, 일반적으로|I typically finish work around six.|저는 보통 6시쯤 퇴근해요.
+중등|adverb|typically|ˈtɪpɪkli|보통, 일반적으로; 전형적으로|I typically finish work around six.|저는 보통 6시쯤 퇴근해요.
 초등|adverb|usually|ˈjuːʒuəli|보통, 대개 (평소의 습관)|I usually make coffee after breakfast.|저는 보통 아침을 먹고 나서 커피를 내려요.
 초등|adverb|honestly|ˈɑːnɪstli|솔직히, 정직하게|Honestly, I was nervous before speaking in front of everyone.|솔직히 말하면 사람들 앞에서 발표하기 전에 긴장했어요.
 초등|adverb|simply|ˈsɪmpli|그저, 단지; 간단하게|You can simply tap the button to play the sound.|소리를 재생하려면 버튼을 누르기만 하면 돼요.
@@ -549,6 +549,209 @@
 };
   added.forEach(entry => {
     if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit45Senses, entry.word)) entry.otherSenses.push(...audit45Senses[entry.word]);
+  });
+  const audit46Senses = {
+  "impatient": [
+    {
+      "meaning": "~에 참을성을 잃다 (impatient with)",
+      "example": "Try not to get impatient with beginners.",
+      "exampleKo": "초보자에게 너무 조급하게 굴지 않도록 하세요.",
+      "exampleReviewed": true
+    }
+  ],
+  "typical": [
+    {
+      "meaning": "~의 전형적인 특징이다 (typical of)",
+      "example": "This kind of weather is typical of the region.",
+      "exampleKo": "이런 날씨는 그 지역에서 흔히 나타나요.",
+      "exampleReviewed": true
+    }
+  ],
+  "uncertain": [
+    {
+      "meaning": "~인지 확신하지 못하다 (uncertain whether)",
+      "example": "I'm uncertain whether the store will be open tomorrow.",
+      "exampleKo": "내일 그 가게가 문을 열지 확신이 없어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "unexpected": [
+    {
+      "meaning": "예상치 못한 방문객",
+      "example": "We had an unexpected visitor this morning.",
+      "exampleKo": "오늘 아침 뜻밖의 방문객이 찾아왔어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "unfamiliar": [
+    {
+      "meaning": "~에 익숙하지 않다 (unfamiliar with)",
+      "example": "I'm unfamiliar with this software.",
+      "exampleKo": "저는 이 소프트웨어에 익숙하지 않아요.",
+      "exampleReviewed": true
+    }
+  ],
+  "willing": [
+    {
+      "meaning": "기꺼이 도와주다",
+      "example": "I'd be willing to help if you need me.",
+      "exampleKo": "필요하다면 기꺼이 도와드릴게요.",
+      "exampleReviewed": true
+    }
+  ],
+  "worthwhile": [
+    {
+      "meaning": "~할 가치가 있다 (it is worthwhile to)",
+      "example": "It's worthwhile to compare prices before buying a new laptop.",
+      "exampleKo": "새 노트북을 사기 전에 가격을 비교해 볼 만해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "productive": [
+    {
+      "meaning": "성과가 있는 회의",
+      "example": "We had a productive meeting and agreed on the next steps.",
+      "exampleKo": "회의에서 성과를 거두고 다음 단계에 합의했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "stubborn": [
+    {
+      "meaning": "잘 지워지지 않는 얼룩",
+      "example": "This cleaner removes stubborn stains.",
+      "exampleKo": "이 세정제는 잘 지워지지 않는 얼룩을 제거해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "required": [
+    {
+      "meaning": "~해야 한다 (be required to)",
+      "example": "Visitors are required to show identification.",
+      "exampleKo": "방문객은 신분증을 제시해야 해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "sensitive": [
+    {
+      "meaning": "민감한 정보 (sensitive information)",
+      "example": "Do not share sensitive information in public messages.",
+      "exampleKo": "공개 메시지에 민감한 정보를 공유하지 마세요.",
+      "exampleReviewed": true
+    },
+    {
+      "meaning": "~에 민감하다 (sensitive to)",
+      "example": "I'm sensitive to loud noises.",
+      "exampleKo": "저는 큰 소리에 민감해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "currently": [
+    {
+      "meaning": "현재 이용할 수 없는",
+      "example": "The service is currently unavailable.",
+      "exampleKo": "현재 그 서비스를 이용할 수 없어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "eventually": [
+    {
+      "meaning": "시간이 지나 결국 어떤 결과에 이르다",
+      "example": "After several attempts, we eventually fixed the problem.",
+      "exampleKo": "여러 번 시도한 끝에 결국 문제를 해결했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "frequently": [
+    {
+      "meaning": "자주 묻는 질문 (frequently asked questions)",
+      "example": "The website answers frequently asked questions.",
+      "exampleKo": "웹사이트에서 자주 묻는 질문에 답해 줘요.",
+      "exampleReviewed": true
+    }
+  ],
+  "generally": [
+    {
+      "meaning": "일반적으로 말하면 (generally speaking)",
+      "example": "Generally speaking, the trains are reliable here.",
+      "exampleKo": "일반적으로 이곳의 열차는 믿을 만해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "naturally": [
+    {
+      "meaning": "당연히, 예상할 수 있듯이",
+      "example": "Naturally, she was nervous before her first interview.",
+      "exampleKo": "당연히 그녀는 첫 면접을 앞두고 긴장했어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "occasionally": [
+    {
+      "meaning": "가끔 이용하다",
+      "example": "I occasionally work from a café.",
+      "exampleKo": "저는 가끔 카페에서 일해요.",
+      "exampleReviewed": true
+    }
+  ],
+  "particularly": [
+    {
+      "meaning": "특별히 ~하지는 않다 (not particularly)",
+      "example": "I'm not particularly interested in sports.",
+      "exampleKo": "저는 스포츠에 특별히 관심이 있지는 않아요.",
+      "exampleReviewed": true
+    }
+  ],
+  "personally": [
+    {
+      "meaning": "직접 처리하다",
+      "example": "I'll personally check the details of your order.",
+      "exampleKo": "제가 직접 주문 세부 사항을 확인하겠습니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "rarely": [
+    {
+      "meaning": "거의 일어나지 않다",
+      "example": "It rarely snows in this area.",
+      "exampleKo": "이 지역에는 눈이 거의 내리지 않아요.",
+      "exampleReviewed": true
+    }
+  ],
+  "roughly": [
+    {
+      "meaning": "거칠게 다루다",
+      "example": "The package was handled roughly during delivery.",
+      "exampleKo": "배송 중에 소포가 거칠게 취급됐어요.",
+      "exampleReviewed": true
+    }
+  ],
+  "separately": [
+    {
+      "meaning": "별도로 판매되다 (sold separately)",
+      "example": "The batteries are sold separately.",
+      "exampleKo": "배터리는 별도로 판매돼요.",
+      "exampleReviewed": true
+    }
+  ],
+  "sincerely": [
+    {
+      "meaning": "진심으로 사과하다",
+      "example": "I sincerely apologize for the delay.",
+      "exampleKo": "지연된 점을 진심으로 사과드립니다.",
+      "exampleReviewed": true
+    }
+  ],
+  "typically": [
+    {
+      "meaning": "일반적인 소요 시간을 설명하다",
+      "example": "Delivery typically takes three business days.",
+      "exampleKo": "배송에는 보통 영업일 기준 3일이 걸려요.",
+      "exampleReviewed": true
+    }
+  ]
+};
+  added.forEach(entry => {
+    if (entry.level === "중등" && Object.prototype.hasOwnProperty.call(audit46Senses, entry.word)) entry.otherSenses.push(...audit46Senses[entry.word]);
   });
   words.push(...added);
   (window.JINI_ADDED_VOCAB_BATCHES = window.JINI_ADDED_VOCAB_BATCHES || []).push({batch:12,count:added.length});
