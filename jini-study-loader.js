@@ -11,7 +11,7 @@
       return typeof src === "string" && /^[a-z0-9-]+\.js\?v=[a-z0-9-]+$/i.test(src);
     })) throw Error("Invalid study script manifest");
   } catch (_) { return; }
-  let ready = false, loading = null, status = null;
+  let ready = false, loading = null, status = null, navigationToken = 0;
   // These views only use the always-loaded home/study-time/sync scripts.
   // Do not download the 44 learning files merely to inspect backup or usage.
   const lightPages = ["home", "study-info", "sync", "study-menu", "ko-study-menu"];
@@ -101,12 +101,14 @@
     if (back) {
       event.preventDefault();
       event.stopImmediatePropagation();
+      navigationToken++;
       showLightPage("home");
       return;
     }
     const trigger = event.target.closest("[data-page], [data-resume-study], .practice-menu-toggle, .opic-menu-toggle, .brand");
     if (!trigger) return;
     const page = trigger.classList.contains("brand") ? "home" : trigger.dataset.page;
+    const token = ++navigationToken;
     if (lightPages.includes(page)) {
       event.preventDefault();
       event.stopImmediatePropagation();
@@ -117,14 +119,14 @@
     event.stopImmediatePropagation();
     if (trigger.disabled) return;
     fetchStudyScripts().then(function () {
-      if (trigger.isConnected) trigger.click();
+      if (token === navigationToken && trigger.isConnected) trigger.click();
     }).catch(function () {});
   }, true);
 
   // Browser reloads should return to the previous screen; they cannot wait
   // for a user click because the target screen needs its modules immediately.
   try {
-    const nav = performance.getEntriesByType("navigation")[0];
+    const nav = typeof performance.getEntriesByType === "function" ? performance.getEntriesByType("navigation")[0] : null;
     const reload = nav ? nav.type === "reload" : !!(performance.navigation && performance.navigation.type === 1);
     const oldPage = sessionStorage.getItem("jini-refresh-current-page-v1");
     if (reload && oldPage && oldPage !== "home") {
