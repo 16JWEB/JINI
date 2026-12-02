@@ -16054,8 +16054,8 @@ derivative|The artist created a derivative work that acknowledged the original d
   },
   "observation": {
     "meaning": "관찰, 관측 (가산·불가산); 관찰을 통해 얻은 사실이나 의견",
-    "example": "The researcher recorded three hours of observation at the bird sanctuary.",
-    "exampleKo": "연구자는 조류 보호구역에서 세 시간 동안 관찰한 내용을 기록했어요.",
+    "example": "Three hours of observation revealed several patterns in the birds' behavior.",
+    "exampleKo": "세 시간 동안 관찰한 결과 새들의 행동에서 몇 가지 패턴이 드러났어요.",
     "exampleReviewed": true,
     "addSenses": [
       {
@@ -16121,7 +16121,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     ]
   },
   "replication": {
-    "meaning": "복제, 동일하거나 유사한 사본을 만드는 과정; 연구에서 독립적으로 새 자료를 얻어 결과를 재검증하는 반복 연구",
+    "meaning": "복제, 동일하거나 유사한 사본을 만드는 과정; 반복 연구, 독립적인 자료 수집 등을 통해 기존 연구 결과를 재검증하는 과정 (분야별 정의 차이 있음)",
     "example": "Independent replication of the study produced similar results.",
     "exampleKo": "독립적으로 그 연구를 반복했을 때 비슷한 결과가 나왔어요.",
     "exampleReviewed": true,
@@ -16237,7 +16237,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     ]
   },
   "probability": {
-    "meaning": "확률, 사건이 일어날 가능성을 0에서 1 사이의 수로 나타낸 것; 일어날 가능성",
+    "meaning": "확률, 사건이 일어날 가능성을 0 이상 1 이하의 수로 나타낸 것; 일어날 가능성",
     "example": "The probability of rain increases in the afternoon.",
     "exampleKo": "오후에는 비가 올 확률이 높아져요.",
     "exampleReviewed": true,
@@ -16322,7 +16322,7 @@ derivative|The artist created a derivative work that acknowledged the original d
   },
   "emission": {
     "meaning": "배출, 방출, 빛·열·기체 등의 방출 과정; 배출물 (복수 emissions)",
-    "example": "The new engine produces fewer carbon dioxide emissions than the old one under the same test conditions.",
+    "example": "The new engine produces lower carbon dioxide emissions than the old one under the same test conditions.",
     "exampleKo": "같은 시험 조건에서 새 엔진은 기존 엔진보다 이산화탄소 배출량이 적어요.",
     "exampleReviewed": true,
     "addSenses": [
@@ -16337,7 +16337,7 @@ derivative|The artist created a derivative work that acknowledged the original d
   "pollutant": {
     "meaning": "오염 물질, 환경에 들어가 유해한 영향을 일으킬 수 있는 물질 (가산; pollution은 오염 현상)",
     "example": "The filter removes a harmful pollutant from the water.",
-    "exampleKo": "그 필터는 물속의 유해 오염 물질 하나를 제거해요.",
+    "exampleKo": "그 필터는 물속의 유해한 오염 물질을 제거해요.",
     "exampleReviewed": true,
     "addSenses": [
       {
@@ -16501,7 +16501,7 @@ derivative|The artist created a derivative work that acknowledged the original d
     ]
   },
   "mineral": {
-    "meaning": "광물, 자연적으로 형성되며 일정한 화학 조성과 결정 구조를 가진 고체 물질 (일반적인 지질학 정의); 영양학의 무기질",
+    "meaning": "광물, 자연적으로 형성된 고체로서 일반적으로 무기물이며 특정 화학 조성과 규칙적인 내부 구조를 갖는 물질; 영양학의 무기질",
     "example": "The museum displayed a rare mineral found deep underground.",
     "exampleKo": "박물관에는 지하 깊은 곳에서 발견된 희귀 광물이 전시돼 있었어요.",
     "exampleReviewed": true,
