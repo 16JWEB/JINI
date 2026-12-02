@@ -1899,6 +1899,17 @@
   document.querySelectorAll("[data-page]").forEach(function (button) {
     button.addEventListener("click", function (event) {
       if(event.isTrusted && button.dataset.page==="opic-basic" && typeof window.JINI_OPIC_RESET_SCOPE==="function")window.JINI_OPIC_RESET_SCOPE();
+      // Desktop practice headers use the same navigation path as the hub cards.
+      if (!window.matchMedia("(max-width: 760px)").matches &&
+          button.parentElement && button.parentElement.classList.contains("practice-menu-header")) {
+        const hub = Array.from(document.querySelectorAll(".study-hub-card[data-page]"))
+          .find(card => card.dataset.page === button.dataset.page);
+        if (hub) {
+          closeOtherStudyMenus();
+          hub.click();
+          return;
+        }
+      }
       const group = button.closest(".opic-menu-group, .practice-menu-group");
       const isHeader = button.parentElement && (button.parentElement.classList.contains("opic-menu-header") ||
         button.parentElement.classList.contains("practice-menu-header"));
