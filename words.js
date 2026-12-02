@@ -14235,5 +14235,780 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit51High = {
+  "policy": {
+    "meaning": "정책, 방침 (policy on/toward); 보험 계약·증권",
+    "example": "The company changed its remote-work policy.",
+    "exampleKo": "회사는 원격 근무 정책을 변경했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "보험 계약 (insurance policy)",
+        "example": "Check whether your insurance policy covers overseas medical expenses.",
+        "exampleKo": "보험 계약이 해외 의료비를 보장하는지 확인하세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "정책·방침 (policy on)",
+        "example": "The school has a clear policy on mobile phone use.",
+        "exampleKo": "그 학교에는 휴대전화 사용에 관한 명확한 방침이 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "principle": {
+    "meaning": "원칙, 신념, 기본 법칙 (principal은 주요한·교장·원금)",
+    "example": "The principle of fairness should guide our decisions.",
+    "exampleKo": "공정성의 원칙이 우리의 결정을 이끌어야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "원칙적으로, 이론상 (in principle)",
+        "example": "I agree with the proposal in principle, but we need to discuss the details.",
+        "exampleKo": "원칙적으로 그 제안에 동의하지만 세부 사항은 논의해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "process": {
+    "meaning": "과정, 절차, 일련의 단계; 처리하다, 가공하다 (동사)",
+    "example": "The application process usually takes about a week.",
+    "exampleKo": "신청 절차는 보통 일주일 정도 걸려요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "처리하다 (동사)",
+        "example": "The system processes thousands of transactions every day.",
+        "exampleKo": "그 시스템은 매일 수천 건의 거래를 처리해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "progress": {
+    "meaning": "진전, 발전 (불가산; make progress); 진행되다, 발전하다 (동사 /prəˈɡres/)",
+    "example": "She has made great progress in learning Korean.",
+    "exampleKo": "그녀는 한국어 학습에서 큰 진전을 이뤘어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "진행 중인 (in progress)",
+        "example": "The renovation is still in progress.",
+        "exampleKo": "리모델링 공사는 아직 진행 중이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "진행되다, 발전하다 (동사)",
+        "example": "The negotiations progressed more slowly than expected.",
+        "exampleKo": "협상은 예상보다 느리게 진행됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "property": {
+    "meaning": "재산, 소유물 (집합·불가산); 부동산 (가산); 물질 등의 특성 (가산)",
+    "example": "The storm damaged several houses and other property.",
+    "exampleKo": "폭풍으로 여러 집과 기타 재산이 피해를 입었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "물리적 특성 (physical properties)",
+        "example": "Scientists studied the physical properties of the new material.",
+        "exampleKo": "과학자들은 새로운 소재의 물리적 특성을 연구했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "부동산 (가산 명사)",
+        "example": "They bought a small property near the station.",
+        "exampleKo": "그들은 역 근처의 작은 부동산을 구입했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "range": {
+    "meaning": "범위, 폭; 다양한 종류 (a range of); 산맥; 일정 범위에 걸치다 (동사)",
+    "example": "This store sells a wide range of outdoor equipment.",
+    "exampleKo": "이 가게에서는 다양한 야외 장비를 판매해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~부터 …까지 걸치다 (range from A to B)",
+        "example": "Prices range from twenty to fifty dollars.",
+        "exampleKo": "가격은 20달러에서 50달러까지 다양해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "region": {
+    "meaning": "지역, 지방, 일정한 범위의 구역; 신체의 특정 부위",
+    "example": "This region is famous for its green tea.",
+    "exampleKo": "이 지역은 녹차로 유명해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신체 부위 (the lower back region)",
+        "example": "The pain was concentrated in the lower back region.",
+        "exampleKo": "통증은 허리 아래쪽에 집중되어 있었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "regulation": {
+    "meaning": "규정, 규제 (가산); 통제·조절 (불가산)",
+    "example": "New safety regulations take effect next month.",
+    "exampleKo": "새 안전 규정이 다음 달에 시행돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "규정을 준수하다 (comply with regulations)",
+        "example": "All manufacturers must comply with safety regulations.",
+        "exampleKo": "모든 제조업체는 안전 규정을 준수해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "security": {
+    "meaning": "안전, 보안, 경비; 안정감 (불가산); 증권 (복수 securities)",
+    "example": "The website uses encryption to improve security.",
+    "exampleKo": "그 웹사이트는 보안을 강화하기 위해 암호화를 사용해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "고용 안정 (job security)",
+        "example": "Many workers value job security as much as salary.",
+        "exampleKo": "많은 근로자는 급여만큼 고용 안정도 중요하게 여겨요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "source": {
+    "meaning": "출처, 근원, 공급원; 자료의 제공자; 조달하다 (동사)",
+    "example": "Always check the source of information before sharing it.",
+    "exampleKo": "정보를 공유하기 전에 반드시 출처를 확인하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 주요 공급원 (a major source of)",
+        "example": "Beans are a good source of plant-based protein.",
+        "exampleKo": "콩은 식물성 단백질의 좋은 공급원이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "structure": {
+    "meaning": "구조, 체계; 구조물, 건축물; 체계적으로 구성하다 (동사)",
+    "example": "The engineer checked the structure of the old bridge.",
+    "exampleKo": "기술자가 오래된 다리의 구조를 점검했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "체계적으로 구성하다 (동사)",
+        "example": "Structure your presentation around three main points.",
+        "exampleKo": "세 가지 핵심 내용을 중심으로 발표를 구성하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "survey": {
+    "meaning": "설문 조사, 개괄적 조사, 측량 (명사); 조사하다, 둘러보다 (동사 /sərˈveɪ/)",
+    "example": "More than 500 people answered the survey.",
+    "exampleKo": "500명이 넘는 사람들이 설문조사에 응답했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "설문 조사를 실시하다 (conduct a survey)",
+        "example": "The company conducted a survey to measure customer satisfaction.",
+        "exampleKo": "그 회사는 고객 만족도를 파악하기 위해 설문 조사를 실시했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "task": {
+    "meaning": "과제, 해야 할 일, 맡은 업무; 임무를 맡기다 (동사)",
+    "example": "My first task today is replying to customer emails.",
+    "exampleKo": "오늘 제 첫 번째 업무는 고객 이메일에 답장하는 거예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 임무를 맡기다 (be tasked with)",
+        "example": "She was tasked with coordinating the event.",
+        "exampleKo": "그녀는 행사 진행을 조율하는 임무를 맡았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "theory": {
+    "meaning": "이론, 설명 체계; 가설이나 추측 (일상적 의미)",
+    "example": "The scientist tested her theory in the laboratory.",
+    "exampleKo": "과학자는 실험실에서 자신의 이론을 검증했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이론상 (in theory)",
+        "example": "The plan sounds simple in theory, but it may be difficult to implement.",
+        "exampleKo": "그 계획은 이론상 간단해 보이지만 실행하기는 어려울 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "threat": {
+    "meaning": "위협, 위험 요인; 협박 (threat to / threat of)",
+    "example": "Rising sea levels are a threat to coastal towns.",
+    "exampleKo": "해수면 상승은 해안 도시들에 위협이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "위협을 가하다 (pose a threat to)",
+        "example": "Air pollution poses a threat to public health.",
+        "exampleKo": "대기 오염은 공중 보건에 위협이 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "topic": {
+    "meaning": "주제, 화제, 논의·글의 중심 내용 (topic of)",
+    "example": "Our discussion topic today is online privacy.",
+    "exampleKo": "오늘 토론 주제는 온라인 개인정보 보호예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화제를 바꾸다 (change the topic)",
+        "example": "She changed the topic when the conversation became uncomfortable.",
+        "exampleKo": "대화가 불편해지자 그녀는 화제를 바꿨어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "view": {
+    "meaning": "견해, 관점; 경치, 시야; 보다, 여기다 (동사)",
+    "example": "She shared a different view on the problem.",
+    "exampleKo": "그녀는 그 문제에 대해 다른 견해를 제시했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …로 여기다 (view A as B)",
+        "example": "Many employers view experience as an asset.",
+        "exampleKo": "많은 고용주는 경험을 자산으로 여겨요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "경치, 전망 (명사)",
+        "example": "Our room has a clear view of the ocean.",
+        "exampleKo": "우리 방에서는 바다가 잘 보여요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "award": {
+    "meaning": "상, 수상 내역; 상금·판정에 따른 지급액; 수여하다 (동사)",
+    "example": "The student received an award for her science project.",
+    "exampleKo": "그 학생은 과학 프로젝트로 상을 받았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상을 수여하다 (award A to B)",
+        "example": "The committee awarded the scholarship to a local student.",
+        "exampleKo": "위원회는 지역 학생 한 명에게 장학금을 수여했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "belief": {
+    "meaning": "믿음, 신념; 어떤 것이 사실이라는 생각 (belief in / belief that)",
+    "example": "He has a strong belief in the value of education.",
+    "exampleKo": "그는 교육의 가치를 굳게 믿어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~라는 믿음 (belief that)",
+        "example": "Her belief that everyone can improve shapes her teaching.",
+        "exampleKo": "누구나 발전할 수 있다는 그녀의 믿음은 교육 방식에 영향을 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "benefit": {
+    "meaning": "이점, 혜택, 이익; 복리후생·수당 (복수 benefits); 이익을 얻다·주다 (동사)",
+    "example": "One benefit of walking is improved fitness.",
+    "exampleKo": "걷기의 장점 중 하나는 체력이 좋아진다는 것이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~로부터 혜택을 얻다 (benefit from)",
+        "example": "Small businesses can benefit from lower energy costs.",
+        "exampleKo": "소규모 사업체는 에너지 비용 절감의 혜택을 누릴 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "복리후생 (employee benefits)",
+        "example": "The company offers generous employee benefits.",
+        "exampleKo": "그 회사는 직원들에게 좋은 복리후생을 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "abstraction": {
+    "meaning": "추상화, 구체적인 세부 사항에서 핵심 개념을 추출하는 과정; 추상적 개념",
+    "example": "Abstraction allows programmers to hide unnecessary implementation details.",
+    "exampleKo": "추상화는 프로그래머가 불필요한 구현 세부 사항을 감출 수 있게 해 줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "추상적 개념 (an abstraction)",
+        "example": "A perfect circle is a mathematical abstraction.",
+        "exampleKo": "완벽한 원은 수학적 추상 개념이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accountability": {
+    "meaning": "책무성, 책임을 지고 자신의 행동·결과를 설명할 의무 (불가산; responsibility는 맡은 책임 전반)",
+    "example": "Clear responsibilities improve accountability in a team.",
+    "exampleKo": "책임을 명확히 정하면 팀의 책임성이 높아져요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "책무성 강화 (ensure accountability)",
+        "example": "Independent audits help ensure accountability in public institutions.",
+        "exampleKo": "독립적인 감사는 공공기관의 책무성을 확보하는 데 도움이 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accumulation": {
+    "meaning": "축적, 누적, 점차 쌓이는 과정이나 결과 (accumulation of)",
+    "example": "The accumulation of dust can damage the machine.",
+    "exampleKo": "먼지가 쌓이면 기계가 손상될 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "부채의 누적 (accumulation of debt)",
+        "example": "The gradual accumulation of debt made repayment difficult.",
+        "exampleKo": "부채가 점차 쌓이면서 상환하기 어려워졌어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "accuracy": {
+    "meaning": "정확성, 참값이나 사실에 가까운 정도 (불가산; precision은 정밀성·측정값의 일관성)",
+    "example": "We checked the accuracy of the measurements twice.",
+    "exampleKo": "우리는 측정값의 정확성을 두 번 확인했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~의 정확성을 높이다",
+        "example": "Regular calibration improves the accuracy of the instrument.",
+        "exampleKo": "정기적인 교정은 측정 기기의 정확성을 높여요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "acquisition": {
+    "meaning": "획득, 습득; 기업·자산의 인수 (가산)",
+    "example": "Language acquisition often begins with listening.",
+    "exampleKo": "언어 습득은 흔히 듣기에서 시작돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기업 인수 (an acquisition)",
+        "example": "The acquisition gave the company access to new markets.",
+        "exampleKo": "그 기업 인수로 회사는 새로운 시장에 진출할 수 있게 됐어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "지식·기술의 습득",
+        "example": "The acquisition of new skills requires regular practice.",
+        "exampleKo": "새로운 기술을 습득하려면 꾸준한 연습이 필요해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "adaptation": {
+    "meaning": "적응, 환경에 맞게 변화하는 과정; 각색, 개작된 작품 (가산)",
+    "example": "Adaptation to a new environment takes time.",
+    "exampleKo": "새로운 환경에 적응하는 데는 시간이 걸려요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "각색 작품 (an adaptation of)",
+        "example": "The film is an adaptation of a bestselling novel.",
+        "exampleKo": "그 영화는 베스트셀러 소설을 각색한 작품이에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "환경에 대한 적응 (adaptation to)",
+        "example": "Adaptation to colder conditions can take several generations.",
+        "exampleKo": "더 추운 환경에 적응하는 데는 여러 세대가 걸릴 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "advocacy": {
+    "meaning": "옹호, 지지 활동, 특정 권리·정책을 적극적으로 지지하는 행위 (불가산; advocacy for)",
+    "example": "Her advocacy helped bring attention to disability rights.",
+    "exampleKo": "그녀의 옹호 활동은 장애인 권리에 대한 관심을 높이는 데 도움이 됐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 위한 옹호 활동",
+        "example": "Her advocacy for accessible public transportation led to meaningful changes.",
+        "exampleKo": "교통 접근성 향상을 위한 그녀의 활동은 의미 있는 변화를 이끌어 냈어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "aggregation": {
+    "meaning": "집계, 여러 항목을 하나로 모으는 과정; 집합체",
+    "example": "The aggregation of data from several schools revealed a trend.",
+    "exampleKo": "여러 학교의 데이터를 집계하자 하나의 추세가 드러났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "데이터 집계 (data aggregation)",
+        "example": "Data aggregation allows analysts to summarize thousands of individual records.",
+        "exampleKo": "데이터 집계를 통해 분석가는 수천 건의 개별 기록을 요약할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ambiguity": {
+    "meaning": "모호성, 둘 이상의 해석이 가능하거나 의미가 명확하지 않은 상태",
+    "example": "The ambiguity of the instructions caused confusion.",
+    "exampleKo": "지시가 모호해서 혼란이 생겼어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "법적 문구의 모호성",
+        "example": "The contract was revised to eliminate ambiguity about payment terms.",
+        "exampleKo": "지급 조건의 모호성을 없애기 위해 계약서를 수정했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "두 가지 해석이 가능한 모호성",
+        "example": "The ambiguity of the phrase led to two different interpretations.",
+        "exampleKo": "그 표현의 모호성 때문에 두 가지 해석이 나왔어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "analogy": {
+    "meaning": "비유, 유추, 두 대상의 유사점에 근거한 비교 (draw an analogy between)",
+    "example": "The teacher used an analogy to explain how the brain works.",
+    "exampleKo": "선생님은 뇌의 작동 방식을 설명하려고 비유를 사용하셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~사이의 유사성을 비유로 설명하다",
+        "example": "The instructor drew an analogy between a computer's memory and a desk.",
+        "exampleKo": "강사는 컴퓨터의 메모리를 책상에 비유했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "anatomy": {
+    "meaning": "해부학 (불가산); 생물의 해부학적 구조; 대상의 내부 구성",
+    "example": "Students examined the anatomy of the human heart.",
+    "exampleKo": "학생들은 사람 심장의 해부학적 구조를 살펴봤어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "해부학을 공부하다",
+        "example": "Medical students study human anatomy in their first year.",
+        "exampleKo": "의대생들은 1학년 때 인체 해부학을 공부해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "anomaly": {
+    "meaning": "이상 현상, 예외적 사례, 정상적인 패턴에서 벗어난 것 (가산)",
+    "example": "The unusual reading may indicate an anomaly in the system.",
+    "exampleKo": "그 특이한 측정값은 시스템의 이상 현상을 나타낼 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "통계적 이상 현상 (statistical anomaly)",
+        "example": "The researchers investigated a statistical anomaly in the survey results.",
+        "exampleKo": "연구진은 설문 결과의 통계적 이상 현상을 조사했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "anticipation": {
+    "meaning": "기대, 예상, 앞으로 일어날 일을 기다리는 마음 (불가산)",
+    "example": "She waited for the results with nervous anticipation.",
+    "exampleKo": "그녀는 긴장과 기대 속에서 결과를 기다렸어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 예상하여, ~에 대비하여 (in anticipation of)",
+        "example": "The store ordered extra stock in anticipation of increased demand.",
+        "exampleKo": "그 가게는 수요 증가에 대비해 재고를 추가 주문했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "apparatus": {
+    "meaning": "장치, 기구, 특정 목적에 쓰이는 장비; 조직·체계",
+    "example": "The laboratory apparatus must be cleaned after each experiment.",
+    "exampleKo": "실험 장치는 실험이 끝날 때마다 청소해야 해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "호흡 장치 (breathing apparatus)",
+        "example": "Firefighters train with specialized breathing apparatus.",
+        "exampleKo": "소방관들은 특수 호흡 장치를 착용하고 훈련해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "appraisal": {
+    "meaning": "평가, 가치·성과에 대한 판단; 감정 평가",
+    "example": "The manager gave a detailed appraisal of my performance.",
+    "exampleKo": "관리자는 제 업무 성과에 대해 자세히 평가했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "부동산 감정 평가 (property appraisal)",
+        "example": "The bank requested an independent appraisal of the property.",
+        "exampleKo": "은행은 해당 부동산에 대한 독립적인 감정 평가를 요청했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "arbitration": {
+    "meaning": "중재, 분쟁을 제삼자의 판단으로 해결하는 절차 (불가산; mediation은 합의를 돕는 조정)",
+    "example": "The two companies agreed to settle the dispute through arbitration.",
+    "exampleKo": "두 회사는 중재를 통해 분쟁을 해결하기로 합의했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "중재에 회부하다 (go to arbitration)",
+        "example": "The dispute went to arbitration after negotiations failed.",
+        "exampleKo": "협상이 결렬된 뒤 분쟁은 중재 절차로 넘어갔어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "artifact": {
+    "meaning": "인공물, 사람이 만든 물건, 특히 역사적·고고학적 유물; 영상·측정상의 인공적 왜곡 (영국식 artefact)",
+    "example": "Archaeologists discovered an ancient artifact near the river.",
+    "exampleKo": "고고학자들은 강 근처에서 고대 유물을 발견했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "영상의 인공적 왜곡 (image artifact)",
+        "example": "Compression can introduce visible artifacts into digital images.",
+        "exampleKo": "압축 과정에서 디지털 영상에 눈에 띄는 왜곡이 생길 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assertion": {
+    "meaning": "단언, 주장, 사실이라고 강하게 말하는 진술 (가산; assertion that)",
+    "example": "His assertion was not supported by any evidence.",
+    "exampleKo": "그의 주장은 어떤 증거로도 뒷받침되지 않았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "근거 없는 주장 (unsupported assertion)",
+        "example": "The report challenged several unsupported assertions about the policy.",
+        "exampleKo": "그 보고서는 정책에 대한 몇 가지 근거 없는 주장에 의문을 제기했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assimilation": {
+    "meaning": "동화, 흡수, 새로운 문화·지식 등을 받아들여 통합하는 과정 (불가산)",
+    "example": "Cultural assimilation can affect a community's traditions.",
+    "exampleKo": "문화적 동화는 공동체의 전통에 영향을 줄 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "음운 동화 (phonological assimilation)",
+        "example": "Assimilation can occur when neighboring sounds become more similar.",
+        "exampleKo": "인접한 소리들이 서로 비슷해질 때 음운 동화가 일어날 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "assumption": {
+    "meaning": "가정, 추정, 사실로 받아들이는 전제; 책임 등을 맡음",
+    "example": "Our plan is based on the assumption that prices will remain stable.",
+    "exampleKo": "우리 계획은 가격이 안정적으로 유지될 것이라는 가정에 바탕을 두고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "가정하다 (make an assumption)",
+        "example": "Don't make assumptions about someone's background based on their appearance.",
+        "exampleKo": "외모만 보고 다른 사람의 배경을 단정하지 마세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "attribute": {
+    "meaning": "속성, 특성, 자질 (명사 /ˈætrɪbjuːt/); ~을 …의 결과로 여기다 (동사 /əˈtrɪbjuːt/, attribute A to B)",
+    "example": "Patience is an important attribute of a good teacher.",
+    "exampleKo": "인내심은 좋은 교사의 중요한 자질이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 …의 결과로 여기다 (동사)",
+        "example": "The researchers attributed the improvement to better training.",
+        "exampleKo": "연구진은 향상의 원인이 더 나은 훈련에 있다고 보았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "authenticity": {
+    "meaning": "진위, 진품 여부; 진정성, 꾸밈없는 성질 (불가산)",
+    "example": "Experts questioned the authenticity of the painting.",
+    "exampleKo": "전문가들은 그 그림이 진품인지 의문을 제기했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "진위를 확인하다 (verify authenticity)",
+        "example": "The museum verified the authenticity of the historical document.",
+        "exampleKo": "박물관은 그 역사적 문서의 진위를 확인했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "autonomy": {
+    "meaning": "자율성, 독립적으로 판단하고 행동할 권한; 자치 (불가산)",
+    "example": "The new policy gives schools greater autonomy.",
+    "exampleKo": "새 정책은 학교에 더 큰 자율성을 부여해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "개인의 자율성 (personal autonomy)",
+        "example": "The policy respects patients' autonomy in making treatment decisions.",
+        "exampleKo": "그 방침은 치료 결정을 내리는 환자의 자율성을 존중해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "axiom": {
+    "meaning": "공리, 증명 없이 출발점으로 받아들이는 기본 명제; 자명한 원칙",
+    "example": "The proof begins with a basic mathematical axiom.",
+    "exampleKo": "그 증명은 기본적인 수학 공리에서 시작해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공리를 토대로 하다",
+        "example": "The theory rests on a small set of axioms.",
+        "exampleKo": "그 이론은 소수의 공리를 토대로 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "benchmark": {
+    "meaning": "비교·평가의 기준점, 성능 기준; 기준과 비교해 평가하다 (동사)",
+    "example": "Last year's sales figures serve as a benchmark for this year's goals.",
+    "exampleKo": "지난해 매출 수치는 올해 목표의 기준이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 기준으로 성능을 비교하다 (benchmark against)",
+        "example": "The team benchmarked the new system against the previous version.",
+        "exampleKo": "팀은 이전 버전을 기준으로 새 시스템의 성능을 비교했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "bias": {
+    "meaning": "편향, 편견, 특정 방향으로 치우치는 경향; 편향을 일으키다 (동사)",
+    "example": "Researchers tried to reduce bias in the survey.",
+    "exampleKo": "연구자들은 설문조사의 편향을 줄이려고 노력했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "표본 편향 (sampling bias)",
+        "example": "Sampling bias can make survey results unrepresentative of the population.",
+        "exampleKo": "표본 편향 때문에 설문 결과가 전체 모집단을 제대로 대표하지 못할 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~에 대한 편견 (bias against)",
+        "example": "The hiring process was redesigned to reduce bias against older applicants.",
+        "exampleKo": "고령 지원자에 대한 편견을 줄이기 위해 채용 절차를 재설계했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "calculation": {
+    "meaning": "계산, 산출 (가산·불가산); 신중한 계산이나 의도적 판단",
+    "example": "There was an error in the final calculation.",
+    "exampleKo": "최종 계산에 오류가 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "계산에 따르면 (according to calculations)",
+        "example": "According to our calculations, the project will take six months.",
+        "exampleKo": "우리 계산에 따르면 프로젝트에는 6개월이 걸릴 거예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "capacity": {
+    "meaning": "수용량, 용량; 능력, 역량; 생산 능력; 특정 역할·자격",
+    "example": "The hall has a seating capacity of 300 people.",
+    "exampleKo": "그 홀에는 300명이 앉을 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~할 능력 (capacity to)",
+        "example": "The new battery has the capacity to store more energy.",
+        "exampleKo": "새 배터리는 더 많은 에너지를 저장할 수 있는 용량을 갖췄어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "~의 자격으로 (in one's capacity as)",
+        "example": "She spoke in her capacity as chair of the committee.",
+        "exampleKo": "그녀는 위원회 의장의 자격으로 발언했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "categorization": {
+    "meaning": "범주화, 분류, 공통 특성에 따라 범주로 나누는 과정",
+    "example": "The categorization of the books made them easier to find.",
+    "exampleKo": "책을 분류하니 찾기가 더 쉬워졌어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 따른 분류 (categorization by)",
+        "example": "Categorization by difficulty helps learners find suitable exercises.",
+        "exampleKo": "난이도에 따른 분류는 학습자가 적합한 연습 문제를 찾는 데 도움이 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "causation": {
+    "meaning": "인과관계, 어떤 일이 다른 일을 일으키는 관계 (불가산; correlation은 상관관계)",
+    "example": "A strong correlation does not necessarily prove causation.",
+    "exampleKo": "강한 상관관계가 반드시 인과관계를 증명하는 것은 아니에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "인과관계를 확립하다 (establish causation)",
+        "example": "Researchers need more evidence to establish causation between the two factors.",
+        "exampleKo": "연구진은 두 요인 사이의 인과관계를 확립하기 위해 더 많은 증거가 필요해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "상관관계와 인과관계의 구별",
+        "example": "The study found a link between the variables but did not demonstrate causation.",
+        "exampleKo": "그 연구는 변수 사이의 연관성을 발견했지만 인과관계를 입증하지는 못했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit51High, item.word)) return;
+    const p = audit51High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
