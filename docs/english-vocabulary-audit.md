@@ -459,3 +459,10 @@
 - 확장 명사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 4개 및 한국어 번역 7개 개선. 실용 다의어·문법·연어·학술 개념 예문 62개 추가.
 - curriculum/syllabus, proficiency/aptitude, citation/bibliography, discipline·archive·sanction의 다의어, legislation 불가산, referendum의 효력 차이, sovereignty·democracy·federation, mediation/arbitration, suffrage의 선거권 의미, economics/economy, inflation과 물가 하락의 구별, recession 판정 기준의 다양성 등 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 분야별 전문가 감수는 별도 확인 필요.
 - 다음: 56차 고등 351~400 (prosperity부터 respond까지), 전체 2706~2755.
+
+## 56/65 — 고등 351~400 (전체 2706~2755) — 2026-12-02
+
+- 검토: prosperity, revenue, expenditure, deficit, surplus, commodity, transaction, investment, portfolio, equity, dividend, monopoly, consumer, enterprise, entrepreneur, labor, productivity, incentive, subsidy, tariff, achieve, affect, allow, appear, avoid, cause, compare, consider, create, describe, develop, discover, encourage, establish, exist, improve, include, increase, influence, involve, manage, offer, produce, protect, provide, realize, reduce, remain, require, respond.
+- 확장 명사 20개와 기본 동사 30개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 2개 및 한국어 번역 5개 개선. 실용 다의어·문법·연어·경제 금융 개념 예문 64개 추가.
+- revenue/profit, deficit/surplus, equity, dividend, productivity 등 경제 개념, affect/effect, discover/invent, allow A to do, avoid/consider/involve doing, cause A to do, compare with/to, increase/reduce by/to, manage/offer to do, provide A with B / B for A, protect from/against, require that, respond to 등 동사 문형·전치사와 자동사·타동사 구분 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 및 분야별 전문가 감수는 별도 확인 필요.
+- 다음: 57차 고등 401~450 (solve부터 reveal까지), 전체 2756~2805.
