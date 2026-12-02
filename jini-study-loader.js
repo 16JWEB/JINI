@@ -11,6 +11,8 @@
       return typeof src === "string" && /^[a-z0-9-]+\.js\?v=[a-z0-9-]+$/i.test(src);
     })) throw Error("Invalid study script manifest");
   } catch (_) { return; }
+  if (typeof window.JINI_LOAD_STUDY === "function") return;
+  urls = [...new Set(urls)];
   let ready = false, loading = null, status = null, navigationToken = 0;
   // These views only use the always-loaded home/study-time/sync scripts.
   // Do not download the 44 learning files merely to inspect backup or usage.
@@ -60,36 +62,56 @@
   function clearMessage() {
     if (status) { status.remove(); status = null; }
   }
+  // Preload concurrently, but execute in dependency order. On a network
+  // failure stop before executing dependent scripts; retry only the failed suffix.
+  let nextScript = 0;
+  let preloaded = false;
+  function preloadStudyScripts() {
+    if (preloaded) return;
+    preloaded = true;
+    urls.forEach(function (url) {
+      const link = document.createElement("link");
+      link.rel = "preload";
+      link.as = "script";
+      link.href = url;
+      document.head.appendChild(link);
+    });
+  }
+  function loadNext() {
+    if (nextScript >= urls.length) return Promise.resolve();
+    const url = urls[nextScript];
+    return new Promise(function (resolve, reject) {
+      const script = document.createElement("script");
+      script.async = false;
+      script.src = url;
+      function cleanup() { script.onload = null; script.onerror = null; }
+      script.onload = function () {
+        cleanup();
+        nextScript++;
+        resolve();
+      };
+      script.onerror = function () {
+        cleanup();
+        script.remove();
+        reject(Error("Failed to load " + url));
+      };
+      document.body.appendChild(script);
+    }).then(loadNext);
+  }
   function fetchStudyScripts() {
     if (ready) return Promise.resolve();
     if (loading) return loading;
     message("학습 자료를 불러오는 중…");
-    // Dynamically inserted classic scripts are normally async. Setting
-    // async=false before appending retains their dependencies and execution
-    // order, while the browser can download separate files concurrently.
-    loading = new Promise(function (resolve, reject) {
-      let remaining = urls.length, failure = false;
-      if (!remaining) { resolve(); return; }
-      urls.forEach(function (url) {
-        const script = document.createElement("script");
-        script.async = false;
-        script.src = url;
-        script.onload = function () {
-          remaining--;
-          if (!remaining) failure ? reject(Error("Failed to load study resources")) : resolve();
-        };
-        script.onerror = function () {
-          failure = true;
-          remaining--;
-          if (!remaining) reject(Error("Failed to load " + url));
-        };
-        document.body.appendChild(script);
-      });
+    loading = Promise.resolve().then(function () {
+      preloadStudyScripts();
+      return loadNext();
     }).then(function () {
       ready = true;
+      loading = null;
       clearMessage();
     }, function (error) {
-      message("학습 자료를 불러오지 못했어요. 인터넷 연결을 확인하고 페이지를 새로고침해 주세요.");
+      loading = null;
+      message("학습 자료를 불러오지 못했어요. 인터넷 연결을 확인하고 학습 메뉴를 다시 눌러 주세요.");
       throw error;
     });
     return loading;
