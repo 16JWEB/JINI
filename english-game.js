@@ -37,7 +37,7 @@ const vocabularyById=new Map(words.map(w=>[w.level+":"+w.word,w]));
 const essentialExpressions=(window.JINI_ESSENTIAL_EXPRESSIONS||[]).filter(item=>
  item&&Number.isInteger(item.id)&&item.phrase&&item.meaning&&item.example&&item.translation);
 let level="초등", count=10, game=null, active=false, status="", heard="", recognition=null, recorder=null, stream=null, audioUrl=null, recording=false;
-let wordRepeatTimer=null, wordRepeatToken=0;
+let wordRepeatTimer=null, wordRepeatToken=0, recordingToken=0;
 let memory={xp:0,tries:0,correct:0,items:{}};
 try{const saved=JSON.parse(localStorage.getItem(KEY)||"null");if(saved&&saved.items)memory=Object.assign(memory,saved);}catch(e){}
 function esc(x){return String(x==null?"":x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
@@ -156,6 +156,7 @@ function cancelWordRepeat(){
  if(wordRepeatTimer!==null){window.clearTimeout(wordRepeatTimer);wordRepeatTimer=null;}
 }
 function stop(){
+ recordingToken++;
  cancelWordRepeat();
  if(window.speechSynthesis)window.speechSynthesis.cancel();
  if(recognition){const old=recognition;recognition=null;try{old.abort();}catch(e){}}
@@ -531,18 +532,32 @@ function recognize(){
 async function record(){
  if(!game)return;const q=game.questions[game.index];if(!q||q.kind!=="speak")return;
  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia||!window.MediaRecorder){status="이 환경에서는 녹음을 지원하지 않아요.";speechStatus();return;}
- stop();const gameRef=game,pos=game.index;
+ stop();const gameRef=game,pos=game.index,token=recordingToken;
+ const valid=()=>token===recordingToken&&gameRef===game&&game.index===pos&&!section.hidden;
+ let acquired=null;
  try{
-  stream=await navigator.mediaDevices.getUserMedia({audio:true});
-  if(section.hidden||gameRef!==game||game.index!==pos){if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;return;}
-  const chunks=[],r=new window.MediaRecorder(stream);recorder=r;
+  status="마이크 권한을 확인하고 있어요.";speechStatus();
+  acquired=await navigator.mediaDevices.getUserMedia({audio:true});
+  if(!valid()){acquired.getTracks().forEach(t=>t.stop());return;}
+  stream=acquired;
+  const chunks=[],r=new window.MediaRecorder(acquired);recorder=r;
   r.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data);};
-  r.onstop=()=>{if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}recording=false;
-   if(chunks.length&&gameRef===game&&game.index===pos&&!section.hidden){if(audioUrl)URL.revokeObjectURL(audioUrl);audioUrl=URL.createObjectURL(new Blob(chunks,{type:r.mimeType||"audio/webm"}));}
-   speechStatus();};
+  r.onstop=()=>{
+   acquired.getTracks().forEach(t=>t.stop());
+   if(!valid()||recorder!==r)return;
+   if(stream===acquired)stream=null;
+   recorder=null;recording=false;
+   if(chunks.length){if(audioUrl)URL.revokeObjectURL(audioUrl);audioUrl=URL.createObjectURL(new Blob(chunks,{type:r.mimeType||"audio/webm"}));}
+   status=chunks.length?"녹음 완료. 다시 들어 보세요.":"녹음된 소리가 없어요.";speechStatus();
+  };
   r.start();recording=true;status="녹음 중이에요.";speechStatus();
- }catch(e){stop();status="마이크 녹음에 실패했어요. 권한을 확인해 주세요.";speechStatus();}
+ }catch(e){
+  if(acquired)acquired.getTracks().forEach(t=>t.stop());
+  if(!valid())return;
+  stop();status="마이크 녹음에 실패했어요. 권한을 확인해 주세요.";speechStatus();
+ }
 }
+
 root.addEventListener("click",e=>{
  const b=e.target.closest("[data-eg]");if(!b||!root.contains(b))return;
  const a=b.dataset.eg;
@@ -600,6 +615,8 @@ window.addEventListener("jini-learning-progress-merged",()=>{
   }
  }catch(e){}
 });
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&game){stop();if(!section.hidden)speechStatus();}});
+window.addEventListener("pagehide",()=>{if(game)stop();});
 new MutationObserver(()=>{if(section.hidden){stop();active=false;game=null;dashboard();}}).observe(section,{attributes:true,attributeFilter:["hidden"]});
 window.JINI_START_ENGLISH_GAME=begin;
 dashboard();
