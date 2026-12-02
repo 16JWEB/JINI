@@ -388,3 +388,10 @@
 - 일상 확장 어휘 50개 개별 검수 (11~12 파일). 뜻풀이 50개, 예문 또는 번역 14개 개선. 실용 다의어·구문 및 상황별 예문 50개 추가.
 - 생활·주거 9개, 여행·교통 6개, 쇼핑·구독·디지털 7개, 업무 4개, 일반 명사·동사 24개. thermostat의 설정 온도, travel adapter와 전압 변환기의 구별, refundable의 예약·금액 용법, guidance 불가산, manners 복수형, cope with, subscribe to, submit to 등을 보완. 단어 키·품사·IPA·순서 및 대상 외 원본 행 유지 검사, 반영 후 추가 예문 50개와 데이터 구조 재확인. 영어·한국어·기존 화면 데이터 버전 갱신. 실제 브라우저·음성·배포 별도 확인 필요.
 - 다음: 중등 1015~1064 (impatient부터, 13 파일 다음 14 파일 access까지), 전체 2251~2300.
+
+## 46/65 — 중등 1015~1064 (전체 2251~2300) — 2026-12-02
+
+- 검토: impatient, typical, uncertain, unexpected, unfamiliar, willing, worthwhile, productive, stubborn, required, sensitive, currently, eventually, frequently, generally, naturally, occasionally, particularly, personally, rarely, roughly, separately, sincerely, typically, appearance, childhood, height, illness, queue, lie, renew, succeed, track, upgrade, average, compact, confusing, damaged, disappointing, distant, entire, greasy, mild, optional, secure, steep, sudden, tough, urgent, access.
+- 일상 확장 어휘 50개 개별 검수 (12~14 파일). 뜻풀이 50개, 예문 또는 번역 12개 개선. 실용 다의어·구문 및 상황별 예문 54개 추가.
+- 형용사 26개, 부사 13개, 명사 6개, 동사 5개. lie–lay–lain과 lie–lied–lied 구분, succeed in, sensitive to, access to 및 타동사 access, confusing/confused, disappointing/disappointed, eventually, roughly, mild, steep, tough 등의 용법 보완. 기존 키·품사·IPA·순서와 대상 외 원본 행 유지 검사, 반영 후 50개 대상 및 추가 예문 54개 데이터 구조 재확인. 학습 화면 데이터 버전 갱신. 실제 브라우저 실행·음성·배포 별도 확인 필요.
+- 다음: 중등 1065~1114 (boundary부터), 전체 2301~2350.
