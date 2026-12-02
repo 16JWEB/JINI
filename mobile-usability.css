@@ -1,0 +1,43 @@
+/* Mobile readability and touch refinements; desktop and saved data unchanged. */
+@media (max-width: 760px) {
+  .main-content, .main-content > section, .topbar-start { min-width: 0; }
+  .topbar .breadcrumb { overflow-wrap: anywhere; line-height: 1.5; }
+  .study-sync-link { min-height: 44px; }
+  .sidebar .nav-item { font-size: 11px !important; }
+  .sidebar .home-sync-status { font-size: 10px; }
+  .study-hub-copy { min-width: 0; overflow-wrap: anywhere; }
+  .study-hub-copy small { font-size: 13px; line-height: 1.6; }
+  .vocabulary-section .word-meaning { font-size: 14px; line-height: 1.65; }
+  .vocabulary-section .word-meaning-extra,
+  .vocabulary-section .word-extra-example,
+  #player-section .player-example-extra,
+  #player-section .player-example-translation { font-size: 13px; line-height: 1.7; }
+  #player-section .player-example { font-size: 15px; }
+  .main-content :is(input[type="text"], input[type="search"], textarea, select) {
+    min-width: 0; max-width: 100%; box-sizing: border-box; font-size: 16px;
+  }
+  .main-content textarea { width: 100%; line-height: 1.65; }
+  .main-content :is(.eg-btn,.kg-btn,.op-btn,.te-primary,.te-secondary) {
+    min-height: 44px; max-width: 100%; white-space: normal; overflow-wrap: anywhere;
+  }
+  #english-game-root :is(.eg-option,.eg-sentence-option) { font-size: 15px; line-height: 1.55; }
+  #english-game-root :is(.eg-hint,.eg-feedback,.eg-example-ko) { font-size: 14px; line-height: 1.7; }
+  #english-game-root .eg-small-instruction { font-size: 13px; }
+  #english-game-root .eg-term.eg-word-audio-card { padding-left: 12px; padding-right: 62px; }
+  #english-game-root .eg-nav-controls > .eg-btn { min-height: 44px; font-size: 13px; }
+  .korean-game-section .kg-game-nav .kg-btn { min-height: 44px; font-size: 13px; }
+  .opic-section :is(.op-card,.op-expanded-text,.op-sample-translation),
+  .toeic-section :is(.te-question,.te-model,.te-guide) { min-width: 0; overflow-wrap: anywhere; }
+  .opic-section .op-sample-translation { line-height: 1.75; }
+  .main-content :is(button,input,select,textarea):focus-visible { scroll-margin-bottom: 100px; }
+}
+@media (max-width: 390px) {
+  .main-content { padding-left: 12px; padding-right: 12px; }
+  .study-hub-card { padding: 13px; gap: 10px; }
+  .study-hub-copy strong { font-size: 15px; }
+  #english-game-root .eg-sentence-choices { grid-template-columns: minmax(0,1fr); }
+  #english-game-root .eg-card { padding: 13px; }
+  #english-game-root :is(#eg-answer-form,#eg-word-typing-form) > .eg-btn { flex: 1 1 100%; }
+  .op-bank-filters { grid-template-columns: minmax(0,1fr); }
+  .toeic-section .te-bank-navigation { gap: 6px; }
+}
