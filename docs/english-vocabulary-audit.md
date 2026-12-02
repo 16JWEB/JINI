@@ -395,3 +395,10 @@
 - 일상 확장 어휘 50개 개별 검수 (12~14 파일). 뜻풀이 50개, 예문 또는 번역 12개 개선. 실용 다의어·구문 및 상황별 예문 54개 추가.
 - 형용사 26개, 부사 13개, 명사 6개, 동사 5개. lie–lay–lain과 lie–lied–lied 구분, succeed in, sensitive to, access to 및 타동사 access, confusing/confused, disappointing/disappointed, eventually, roughly, mild, steep, tough 등의 용법 보완. 기존 키·품사·IPA·순서와 대상 외 원본 행 유지 검사, 반영 후 50개 대상 및 추가 예문 54개 데이터 구조 재확인. 학습 화면 데이터 버전 갱신. 실제 브라우저 실행·음성·배포 별도 확인 필요.
 - 다음: 중등 1065~1114 (boundary부터), 전체 2301~2350.
+
+## 47/65 — 중등 1065~1114 (전체 2301~2350) — 2026-12-02
+
+- 검토: boundary, content, convenience, equipment, facility, humidity, income, interaction, landscape, position, possibility, protection, suburb, beverage, texture, packaging, pronunciation, convert, decrease, filter, rearrange, detach, stroll, notify, unwind, skim, snooze, unbox, recap, revisit, untangle, inspect, rehearse, actual, firm, informal, official, overwhelming, recommended, related, stable, suitable, unavailable, snug, durable, fragile, relieved, briefly, gradually, otherwise.
+- 일상 확장 어휘 50개 개별 검수 (14 파일). 뜻풀이 50개, 기본 예문 또는 번역 8개 개선. 실용 다의어·구문 및 상황별 예문 54개 추가.
+- 명사 17개, 동사 16개, 형용사 14개, 부사 3개. content의 품사별 발음, equipment 불가산, pronunciation 철자, decrease의 품사별 강세, unwind 불규칙 활용, skim off, overwhelmed/overwhelming, unavailable, otherwise 등의 용법 보완. 기존 키·품사·IPA·순서 및 대상 외 원본 행 유지 재확인. 학습 화면 데이터 버전 갱신. 실제 브라우저 실행·음성·배포 별도 확인 필요.
+- 다음: 중등 1115~1119 (neither부터 perhaps까지), 전체 2351~2355 (5개, 중등 마무리).
