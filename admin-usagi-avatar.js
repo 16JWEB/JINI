@@ -18,7 +18,7 @@
     try{return await new Promise((resolve,reject)=>{
       const tx=database.transaction("assets",blob?"readwrite":"readonly");
       const store=tx.objectStore("assets");
-      const req=blob?store.put(blob,"original-gif"):store.get("original-gif");
+      const req=blob?store.put(blob,"original-gif-v2-508"):store.get("original-gif-v2-508");
       tx.oncomplete=()=>resolve(req.result);tx.onabort=tx.onerror=()=>reject(tx.error);
     });}finally{database.close();}
   }
@@ -78,13 +78,13 @@
       if(id!==generation){release(decoded);URL.revokeObjectURL(newUrl);return;}
       stop();release(frames);if(url)URL.revokeObjectURL(url);
       frames=decoded;fallback=newFallback;url=newUrl;draw();
-      status.textContent=frames.length?"원본 GIF 적용 · 입 움직임 1.25배속":"원본 GIF 적용 · 이 브라우저에서는 GIF 기본 속도로 재생";
+      status.textContent="우사기 GIF 적용 ("+(frames[0]?.width||fallback?.width)+"×"+(frames[0]?.height||fallback?.height)+") · "+(frames.length?frames.length+"프레임 · 입 움직임 1.25배속":"이 브라우저에서는 GIF 기본 속도로 재생");
       if(persist){try{await stored(blob);}catch(_){status.textContent+=" · 이 기기에 저장하지 못했어요."}}
     }catch(e){release(decoded);if(newUrl)URL.revokeObjectURL(newUrl);if(id===generation)status.textContent="GIF 적용 실패: "+(e.message||"파일을 확인해 주세요.");}
   }
   input.addEventListener("change",()=>{const file=input.files?.[0];if(file)load(file,true);});
   (async()=>{
     try{const blob=await stored();if(blob){if(!generation)await load(blob);return;}}catch(_){}
-    try{const response=await fetch("assets/usagi-talk.gif");if(response.ok&&!generation){const blob=await response.blob();if(!generation&&blob.type.includes("gif"))await load(blob);}}catch(_){}
+    try{const response=await fetch("assets/usagi-talk-v2.gif");if(response.ok&&!generation){const blob=await response.blob();if(!generation&&blob.type.includes("gif"))await load(blob);}}catch(_){}
   })();
 })();
