@@ -16584,5 +16584,798 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit54High = {
+  "galaxy": {
+    "meaning": "은하, 별·가스·먼지 등이 중력으로 묶인 거대한 천체 집단 (복수 galaxies)",
+    "example": "Our solar system is part of the Milky Way galaxy.",
+    "exampleKo": "우리 태양계는 우리은하에 속해 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "우리은하와 다른 은하",
+        "example": "The Andromeda Galaxy is one of the nearest large galaxies to the Milky Way.",
+        "exampleKo": "안드로메다은하는 우리은하에서 가장 가까운 대형 은하 중 하나예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "exoplanet": {
+    "meaning": "외계 행성, 태양계 밖에 있는 행성 (extrasolar planet)",
+    "example": "Astronomers discovered an exoplanet orbiting a distant star.",
+    "exampleKo": "천문학자들은 먼 별 주위를 도는 외계 행성을 발견했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "외계 행성 탐색",
+        "example": "Astronomers can detect some exoplanets by observing changes in a star's brightness.",
+        "exampleKo": "천문학자들은 별의 밝기 변화를 관측하여 일부 외계 행성을 발견할 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "orbit": {
+    "meaning": "궤도, 천체나 물체가 다른 천체 주위를 도는 경로; 공전하다 (동사)",
+    "example": "The satellite entered a stable orbit around Earth.",
+    "exampleKo": "위성이 지구 주위의 안정적인 궤도에 진입했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~주위를 공전하다 (orbit + 목적어)",
+        "example": "Earth orbits the Sun once a year.",
+        "exampleKo": "지구는 1년에 한 번 태양 주위를 공전해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "궤도에 진입하다 (enter orbit)",
+        "example": "The spacecraft entered orbit after a successful launch.",
+        "exampleKo": "우주선은 성공적으로 발사된 뒤 궤도에 진입했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "gravity": {
+    "meaning": "중력, 질량을 가진 물체 사이에 작용하는 인력; 심각성, 중대함 (불가산)",
+    "example": "Gravity keeps the Moon moving around Earth.",
+    "exampleKo": "중력은 달이 지구 주위를 돌게 하는 힘이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상황의 심각성 (gravity of)",
+        "example": "They did not fully understand the gravity of the situation.",
+        "exampleKo": "그들은 상황의 심각성을 충분히 이해하지 못했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "중력과 무중력 상태",
+        "example": "Astronauts in orbit appear weightless even though Earth's gravity still acts on them.",
+        "exampleKo": "궤도를 도는 우주비행사는 지구의 중력이 여전히 작용하는데도 무중력 상태처럼 보여요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "velocity": {
+    "meaning": "속도, 위치의 시간에 따른 변화율로 크기와 방향을 갖는 벡터량 (speed는 속력)",
+    "example": "The scientists measured the spacecraft's velocity during launch.",
+    "exampleKo": "과학자들은 발사 중 우주선의 속도를 측정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "속도와 방향",
+        "example": "Two cars traveling at the same speed in opposite directions have different velocities.",
+        "exampleKo": "같은 속력으로 반대 방향으로 움직이는 두 자동차의 속도는 서로 달라요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "acceleration": {
+    "meaning": "가속도, 속도의 시간에 따른 변화율 (벡터량); 가속, 진행 속도의 증가",
+    "example": "The sensors measured the car's acceleration as it left the starting line.",
+    "exampleKo": "센서들은 자동차가 출발선을 떠날 때의 가속도를 측정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방향 변화와 가속도",
+        "example": "An object moving in a circle at constant speed still has acceleration.",
+        "exampleKo": "일정한 속력으로 원운동을 하는 물체에도 가속도가 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "friction": {
+    "meaning": "마찰, 접촉한 표면 사이의 상대 운동이나 운동하려는 경향을 방해하는 힘; 사람 사이의 불화",
+    "example": "Friction between the tires and the road helps the car stop.",
+    "exampleKo": "타이어와 도로 사이의 마찰은 자동차가 멈추는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "불화, 마찰 (비유적)",
+        "example": "Poor communication created friction between the two departments.",
+        "exampleKo": "원활하지 않은 의사소통으로 두 부서 사이에 갈등이 생겼어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "momentum": {
+    "meaning": "운동량, 고전역학에서 질량과 속도의 곱인 벡터량; 추진력, 기세",
+    "example": "The moving ball lost momentum as it rolled across the grass.",
+    "exampleKo": "공은 잔디 위를 구르면서 운동량이 줄었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "추진력을 얻다 (gain momentum)",
+        "example": "The project began to gain momentum after several volunteers joined.",
+        "exampleKo": "자원봉사자 몇 명이 참여하자 프로젝트에 추진력이 붙기 시작했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "운동량 보존",
+        "example": "The total momentum of an isolated system remains constant.",
+        "exampleKo": "고립계의 전체 운동량은 일정하게 유지돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "electromagnetism": {
+    "meaning": "전자기 현상, 전기와 자기의 상호작용; 전자기학, 이를 연구하는 물리학 분야",
+    "example": "We studied electromagnetism to understand how electric motors work.",
+    "exampleKo": "우리는 전동기의 작동 원리를 이해하려고 전자기학을 공부했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "전자기학의 응용",
+        "example": "Electromagnetism underlies the operation of electric generators.",
+        "exampleKo": "전자기학은 발전기의 작동 원리를 이해하는 기초가 돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "frequency": {
+    "meaning": "빈도, 발생 횟수; 진동수·주파수, 단위 시간당 반복 횟수 (Hz)",
+    "example": "This sound has a higher frequency than the previous one.",
+    "exampleKo": "이 소리는 앞의 소리보다 주파수가 높아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "발생 빈도 (frequency of)",
+        "example": "The frequency of system errors decreased after the update.",
+        "exampleKo": "업데이트 후 시스템 오류 발생 빈도가 줄었어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "주파수의 단위 (hertz)",
+        "example": "A frequency of 50 hertz means 50 cycles per second.",
+        "exampleKo": "50헤르츠의 주파수는 초당 50회의 반복을 뜻해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "wavelength": {
+    "meaning": "파장, 주기적인 파동에서 같은 위상에 있는 인접한 지점 사이의 거리; 비유적으로 생각의 방향",
+    "example": "Blue light has a shorter wavelength than red light.",
+    "exampleKo": "파란빛은 빨간빛보다 파장이 짧아요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "같은 생각을 공유하다 (on the same wavelength)",
+        "example": "We seem to be on the same wavelength about the design.",
+        "exampleKo": "우리는 디자인에 관해 비슷한 생각을 하는 것 같아요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "파장과 주파수의 관계",
+        "example": "At the same wave speed, a longer wavelength corresponds to a lower frequency.",
+        "exampleKo": "파동의 전파 속도가 같을 때 파장이 길수록 주파수는 낮아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "resonance": {
+    "meaning": "공명, 외부에서 가해지는 주기적 자극이 계의 고유 진동수 부근일 때 큰 진폭의 응답이 나타나는 현상; 공감·울림",
+    "example": "The engineer checked whether resonance was causing the vibration.",
+    "exampleKo": "기술자는 공명 때문에 진동이 생기는지 확인했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공명의 물리적 예",
+        "example": "Resonance can occur when a swing is pushed repeatedly at the right frequency.",
+        "exampleKo": "그네를 알맞은 주파수로 반복해서 밀면 공명이 일어날 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "optics": {
+    "meaning": "광학, 빛의 성질·전파·물질과의 상호작용을 연구하는 분야 (학문명으로 단수 취급); 대중에게 비치는 인상 (비유적)",
+    "example": "The course in optics covered lenses and the behavior of light.",
+    "exampleKo": "그 광학 강의에서는 렌즈와 빛의 성질을 다뤘어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "광학 분야",
+        "example": "Fiber optics uses light to transmit information through thin fibers.",
+        "exampleKo": "광섬유 기술은 빛을 이용해 가느다란 섬유를 통해 정보를 전달해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "refraction": {
+    "meaning": "굴절, 파동이 전파 속도가 다른 매질로 들어갈 때 진행 방향 등이 달라지는 현상 (일반적으로 비스듬히 입사할 때 방향 변화)",
+    "example": "The straw looks bent in water because of refraction.",
+    "exampleKo": "물속의 빨대가 휘어 보이는 것은 굴절 때문이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "굴절과 렌즈",
+        "example": "A lens uses refraction to focus light.",
+        "exampleKo": "렌즈는 굴절을 이용하여 빛을 모아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conductivity": {
+    "meaning": "전도도, 물질이 전류나 열을 얼마나 잘 전달하는지 나타내는 물리량 (electrical/thermal conductivity)",
+    "example": "Copper is widely used in wires because of its high electrical conductivity.",
+    "exampleKo": "구리는 전기 전도도가 높아서 전선에 널리 사용돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "열전도도 (thermal conductivity)",
+        "example": "Materials with low thermal conductivity are often used for insulation.",
+        "exampleKo": "열전도도가 낮은 재료는 흔히 단열에 사용돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "semiconductor": {
+    "meaning": "반도체, 전기 전도 특성이 도체와 절연체의 중간 범위에 있으며 조건에 따라 조절될 수 있는 물질; 반도체 소자",
+    "example": "The electrical conductivity of a semiconductor can be modified by adding small amounts of impurities.",
+    "exampleKo": "반도체의 전기 전도도는 소량의 불순물을 첨가하여 조절할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "반도체 재료",
+        "example": "Silicon is a semiconductor commonly used in electronic devices.",
+        "exampleKo": "실리콘은 전자 기기에 흔히 사용되는 반도체예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "alloy": {
+    "meaning": "합금, 두 종류 이상의 원소로 이루어지고 적어도 하나가 금속인 금속성 물질; 합금하다 (동사)",
+    "example": "Brass is an alloy made mainly from copper and zinc.",
+    "exampleKo": "황동은 주로 구리와 아연으로 만든 합금이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "합금의 성질",
+        "example": "An alloy can have different mechanical properties from its constituent metals.",
+        "exampleKo": "합금은 구성 금속과 다른 기계적 성질을 가질 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "polymer": {
+    "meaning": "고분자, 많은 반복 단위가 결합한 거대 분자 또는 그러한 물질 (중합체; 천연·합성 모두 포함)",
+    "example": "This polymer is used to make lightweight packaging.",
+    "exampleKo": "이 중합체는 가벼운 포장재를 만드는 데 쓰여요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "천연 고분자",
+        "example": "Cellulose is a natural polymer found in plant cell walls.",
+        "exampleKo": "셀룰로스는 식물의 세포벽에 존재하는 천연 고분자예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "crystal": {
+    "meaning": "결정, 구성 입자가 규칙적으로 배열된 고체; 수정, 크리스털",
+    "example": "A small salt crystal formed as the water evaporated.",
+    "exampleKo": "물이 증발하면서 작은 소금 결정이 생겼어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "결정 구조",
+        "example": "The crystal structure determines many of the material's properties.",
+        "exampleKo": "결정 구조는 그 물질의 여러 특성을 결정해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "equilibrium": {
+    "meaning": "평형, 서로 반대되는 영향이나 과정이 균형을 이루어 거시적 상태가 일정하게 유지되는 상태; 균형",
+    "example": "The object was in mechanical equilibrium because both the net force and net torque were zero.",
+    "exampleKo": "물체에 작용하는 알짜힘과 알짜돌림힘이 모두 0이어서 역학적 평형 상태에 있었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화학 평형 (chemical equilibrium)",
+        "example": "At chemical equilibrium, the forward and reverse reactions occur at equal rates.",
+        "exampleKo": "화학 평형에서는 정반응과 역반응이 같은 속도로 일어나요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "시장 균형 (market equilibrium)",
+        "example": "In a simple market model, equilibrium occurs where quantity supplied equals quantity demanded.",
+        "exampleKo": "단순한 시장 모형에서 균형은 공급량과 수요량이 같은 지점에서 이루어져요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "solubility": {
+    "meaning": "용해도, 정해진 온도·압력에서 용매에 평형 상태로 녹을 수 있는 용질의 최대량을 나타내는 성질",
+    "example": "The solubility of sugar in water increases as the water gets warmer.",
+    "exampleKo": "물의 온도가 높아지면 설탕의 용해도가 증가해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기체의 용해도",
+        "example": "The solubility of many gases in water decreases as the temperature rises.",
+        "exampleKo": "물의 온도가 올라가면 많은 기체의 용해도가 낮아져요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "acidity": {
+    "meaning": "산성도, 산성을 나타내는 정도; 산 함량 (측정 맥락에 따라 pH 또는 적정 산도 등)",
+    "example": "The scientist measured the acidity of the lake water.",
+    "exampleKo": "과학자는 호수 물의 산성도를 측정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "산성도와 pH",
+        "example": "In a given aqueous system, a lower pH generally indicates greater acidity.",
+        "exampleKo": "주어진 수용액 계에서 pH가 낮을수록 일반적으로 산성이 강해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "alkalinity": {
+    "meaning": "알칼리도, 물이 산을 중화할 수 있는 능력을 나타내는 양; 일반 문맥에서는 알칼리성",
+    "example": "The test measures the alkalinity of the water sample.",
+    "exampleKo": "그 검사는 물 시료의 알칼리도를 측정해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "알칼리도와 pH의 차이",
+        "example": "Two water samples with the same pH can have different alkalinity.",
+        "exampleKo": "pH가 같은 두 물 시료도 알칼리도가 서로 다를 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "isotope": {
+    "meaning": "동위원소, 양성자 수는 같지만 중성자 수가 다른 같은 원소의 원자 종류",
+    "example": "Carbon-14 is a radioactive isotope used to date once-living materials.",
+    "exampleKo": "탄소-14는 과거에 살아 있던 생물에서 유래한 물질의 연대를 측정하는 데 사용되는 방사성 동위원소예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "안정 동위원소와 방사성 동위원소",
+        "example": "Not every isotope of an element is radioactive.",
+        "exampleKo": "한 원소의 모든 동위원소가 방사성을 띠는 것은 아니에요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "동위원소의 중성자 수 차이",
+        "example": "Carbon-12 and carbon-14 are isotopes with the same number of protons but different numbers of neutrons.",
+        "exampleKo": "탄소-12와 탄소-14는 양성자 수가 같지만 중성자 수가 다른 동위원소예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "radioactivity": {
+    "meaning": "방사능, 불안정한 원자핵이 자발적으로 붕괴하며 방사선을 방출하는 현상·성질 (radiation은 방사선 자체)",
+    "example": "The team monitored radioactivity around the old facility.",
+    "exampleKo": "연구팀은 오래된 시설 주변의 방사능을 관측했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "방사능의 측정",
+        "example": "Radioactivity can be quantified by the number of nuclear decays per second.",
+        "exampleKo": "방사능의 세기는 초당 핵붕괴 횟수로 나타낼 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "방사능과 방사선의 구분",
+        "example": "Radioactivity is a property of unstable nuclei, whereas radiation refers to emitted particles or energy.",
+        "exampleKo": "방사능은 불안정한 원자핵의 성질인 반면 방사선은 방출되는 입자나 에너지를 가리켜요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fission": {
+    "meaning": "분열; 핵분열, 원자핵이 더 작은 핵들로 나뉘는 과정; 생물의 분열",
+    "example": "Nuclear fission releases energy when a heavy atomic nucleus splits.",
+    "exampleKo": "핵분열은 무거운 원자핵이 쪼개질 때 에너지를 방출해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "이분법 (binary fission)",
+        "example": "Many bacteria reproduce by binary fission.",
+        "exampleKo": "많은 세균은 이분법으로 증식해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "핵분열과 핵융합의 차이",
+        "example": "Nuclear fission splits a nucleus, whereas fusion combines nuclei.",
+        "exampleKo": "핵분열은 원자핵을 쪼개는 과정인 반면 핵융합은 원자핵을 결합하는 과정이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fusion": {
+    "meaning": "융합, 결합; 핵융합, 가벼운 원자핵들이 결합해 더 무거운 핵을 형성하는 과정",
+    "example": "In the Sun, nuclear fusion converts hydrogen nuclei into helium and releases energy.",
+    "exampleKo": "태양에서는 핵융합을 통해 수소 원자핵들이 헬륨으로 바뀌며 에너지가 방출돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "서로 다른 양식의 융합 (fusion of)",
+        "example": "The restaurant serves a fusion of Korean and Italian cuisine.",
+        "exampleKo": "그 식당은 한국 요리와 이탈리아 요리를 융합한 음식을 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "thermodynamics": {
+    "meaning": "열역학, 열·일·에너지·엔트로피 및 물질의 거시적 상태 사이의 관계를 연구하는 학문 (단수 취급)",
+    "example": "Thermodynamics describes the relationships between heat, work, energy, and the state of a system.",
+    "exampleKo": "열역학은 열·일·에너지와 계의 상태 사이의 관계를 설명해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "열역학 법칙",
+        "example": "The first law of thermodynamics expresses the conservation of energy.",
+        "exampleKo": "열역학 제1법칙은 에너지 보존을 나타내요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "calculus": {
+    "meaning": "미적분학, 함수의 변화율과 누적량을 미분·적분으로 다루는 수학 분야",
+    "example": "Calculus helps us describe how a quantity changes over time.",
+    "exampleKo": "미적분학은 어떤 양이 시간에 따라 어떻게 변하는지 설명하는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "미분과 적분",
+        "example": "Calculus provides methods for finding rates of change and accumulated quantities.",
+        "exampleKo": "미적분학은 변화율과 누적량을 구하는 방법을 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "geometry": {
+    "meaning": "기하학, 도형·공간·크기·위치 등의 성질을 연구하는 수학 분야; 물체의 기하학적 형상",
+    "example": "We used geometry to calculate the area of the triangle.",
+    "exampleKo": "우리는 삼각형의 넓이를 계산하려고 기하학을 이용했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공간 기하학",
+        "example": "Solid geometry studies three-dimensional shapes such as spheres and cubes.",
+        "exampleKo": "입체기하학은 구나 정육면체 같은 3차원 도형을 연구해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "theorem": {
+    "meaning": "정리, 공리·정의·이미 증명된 명제 등으로부터 논리적으로 증명된 수학 명제",
+    "example": "The teacher demonstrated the theorem with a simple diagram.",
+    "exampleKo": "선생님은 간단한 그림으로 그 정리를 설명해 주셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "정리를 증명하다 (prove a theorem)",
+        "example": "A mathematician must provide a logical argument to prove a theorem.",
+        "exampleKo": "수학자는 정리를 증명하기 위해 논리적인 논증을 제시해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "equation": {
+    "meaning": "방정식, 등식, 두 수학적 표현이 같음을 나타내는 식; 화학 반응식; 비유적으로 여러 요소의 관계",
+    "example": "Solve the equation to find the value of x.",
+    "exampleKo": "x의 값을 구하려면 방정식을 푸세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화학 반응식 (chemical equation)",
+        "example": "A balanced chemical equation has the same number of atoms of each element on both sides.",
+        "exampleKo": "균형을 맞춘 화학 반응식은 양변에서 각 원소의 원자 수가 같아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fraction": {
+    "meaning": "분수, 분자와 0이 아닌 분모의 비로 표현한 수; 작은 부분 (a fraction of)",
+    "example": "One half is a fraction representing one of two equal parts of a whole.",
+    "exampleKo": "2분의 1은 전체를 똑같이 두 부분으로 나눈 것 중 한 부분을 나타내는 분수예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일부분, 극히 적은 양",
+        "example": "The new process takes only a fraction of the time required by the old one.",
+        "exampleKo": "새 공정은 기존 공정에 걸리는 시간의 극히 일부만 필요로 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "integer": {
+    "meaning": "정수, 0과 양의 정수 및 음의 정수를 모두 포함하는 수",
+    "example": "Negative three is an integer, but one half is not.",
+    "exampleKo": "마이너스 3은 정수이지만 2분의 1은 정수가 아니에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "음의 정수·0·양의 정수",
+        "example": "Every integer is either negative, zero, or positive.",
+        "exampleKo": "모든 정수는 음의 정수, 0, 양의 정수 중 하나예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "numerator": {
+    "meaning": "분자, 분수에서 분모로 나누어지는 수 또는 식 (일반적인 표기에서 위쪽)",
+    "example": "In the fraction three quarters, three is the numerator.",
+    "exampleKo": "4분의 3이라는 분수에서 3은 분자예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "분자의 역할",
+        "example": "In five eighths, the numerator shows that five of the eight equal parts are being counted.",
+        "exampleKo": "8분의 5에서 분자는 똑같이 나뉜 여덟 부분 중 다섯 부분을 나타내요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "denominator": {
+    "meaning": "분모, 분수에서 분자를 나누는 0이 아닌 수 또는 식 (일반적인 표기에서 아래쪽)",
+    "example": "The denominator of a fraction cannot be zero.",
+    "exampleKo": "분수의 분모는 0이 될 수 없어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "공통분모 (common denominator)",
+        "example": "To add fractions with different denominators, first find a common denominator.",
+        "exampleKo": "분모가 서로 다른 분수를 더하려면 먼저 공통분모를 구하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "polynomial": {
+    "meaning": "다항식, 변수의 음이 아닌 정수 거듭제곱에 계수를 곱한 항들의 유한한 합",
+    "example": "Our teacher showed us how to factor a polynomial.",
+    "exampleKo": "선생님은 다항식을 인수분해하는 방법을 알려 주셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "다항식의 차수",
+        "example": "The polynomial x squared plus two x plus one has degree two.",
+        "exampleKo": "다항식 x의 제곱 더하기 2x 더하기 1의 차수는 2예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "matrix": {
+    "meaning": "행렬, 수나 식 등을 행과 열로 배열한 직사각형 형태 (복수 matrices 또는 matrixes); 바탕·기질",
+    "example": "The program stores the numbers in a two-dimensional matrix.",
+    "exampleKo": "그 프로그램은 수들을 2차원 행렬에 저장해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "행렬의 복수형 matrices",
+        "example": "The program multiplies two matrices to transform the data.",
+        "exampleKo": "그 프로그램은 데이터를 변환하기 위해 두 행렬을 곱해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "행과 열로 배열한 행렬",
+        "example": "A matrix with two rows and three columns has six entries.",
+        "exampleKo": "2행 3열 행렬에는 원소가 여섯 개 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "vector": {
+    "meaning": "벡터, 기하학·물리학에서 크기와 방향으로 나타내는 양; 수학에서 벡터 공간의 원소; 질병 매개체",
+    "example": "A vector has both magnitude and direction.",
+    "exampleKo": "벡터에는 크기와 방향이 모두 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "질병 매개체 (disease vector)",
+        "example": "A mosquito can act as a vector for certain infectious diseases.",
+        "exampleKo": "모기는 특정 감염병의 매개체 역할을 할 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "속도와 벡터",
+        "example": "Velocity is a vector, while speed is a scalar.",
+        "exampleKo": "속도는 벡터량이고 속력은 스칼라량이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "dimension": {
+    "meaning": "차원, 공간이나 수학적 구조를 기술하는 독립적인 방향 또는 자유도의 수; 치수 (복수 dimensions); 측면",
+    "example": "Length is one dimension of the rectangular box.",
+    "exampleKo": "길이는 직육면체의 한 차원을 나타내요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "치수 (dimensions)",
+        "example": "Check the dimensions of the desk before ordering it.",
+        "exampleKo": "책상을 주문하기 전에 치수를 확인하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "coordinate": {
+    "meaning": "좌표, 기준 체계에서 위치를 나타내는 수 (명사 /koʊˈɔːrdənət/); 조율하다, 조직하다 (동사 /koʊˈɔːrdəneɪt/)",
+    "example": "Enter the coordinates of each point on the map.",
+    "exampleKo": "지도에 각 지점의 좌표를 입력하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일정을 조율하다 (동사)",
+        "example": "She coordinated the schedules of three different teams.",
+        "exampleKo": "그녀는 서로 다른 세 팀의 일정을 조율했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "좌표의 순서쌍",
+        "example": "The x-coordinate gives the horizontal position of a point in a Cartesian plane.",
+        "exampleKo": "x좌표는 직교좌표평면에서 점의 가로 위치를 나타내요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "perimeter": {
+    "meaning": "둘레, 도형의 경계 전체 길이; 구역의 경계선",
+    "example": "To find the perimeter of a rectangle, add the lengths of its four sides.",
+    "exampleKo": "직사각형의 둘레를 구하려면 네 변의 길이를 더하세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "구역의 경계 (perimeter of)",
+        "example": "The fence runs along the perimeter of the garden.",
+        "exampleKo": "울타리는 정원의 경계를 따라 설치되어 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "circumference": {
+    "meaning": "원주, 원의 둘레 길이; 원형·곡선형 물체의 둘레",
+    "example": "We measured the circumference of the circular table with a tape measure.",
+    "exampleKo": "우리는 줄자로 원형 탁자의 둘레를 쟀어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "원주와 지름의 관계",
+        "example": "The circumference of a circle equals pi times its diameter.",
+        "exampleKo": "원의 둘레는 원주율 파이에 지름을 곱한 값과 같아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "diameter": {
+    "meaning": "지름, 원이나 구의 중심을 지나는 양 끝이 경계에 있는 선분의 길이 또는 그 선분",
+    "example": "The diameter of this circle is twice its radius.",
+    "exampleKo": "이 원의 지름은 반지름의 두 배예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "지름으로 크기를 나타내다",
+        "example": "The pipe has an inner diameter of five centimeters.",
+        "exampleKo": "그 파이프의 안쪽 지름은 5센티미터예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "radius": {
+    "meaning": "반지름, 원이나 구의 중심에서 경계까지의 거리 또는 선분 (복수 radii 또는 radiuses); 일정 거리의 범위",
+    "example": "Draw a line segment from the center of the circle to its boundary to show a radius.",
+    "exampleKo": "반지름을 나타내려면 원의 중심에서 원주까지 선분을 그으세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "일정 반경 이내 (within a radius of)",
+        "example": "Several bus stops are within a radius of one kilometer from the hotel.",
+        "exampleKo": "호텔을 중심으로 반경 1킬로미터 안에 버스 정류장이 여러 곳 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "model": {
+    "meaning": "모형, 모델, 현상을 단순화한 표현·수학적 모형; 본보기·모델인 사람·제품 기종; 모형화하다 (동사)",
+    "example": "The students built a model of the solar system out of clay.",
+    "exampleKo": "학생들은 점토로 태양계 모형을 만들었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "현상을 모형화하다 (동사)",
+        "example": "Researchers modeled the spread of heat through the material.",
+        "exampleKo": "연구진은 물질을 통한 열의 확산을 모형화했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "formula": {
+    "meaning": "공식, 규칙이나 관계를 나타내는 수학·과학적 식; 제조법·배합식; 분유 (복수 formulas 또는 formulae)",
+    "example": "I used the correct formula but made a mistake in the calculation.",
+    "exampleKo": "공식은 올바르게 사용했지만 계산에서 실수했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "화학식 (chemical formula)",
+        "example": "The chemical formula for carbon dioxide is CO2.",
+        "exampleKo": "이산화탄소의 화학식은 CO2예요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "분유 (infant formula)",
+        "example": "The store carries several types of infant formula.",
+        "exampleKo": "그 가게는 여러 종류의 영아용 분유를 판매해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "proof": {
+    "meaning": "증명, 명제가 참임을 논리적으로 입증함; 증거, 사실을 입증하는 근거 (가산·불가산); 교정쇄",
+    "example": "The mathematician presented a proof of the theorem.",
+    "exampleKo": "수학자는 그 정리의 증명을 제시했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "신분 증명 (proof of identity)",
+        "example": "Please bring proof of identity when collecting your ticket.",
+        "exampleKo": "표를 수령할 때 신분을 증명할 수 있는 서류를 가져오세요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "수학적 증명과 예시 구별",
+        "example": "A few examples alone do not constitute a proof of a general theorem.",
+        "exampleKo": "몇 가지 예시만으로는 일반적인 정리가 증명되었다고 볼 수 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "inquiry": {
+    "meaning": "탐구, 질문, 문의; 공식 조사 (가산·불가산; 영국식 enquiry도 문의의 뜻으로 사용)",
+    "example": "The science teacher encouraged inquiry rather than memorizing answers.",
+    "exampleKo": "과학 선생님은 답을 외우기보다 탐구하는 태도를 장려하셨어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문의하다 (make an inquiry)",
+        "example": "I made an inquiry about the course schedule.",
+        "exampleKo": "강좌 일정에 관해 문의했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "scholarship": {
+    "meaning": "학문, 학술 연구 및 학식 (불가산); 장학금 (가산)",
+    "example": "Her scholarship on Korean history has influenced many researchers.",
+    "exampleKo": "한국사에 관한 그녀의 학문적 연구는 많은 연구자에게 영향을 주었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "장학금을 받다 (receive a scholarship)",
+        "example": "She received a scholarship to study engineering at university.",
+        "exampleKo": "그녀는 대학에서 공학을 공부할 수 있도록 장학금을 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit54High, item.word)) return;
+    const p = audit54High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
