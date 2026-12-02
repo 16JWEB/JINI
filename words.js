@@ -15010,5 +15010,792 @@ derivative|The artist created a derivative work that acknowledged the original d
     item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
     if (p.addSenses) item.otherSenses.push(...p.addSenses);
   });
+  const audit52High = {
+  "coefficient": {
+    "meaning": "계수, 변수나 항에 곱해지는 수·상수; 특정 관계를 나타내는 수치",
+    "example": "In the expression 3x, the coefficient of x is 3.",
+    "exampleKo": "3x라는 식에서 x의 계수는 3이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상관계수 (correlation coefficient)",
+        "example": "A correlation coefficient close to zero indicates little linear association.",
+        "exampleKo": "상관계수가 0에 가까우면 선형적인 관련성이 약하다는 뜻이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "coherence": {
+    "meaning": "응집성, 논리적 연결성, 전체가 조리 있게 이어지는 성질 (불가산; consistency는 서로 모순되지 않거나 일정한 성질)",
+    "example": "The editor improved the coherence of the argument.",
+    "exampleKo": "편집자는 논증이 논리적으로 잘 이어지도록 다듬었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "글의 논리적 연결성",
+        "example": "Clear transitions improve the coherence of an essay.",
+        "exampleKo": "명확한 연결 표현은 글의 논리적 연결성을 높여요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "논리적 연결성과 일관성",
+        "example": "The argument lacked coherence even though its individual claims were consistent.",
+        "exampleKo": "개별 주장들이 서로 모순되지는 않았지만 논증 전체는 논리적으로 이어지지 않았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "coincidence": {
+    "meaning": "우연의 일치, 우연히 동시에 일어난 일 (가산·불가산)",
+    "example": "It was a coincidence that we booked the same flight.",
+    "exampleKo": "우리가 같은 항공편을 예약한 건 우연이었어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "우연히 (by coincidence)",
+        "example": "By coincidence, we arrived at the station at the same time.",
+        "exampleKo": "우연히 우리는 같은 시간에 역에 도착했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "compilation": {
+    "meaning": "편집, 편집 과정; 여러 자료를 모은 편집물·모음집; 컴퓨터 코드의 컴파일",
+    "example": "This book is a compilation of essays by young writers.",
+    "exampleKo": "이 책은 젊은 작가들의 수필을 모은 수필집이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "코드를 컴파일하는 과정",
+        "example": "An error occurred during the compilation of the program.",
+        "exampleKo": "프로그램을 컴파일하는 과정에서 오류가 발생했어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "자료 모음집 (a compilation of)",
+        "example": "The album is a compilation of live recordings.",
+        "exampleKo": "그 앨범은 라이브 녹음곡을 모은 모음집이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "complexity": {
+    "meaning": "복잡성, 복잡한 정도 (불가산); 복잡한 세부 요소 (복수 complexities)",
+    "example": "The complexity of the problem surprised the team.",
+    "exampleKo": "문제가 예상보다 복잡해서 팀이 놀랐어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "계산 복잡도 (computational complexity)",
+        "example": "The course introduces the computational complexity of algorithms.",
+        "exampleKo": "이 강의는 알고리즘의 계산 복잡도를 소개해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "compliance": {
+    "meaning": "준수, 규정·요구에 따름 (불가산; compliance with)",
+    "example": "The factory was inspected for compliance with safety regulations.",
+    "exampleKo": "그 공장은 안전 규정 준수 여부를 점검받았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~을 준수하여 (in compliance with)",
+        "example": "The building was designed in compliance with local safety codes.",
+        "exampleKo": "그 건물은 지역 안전 규정을 준수하여 설계됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "composition": {
+    "meaning": "구성, 성분, 조성; 작문, 작곡, 작품; 구성 방식",
+    "example": "Scientists studied the chemical composition of the water.",
+    "exampleKo": "과학자들은 물의 화학적 구성을 연구했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "음악 작품, 작곡 (가산)",
+        "example": "The orchestra performed a composition by a young musician.",
+        "exampleKo": "오케스트라는 젊은 음악가가 작곡한 작품을 연주했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conception": {
+    "meaning": "개념, 관념, 이해 방식 (conception of); 착상, 임신의 성립",
+    "example": "Our conception of a good education changes over time.",
+    "exampleKo": "좋은 교육에 대한 우리의 생각은 시간이 지나면서 달라져요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대한 관념 (conception of)",
+        "example": "The novel challenges conventional conceptions of success.",
+        "exampleKo": "그 소설은 성공에 대한 기존 관념에 의문을 제기해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "착상, 아이디어의 구상",
+        "example": "The conception of the project dates back several years.",
+        "exampleKo": "그 프로젝트의 구상은 몇 년 전으로 거슬러 올라가요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "conformity": {
+    "meaning": "규범·관습에 대한 순응, 획일성; 규격·기준과의 일치 (불가산)",
+    "example": "The school emphasized conformity rather than creativity.",
+    "exampleKo": "그 학교는 창의성보다 획일적인 순응을 강조했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 부합하여 (in conformity with)",
+        "example": "The products were manufactured in conformity with industry standards.",
+        "exampleKo": "제품은 업계 표준에 부합하도록 제조됐어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "집단 규범에 순응함",
+        "example": "Pressure toward conformity can discourage independent thinking.",
+        "exampleKo": "집단에 순응하라는 압력은 독립적인 사고를 위축시킬 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "consistency": {
+    "meaning": "일관성, 모순 없이 일정한 성질; 지속적으로 일정한 수준; 물질의 농도·질감",
+    "example": "The two reports showed consistency in their findings.",
+    "exampleKo": "두 보고서는 연구 결과에서 일관성을 보였어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "농도, 점도 (음식 등의 질감)",
+        "example": "Add water until the sauce reaches the desired consistency.",
+        "exampleKo": "소스가 원하는 농도가 될 때까지 물을 넣으세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "constraint": {
+    "meaning": "제약, 제한 조건, 행동이나 선택을 제한하는 요소 (가산)",
+    "example": "Limited time is our biggest constraint.",
+    "exampleKo": "제한된 시간이 우리의 가장 큰 제약이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "예산상의 제약 (budget constraints)",
+        "example": "Budget constraints forced us to revise the original plan.",
+        "exampleKo": "예산상의 제약 때문에 원래 계획을 수정해야 했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "convergence": {
+    "meaning": "수렴, 한 지점·값으로 가까워짐; 서로 다른 기술·견해 등이 융합되는 현상",
+    "example": "The convergence of the two technologies led to new products.",
+    "exampleKo": "두 기술의 융합으로 새로운 제품이 탄생했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "수학적 수렴 (convergence of a sequence)",
+        "example": "We studied the convergence of an infinite sequence.",
+        "exampleKo": "우리는 무한수열의 수렴을 공부했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "correlation": {
+    "meaning": "상관관계, 두 변수 사이의 통계적 관련성 (correlation between A and B; 인과관계와는 별개)",
+    "example": "The study found a correlation between sleep and memory.",
+    "exampleKo": "그 연구는 수면과 기억력 사이의 상관관계를 발견했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "양의 상관관계 (positive correlation)",
+        "example": "A positive correlation means that higher values of one variable tend to accompany higher values of another.",
+        "exampleKo": "양의 상관관계는 한 변수의 값이 높을수록 다른 변수의 값도 높은 경향이 있음을 뜻해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "상관관계가 인과관계를 뜻하지는 않음",
+        "example": "Correlation alone does not establish causation.",
+        "exampleKo": "상관관계만으로는 인과관계를 확립할 수 없어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "criterion": {
+    "meaning": "판단·선택·평가의 기준 (단수 criterion, 복수 criteria /kraɪˈtɪriə/)",
+    "example": "Cost is one important criterion for choosing a hotel.",
+    "exampleKo": "비용은 호텔을 선택할 때 중요한 기준 중 하나예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "평가 기준 (복수 criteria)",
+        "example": "Applicants must meet all the selection criteria.",
+        "exampleKo": "지원자는 모든 선발 기준을 충족해야 해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deduction": {
+    "meaning": "연역적 추론, 전제에서 논리적으로 결론을 도출함; 공제, 차감",
+    "example": "The conclusion that whales are vertebrates follows by deduction from the facts that all mammals are vertebrates and whales are mammals.",
+    "exampleKo": "모든 포유류가 척추동물이고 고래가 포유류라는 사실에서 고래가 척추동물이라는 결론을 연역적으로 도출할 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "세금 공제 (tax deduction)",
+        "example": "Some business expenses may qualify for a tax deduction.",
+        "exampleKo": "일부 사업 경비는 세금 공제 대상이 될 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "금액에서 공제함 (deduction from)",
+        "example": "The deduction from my paycheck was clearly explained.",
+        "exampleKo": "급여에서 공제된 금액에 대해 명확한 설명을 들었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deficiency": {
+    "meaning": "결핍, 부족 (deficiency in/of); 결함, 불충분한 점",
+    "example": "A vitamin deficiency can cause serious health problems.",
+    "exampleKo": "비타민 결핍은 심각한 건강 문제를 일으킬 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "철분 결핍 (iron deficiency)",
+        "example": "Iron deficiency can lead to anemia.",
+        "exampleKo": "철분 결핍은 빈혈로 이어질 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "definition": {
+    "meaning": "정의, 용어의 의미 설명; 영상 등의 선명도",
+    "example": "Please give a clear definition of the term.",
+    "exampleKo": "그 용어의 뜻을 명확히 정의해 주세요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "고화질 (high definition)",
+        "example": "The documentary was filmed in high definition.",
+        "exampleKo": "그 다큐멘터리는 고화질로 촬영됐어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "deviation": {
+    "meaning": "편차, 기준값에서 벗어남; 규칙·계획에서의 일탈 (deviation from)",
+    "example": "The results showed a slight deviation from the expected value.",
+    "exampleKo": "측정 결과는 예상값에서 조금 벗어났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "표준편차 (standard deviation)",
+        "example": "A larger standard deviation indicates that the values are more spread out around the mean.",
+        "exampleKo": "표준편차가 클수록 값들이 평균을 중심으로 더 넓게 퍼져 있다는 뜻이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "discrepancy": {
+    "meaning": "불일치, 서로 일치해야 할 수치·기록·설명 사이의 차이 (가산)",
+    "example": "We found a discrepancy between the receipt and the bank statement.",
+    "exampleKo": "영수증과 은행 거래 내역 사이에서 불일치를 발견했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기록 간 불일치를 해결하다",
+        "example": "The accountant investigated the discrepancy between the two records.",
+        "exampleKo": "회계사는 두 기록 사이의 불일치를 조사했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "distribution": {
+    "meaning": "분포, 값이나 대상이 퍼져 있는 양상; 분배, 배급, 유통",
+    "example": "The chart shows the distribution of income across age groups.",
+    "exampleKo": "그 도표는 연령대별 소득 분포를 보여 줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "상품 유통 (product distribution)",
+        "example": "The company improved its distribution network to reach rural areas.",
+        "exampleKo": "그 회사는 농촌 지역에도 상품을 공급하기 위해 유통망을 개선했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "ecosystem": {
+    "meaning": "생태계, 생물 공동체와 비생물적 환경이 상호작용하는 체계; 비유적으로 상호 연결된 산업·서비스 환경",
+    "example": "Plastic waste can harm the marine ecosystem.",
+    "exampleKo": "플라스틱 쓰레기는 해양 생태계에 해를 끼칠 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기술 생태계 (technology ecosystem)",
+        "example": "Open standards can support a healthy technology ecosystem.",
+        "exampleKo": "개방형 표준은 건전한 기술 생태계 형성에 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "organism": {
+    "meaning": "생물, 유기체, 독립적인 살아 있는 개체",
+    "example": "The pond is home to many tiny organisms.",
+    "exampleKo": "그 연못에는 작은 생물들이 많이 살고 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "단세포 생물 (single-celled organism)",
+        "example": "An amoeba is a single-celled organism.",
+        "exampleKo": "아메바는 단세포 생물이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "specimen": {
+    "meaning": "표본, 검체, 연구·검사를 위해 채취하거나 보존한 개체 또는 일부",
+    "example": "The scientist labeled each specimen before the experiment.",
+    "exampleKo": "과학자는 실험 전에 각 표본에 이름표를 붙였어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "혈액 검체 (blood specimen)",
+        "example": "The laboratory received a blood specimen for testing.",
+        "exampleKo": "검사실은 검사를 위한 혈액 검체를 받았어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "habitat": {
+    "meaning": "서식지, 생물이 자연적으로 살아가는 장소나 환경",
+    "example": "Protecting the forest helps preserve the animals' habitat.",
+    "exampleKo": "숲을 보호하면 동물들의 서식지를 보전하는 데 도움이 돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "서식지 감소 (habitat loss)",
+        "example": "Habitat loss is a major threat to many wild animals.",
+        "exampleKo": "서식지 감소는 많은 야생 동물에게 큰 위협이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "biodiversity": {
+    "meaning": "생물 다양성, 유전자·종·생태계 수준의 생물학적 다양성 (불가산)",
+    "example": "Biodiversity is important for a healthy ecosystem.",
+    "exampleKo": "생물 다양성은 건강한 생태계에 중요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "생물 다양성을 보전하다",
+        "example": "Restoring wetlands can help conserve biodiversity.",
+        "exampleKo": "습지를 복원하면 생물 다양성을 보전하는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "organ": {
+    "meaning": "기관, 특정 기능을 수행하는 여러 조직으로 이루어진 신체 구조; 오르간 (악기)",
+    "example": "The heart is an organ that pumps blood around the body.",
+    "exampleKo": "심장은 온몸으로 혈액을 내보내는 기관이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "오르간 (악기)",
+        "example": "She played the organ at the concert.",
+        "exampleKo": "그녀는 연주회에서 오르간을 연주했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "tissue": {
+    "meaning": "조직, 특정 기능을 수행하는 세포와 세포외 성분의 집합; 얇은 종이, 화장지 (가산)",
+    "example": "The doctor examined a small sample of tissue.",
+    "exampleKo": "의사는 소량의 조직 표본을 검사했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "종이 티슈 (가산)",
+        "example": "Could you hand me a tissue?",
+        "exampleKo": "티슈 한 장 건네주시겠어요?",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "cell": {
+    "meaning": "세포, 생물의 기본 구조·기능 단위; 작은 방, 감방; 전지의 단위; 표의 셀",
+    "example": "Every living cell needs energy to function.",
+    "exampleKo": "모든 살아 있는 세포는 기능하려면 에너지가 필요해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "스프레드시트의 셀",
+        "example": "Enter the total amount in the highlighted cell.",
+        "exampleKo": "강조 표시된 셀에 총액을 입력하세요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "molecule": {
+    "meaning": "분자, 두 개 이상의 원자가 결합한 전기적으로 중성인 입자 (모든 화합물이 분자로 구성되는 것은 아님)",
+    "example": "A water molecule contains two hydrogen atoms and one oxygen atom.",
+    "exampleKo": "물 분자는 수소 원자 두 개와 산소 원자 한 개로 이루어져 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "산소 분자",
+        "example": "An oxygen molecule contains two oxygen atoms.",
+        "exampleKo": "산소 분자 하나는 산소 원자 두 개로 이루어져 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "atom": {
+    "meaning": "원자, 화학 원소의 정체성을 유지하는 기본 단위로 원자핵과 전자로 구성됨",
+    "example": "An atom is made up of a nucleus and electrons.",
+    "exampleKo": "원자는 원자핵과 전자로 이루어져 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "원소를 구분하는 원자핵의 양성자 수",
+        "example": "Every carbon atom has six protons in its nucleus.",
+        "exampleKo": "모든 탄소 원자는 원자핵에 양성자 여섯 개를 가지고 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "compound": {
+    "meaning": "화합물, 두 종류 이상의 원소가 일정한 비율로 화학 결합한 물질; 복합어·복합체 (명사 /ˈkɑːmpaʊnd/); 악화시키다, 혼합하다, 복리로 계산하다 (동사 /kəmˈpaʊnd/)",
+    "example": "Water is a compound of hydrogen and oxygen.",
+    "exampleKo": "물은 수소와 산소로 이루어진 화합물이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "문제를 더 악화시키다 (동사)",
+        "example": "Poor communication compounded the existing problems.",
+        "exampleKo": "원활하지 않은 의사소통이 기존 문제를 더 악화시켰어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "화합물과 혼합물의 구분",
+        "example": "Unlike a mixture, a pure compound has elements chemically combined in a fixed ratio.",
+        "exampleKo": "혼합물과 달리 순수한 화합물은 원소들이 일정한 비율로 화학 결합해 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "particle": {
+    "meaning": "입자, 매우 작은 물질의 단위; 물리학의 입자; 문법의 불변화사·소사",
+    "example": "A tiny particle of dust landed on the lens.",
+    "exampleKo": "작은 먼지 입자 하나가 렌즈 위에 내려앉았어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "대기 중 미세 입자",
+        "example": "Fine particles in the air can affect air quality.",
+        "exampleKo": "공기 중 미세 입자는 대기질에 영향을 줄 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "substance": {
+    "meaning": "물질, 특정 성질을 가진 물질; 실질, 핵심 내용 (불가산)",
+    "example": "The label warns that the substance is harmful if swallowed.",
+    "exampleKo": "표시에는 그 물질을 삼키면 해롭다고 경고되어 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "실질적인 내용",
+        "example": "The speech was impressive in style but lacked substance.",
+        "exampleKo": "그 연설은 표현 방식은 인상적이었지만 실질적인 내용이 부족했어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "reaction": {
+    "meaning": "반응, 자극이나 사건에 대한 반응; 화학 반응, 물질이 화학적으로 변하는 과정",
+    "example": "The experiment produced a chemical reaction that released heat.",
+    "exampleKo": "그 실험에서는 열을 방출하는 화학 반응이 일어났어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "~에 대한 반응 (reaction to)",
+        "example": "The audience's reaction to the announcement was positive.",
+        "exampleKo": "발표에 대한 청중의 반응은 긍정적이었어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "catalyst": {
+    "meaning": "촉매, 반응 속도를 높이고 반응 전체에서 순소모되지 않는 물질; 변화의 계기·촉진제",
+    "example": "A catalyst can speed up a chemical reaction.",
+    "exampleKo": "촉매는 화학 반응의 속도를 높일 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "변화의 촉진제 (a catalyst for)",
+        "example": "The invention became a catalyst for change in the industry.",
+        "exampleKo": "그 발명은 업계 변화의 촉진제가 됐어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "화학 촉매의 작용",
+        "example": "A catalyst provides a reaction pathway with lower activation energy.",
+        "exampleKo": "촉매는 활성화 에너지가 더 낮은 반응 경로를 제공해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "enzyme": {
+    "meaning": "효소, 생화학 반응을 촉진하는 생물학적 촉매 (대부분 단백질이며 일부는 RNA)",
+    "example": "An enzyme helps the body break down food.",
+    "exampleKo": "효소는 몸이 음식을 분해하도록 도와줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "소화 효소 (digestive enzyme)",
+        "example": "Digestive enzymes help break down large food molecules into smaller ones.",
+        "exampleKo": "소화 효소는 음식의 큰 분자를 더 작은 분자로 분해하는 데 도움을 줘요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "효소의 기질 선택성",
+        "example": "An enzyme often acts on a particular substrate or a group of related substrates.",
+        "exampleKo": "효소는 흔히 특정 기질이나 관련된 기질의 집단에 작용해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "protein": {
+    "meaning": "단백질, 아미노산 사슬로 이루어진 생체 고분자; 영양소로서의 단백질 (불가산)",
+    "example": "Beans are a good source of plant protein.",
+    "exampleKo": "콩은 식물성 단백질을 얻기 좋은 식품이에요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기능성 단백질 (가산)",
+        "example": "Hemoglobin is a protein that helps transport oxygen in the blood.",
+        "exampleKo": "헤모글로빈은 혈액에서 산소 운반을 돕는 단백질이에요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "chromosome": {
+    "meaning": "염색체, DNA와 결합 단백질 등으로 이루어져 유전 정보를 담는 구조 (세포 생물 기준)",
+    "example": "Each chromosome carries genetic information.",
+    "exampleKo": "각 염색체에는 유전 정보가 담겨 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "염색체의 수",
+        "example": "Most human body cells contain 46 chromosomes.",
+        "exampleKo": "대부분의 인간 체세포에는 염색체가 46개 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "gene": {
+    "meaning": "유전자, 기능성 RNA나 단백질의 생성 등에 필요한 유전 정보를 담은 DNA 서열 (일부 바이러스는 RNA)",
+    "example": "The researchers identified a gene linked to the disease.",
+    "exampleKo": "연구자들은 그 질병과 연관된 유전자 하나를 확인했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유전자 발현 (gene expression)",
+        "example": "Gene expression can vary between different types of cells.",
+        "exampleKo": "유전자 발현은 세포 유형에 따라 달라질 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "genetics": {
+    "meaning": "유전학, 유전과 생물학적 변이를 연구하는 학문 (단수 취급)",
+    "example": "She studies genetics to understand inherited traits.",
+    "exampleKo": "그녀는 유전 형질을 이해하기 위해 유전학을 연구해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유전학 연구 분야",
+        "example": "Genetics helps explain why some traits run in families.",
+        "exampleKo": "유전학은 일부 형질이 가족 내에서 나타나는 이유를 설명하는 데 도움을 줘요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "heredity": {
+    "meaning": "유전, 유전 정보가 부모 세대에서 자손에게 전달되는 현상 (불가산; genetics는 이를 연구하는 학문)",
+    "example": "Heredity influences some physical characteristics.",
+    "exampleKo": "유전은 일부 신체적 특징에 영향을 줘요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유전과 환경",
+        "example": "Both heredity and environment can influence an individual's traits.",
+        "exampleKo": "유전과 환경은 모두 개인의 형질에 영향을 줄 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "mutation": {
+    "meaning": "돌연변이, 유전 물질의 염기서열이나 구조가 변하는 현상 또는 그 변화",
+    "example": "A mutation can change the instructions carried by a gene.",
+    "exampleKo": "돌연변이는 유전자에 담긴 정보를 바꿀 수 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "유전적 변이의 원천",
+        "example": "Mutations can introduce new genetic variation into a population.",
+        "exampleKo": "돌연변이는 집단에 새로운 유전적 변이를 만들어 낼 수 있어요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "돌연변이의 효과는 다양함",
+        "example": "A mutation may be harmful, beneficial, or neutral depending on its effects and the environment.",
+        "exampleKo": "돌연변이는 그 효과와 환경에 따라 해로울 수도, 유익할 수도, 중립적일 수도 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "evolution": {
+    "meaning": "진화, 생물 집단의 유전되는 특성이 여러 세대에 걸쳐 변화하는 과정; 점진적 발전·변화",
+    "example": "Evolution explains how populations change over generations.",
+    "exampleKo": "진화는 생물 집단이 여러 세대를 거쳐 어떻게 변하는지 설명해요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "기술의 점진적 변화 (the evolution of)",
+        "example": "The exhibition traces the evolution of mobile communication.",
+        "exampleKo": "그 전시회는 이동통신 기술의 발전 과정을 보여 줘요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "생물 집단 수준의 진화",
+        "example": "Evolution occurs in populations over generations, not in individual organisms during their lifetimes.",
+        "exampleKo": "진화는 개별 생물의 일생 동안 일어나는 것이 아니라 생물 집단에서 여러 세대에 걸쳐 일어나요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "fossil": {
+    "meaning": "화석, 과거 생물의 보존된 유해·흔적; 화석 연료의 구성 표현 (fossil fuel)",
+    "example": "The museum displays a fossil of an ancient fish.",
+    "exampleKo": "박물관에는 고대 물고기의 화석이 전시되어 있어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "흔적 화석 (trace fossil)",
+        "example": "A fossilized footprint is an example of a trace fossil.",
+        "exampleKo": "화석으로 남은 발자국은 흔적 화석의 한 예예요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "metabolism": {
+    "meaning": "대사, 생물체에서 생명 유지를 위해 일어나는 모든 화학 반응의 총체 (신진대사)",
+    "example": "Metabolism includes the chemical reactions that allow organisms to obtain and use energy.",
+    "exampleKo": "대사에는 생물이 에너지를 얻고 사용할 수 있도록 하는 화학 반응이 포함돼요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "세포 대사",
+        "example": "Cellular metabolism includes reactions that break down molecules and reactions that build them.",
+        "exampleKo": "세포 대사에는 분자를 분해하는 반응과 합성하는 반응이 모두 포함돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "respiration": {
+    "meaning": "호흡, 기체 교환·호흡 운동; 세포 호흡, 유기 물질에서 에너지를 얻는 과정 (문맥에 따라)",
+    "example": "The researchers measured the fish's rate of respiration.",
+    "exampleKo": "연구자들은 물고기의 호흡 속도를 측정했어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "세포 호흡 (cellular respiration)",
+        "example": "Aerobic cellular respiration uses oxygen to help produce ATP.",
+        "exampleKo": "유산소 세포 호흡에서는 산소를 이용해 ATP를 생성해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "호흡과 세포 호흡의 구별",
+        "example": "In biology, respiration can refer to cellular processes as well as the exchange of respiratory gases.",
+        "exampleKo": "생물학에서 호흡은 호흡 기체의 교환뿐 아니라 세포 수준의 과정도 가리킬 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "photosynthesis": {
+    "meaning": "광합성, 빛 에너지를 이용해 이산화탄소 등으로부터 유기 물질을 합성하는 과정 (식물·조류·일부 세균)",
+    "example": "Plants use light energy to make sugars from carbon dioxide and water through photosynthesis.",
+    "exampleKo": "식물은 광합성을 통해 빛 에너지를 이용하여 이산화탄소와 물로부터 당을 만들어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "식물의 광합성에서 산소 방출",
+        "example": "In plants, photosynthesis releases oxygen as water molecules are split.",
+        "exampleKo": "식물의 광합성에서는 물 분자가 분해되면서 산소가 방출돼요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "nutrient": {
+    "meaning": "영양소, 생물의 생장·유지에 필요한 물질 (가산)",
+    "example": "Calcium is an important nutrient for bone health.",
+    "exampleKo": "칼슘은 뼈 건강에 중요한 영양소예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "토양의 영양소",
+        "example": "Plant roots absorb water and mineral nutrients from the soil.",
+        "exampleKo": "식물의 뿌리는 토양에서 물과 무기 영양소를 흡수해요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "species": {
+    "meaning": "종, 생물 분류의 기본 단위 (단수·복수 형태 동일; 생식 가능한 집단 등 정의는 맥락에 따라 다름)",
+    "example": "Several species of birds nest in this forest.",
+    "exampleKo": "이 숲에는 여러 종의 새가 둥지를 틀어요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "멸종 위기 종 (endangered species)",
+        "example": "The conservation program protects several endangered species.",
+        "exampleKo": "그 보전 사업은 여러 멸종 위기 종을 보호해요.",
+        "exampleReviewed": true
+      },
+      {
+        "meaning": "단수와 복수의 형태가 같은 명사",
+        "example": "This species lives in freshwater, while these two species live in the ocean.",
+        "exampleKo": "이 종은 민물에 살지만 이 두 종은 바다에 살아요.",
+        "exampleReviewed": true
+      }
+    ]
+  },
+  "predator": {
+    "meaning": "포식자, 다른 생물을 사냥해 먹는 생물; 비유적으로 다른 사람을 착취하는 사람·조직",
+    "example": "The fox is a predator that hunts small animals.",
+    "exampleKo": "여우는 작은 동물을 사냥하는 포식자예요.",
+    "exampleReviewed": true,
+    "addSenses": [
+      {
+        "meaning": "포식자와 먹이 (predator and prey)",
+        "example": "Camouflage can help prey avoid detection by predators.",
+        "exampleKo": "위장은 피식자가 포식자에게 발견되는 것을 피하는 데 도움이 될 수 있어요.",
+        "exampleReviewed": true
+      }
+    ]
+  }
+};
+  result.forEach(function (item) {
+    if (item.level !== "고등" || !Object.prototype.hasOwnProperty.call(audit52High, item.word)) return;
+    const p = audit52High[item.word];
+    item.meaning = p.meaning;
+    item.example = p.example; item.exampleKo = p.exampleKo; item.exampleReviewed = true;
+    if (p.addSenses) item.otherSenses.push(...p.addSenses);
+  });
   window.WORDS = result;
 }());
