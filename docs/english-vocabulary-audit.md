@@ -381,3 +381,10 @@
 - 일상 확장 어휘 50개 개별 검수 (07~10 파일). 뜻풀이 50개, 예문 또는 번역 10개 개선. 실용 다의어·구문 및 상황별 예문 50개 추가.
 - 디지털 8개, 쇼핑·금융 19개, 교통 14개, 생활·요리 9개. PIN, warranty, deposit, installment, interest rate, windshield/windscreen, curb/kerb, pavement, defrost, simmer 등의 의미와 쓰임 보완. 단어 키·품사·IPA·순서 및 대상 외 원본 행 유지 검사, 반영 후 50개 추가 예문 및 데이터 구조 재확인. 영어·한국어·기존 화면의 데이터 버전 갱신. 실제 브라우저·음성·배포 별도 확인 필요.
 - 다음: 중등 965~1014 (peephole부터), 전체 2201~2250.
+
+## 45/65 — 중등 965~1014 (전체 2201~2250) — 2026-12-02
+
+- 검토: peephole, lampshade, smoke detector, thermostat, fire extinguisher, drainpipe, plunger, compost bin, declutter, security checkpoint, carpool, parking garage, travel adapter, transfer station, connecting flight, refundable, restock, auto-renewal, customer support, delivery tracking, mobile hotspot, calendar invite, brainstorm, training session, onboarding, postpone, attitude, confusion, concern, distraction, encouragement, guidance, lifestyle, manner, motivation, outcome, personality, preference, recommendation, risk, satisfaction, tension, understanding, cope, impress, pretend, reassure, swap, subscribe, submit.
+- 일상 확장 어휘 50개 개별 검수 (11~12 파일). 뜻풀이 50개, 예문 또는 번역 14개 개선. 실용 다의어·구문 및 상황별 예문 50개 추가.
+- 생활·주거 9개, 여행·교통 6개, 쇼핑·구독·디지털 7개, 업무 4개, 일반 명사·동사 24개. thermostat의 설정 온도, travel adapter와 전압 변환기의 구별, refundable의 예약·금액 용법, guidance 불가산, manners 복수형, cope with, subscribe to, submit to 등을 보완. 단어 키·품사·IPA·순서 및 대상 외 원본 행 유지 검사, 반영 후 추가 예문 50개와 데이터 구조 재확인. 영어·한국어·기존 화면 데이터 버전 갱신. 실제 브라우저·음성·배포 별도 확인 필요.
+- 다음: 중등 1015~1064 (impatient부터, 13 파일 다음 14 파일 access까지), 전체 2251~2300.
