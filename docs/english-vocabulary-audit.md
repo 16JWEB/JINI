@@ -480,3 +480,11 @@
 - 고등 동사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 3개 및 한국어 번역 5개 개선. 실용 다의어·문법·연어·학술 용례 예문 64개 추가.
 - imply/infer, authenticate/authorize, occur to, refer to A as B, refer A to B, replace A with B, adapt to/from, anticipate doing, characterize as/by, coincide with, collaborate with/on, abstract·aggregate·advocate의 품사별 의미·발음, 자동사·타동사 구분 및 학술적 용법 보완. 기존 단어 키·IPA·품사·순서 및 기존 소스 유지. 고등 대상만 적용하는 패치 및 정적 데이터 구조 재확인, 학습 화면 3종 캐시 버전 검증. 실제 브라우저 실행·음성·배포·독립 원어민 감수는 별도 확인 필요.
 - 다음: 59차 고등 501~550 (compile부터 omit까지), 전체 2856~2905.
+
+## 59/65 — 고등 501~550 (전체 검수 순번 2856~2905) — 2026-12-02
+
+- 검토: compile, complement, comprehend, comprise, conceive, conclude, condense, confer, configure, conform, confront, consolidate, constitute, constrain, construct, contemplate, contradict, correlate, deduce, define, derive, designate, detect, differentiate, discriminate, elaborate, eliminate, encompass, enhance, enumerate, exaggerate, exemplify, exclude, exhibit, facilitate, formulate, postulate, illustrate, implement, incorporate, infer, integrate, hypothesize, justify, manipulate, mediate, modify, monitor, negotiate, omit.
+- 고등 확장 동사 50개 개별 검수 (words.js 고등 전용 패치). 뜻풀이 50개, 기본 영문 예문 50개 및 한국어 번역 50개 개선. 실용 다의어·문법·연어·학술 용례 예문 61개 추가. 기존 기본 예문 50개 모두 개별 검수 표시가 없었음을 확인.
+- comprise/constitute, complement/compliment, imply/infer, confer A on B / confer with, conform to, conceive of, contemplate doing, correlate with 및 상관과 인과, derive A from B / derive from, differentiate between/from, discriminate against/between, elaborate on, facilitate + 명사/동명사, integrate into/with, justify doing, mediate between 및 매개 효과, negotiate with/over 등 용법 보완.
+- 전체 기본·확장 어휘 스크립트 4개를 격리된 JavaScript 환경에서 실행해 수정 전후 2,400개 레코드 비교: 대상 고등 50개만 변경, 기존 단어·IPA·품사·순서 및 나머지 2,350개 레코드 유지 확인. 전체 검수 순번은 기존 감사 기록 기준으로, words.js 런타임 배열 순번과 다름. 학습 화면 3종 캐시 버전 갱신. 실제 브라우저 UI·음성·배포 및 독립 원어민 감수는 별도 확인 필요.
+- 다음: 60차 고등 551~600 (perceive부터 embody까지), 전체 검수 순번 2906~2955.
